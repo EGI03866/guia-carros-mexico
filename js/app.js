@@ -46,36 +46,81 @@
   };
 
   // ---------- Dibujos por tipo de carro ----------
-  // No son fotos: son siluetas genéricas. Cuando un carro tenga foto con licencia libre
-  // (campo "foto" en el JSON), se usa la foto con su crédito.
-  const llanta = (x, r = 14) => `<circle cx="${x}" cy="78" r="${r}" class="llanta"/><circle cx="${x}" cy="78" r="${r * 0.45}" class="rin"/>`;
-  const vidrio = d => `<path d="${d}" class="vidrio"/>`;
-  const SILUETAS = {
-    Coupé: `<path d="M14 72Q16 60 46 57L94 41Q108 35 126 35L144 35Q164 37 196 53L218 57Q228 61 228 72L228 78L14 78Z" class="cuerpo-carro"/>${vidrio("M102 53L110 43Q115 40 124 40L126 53ZM132 40L143 40Q156 42 176 53L132 53Z")}${llanta(62)}${llanta(184)}`,
-    Convertible: `<path d="M12 72Q14 58 44 55L96 52L104 38L108 39L102 52L196 52L216 56Q228 60 228 72L228 78L12 78Z" class="cuerpo-carro"/><path d="M128 52Q130 42 140 42L150 42Q156 43 156 52Z" class="cuerpo-carro"/>${llanta(60)}${llanta(184)}`,
-    Sedán: `<path d="M10 72Q12 58 40 54L72 52L92 33Q99 28 120 28L150 28Q166 29 180 48L212 52Q230 56 230 70L230 78L10 78Z" class="cuerpo-carro"/>${vidrio("M98 49L106 38Q110 33 120 33L122 49ZM128 33L148 33Q160 34 170 49L128 49Z")}${llanta(58)}${llanta(186)}`,
-    Hatchback: `<path d="M18 72Q20 56 46 52L78 31Q88 26 120 26L176 26Q188 27 192 38L198 52Q210 56 210 70L210 78L18 78Z" class="cuerpo-carro"/>${vidrio("M86 48L98 35Q103 31 116 31L118 48ZM124 31L172 31Q181 32 184 40L186 48L124 48Z")}${llanta(60)}${llanta(172)}`,
-    SUV: `<path d="M12 74Q12 52 38 48L64 24Q70 18 88 18L190 18Q204 18 210 30L218 48Q232 52 232 68L232 78L12 78Z" class="cuerpo-carro"/>${vidrio("M72 46L88 27Q92 23 102 23L122 23L122 46ZM128 23L186 23Q197 23 201 32L207 46L128 46Z")}${llanta(60, 16)}${llanta(186, 16)}`,
-    Pickup: `<path d="M10 74Q10 52 36 48L60 24Q66 19 82 19L130 19L130 48L232 48L232 78L10 78Z" class="cuerpo-carro"/>${vidrio("M68 46L84 26Q88 23 96 23L124 23L124 46Z")}${llanta(58, 16)}${llanta(188, 16)}`,
-    Van: `<path d="M14 74Q14 40 34 26Q44 18 64 18L214 18Q228 18 228 32L228 78L14 78Z" class="cuerpo-carro"/>${vidrio("M40 44Q44 30 56 26L84 26L84 44ZM92 26L140 26L140 44L92 44ZM148 26L196 26L196 44L148 44Z")}${llanta(58, 15)}${llanta(190, 15)}`,
+  // No son fotos: son ilustraciones genéricas por tipo de carrocería, con luz desde arriba.
+  // Cuando un carro tenga foto con licencia libre (campo "foto" en el JSON), se usa la foto con su crédito.
+  // Cada tipo: contorno de la carrocería, vidrios, postes (pilares), líneas de puertas, faros, llantas.
+  const FORMAS = {
+    Sedán: { cintura: 72, r: 23, cy: 105, ruedas: [96, 300], arco: 31,
+      cuerpo: "M24 110L21 92Q21 80 36 78L98 72C122 62 150 45 184 41L238 41C262 43 284 59 300 70Q352 74 372 80Q384 84 384 97L382 110L331 110A31 31 0 0 0 269 110L127 110A31 31 0 0 0 65 110Z",
+      vidrio: "M106 72C128 62 154 48 185 46L236 46C256 48 274 60 287 71Z", postes: [[196, 203]], puertas: [148, 200, 252], faro: "M362 80Q378 82 382 90L364 89Z", calavera: "M22 84L38 80L38 89L22 91Z", espejo: [276, 70] },
+    Hatchback: { cintura: 70, r: 22, cy: 106, ruedas: [100, 292], arco: 30,
+      cuerpo: "M30 110L27 90Q27 74 40 70C44 56 52 45 70 42L220 40C244 42 266 57 282 70Q332 74 352 81Q366 86 366 98L364 110L322 110A30 30 0 0 0 262 110L130 110A30 30 0 0 0 70 110Z",
+      vidrio: "M54 68C58 56 64 48 79 46L218 45C238 47 256 58 268 69Z", postes: [[72, 84], [162, 169]], puertas: [160, 222], faro: "M344 80Q360 83 364 91L346 90Z", calavera: "M28 76L40 72L40 86L28 88Z", espejo: [262, 69] },
+    Coupé: { cintura: 72, r: 23, cy: 105, ruedas: [98, 298], arco: 31,
+      cuerpo: "M24 110L21 93Q21 81 36 79L70 75C110 62 142 44 186 42L214 42C240 44 262 58 280 70Q342 74 368 82Q382 86 382 98L380 110L329 110A31 31 0 0 0 267 110L129 110A31 31 0 0 0 67 110Z",
+      vidrio: "M88 73C120 61 150 48 187 47L212 47C232 49 251 60 265 70Z", postes: [[150, 156]], puertas: [176, 246], faro: "M362 82Q378 85 380 92L364 91Z", calavera: "M22 85L38 81L38 90L22 92Z", espejo: [258, 70] },
+    Convertible: { cintura: 74, r: 23, cy: 105, ruedas: [98, 298], arco: 31,
+      cuerpo: "M24 110L21 93Q21 81 36 79L150 76Q160 66 176 66L190 66Q200 68 202 74L248 72L282 70Q342 74 368 82Q382 86 382 98L380 110L329 110A31 31 0 0 0 267 110L129 110A31 31 0 0 0 67 110Z",
+      vidrio: "M238 72L214 49L221 48L249 72Z", postes: [], puertas: [176, 246], faro: "M362 82Q378 85 380 92L364 91Z", calavera: "M22 85L38 81L38 90L22 92Z", espejo: [256, 70],
+      extra: '<path d="M112 77Q116 68 136 68L150 68Q156 70 156 76Z" fill="#1d2128"/><rect x="196" y="56" width="12" height="18" rx="5" fill="#1d2128"/>' },
+    SUV: { cintura: 61, r: 27, cy: 101, ruedas: [94, 304], arco: 35, plastico: true,
+      cuerpo: "M22 106L19 82Q19 64 34 60L42 40Q45 30 58 30L234 30Q252 30 266 45L290 64Q346 68 366 76Q380 81 380 95L378 106L339 106A35 35 0 0 0 269 106L129 106A35 35 0 0 0 59 106Z",
+      vidrio: "M47 58L53 39Q55 35 63 35L232 35Q247 35 257 47L273 60Z", postes: [[122, 129], [196, 203]], puertas: [126, 200, 262], faro: "M356 76Q374 79 378 88L358 87Z", calavera: "M20 70L34 66L34 82L20 84Z", espejo: [270, 60],
+      extra: '<path d="M70 28L224 28" stroke="#2a2f37" stroke-width="3" stroke-linecap="round"/>' },
+    Pickup: { cintura: 59, r: 27, cy: 101, ruedas: [92, 306], arco: 35, plastico: true,
+      cuerpo: "M20 106L20 64L154 64L160 35Q162 28 172 28L238 28Q252 28 262 42L280 62Q344 66 366 74Q380 79 380 93L378 106L341 106A35 35 0 0 0 271 106L127 106A35 35 0 0 0 57 106Z",
+      vidrio: "M166 58L171 36Q173 33 179 33L236 33Q248 33 256 44L270 58Z", postes: [[213, 220]], puertas: [154, 216, 274], faro: "M356 74Q374 77 378 86L358 85Z", calavera: "M20 68L28 68L28 84L20 84Z", espejo: [268, 58] },
+    Van: { cintura: 61, r: 24, cy: 104, ruedas: [86, 312], arco: 31,
+      cuerpo: "M18 108L16 34Q16 22 30 22L262 22Q284 22 300 40L328 64Q370 70 380 82Q384 88 384 98L382 108L343 108A31 31 0 0 0 281 108L117 108A31 31 0 0 0 55 108Z",
+      vidrio: "M26 60L26 30L300 30L314 46L326 60Z", postes: [[90, 98], [172, 180], [254, 260]], puertas: [176, 256], faro: "M366 78Q380 82 382 90L368 89Z", calavera: "M16 64L24 64L24 84L16 84Z", espejo: [318, 62] },
   };
-  const dibujo = v => `<svg viewBox="0 0 240 96" role="img" aria-label="Dibujo de referencia, no es foto del carro">${SILUETAS[valor(v?.carroceria)] || SILUETAS.Sedán}</svg>`;
-  // Dibujo grande del inicio: un sedán con luz de arriba a la izquierda.
-  const HERO = `<svg class="hero-carro" viewBox="0 0 600 210" aria-hidden="true">
-    <defs>
-      <linearGradient id="hc-cuerpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef1f5"/><stop offset="1" stop-color="#8e9aab"/></linearGradient>
-      <linearGradient id="hc-vidrio" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d7290"/><stop offset="1" stop-color="#1a2638"/></linearGradient>
-    </defs>
-    <ellipse cx="305" cy="196" rx="272" ry="9" fill="#000" opacity=".38"/>
-    <path d="M40 150Q38 128 70 120L150 112Q190 80 228 64Q252 56 300 56L360 56Q400 58 440 84L470 104L530 112Q566 118 568 140L568 156Q568 162 560 162L500 162A40 40 0 0 0 420 162L200 162A40 40 0 0 0 120 162L50 162Q40 162 40 150Z" fill="url(#hc-cuerpo)"/>
-    <path d="M44 146L560 140L566 156Q566 162 560 162L500 162A40 40 0 0 0 420 162L200 162A40 40 0 0 0 120 162L50 162Q42 160 44 146Z" fill="#6f7c8f" opacity=".55"/>
-    <path d="M170 112Q202 86 238 72Q258 66 296 66L300 66L300 112Z" fill="url(#hc-vidrio)"/>
-    <path d="M310 66L356 66Q392 68 428 98L436 112L310 112Z" fill="url(#hc-vidrio)"/>
-    <path d="M72 126L540 120" stroke="#fff" stroke-width="2" opacity=".7"/>
-    <path d="M534 116Q556 118 562 128L540 128Z" fill="#fff" opacity=".9"/>
-    <path d="M42 128L60 126L58 136L42 138Z" fill="#c8102e"/>
-    ${[160, 460].map(x => `<circle cx="${x}" cy="162" r="34" fill="#0d1520"/><circle cx="${x}" cy="162" r="21" fill="#9aa6b6"/><circle cx="${x}" cy="162" r="7" fill="#3b4656"/>`).join("")}
-  </svg>`;
+  // Pinturas: [brillo, medio, sombra]. El color sale del modelo para que cada uno se distinga.
+  const PINTURAS = { plata: ["#f5f7fa", "#b6bfcb", "#5f6a78"], blanco: ["#ffffff", "#e4e7eb", "#98a0ab"], grafito: ["#99a1ac", "#4a525d", "#1f242b"],
+    azul: ["#7d97c4", "#24406f", "#0e1b33"], rojo: ["#ee7b82", "#a8141e", "#560910"], arena: ["#efe4d2", "#b9a586", "#6d5e48"] };
+  const ORDEN_PINTURA = ["plata", "grafito", "azul", "blanco", "rojo", "arena"];
+  const pinturaDe = id => ORDEN_PINTURA[[...String(id || "")].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7) % ORDEN_PINTURA.length];
+  function rueda(x, cy, r) {
+    const rayos = Array.from({ length: 10 }, (_, i) => `<path d="M${x} ${cy - r * 0.2}L${x} ${cy - r * 0.62}" transform="rotate(${i * 36} ${x} ${cy})"/>`).join("");
+    return `<circle cx="${x}" cy="${cy}" r="${r}" fill="#111317"/><circle cx="${x}" cy="${cy}" r="${r * 0.7}" fill="url(#rin)"/>
+      <circle cx="${x}" cy="${cy}" r="${r * 0.62}" fill="#2b3038"/><g stroke="#c3c9d1" stroke-width="${r * 0.11}" stroke-linecap="round">${rayos}</g>
+      <circle cx="${x}" cy="${cy}" r="${r * 0.2}" fill="url(#rin)"/><circle cx="${x}" cy="${cy}" r="${r * 0.07}" fill="#2b3038"/>`;
+  }
+  function dibujo(v, pintura, clase = "") {
+    const t = FORMAS[valor(v?.carroceria)] ? valor(v.carroceria) : "Sedán";
+    const f = FORMAS[t], p = pintura || pinturaDe(v?.modelo_id || v?.id || t), [c1, c2, c3] = PINTURAS[p];
+    const fondoCarro = Number(f.cuerpo.match(/^M\d+ (\d+)/)[1]);
+    const r = f.arco - 5, cy = fondoCarro - 4, suelo = cy + r;
+    const g = `p-${p}`, clip = `c-${t}`, k = `k-${t}`;
+    const arcos = f.ruedas.map(x => `<path d="M${x - f.arco - 2} ${fondoCarro}A${f.arco + 2} ${f.arco + 2} 0 0 1 ${x + f.arco + 2} ${fondoCarro}Z" fill="#15181d"/>`).join("");
+    return `<svg class="${clase}" viewBox="0 0 400 ${suelo + 10}" role="img" aria-label="Dibujo de referencia, no es foto del carro">
+      <defs>
+        <linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset=".45" stop-color="${c2}"/><stop offset=".7" stop-color="${c2}"/><stop offset="1" stop-color="${c3}"/></linearGradient>
+        <linearGradient id="vid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a90ae"/><stop offset=".45" stop-color="#2c3a4f"/><stop offset="1" stop-color="#101824"/></linearGradient>
+        <radialGradient id="rin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f2f4f7"/><stop offset="1" stop-color="#7f8893"/></radialGradient>
+        <clipPath id="${clip}"><path d="${f.vidrio}"/></clipPath><clipPath id="${k}"><path d="${f.cuerpo}"/></clipPath>
+      </defs>
+      <ellipse cx="200" cy="${suelo}" rx="190" ry="6" fill="#000" opacity=".3"/>
+      ${arcos}
+      <path d="${f.cuerpo}" fill="url(#${g})"/>
+      <g clip-path="url(#${k})">
+        <rect x="0" y="${fondoCarro - (f.plastico ? 11 : 8)}" width="400" height="14" fill="${f.plastico ? "#252a31" : c3}" opacity="${f.plastico ? 1 : 0.5}"/>
+        <path d="M0 ${f.cintura + 9}L400 ${f.cintura + 7}" stroke="#fff" stroke-width="1.6" opacity=".6"/>
+        <path d="M0 ${f.cintura + 10}L400 ${f.cintura + 8}" stroke="${c3}" stroke-width="1" opacity=".35"/>
+        <g stroke="${c3}" stroke-width="1" opacity=".5">${f.puertas.map(x => `<path d="M${x} ${f.cintura}L${x + 1} ${fondoCarro - 9}"/>`).join("")}</g>
+        ${f.puertas.slice(0, -1).map(x => `<rect x="${x + 12}" y="${f.cintura + 14}" width="13" height="3" rx="1.5" fill="${c3}" opacity=".75"/>`).join("")}
+      </g>
+      <path d="${f.cuerpo}" fill="none" stroke="${c3}" stroke-width=".8" opacity=".6"/>
+      <path d="${f.vidrio}" fill="url(#vid)"/>
+      <g clip-path="url(#${clip})">${f.postes.map(([a, b]) => `<rect x="${a}" y="0" width="${b - a}" height="140" fill="#161b23"/>`).join("")}
+        <path d="M70 90L180 10L215 10L105 90Z" fill="#fff" opacity=".12"/></g>
+      <rect x="${f.espejo[0] - 2}" y="${f.espejo[1] - 2}" width="15" height="8" rx="4" fill="url(#${g})" stroke="${c3}" stroke-width=".8"/>
+      <path d="${f.faro}" fill="#f4f7fb" stroke="#7d8692" stroke-width=".8"/>
+      <path d="${f.calavera}" fill="#a8121c" stroke="#5a0a10" stroke-width=".6"/>
+      ${f.extra || ""}
+      ${f.ruedas.map(x => rueda(x, cy, r)).join("")}
+    </svg>`;
+  }
+  const HERO = dibujo({ carroceria: { valor: "Sedán" } }, "plata", "hero-carro");
   function imagen(v, extra = "") {
     if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
       <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}${v.foto.pagina ? `, <a href="${esc(v.foto.pagina)}" target="_blank" rel="noopener">ver origen</a>` : ""}</p>`;
