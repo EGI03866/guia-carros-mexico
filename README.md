@@ -3,20 +3,34 @@
 Sitio estático: HTML, CSS y JavaScript, sin frameworks ni instalación.
 Se publica gratis en GitHub Pages.
 
-## Páginas
-| Archivo | Qué hace |
-|---|---|
-| `index.html` | Cuestionario. Manda las respuestas en la URL a resultados. |
-| `resultados.html` | Top ordenado por la prioridad. Separa "cumplen", "por confirmar" y "no cumplen". |
-| `ficha.html?id=<modelo_id>` | Versiones, precios, especificaciones y fuentes de un modelo y año. |
-| `comparar.html?v=<id>,<id>,<id>` | Hasta 3 versiones lado a lado. |
-| `revisar.html` | Página interna: revisa que todo dato tenga fuente. No sale en el menú. |
+## Cómo está armado
+Es una "app de una sola página": todo pasa en `index.html`. Lo que cambia es lo que va después del `#`:
 
-## Archivos de apoyo
+| Dirección | Pantalla |
+|---|---|
+| `#/` | Inicio |
+| `#/preguntas/1` … | Cuestionario, una pregunta por pantalla. Las respuestas se guardan solas en el celular. |
+| `#/resumen` | Tus respuestas, para cambiarlas. |
+| `#/top` | Tu top con puntos: "cumplen", "por confirmar" y "no cumplen". |
+| `#/catalogo` | Todos los carros, con buscador. |
+| `#/ficha/<modelo_id>/<id>` | Ficha de un modelo, con la versión elegida. |
+| `#/comparar` | Hasta 3 versiones lado a lado. |
+| `#/guardados` | Los que marcaste con el corazón. |
+
+`revisar.html` es una página interna que revisa que todo dato tenga fuente.
+`resultados.html`, `ficha.html` y `comparar.html` solo redirigen a la pantalla nueva (para que no fallen links viejos).
+
+## Archivos
 - `data/carros.json`: los datos. Una entrada por versión y año modelo.
-- `css/estilos.css`: estilos de todas las páginas (celular primero).
-- `js/comun.js`: funciones compartidas (cargar datos, N/D, fuentes, filtros, orden, comparar).
-- `js/cuestionario.js`, `js/resultados.js`, `js/ficha.js`, `js/comparar.js`: la lógica de cada página.
+- `css/estilos.css`: el diseño (celular primero, modo claro y oscuro).
+- `js/comun.js`: reglas de la guía: cómo leer un dato, las preguntas, qué carro cumple y cómo se calculan los puntos.
+- `js/app.js`: dibuja cada pantalla.
+
+## Cómo se ordena el top
+1. Se quitan los que no cumplen lo que pediste. Si la marca no publica un dato que preguntaste, el carro va a "por confirmar", no se descarta.
+2. Cada prioridad pesa 3, 2 y 1 según el orden en que la elegiste. Cada uso (ciudad, familia, pista…) suma criterios que pesan 0.75.
+3. En cada criterio, el mejor de la lista saca 100 y el peor 0. Si el dato es N/D, saca 0 en ese criterio y la tarjeta lo avisa.
+4. Los puntos son el promedio con esos pesos. No son una calificación del carro: solo comparan contra los de tu lista.
 
 ## Probar en tu compu
 El navegador no deja leer el JSON si abres el archivo con doble clic.
@@ -34,13 +48,19 @@ Luego abre http://localhost:8000
 4. Los números van sin comillas ni comas: `932900`, no `"$932,900"`.
 5. El torque lleva su unidad como la publica la marca: `"unidad": "Nm"` o `"unidad": "lb-pie"`.
 6. `carroceria` usa solo estas palabras: Sedán, Hatchback, Coupé, Convertible, SUV, Pickup, Van.
+   Equipo y seguridad (`camara`, `carplay`, `punto_ciego`…) usan `"Sí"` o `"No aparece"`.
+   "No aparece" quiere decir que la ficha oficial lista el equipo y eso no viene; su fuente es esa ficha.
+   Los campos que lleva cada versión están en `SECCIONES`, dentro de `js/comun.js`.
 7. Si se vende el 2026 y el 2027 al mismo tiempo, son dos entradas con distinto `modelo_id`
    (por ejemplo `mazda-mx5-2026` y `mazda-mx5-2027`). La ficha los liga sola en "Otros años".
 8. Si ya no está en agencia: `"estado": "en_pausa"` y en `estado_fuente` de dónde salió eso.
    Sale de los resultados, pero su ficha sigue abierta con el aviso.
 9. Al actualizar un precio, cambia también la fecha `consultado` de su fuente.
    Si pasan más de 60 días, la página avisa que el precio no se ha revisado.
-10. Después de cada cambio, abre `revisar.html`: no debe haber nada en rojo.
+10. Fotos: solo con licencia libre (por ejemplo Wikimedia Commons). Van en `"foto": { "url", "autor", "licencia", "pagina" }`.
+    Sin foto, la página pone un dibujo según la carrocería y dice que es dibujo.
+11. Latin NCAP: si el modelo no está en sus resultados, va `"Sin evaluar"` con la fuente de Latin NCAP.
+12. Después de cada cambio, abre `revisar.html`: no debe haber nada en rojo.
 
 ## Agregar un carro (ejemplo)
 Copia una versión parecida dentro de `"versiones"`, cambia el `id` (único, sin espacios),

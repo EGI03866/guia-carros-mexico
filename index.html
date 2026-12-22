@@ -2,111 +2,32 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guía de carros nuevos en México</title>
-<meta name="description" content="Responde unas preguntas y te mostramos los carros nuevos en México que te quedan, con precios de lista y datos de las páginas oficiales de cada marca.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guía de carros MX</title>
+<meta name="description" content="Guía para elegir carro nuevo en México: cuestionario, top, fichas con fuentes oficiales y comparador.">
+<meta name="theme-color" content="#f2efe9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171d" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+<!-- Barra de arriba: el logo, o el botón de regresar con el título de la pantalla. -->
+<header class="barra-sup"><div class="contenedor" id="barra"></div></header>
 
-<header class="encabezado">
-  <div class="contenedor">
-    <a class="logo" href="index.html">Guía de carros <span>MX</span></a>
-    <nav class="menu" aria-label="Principal">
-      <a href="index.html" aria-current="page">Cuestionario</a>
-      <a href="resultados.html">Resultados</a>
-      <a href="comparar.html">Comparar</a>
-    </nav>
-  </div>
-</header>
+<!-- Aquí app.js dibuja la pantalla que toca. -->
+<main id="app" tabindex="-1"><div class="contenedor pantalla"><p class="nota">Cargando…</p></div></main>
 
-<section class="portada">
-  <div class="contenedor">
-    <h1>Encuentra tu próximo carro</h1>
-    <p>Contesta lo que te importe y deja lo demás en "Me da igual". Los datos vienen de las páginas oficiales de cada marca en México.</p>
-  </div>
-</section>
+<footer class="pie"><div class="contenedor">
+  <p>Datos de las páginas oficiales de cada marca en México. "N/D" quiere decir que la marca no publica ese dato.</p>
+  <p>Precios de lista de referencia; confírmalos en la agencia.</p>
+</div></footer>
 
-<main class="contenedor">
-  <!-- method="get" hace que el navegador arme la URL de resultados
-       con las respuestas, sin ocupar JavaScript para eso. -->
-  <form id="cuestionario" class="cuestionario" action="resultados.html" method="get">
+<!-- Menú de abajo, como en una app. -->
+<nav class="menu" id="menu" aria-label="Principal"></nav>
 
-    <fieldset class="pregunta">
-      <legend>1. ¿Cuánto es lo máximo que quieres gastar?</legend>
-      <output id="presupuestoTexto" for="presupuesto" class="cifra">$1,000,000</output>
-      <input type="range" id="presupuesto" name="presupuesto" min="300000" max="3500000" step="50000" value="1000000"
-             aria-describedby="presupuestoAyuda">
-      <p id="presupuestoAyuda" class="nota">Precio de lista. Hasta el tope de la barra cuenta como "sin límite".</p>
-    </fieldset>
-
-    <fieldset class="pregunta">
-      <legend>2. ¿Qué tipo de carro buscas?</legend>
-      <p class="nota">Puedes marcar varios. Si no marcas ninguno, te mostramos todos.</p>
-      <div id="tipos" class="opciones"></div>
-    </fieldset>
-
-    <fieldset class="pregunta">
-      <legend>3. ¿Cuántas personas ocupas llevar, contándote?</legend>
-      <div class="opciones">
-        <label class="opcion"><input type="radio" name="pasajeros" value="" checked> Me da igual</label>
-        <label class="opcion"><input type="radio" name="pasajeros" value="2"> 2 o más</label>
-        <label class="opcion"><input type="radio" name="pasajeros" value="4"> 4 o más</label>
-        <label class="opcion"><input type="radio" name="pasajeros" value="5"> 5 o más</label>
-        <label class="opcion"><input type="radio" name="pasajeros" value="7"> 7 o más</label>
-      </div>
-    </fieldset>
-
-    <fieldset class="pregunta">
-      <legend>4. ¿Qué transmisión prefieres?</legend>
-      <div class="opciones">
-        <label class="opcion"><input type="radio" name="transmision" value="" checked> Me da igual</label>
-        <label class="opcion"><input type="radio" name="transmision" value="manual"> Manual</label>
-        <label class="opcion"><input type="radio" name="transmision" value="automatica"> Automática</label>
-      </div>
-    </fieldset>
-
-    <fieldset class="pregunta">
-      <legend>5. ¿Qué tracción buscas?</legend>
-      <div class="opciones">
-        <label class="opcion"><input type="radio" name="traccion" value="" checked> Me da igual</label>
-        <label class="opcion"><input type="radio" name="traccion" value="Delantera"> Delantera</label>
-        <label class="opcion"><input type="radio" name="traccion" value="Trasera"> Trasera</label>
-        <label class="opcion"><input type="radio" name="traccion" value="Integral"> Integral (AWD / 4x4)</label>
-      </div>
-    </fieldset>
-
-    <fieldset class="pregunta">
-      <legend>6. ¿Qué es lo que más te importa?</legend>
-      <p class="nota">Esto decide el orden de tu top. Solo usamos datos publicados, no opiniones.</p>
-      <div class="opciones">
-        <label class="opcion"><input type="radio" name="prioridad" value="precio" checked> Gastar lo menos posible</label>
-        <label class="opcion"><input type="radio" name="prioridad" value="potencia"> Potencia</label>
-        <label class="opcion"><input type="radio" name="prioridad" value="consumo"> Gastar menos gasolina</label>
-        <label class="opcion"><input type="radio" name="prioridad" value="aceleracion"> Aceleración</label>
-      </div>
-    </fieldset>
-
-    <fieldset class="pregunta">
-      <legend>7. ¿De qué año modelo?</legend>
-      <div id="anios" class="opciones">
-        <label class="opcion"><input type="radio" name="anio" value="" checked> Lo que esté a la venta</label>
-      </div>
-    </fieldset>
-
-    <div class="enviar">
-      <p id="conteo" class="nota" aria-live="polite">Cargando carros…</p>
-      <button type="submit" class="boton principal">Ver mi top</button>
-    </div>
-  </form>
-</main>
-
-<footer class="pie">
-  <div class="contenedor">Precios de lista de referencia tomados de los sitios oficiales de cada marca. Confírmalos en la agencia. "N/D" significa que la marca no publica ese dato.</div>
-</footer>
-
-<script type="module" src="js/cuestionario.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>

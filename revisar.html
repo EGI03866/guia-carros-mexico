@@ -5,35 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Revisar datos · Guía de carros México</title>
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/estilos.css">
+<style>body{padding-bottom:24px}</style>
 </head>
 <body>
+<header class="barra-sup"><div class="contenedor"><a class="logo" href="index.html">Guía de carros <b>MX</b></a></div></header>
+<main class="contenedor pantalla">
+  <div class="encabezado"><h1>Revisar datos</h1><p>Página interna. Úsala cada vez que agregues o cambies un carro en el JSON.</p></div>
 
-<header class="encabezado">
-  <div class="contenedor">
-    <a class="logo" href="index.html">Guía de carros <span>MX</span></a>
-    <nav class="menu" aria-label="Principal">
-      <a href="index.html">Cuestionario</a>
-      <a href="resultados.html">Resultados</a>
-      <a href="comparar.html">Comparar</a>
-      <a href="revisar.html" aria-current="page">Revisar datos</a>
-    </nav>
-  </div>
-</header>
-
-<section class="portada">
-  <div class="contenedor">
-    <h1>Revisar datos</h1>
-    <p>Página interna. Usa esto cada vez que agregues o cambies un carro en el JSON.</p>
-  </div>
-</section>
-
-<main class="contenedor">
   <section class="seccion">
     <h2>Resumen</h2>
-    <div id="resumen" class="tarjeta">Cargando…</div>
+    <div id="resumen" class="tarjeta relleno">Cargando…</div>
   </section>
   <section class="seccion">
     <h2>Versiones</h2>
@@ -42,16 +25,13 @@
   </section>
 </main>
 
-<footer class="pie">
-  <div class="contenedor">"N/D" significa que el dato no está en la fuente oficial de la marca en México.</div>
-</footer>
+<footer class="pie"><div class="contenedor">"N/D" significa que el dato no está en la fuente oficial de la marca en México.</div></footer>
 
-<script type="module">
-import { cargarDatos, esND, esc, enPausa, precioViejo, mostrarError, DIAS_PRECIO_VIEJO } from "./js/comun.js";
-
-// Campos que deben tener valor + fuente (o N/D).
-const CAMPOS = ["precio_lista_mxn", "motor", "potencia_hp", "torque", "transmision",
-                "traccion", "aceleracion_0_100_s", "rendimiento_combinado_kml", "pasajeros", "carroceria"];
+<script src="js/comun.js"></script>
+<script>
+(async () => {
+// Campos que deben tener valor + fuente (o N/D): todos los de la ficha.
+const CAMPOS = FILAS.map(f => f[1]);
 
 function revisar(datos, v) {
   const errores = [], avisos = [];
@@ -71,6 +51,7 @@ function revisar(datos, v) {
 
 try {
   const datos = await cargarDatos();
+  for (const v of datos.versiones) if (v.foto && !(v.foto.url && v.foto.autor && v.foto.licencia)) v.notas = [...(v.notas || []), "FOTO SIN CRÉDITO COMPLETO"];
   const vs = datos.versiones;
   const revisadas = vs.map(v => ({ v, ...revisar(datos, v) }));
   const totalErrores = revisadas.reduce((s, r) => s + r.errores.length, 0);
@@ -90,7 +71,7 @@ try {
   revisadas.sort((a, b) => b.errores.length - a.errores.length || b.avisos.length - a.avisos.length);
 
   document.getElementById("lista").innerHTML = revisadas.map(({ v, errores, avisos, nd }) => `
-    <article class="tarjeta">
+    <article class="tarjeta relleno">
       <h3 style="font-size:22px">${esc(v.marca)} ${esc(v.modelo)} ${esc(v.version)} ${esc(v.anio_modelo)}
         ${enPausa(v) ? '<span class="etiqueta-pausa">En pausa</span>' : ""}</h3>
       <div class="chips"><span class="chip">${esc(v.id)}</span><span class="chip">${nd} de ${CAMPOS.length} en N/D</span></div>
@@ -99,8 +80,9 @@ try {
       ${(v.notas || []).map(n => `<p class="nota">${esc(n)}</p>`).join("")}
     </article>`).join("");
 } catch (e) {
-  mostrarError(document.getElementById("resumen"), e);
+  document.getElementById("resumen").innerHTML = `<p class="aviso error">Algo falló al cargar los datos: ${esc(e.message)}</p>`;
 }
+})();
 </script>
 </body>
 </html>

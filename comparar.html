@@ -1,55 +1,6 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comparador · Guía de carros México</title>
-<meta name="description" content="Compara hasta 3 carros nuevos en México lado a lado, con datos de las páginas oficiales de cada marca.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
-
-<header class="encabezado">
-  <div class="contenedor">
-    <a class="logo" href="index.html">Guía de carros <span>MX</span></a>
-    <nav class="menu" aria-label="Principal">
-      <a href="index.html">Cuestionario</a>
-      <a href="resultados.html">Resultados</a>
-      <a href="comparar.html" aria-current="page">Comparar</a>
-    </nav>
-  </div>
-</header>
-
-<section class="portada">
-  <div class="contenedor">
-    <h1>Comparador</h1>
-    <p>Elige hasta 3 versiones. Lo mejor de cada fila sale marcado en rojo.</p>
-  </div>
-</section>
-
-<main class="contenedor" id="contenido">
-  <section class="seccion">
-    <form id="elegir" class="lista selectores" onsubmit="return false"></form>
-  </section>
-
-  <section class="seccion">
-    <p id="aviso" class="nota" aria-live="polite"></p>
-    <div class="desliza"><table class="tabla comparar" id="tabla"></table></div>
-    <p class="acciones"><button type="button" class="boton" id="copiar" hidden>Copiar link de esta comparación</button></p>
-  </section>
-
-  <section class="seccion" id="seccionFuentes" hidden>
-    <h2>Fuentes</h2>
-    <div id="fuentes"></div>
-  </section>
-</main>
-
-<footer class="pie">
-  <div class="contenedor">"N/D" significa que la marca no publica ese dato. Un dato N/D nunca se marca como el mejor. El torque solo se compara cuando las marcas usan la misma unidad (Nm o lb-pie).</div>
-</footer>
-
-<script type="module" src="js/comparar.js"></script>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de carros MX</title><meta name="robots" content="noindex">
+<!-- Página vieja: ahora todo vive en index.html. Esto manda a la pantalla nueva. -->
+<script>location.replace("index.html" + ("#/comparar"));</script>
+</head><body><p><a href="index.html">Ir a la guía</a></p></body></html>

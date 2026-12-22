@@ -1,1429 +1,4305 @@
 {
-  "actualizado": "2026-12-22",
-  "nota": "Datos tomados solo de sitios oficiales de las marcas en México. 'N/D' = no disponible en la fuente oficial.",
-  "fuentes": {
-    "toyota-gr-yaris-web": {
-      "titulo": "Toyota México: GR Yaris",
-      "url": "https://www.toyota.mx/modelos/gr/gr-yaris/",
-      "consultado": "2026-12-22"
-    },
-    "toyota-gr-yaris-ficha-2027": {
-      "titulo": "Toyota México: ficha técnica GR Yaris 2027 (PDF, act. sept 2026)",
-      "url": "https://www.toyota.mx/content/dam/tmex/gr-yaris/ficha-tecnica/2027/Ficha_Tecnica_GR_YARIS_27_web.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "toyota-supra-web": {
-      "titulo": "Toyota México: GR Supra",
-      "url": "https://www.toyota.mx/modelos/gr/supra/",
-      "consultado": "2026-12-22"
-    },
-    "toyota-supra-ficha-2026": {
-      "titulo": "Toyota México: ficha técnica GR Supra 2026 (PDF, act. ago 2025)",
-      "url": "https://www.toyota.mx/content/dam/tmex/supra/ficha/Ficha_tecnica_SUPRA_26_web-1.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "toyota-gr-corolla-web": {
-      "titulo": "Toyota México: GR Corolla",
-      "url": "https://www.toyota.mx/modelos/gr/gr-corolla/",
-      "consultado": "2026-12-22"
-    },
-    "toyota-gr-corolla-ficha-2026": {
-      "titulo": "Toyota México: ficha técnica GR Corolla 2026 (PDF, act. feb 2026)",
-      "url": "https://www.toyota.mx/content/dam/tmex/gr-corolla/ficha-tecnica/01Ficha_tecnica_GR_COROLLA_26_web.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "bmw-lista-precios": {
-      "titulo": "BMW México: lista de precios",
-      "url": "https://www.bmw.com.mx/es/local/lista-de-precios-de-autos-bmw.html",
-      "consultado": "2026-12-22"
-    },
-    "bmw-220i-coupe-2027": {
-      "titulo": "BMW México: ficha técnica 220i Coupé 2027 (PDF)",
-      "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/serie%202/Coupe/BMW%20220i%20Coupe%CC%81%202027.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "bmw-m240i-2027": {
-      "titulo": "BMW México: ficha técnica M240i xDrive Coupé 2027 (PDF)",
-      "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/serie%202/Coupe/BMW%20M240i%20xDrive%20Coupe%202027.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "bmw-m2-2027": {
-      "titulo": "BMW México: ficha técnica M2 Coupé 2027 (PDF)",
-      "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/M/BMW%20M2%202027.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "bmw-m2cs-2027": {
-      "titulo": "BMW México: ficha técnica M2 CS 2027 (PDF)",
-      "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/Julio/18-%20BMW%20M/M2%20CS%20(Automa%CC%81tico)%20(G87%20LCI)%202027.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "bmw-m3c-2027": {
-      "titulo": "BMW México: ficha técnica M3 Competition 2027 (PDF)",
-      "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/M/BMW%20M3%20Competition%202027.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "bmw-m5-2027": {
-      "titulo": "BMW México: ficha técnica M5 Híbrido Conectable 2027 (PDF)",
-      "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/M/BMW%20M5%202027.pdf.coredownload.pdf",
-      "consultado": "2026-12-22"
-    },
-    "mazda-mx5-web": {
-      "titulo": "Mazda México: MX-5",
-      "url": "https://www.mazda.mx/vehiculos/mx-5",
-      "consultado": "2026-12-22"
-    },
-    "mazda-mx5rf-web": {
-      "titulo": "Mazda México: MX-5 RF",
-      "url": "https://www.mazda.mx/vehiculos/mx-5-rf",
-      "consultado": "2026-12-22"
-    },
-    "mazda-mx5-ficha-2027": {
-      "titulo": "Mazda México: ficha técnica MX-5 2027 (PDF)",
-      "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-mx-5/ficha-tecnica/ficha-tecnica-mazda-mx-5-2027-v01.pdf",
-      "consultado": "2026-12-22"
-    },
-    "mazda-rfclub-ficha-2027": {
-      "titulo": "Mazda México: ficha técnica MX-5 RF Club 2027 (PDF)",
-      "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-mx-5-club/ficha-tecnica/ficha-tecnica-mazda-mx-5-rf-club-2027-v2.pdf",
-      "consultado": "2026-12-22"
-    },
-    "ford-mustang-2026-web": {
-      "titulo": "Ford México: Mustang 2026",
-      "url": "https://www.ford.mx/autos/mustang/2026/",
-      "consultado": "2026-12-22"
-    },
-    "ford-mustang-2026-precios": {
-      "titulo": "Ford México: Mustang 2026, versiones y precios",
-      "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/",
-      "consultado": "2026-12-22"
-    },
-    "toyota-modelos": {
-      "titulo": "Toyota México: menú de modelos del sitio oficial",
-      "url": "https://www.toyota.mx/",
-      "consultado": "2026-12-22"
-    },
-    "bmw-modelos": {
-      "titulo": "BMW México: catálogo de modelos",
-      "url": "https://www.bmw.com.mx/es/modelos.html",
-      "consultado": "2026-12-22"
-    },
-    "ford-mustang-2026-catalogo": {
-      "titulo": "Ford México: catálogo descargable Mustang 2026 (PDF)",
-      "url": "https://www.ford.mx/content/dam/na/ford/es_mx/images/nameplate/mustang/2026/pdf/ford-mustang-2026-catalogo-descargable.pdf",
-      "consultado": "2026-12-22"
-    },
-    "mazda-rfclub-web": {
-      "titulo": "Mazda México: MX-5 RF Club",
-      "url": "https://www.mazda.mx/vehiculos/mx-5-rf-club",
-      "consultado": "2026-12-22"
-    },
-    "nissan-z-web": {
-      "titulo": "Nissan México: Nissan Z 2026",
-      "url": "https://www.nissan.com.mx/vehiculos/todos/z.html",
-      "consultado": "2026-12-22"
-    },
-    "nissan-z-catalogo-2026": {
-      "titulo": "Nissan México: catálogo Nissan Z 2026 (PDF)",
-      "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/z/my26/vlp/catalogos/nissan-2026-z-catalogo.pdf",
-      "consultado": "2026-12-22"
-    }
+ "actualizado": "2026-12-22",
+ "nota": "Datos tomados solo de sitios oficiales de las marcas en México. 'N/D' = no disponible en la fuente oficial.",
+ "fuentes": {
+  "toyota-gr-yaris-web": {
+   "titulo": "Toyota México: GR Yaris",
+   "url": "https://www.toyota.mx/modelos/gr/gr-yaris/",
+   "consultado": "2026-12-22"
   },
-  "versiones": [
-    {
-      "id": "toyota-gr-yaris-2027-aero",
-      "modelo_id": "toyota-gr-yaris-2027",
-      "marca": "Toyota",
-      "modelo": "GR Yaris",
-      "version": "Aero Performance Package",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 906200,
-        "fuente": "toyota-gr-yaris-web"
-      },
-      "motor": {
-        "valor": "1.6 L turbo, 3 cilindros",
-        "fuente": "toyota-gr-yaris-ficha-2027"
-      },
-      "potencia_hp": {
-        "valor": 296,
-        "fuente": "toyota-gr-yaris-ficha-2027"
-      },
-      "torque": {
-        "valor": 295,
-        "fuente": "toyota-gr-yaris-ficha-2027",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "toyota-gr-yaris-ficha-2027"
-      },
-      "traccion": {
-        "valor": "Integral (GR-FOUR)",
-        "fuente": "toyota-gr-yaris-ficha-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": 4,
-        "fuente": "toyota-gr-yaris-ficha-2027"
-      },
-      "notas": [
-        "En la ficha técnica la tabla de especificaciones dice 'Circuit Package', pero la versión listada es Aero Performance Package. Confirmar en agencia."
-      ],
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "toyota-supra-2026-final-mt",
-      "modelo_id": "toyota-supra-2026",
-      "marca": "Toyota",
-      "modelo": "GR Supra",
-      "version": "Final Edition MT",
-      "anio_modelo": 2026,
-      "estado": "en_pausa",
-      "precio_lista_mxn": {
-        "valor": 1673200,
-        "fuente": "toyota-supra-web",
-        "nota": "La página dice 'Limitado a 50 unidades' y marca la versión como AGOTADO."
-      },
-      "motor": {
-        "valor": "3.0 L turbo, 6 cilindros",
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "potencia_hp": {
-        "valor": 382,
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "torque": {
-        "valor": 368,
-        "fuente": "toyota-supra-ficha-2026",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 4.2,
-        "fuente": "toyota-supra-web"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 12.3,
-        "fuente": "toyota-supra-web"
-      },
-      "pasajeros": {
-        "valor": 2,
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "notas": [
-        "Toyota México la muestra como AGOTADO (consultado 22 dic 2026)."
-      ],
-      "estado_fuente": [
-        "toyota-supra-web"
-      ],
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "toyota-supra-2026-final-at",
-      "modelo_id": "toyota-supra-2026",
-      "marca": "Toyota",
-      "modelo": "GR Supra",
-      "version": "Final Edition AT",
-      "anio_modelo": 2026,
-      "estado": "en_pausa",
-      "precio_lista_mxn": {
-        "valor": "N/D",
-        "fuente": null,
-        "nota": "La página no muestra precio, solo 'AGOTADO'."
-      },
-      "motor": {
-        "valor": "3.0 L turbo, 6 cilindros",
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "potencia_hp": {
-        "valor": 382,
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "torque": {
-        "valor": 368,
-        "fuente": "toyota-supra-ficha-2026",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 8 vel.",
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 3.9,
-        "fuente": "toyota-supra-web"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 14.5,
-        "fuente": "toyota-supra-web"
-      },
-      "pasajeros": {
-        "valor": 2,
-        "fuente": "toyota-supra-ficha-2026"
-      },
-      "notas": [
-        "Toyota México la muestra como AGOTADO (consultado 22 dic 2026)."
-      ],
-      "estado_fuente": [
-        "toyota-supra-web"
-      ],
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "toyota-gr-corolla-2026",
-      "modelo_id": "toyota-gr-corolla-2026",
-      "marca": "Toyota",
-      "modelo": "GR Corolla",
-      "version": "GR Corolla",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 975000,
-        "fuente": "toyota-gr-corolla-web"
-      },
-      "motor": {
-        "valor": "1.6 L turbo, 3 cilindros",
-        "fuente": "toyota-gr-corolla-ficha-2026"
-      },
-      "potencia_hp": {
-        "valor": 296,
-        "fuente": "toyota-gr-corolla-ficha-2026"
-      },
-      "torque": {
-        "valor": 295,
-        "fuente": "toyota-gr-corolla-ficha-2026",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 8 vel.",
-        "fuente": "toyota-gr-corolla-ficha-2026"
-      },
-      "traccion": {
-        "valor": "Integral (GR-FOUR)",
-        "fuente": "toyota-gr-corolla-ficha-2026"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": 5,
-        "fuente": "toyota-gr-corolla-ficha-2026"
-      },
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "bmw-220i-coupe-2027",
-      "modelo_id": "bmw-serie2-coupe-2027",
-      "marca": "BMW",
-      "modelo": "Serie 2",
-      "version": "220i Coupé",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 932900,
-        "fuente": "bmw-lista-precios"
-      },
-      "motor": {
-        "valor": "2.0 L turbo, 4 cilindros",
-        "fuente": "bmw-220i-coupe-2027"
-      },
-      "potencia_hp": {
-        "valor": 184,
-        "fuente": "bmw-220i-coupe-2027"
-      },
-      "torque": {
-        "valor": 300,
-        "fuente": "bmw-220i-coupe-2027",
-        "unidad": "Nm"
-      },
-      "transmision": {
-        "valor": "Automática 8 vel.",
-        "fuente": "bmw-220i-coupe-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "bmw-220i-coupe-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 7.5,
-        "fuente": "bmw-220i-coupe-2027"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 16.5,
-        "fuente": "bmw-220i-coupe-2027"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "bmw-220i-coupe-2027"
-      }
-    },
-    {
-      "id": "bmw-m240i-xdrive-coupe-2027",
-      "modelo_id": "bmw-serie2-coupe-2027",
-      "marca": "BMW",
-      "modelo": "Serie 2",
-      "version": "M240i xDrive Coupé",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1286900,
-        "fuente": "bmw-lista-precios"
-      },
-      "motor": {
-        "valor": "3.0 L turbo, 6 cilindros",
-        "fuente": "bmw-m240i-2027"
-      },
-      "potencia_hp": {
-        "valor": 387,
-        "fuente": "bmw-m240i-2027"
-      },
-      "torque": {
-        "valor": 500,
-        "fuente": "bmw-m240i-2027",
-        "unidad": "Nm"
-      },
-      "transmision": {
-        "valor": "Automática 8 vel.",
-        "fuente": "bmw-m240i-2027"
-      },
-      "traccion": {
-        "valor": "Integral (xDrive)",
-        "fuente": "bmw-m240i-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 4.3,
-        "fuente": "bmw-m240i-2027"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 14.1,
-        "fuente": "bmw-m240i-2027"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "bmw-m240i-2027"
-      }
-    },
-    {
-      "id": "bmw-m2-2027",
-      "modelo_id": "bmw-m2-2027",
-      "marca": "BMW",
-      "modelo": "M2",
-      "version": "M2",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1775900,
-        "fuente": "bmw-lista-precios"
-      },
-      "motor": {
-        "valor": "3.0 L turbo, 6 cilindros",
-        "fuente": "bmw-m2-2027"
-      },
-      "potencia_hp": {
-        "valor": 480,
-        "fuente": "bmw-m2-2027"
-      },
-      "torque": {
-        "valor": 600,
-        "fuente": "bmw-m2-2027",
-        "unidad": "Nm"
-      },
-      "transmision": {
-        "valor": "Automática M Steptronic 8 vel.",
-        "fuente": "bmw-m2-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "bmw-m2-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 4.0,
-        "fuente": "bmw-m2-2027"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 10.4,
-        "fuente": "bmw-m2-2027"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "bmw-m2-2027"
-      }
-    },
-    {
-      "id": "bmw-m2-cs-2027",
-      "modelo_id": "bmw-m2-2027",
-      "marca": "BMW",
-      "modelo": "M2",
-      "version": "M2 CS",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 2587900,
-        "fuente": "bmw-lista-precios"
-      },
-      "motor": {
-        "valor": "3.0 L turbo, 6 cilindros",
-        "fuente": "bmw-m2cs-2027"
-      },
-      "potencia_hp": {
-        "valor": 530,
-        "fuente": "bmw-m2cs-2027"
-      },
-      "torque": {
-        "valor": 600,
-        "fuente": "bmw-m2cs-2027",
-        "unidad": "Nm"
-      },
-      "transmision": {
-        "valor": "Automática M Steptronic 8 vel.",
-        "fuente": "bmw-m2cs-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "bmw-m2cs-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 3.8,
-        "fuente": "bmw-m2cs-2027"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 11.6,
-        "fuente": "bmw-m2cs-2027"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "bmw-modelos"
-      }
-    },
-    {
-      "id": "bmw-m3-competition-2027",
-      "modelo_id": "bmw-m3-2027",
-      "marca": "BMW",
-      "modelo": "M3",
-      "version": "M3 Competition",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 2234900,
-        "fuente": "bmw-lista-precios"
-      },
-      "motor": {
-        "valor": "3.0 L turbo, 6 cilindros",
-        "fuente": "bmw-m3c-2027"
-      },
-      "potencia_hp": {
-        "valor": 510,
-        "fuente": "bmw-m3c-2027"
-      },
-      "torque": {
-        "valor": 650,
-        "fuente": "bmw-m3c-2027",
-        "unidad": "Nm"
-      },
-      "transmision": {
-        "valor": "Automática M Steptronic 8 vel.",
-        "fuente": "bmw-m3c-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "bmw-m3c-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 3.9,
-        "fuente": "bmw-m3c-2027"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 11.7,
-        "fuente": "bmw-m3c-2027"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Sedán",
-        "fuente": "bmw-modelos"
-      }
-    },
-    {
-      "id": "bmw-m5-2027",
-      "modelo_id": "bmw-m5-2027",
-      "marca": "BMW",
-      "modelo": "M5",
-      "version": "M5 Híbrido Conectable",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 2982900,
-        "fuente": "bmw-lista-precios"
-      },
-      "motor": {
-        "valor": "4.4 L turbo V8 + motor eléctrico (híbrido conectable)",
-        "fuente": "bmw-m5-2027"
-      },
-      "potencia_hp": {
-        "valor": 727,
-        "fuente": "bmw-m5-2027"
-      },
-      "torque": {
-        "valor": 1000,
-        "fuente": "bmw-m5-2027",
-        "unidad": "Nm"
-      },
-      "transmision": {
-        "valor": "Automática M Steptronic 8 vel.",
-        "fuente": "bmw-m5-2027"
-      },
-      "traccion": {
-        "valor": "Integral (xDrive)",
-        "fuente": "bmw-m5-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": 3.5,
-        "fuente": "bmw-m5-2027"
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 11.3,
-        "fuente": "bmw-m5-2027"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "notas": [
-        "Potencia y torque son del sistema completo según la ficha. Rango eléctrico: hasta 60 km (WLTP), según la ficha."
-      ],
-      "carroceria": {
-        "valor": "Sedán",
-        "fuente": "bmw-modelos"
-      }
-    },
-    {
-      "id": "mazda-mx5-2027-i-sport",
-      "modelo_id": "mazda-mx5-2027",
-      "marca": "Mazda",
-      "modelo": "MX-5",
-      "version": "i Sport",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 557900,
-        "fuente": "mazda-mx5-web"
-      },
-      "motor": {
-        "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "potencia_hp": {
-        "valor": 181,
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "torque": {
-        "valor": 151,
-        "fuente": "mazda-mx5-ficha-2027",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 16.1,
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "pasajeros": {
-        "valor": 2,
-        "fuente": "mazda-mx5-web"
-      },
-      "notas": [
-        "Capota de lona (la ficha la llama i Sport ST)."
-      ],
-      "carroceria": {
-        "valor": "Convertible",
-        "fuente": "mazda-mx5-web",
-        "nota": "Mazda lo describe como roadster de capota de lona."
-      }
-    },
-    {
-      "id": "mazda-mx5-rf-2027-i-grand-touring",
-      "modelo_id": "mazda-mx5-2027",
-      "marca": "Mazda",
-      "modelo": "MX-5 RF",
-      "version": "i Grand Touring",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 657900,
-        "fuente": "mazda-mx5rf-web"
-      },
-      "motor": {
-        "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "potencia_hp": {
-        "valor": 181,
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "torque": {
-        "valor": 151,
-        "fuente": "mazda-mx5-ficha-2027",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 6 vel.",
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 16.3,
-        "fuente": "mazda-mx5-ficha-2027"
-      },
-      "pasajeros": {
-        "valor": 2,
-        "fuente": "mazda-mx5rf-web"
-      },
-      "notas": [
-        "Techo rígido retráctil (RF)."
-      ],
-      "carroceria": {
-        "valor": "Convertible",
-        "fuente": "mazda-mx5rf-web",
-        "nota": "Mazda lo describe como roadster con techo rígido retráctil."
-      }
-    },
-    {
-      "id": "mazda-mx5-rf-club-2027",
-      "modelo_id": "mazda-mx5-2027",
-      "marca": "Mazda",
-      "modelo": "MX-5 RF",
-      "version": "Club",
-      "anio_modelo": 2027,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 717900,
-        "fuente": "mazda-rfclub-ficha-2027"
-      },
-      "motor": {
-        "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
-        "fuente": "mazda-rfclub-ficha-2027"
-      },
-      "potencia_hp": {
-        "valor": 181,
-        "fuente": "mazda-rfclub-ficha-2027"
-      },
-      "torque": {
-        "valor": 151,
-        "fuente": "mazda-rfclub-ficha-2027",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "mazda-rfclub-ficha-2027"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "mazda-rfclub-ficha-2027"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 16.8,
-        "fuente": "mazda-rfclub-ficha-2027"
-      },
-      "pasajeros": {
-        "valor": 2,
-        "fuente": "mazda-mx5rf-web",
-        "nota": "La página del MX-5 RF dice 'dos plazas'; el Club es una versión del RF."
-      },
-      "carroceria": {
-        "valor": "Convertible",
-        "fuente": "mazda-rfclub-web",
-        "nota": "La página lo llama 'convertible'."
-      }
-    },
-    {
-      "id": "ford-mustang-2026-ecoboost",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "EcoBoost",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 951500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "2.3 L EcoBoost turbo",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 315,
-        "fuente": "ford-mustang-2026-web"
-      },
-      "torque": {
-        "valor": 350,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 10 vel.",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "notas": [
-        "En el catálogo esta versión aparece como 'EcoBoost Premium'."
-      ]
-    },
-    {
-      "id": "ford-mustang-2026-ecoboost-conv",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "EcoBoost Convertible",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1001500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "2.3 L EcoBoost turbo",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 315,
-        "fuente": "ford-mustang-2026-web"
-      },
-      "torque": {
-        "valor": 350,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 10 vel.",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Convertible",
-        "fuente": "ford-mustang-2026-catalogo"
-      }
-    },
-    {
-      "id": "ford-mustang-2026-gt-mt",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "GT Manual",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1333500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "5.0 L V8",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 486,
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "torque": {
-        "valor": 418,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "ford-mustang-2026-catalogo"
-      }
-    },
-    {
-      "id": "ford-mustang-2026-gt-at",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "GT Automático",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1333500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "5.0 L V8",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 486,
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "torque": {
-        "valor": 418,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 10 vel.",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "ford-mustang-2026-catalogo"
-      }
-    },
-    {
-      "id": "ford-mustang-2026-gt-conv-mt",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "GT Convertible Manual",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1403500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "5.0 L V8",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 486,
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "torque": {
-        "valor": 418,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Convertible",
-        "fuente": "ford-mustang-2026-catalogo"
-      }
-    },
-    {
-      "id": "ford-mustang-2026-gt-conv-at",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "GT Convertible Automático",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1403500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "5.0 L V8",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 486,
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "torque": {
-        "valor": 418,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 10 vel.",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Convertible",
-        "fuente": "ford-mustang-2026-catalogo"
-      }
-    },
-    {
-      "id": "ford-mustang-2026-dh-mt",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "Dark Horse Manual",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1603500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "5.0 L V8 Coyote",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 500,
-        "fuente": "ford-mustang-2026-web"
-      },
-      "torque": {
-        "valor": 418,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "ford-mustang-2026-dh-at",
-      "modelo_id": "ford-mustang-2026",
-      "marca": "Ford",
-      "modelo": "Mustang",
-      "version": "Dark Horse Automático",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1603500,
-        "fuente": "ford-mustang-2026-precios"
-      },
-      "motor": {
-        "valor": "5.0 L V8 Coyote",
-        "fuente": "ford-mustang-2026-web"
-      },
-      "potencia_hp": {
-        "valor": 500,
-        "fuente": "ford-mustang-2026-web"
-      },
-      "torque": {
-        "valor": 418,
-        "fuente": "ford-mustang-2026-web",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 10 vel.",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "ford-mustang-2026-catalogo"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "nissan-z-2026-touring-mt",
-      "modelo_id": "nissan-z-2026",
-      "marca": "Nissan",
-      "modelo": "Z",
-      "version": "Touring MT",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": 1380100,
-        "fuente": "nissan-z-web",
-        "nota": "Promoción en la página: bono de $100,000 vigente del 3 dic 2026 al 4 ene 2027."
-      },
-      "motor": {
-        "valor": "3.0 L V6 biturbo",
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "potencia_hp": {
-        "valor": 400,
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "torque": {
-        "valor": 350,
-        "fuente": "nissan-z-catalogo-2026",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Manual 6 vel.",
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 11.3,
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "nissan-z-web"
-      }
-    },
-    {
-      "id": "nissan-z-2026-touring-at",
-      "modelo_id": "nissan-z-2026",
-      "marca": "Nissan",
-      "modelo": "Z",
-      "version": "Touring AT",
-      "anio_modelo": 2026,
-      "estado": "a_la_venta",
-      "precio_lista_mxn": {
-        "valor": "N/D",
-        "fuente": null,
-        "nota": "La página muestra dos tarjetas con $1,380,100 pero ambas describen transmisión manual; falta confirmar el precio de la automática."
-      },
-      "motor": {
-        "valor": "3.0 L V6 biturbo",
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "potencia_hp": {
-        "valor": 400,
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "torque": {
-        "valor": 350,
-        "fuente": "nissan-z-catalogo-2026",
-        "unidad": "lb-pie"
-      },
-      "transmision": {
-        "valor": "Automática 9 vel.",
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "traccion": {
-        "valor": "Trasera",
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": 12.5,
-        "fuente": "nissan-z-catalogo-2026"
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "carroceria": {
-        "valor": "Coupé",
-        "fuente": "nissan-z-web"
-      }
-    },
-    {
-      "id": "bmw-m8",
-      "modelo_id": "bmw-m8",
-      "marca": "BMW",
-      "modelo": "M8",
-      "version": "N/D",
-      "anio_modelo": "N/D",
-      "estado": "en_pausa",
-      "precio_lista_mxn": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "motor": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "potencia_hp": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "torque": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "transmision": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "traccion": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "notas": [
-        "No aparece en el catálogo ni en la lista de precios de BMW México (consultado 22 dic 2026)."
-      ],
-      "estado_fuente": [
-        "bmw-modelos",
-        "bmw-lista-precios"
-      ],
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    },
-    {
-      "id": "toyota-gr86",
-      "modelo_id": "toyota-gr86",
-      "marca": "Toyota",
-      "modelo": "GR86",
-      "version": "N/D",
-      "anio_modelo": "N/D",
-      "estado": "en_pausa",
-      "precio_lista_mxn": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "motor": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "potencia_hp": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "torque": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "transmision": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "traccion": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "aceleracion_0_100_s": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "rendimiento_combinado_kml": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "pasajeros": {
-        "valor": "N/D",
-        "fuente": null
-      },
-      "notas": [
-        "No aparece en la lista de modelos de Toyota México (consultado 22 dic 2026)."
-      ],
-      "estado_fuente": [
-        "toyota-modelos"
-      ],
-      "carroceria": {
-        "valor": "N/D",
-        "fuente": null
-      }
-    }
-  ]
+  "toyota-gr-yaris-ficha-2027": {
+   "titulo": "Toyota México: ficha técnica GR Yaris 2027 (PDF, act. sept 2026)",
+   "url": "https://www.toyota.mx/content/dam/tmex/gr-yaris/ficha-tecnica/2027/Ficha_Tecnica_GR_YARIS_27_web.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "toyota-supra-web": {
+   "titulo": "Toyota México: GR Supra",
+   "url": "https://www.toyota.mx/modelos/gr/supra/",
+   "consultado": "2026-12-22"
+  },
+  "toyota-supra-ficha-2026": {
+   "titulo": "Toyota México: ficha técnica GR Supra 2026 (PDF, act. ago 2025)",
+   "url": "https://www.toyota.mx/content/dam/tmex/supra/ficha/Ficha_tecnica_SUPRA_26_web-1.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "toyota-gr-corolla-web": {
+   "titulo": "Toyota México: GR Corolla",
+   "url": "https://www.toyota.mx/modelos/gr/gr-corolla/",
+   "consultado": "2026-12-22"
+  },
+  "toyota-gr-corolla-ficha-2026": {
+   "titulo": "Toyota México: ficha técnica GR Corolla 2026 (PDF, act. feb 2026)",
+   "url": "https://www.toyota.mx/content/dam/tmex/gr-corolla/ficha-tecnica/01Ficha_tecnica_GR_COROLLA_26_web.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "bmw-lista-precios": {
+   "titulo": "BMW México: lista de precios",
+   "url": "https://www.bmw.com.mx/es/local/lista-de-precios-de-autos-bmw.html",
+   "consultado": "2026-12-22"
+  },
+  "bmw-220i-coupe-2027": {
+   "titulo": "BMW México: ficha técnica 220i Coupé 2027 (PDF)",
+   "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/serie%202/Coupe/BMW%20220i%20Coupe%CC%81%202027.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "bmw-m240i-2027": {
+   "titulo": "BMW México: ficha técnica M240i xDrive Coupé 2027 (PDF)",
+   "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/serie%202/Coupe/BMW%20M240i%20xDrive%20Coupe%202027.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "bmw-m2-2027": {
+   "titulo": "BMW México: ficha técnica M2 Coupé 2027 (PDF)",
+   "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/M/BMW%20M2%202027.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "bmw-m2cs-2027": {
+   "titulo": "BMW México: ficha técnica M2 CS 2027 (PDF)",
+   "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/Julio/18-%20BMW%20M/M2%20CS%20(Automa%CC%81tico)%20(G87%20LCI)%202027.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "bmw-m3c-2027": {
+   "titulo": "BMW México: ficha técnica M3 Competition 2027 (PDF)",
+   "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/M/BMW%20M3%20Competition%202027.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "bmw-m5-2027": {
+   "titulo": "BMW México: ficha técnica M5 Híbrido Conectable 2027 (PDF)",
+   "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/octubre%202026/M/BMW%20M5%202027.pdf.coredownload.pdf",
+   "consultado": "2026-12-22"
+  },
+  "mazda-mx5-web": {
+   "titulo": "Mazda México: MX-5",
+   "url": "https://www.mazda.mx/vehiculos/mx-5",
+   "consultado": "2026-12-22"
+  },
+  "mazda-mx5rf-web": {
+   "titulo": "Mazda México: MX-5 RF",
+   "url": "https://www.mazda.mx/vehiculos/mx-5-rf",
+   "consultado": "2026-12-22"
+  },
+  "mazda-mx5-ficha-2027": {
+   "titulo": "Mazda México: ficha técnica MX-5 2027 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-mx-5/ficha-tecnica/ficha-tecnica-mazda-mx-5-2027-v01.pdf",
+   "consultado": "2026-12-22"
+  },
+  "mazda-rfclub-ficha-2027": {
+   "titulo": "Mazda México: ficha técnica MX-5 RF Club 2027 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-mx-5-club/ficha-tecnica/ficha-tecnica-mazda-mx-5-rf-club-2027-v2.pdf",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-web": {
+   "titulo": "Ford México: Mustang 2026",
+   "url": "https://www.ford.mx/autos/mustang/2026/",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-precios": {
+   "titulo": "Ford México: Mustang 2026, versiones y precios",
+   "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/",
+   "consultado": "2026-12-22"
+  },
+  "toyota-modelos": {
+   "titulo": "Toyota México: menú de modelos del sitio oficial",
+   "url": "https://www.toyota.mx/",
+   "consultado": "2026-12-22"
+  },
+  "bmw-modelos": {
+   "titulo": "BMW México: catálogo de modelos",
+   "url": "https://www.bmw.com.mx/es/modelos.html",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-catalogo": {
+   "titulo": "Ford México: catálogo descargable Mustang 2026 (PDF)",
+   "url": "https://www.ford.mx/content/dam/na/ford/es_mx/images/nameplate/mustang/2026/pdf/ford-mustang-2026-catalogo-descargable.pdf",
+   "consultado": "2026-12-22"
+  },
+  "mazda-rfclub-web": {
+   "titulo": "Mazda México: MX-5 RF Club",
+   "url": "https://www.mazda.mx/vehiculos/mx-5-rf-club",
+   "consultado": "2026-12-22"
+  },
+  "nissan-z-web": {
+   "titulo": "Nissan México: Nissan Z 2026",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/z.html",
+   "consultado": "2026-12-22"
+  },
+  "nissan-z-catalogo-2026": {
+   "titulo": "Nissan México: catálogo Nissan Z 2026 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/z/my26/vlp/catalogos/nissan-2026-z-catalogo.pdf",
+   "consultado": "2026-12-22"
+  },
+  "latin-ncap-resultados": {
+   "titulo": "Latin NCAP: resultados de pruebas de choque",
+   "url": "https://www.latinncap.com/es/resultados",
+   "consultado": "2026-12-22"
+  }
+ },
+ "versiones": [
+  {
+   "id": "toyota-gr-yaris-2027-aero",
+   "modelo_id": "toyota-gr-yaris-2027",
+   "marca": "Toyota",
+   "modelo": "GR Yaris",
+   "version": "Aero Performance Package",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 906200,
+    "fuente": "toyota-gr-yaris-web"
+   },
+   "motor": {
+    "valor": "1.6 L turbo, 3 cilindros",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 296,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "toyota-gr-yaris-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (GR-FOUR)",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "notas": [
+    "En la ficha técnica la tabla de especificaciones dice 'Circuit Package', pero la versión listada es Aero Performance Package. Confirmar en agencia."
+   ],
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1305,
+    "fuente": "toyota-gr-yaris-ficha-2027",
+    "nota": "Peso vehicular con tanque lleno, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3995,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1805,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1455,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2560,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 141,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/40 ZR18",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera doble horquilla",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Discos ventilados; delanteros de 4 pistones, traseros de 2",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-yaris-ficha-2027",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-gr-yaris-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 7,
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-gr-yaris-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel sintética con tela",
+    "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-supra-2026-final-mt",
+   "modelo_id": "toyota-supra-2026",
+   "marca": "Toyota",
+   "modelo": "GR Supra",
+   "version": "Final Edition MT",
+   "anio_modelo": 2026,
+   "estado": "en_pausa",
+   "precio_lista_mxn": {
+    "valor": 1673200,
+    "fuente": "toyota-supra-web",
+    "nota": "La página dice 'Limitado a 50 unidades' y marca la versión como AGOTADO."
+   },
+   "motor": {
+    "valor": "3.0 L turbo, 6 cilindros",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 382,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "torque": {
+    "valor": 368,
+    "fuente": "toyota-supra-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 4.2,
+    "fuente": "toyota-supra-web"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.3,
+    "fuente": "toyota-supra-web"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "notas": [
+    "Toyota México la muestra como AGOTADO (consultado 22 dic 2026)."
+   ],
+   "estado_fuente": [
+    "toyota-supra-web"
+   ],
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1503,
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "Peso vehicular, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 52,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4379,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1854,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1299,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2470,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 292,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "llantas": {
+    "valor": "Del. 255/35 ZR19, tras. 275/35 ZR19",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera Multilink, adaptable (AVS)",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Discos ventilados",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "Sistema de Pre-Colisión (PCS)."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8.8,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "No aparece",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y Alcantara",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null
+   }
+  },
+  {
+   "id": "toyota-supra-2026-final-at",
+   "modelo_id": "toyota-supra-2026",
+   "marca": "Toyota",
+   "modelo": "GR Supra",
+   "version": "Final Edition AT",
+   "anio_modelo": 2026,
+   "estado": "en_pausa",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página no muestra precio, solo 'AGOTADO'."
+   },
+   "motor": {
+    "valor": "3.0 L turbo, 6 cilindros",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 382,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "torque": {
+    "valor": 368,
+    "fuente": "toyota-supra-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.9,
+    "fuente": "toyota-supra-web"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.5,
+    "fuente": "toyota-supra-web"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "notas": [
+    "Toyota México la muestra como AGOTADO (consultado 22 dic 2026)."
+   ],
+   "estado_fuente": [
+    "toyota-supra-web"
+   ],
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1525,
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "Peso vehicular, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 52,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4379,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1854,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1299,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2470,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 290,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "llantas": {
+    "valor": "Del. 255/35 ZR19, tras. 275/35 ZR19",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera Multilink, adaptable (AVS)",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Discos ventilados",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "Sistema de Pre-Colisión (PCS). Además frenado de emergencia (AEB) con los sensores de estacionamiento."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8.8,
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "No aparece",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y Alcantara",
+    "fuente": "toyota-supra-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null
+   }
+  },
+  {
+   "id": "toyota-gr-corolla-2026",
+   "modelo_id": "toyota-gr-corolla-2026",
+   "marca": "Toyota",
+   "modelo": "GR Corolla",
+   "version": "GR Corolla",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 975000,
+    "fuente": "toyota-gr-corolla-web"
+   },
+   "motor": {
+    "valor": "1.6 L turbo, 3 cilindros",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 296,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Integral (GR-FOUR)",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1500,
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "nota": "Peso vehicular, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4410,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1850,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1480,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2640,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 503,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/40 R18",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera doble horquilla",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Discos ventilados; delanteros de 4 pistones, traseros de 2",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla)",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "nota": "Sistema de Pre-Colisión (PCS)."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel sintética con tela",
+    "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-220i-coupe-2027",
+   "modelo_id": "bmw-serie2-coupe-2027",
+   "marca": "BMW",
+   "modelo": "Serie 2",
+   "version": "220i Coupé",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 932900,
+    "fuente": "bmw-lista-precios"
+   },
+   "motor": {
+    "valor": "2.0 L turbo, 4 cilindros",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "potencia_hp": {
+    "valor": 184,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "torque": {
+    "valor": 300,
+    "fuente": "bmw-220i-coupe-2027",
+    "unidad": "Nm"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.5,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.5,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 1998,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 236,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.5,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.0,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "tanque_l": {
+    "valor": 52,
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cabeza",
+    "fuente": "bmw-220i-coupe-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "bmw-220i-coupe-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "bmw-220i-coupe-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "bmw-220i-coupe-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 14.9,
+    "fuente": "bmw-220i-coupe-2027",
+    "nota": "Pantalla central táctil; además cuadro digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "bmw-220i-coupe-2027",
+    "nota": "Techo solar eléctrico."
+   },
+   "vestiduras": {
+    "valor": "Tela / Sensatec",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-m240i-xdrive-coupe-2027",
+   "modelo_id": "bmw-serie2-coupe-2027",
+   "marca": "BMW",
+   "modelo": "Serie 2",
+   "version": "M240i xDrive Coupé",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1286900,
+    "fuente": "bmw-lista-precios"
+   },
+   "motor": {
+    "valor": "3.0 L turbo, 6 cilindros",
+    "fuente": "bmw-m240i-2027"
+   },
+   "potencia_hp": {
+    "valor": 387,
+    "fuente": "bmw-m240i-2027"
+   },
+   "torque": {
+    "valor": 500,
+    "fuente": "bmw-m240i-2027",
+    "unidad": "Nm"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "bmw-m240i-2027"
+   },
+   "traccion": {
+    "valor": "Integral (xDrive)",
+    "fuente": "bmw-m240i-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 4.3,
+    "fuente": "bmw-m240i-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.1,
+    "fuente": "bmw-m240i-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "bmw-m240i-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "bmw-m240i-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 2998,
+    "fuente": "bmw-m240i-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "bmw-m240i-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.9,
+    "fuente": "bmw-m240i-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.1,
+    "fuente": "bmw-m240i-2027"
+   },
+   "tanque_l": {
+    "valor": 52,
+    "fuente": "bmw-m240i-2027"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19\" bicolor",
+    "fuente": "bmw-m240i-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Freno M Sport",
+    "fuente": "bmw-m240i-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cabeza",
+    "fuente": "bmw-m240i-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "bmw-m240i-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "bmw-m240i-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "bmw-m240i-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "bmw-m240i-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 14.9,
+    "fuente": "bmw-m240i-2027",
+    "nota": "Pantalla central táctil; además cuadro digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "bmw-m240i-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "bmw-m240i-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "bmw-m240i-2027",
+    "nota": "Techo solar eléctrico."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-m2-2027",
+   "modelo_id": "bmw-m2-2027",
+   "marca": "BMW",
+   "modelo": "M2",
+   "version": "M2",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1775900,
+    "fuente": "bmw-lista-precios"
+   },
+   "motor": {
+    "valor": "3.0 L turbo, 6 cilindros",
+    "fuente": "bmw-m2-2027"
+   },
+   "potencia_hp": {
+    "valor": 480,
+    "fuente": "bmw-m2-2027"
+   },
+   "torque": {
+    "valor": 600,
+    "fuente": "bmw-m2-2027",
+    "unidad": "Nm"
+   },
+   "transmision": {
+    "valor": "Automática M Steptronic 8 vel.",
+    "fuente": "bmw-m2-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "bmw-m2-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 4.0,
+    "fuente": "bmw-m2-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 10.4,
+    "fuente": "bmw-m2-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "bmw-m2-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "bmw-m2-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 2993,
+    "fuente": "bmw-m2-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "bmw-m2-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.6,
+    "fuente": "bmw-m2-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.0,
+    "fuente": "bmw-m2-2027"
+   },
+   "tanque_l": {
+    "valor": 52,
+    "fuente": "bmw-m2-2027"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19\" delanteros y 20\" traseros",
+    "fuente": "bmw-m2-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "M Compound perforados y ventilados",
+    "fuente": "bmw-m2-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cabeza",
+    "fuente": "bmw-m2-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "bmw-m2-2027",
+    "nota": "BMW Driving Assistant: aviso de colisión frontal y trasero con función de frenado."
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 14.9,
+    "fuente": "bmw-m2-2027",
+    "nota": "Pantalla central táctil; además cuadro digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "bmw-m2-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "bmw-m2-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel Vernasca",
+    "fuente": "bmw-m2-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-m2-cs-2027",
+   "modelo_id": "bmw-m2-2027",
+   "marca": "BMW",
+   "modelo": "M2",
+   "version": "M2 CS",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2587900,
+    "fuente": "bmw-lista-precios"
+   },
+   "motor": {
+    "valor": "3.0 L turbo, 6 cilindros",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "potencia_hp": {
+    "valor": 530,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "torque": {
+    "valor": 600,
+    "fuente": "bmw-m2cs-2027",
+    "unidad": "Nm"
+   },
+   "transmision": {
+    "valor": "Automática M Steptronic 8 vel.",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.8,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.6,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "bmw-modelos"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 2993,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 302,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 9.9,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.7,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "tanque_l": {
+    "valor": 52,
+    "fuente": "bmw-m2cs-2027"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19\" delanteros y 20\" traseros",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "M Compound perforados y ventilados",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cabeza",
+    "fuente": "bmw-m2cs-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "bmw-m2cs-2027",
+    "nota": "BMW Driving Assistant: aviso de colisión frontal y trasero con función de frenado."
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2cs-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2cs-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2cs-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 14.9,
+    "fuente": "bmw-m2cs-2027",
+    "nota": "Pantalla central táctil; además cuadro digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "bmw-m2cs-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel Merino",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-m3-competition-2027",
+   "modelo_id": "bmw-m3-2027",
+   "marca": "BMW",
+   "modelo": "M3",
+   "version": "M3 Competition",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2234900,
+    "fuente": "bmw-lista-precios"
+   },
+   "motor": {
+    "valor": "3.0 L turbo, 6 cilindros",
+    "fuente": "bmw-m3c-2027"
+   },
+   "potencia_hp": {
+    "valor": 510,
+    "fuente": "bmw-m3c-2027"
+   },
+   "torque": {
+    "valor": 650,
+    "fuente": "bmw-m3c-2027",
+    "unidad": "Nm"
+   },
+   "transmision": {
+    "valor": "Automática M Steptronic 8 vel.",
+    "fuente": "bmw-m3c-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "bmw-m3c-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.9,
+    "fuente": "bmw-m3c-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.7,
+    "fuente": "bmw-m3c-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "bmw-modelos"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "bmw-m3c-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 2993,
+    "fuente": "bmw-m3c-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "bmw-m3c-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.0,
+    "fuente": "bmw-m3c-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.7,
+    "fuente": "bmw-m3c-2027"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "bmw-m3c-2027"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "M Compound perforados y ventilados",
+    "fuente": "bmw-m3c-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cabeza",
+    "fuente": "bmw-m3c-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Solo al estacionar",
+    "fuente": "bmw-m3c-2027",
+    "nota": "La ficha solo menciona sensores de estacionamiento con función de frenado de emergencia."
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "bmw-m3c-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "bmw-m3c-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "bmw-m3c-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 14.9,
+    "fuente": "bmw-m3c-2027",
+    "nota": "Pantalla central táctil; además cuadro digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "bmw-m3c-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "bmw-m3c-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "bmw-m3c-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel Merino",
+    "fuente": "bmw-m3c-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-m5-2027",
+   "modelo_id": "bmw-m5-2027",
+   "marca": "BMW",
+   "modelo": "M5",
+   "version": "M5 Híbrido Conectable",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2982900,
+    "fuente": "bmw-lista-precios"
+   },
+   "motor": {
+    "valor": "4.4 L turbo V8 + motor eléctrico (híbrido conectable)",
+    "fuente": "bmw-m5-2027"
+   },
+   "potencia_hp": {
+    "valor": 727,
+    "fuente": "bmw-m5-2027"
+   },
+   "torque": {
+    "valor": 1000,
+    "fuente": "bmw-m5-2027",
+    "unidad": "Nm"
+   },
+   "transmision": {
+    "valor": "Automática M Steptronic 8 vel.",
+    "fuente": "bmw-m5-2027"
+   },
+   "traccion": {
+    "valor": "Integral (xDrive)",
+    "fuente": "bmw-m5-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.5,
+    "fuente": "bmw-m5-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.3,
+    "fuente": "bmw-m5-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "notas": [
+    "Potencia y torque son del sistema completo según la ficha. Rango eléctrico: hasta 60 km (WLTP), según la ficha."
+   ],
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "bmw-modelos"
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (gasolina y eléctrico)",
+    "fuente": "bmw-m5-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 4395,
+    "fuente": "bmw-m5-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "bmw-m5-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.2,
+    "fuente": "bmw-m5-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 13.1,
+    "fuente": "bmw-m5-2027"
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "bmw-m5-2027"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "20\" delanteros y 21\" traseros",
+    "fuente": "bmw-m5-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "M Compound perforados y ventilados",
+    "fuente": "bmw-m5-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cabeza",
+    "fuente": "bmw-m5-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Solo al estacionar",
+    "fuente": "bmw-m5-2027",
+    "nota": "La ficha solo menciona sensores de estacionamiento con función de frenado de emergencia."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "bmw-m5-2027",
+    "nota": "Surround View: vista de 360° con 4 cámaras."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "bmw-m5-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "bmw-m5-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 14.9,
+    "fuente": "bmw-m5-2027",
+    "nota": "Pantalla central táctil; además cuadro digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "bmw-m5-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "bmw-m5-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "bmw-m5-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel Merino",
+    "fuente": "bmw-m5-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-mx5-2027-i-sport",
+   "modelo_id": "mazda-mx5-2027",
+   "marca": "Mazda",
+   "modelo": "MX-5",
+   "version": "i Sport",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 557900,
+    "fuente": "mazda-mx5-web"
+   },
+   "motor": {
+    "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 181,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "torque": {
+    "valor": 151,
+    "fuente": "mazda-mx5-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.1,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "fuente": "mazda-mx5-web"
+   },
+   "notas": [
+    "Capota de lona (la ficha la llama i Sport ST)."
+   ],
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mazda-mx5-web",
+    "nota": "Mazda lo describe como roadster de capota de lona."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1063,
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Peso en vacío, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.2,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.6,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3915,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1918,
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Medido de espejo a espejo, según la ficha."
+   },
+   "alto_mm": {
+    "valor": 1240,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "17\" aluminio negro brillante",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/45 R17",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera Multi-link",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Discos ventilados delanteros",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales y laterales",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 8.8,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-mx5-rf-2027-i-grand-touring",
+   "modelo_id": "mazda-mx5-2027",
+   "marca": "Mazda",
+   "modelo": "MX-5 RF",
+   "version": "i Grand Touring",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 657900,
+    "fuente": "mazda-mx5rf-web"
+   },
+   "motor": {
+    "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 181,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "torque": {
+    "valor": 151,
+    "fuente": "mazda-mx5-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.3,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "fuente": "mazda-mx5rf-web"
+   },
+   "notas": [
+    "Techo rígido retráctil (RF)."
+   ],
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mazda-mx5rf-web",
+    "nota": "Mazda lo describe como roadster con techo rígido retráctil."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1141,
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Peso en vacío, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.9,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.6,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3915,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1918,
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Medido de espejo a espejo, según la ficha."
+   },
+   "alto_mm": {
+    "valor": 1245,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "17\" aluminio mecanizado",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/45 R17",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera Multi-link",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Discos ventilados delanteros",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales y laterales",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Asistencia de frenado inteligente (SBS)."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 8.8,
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mazda-mx5-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-mx5-rf-club-2027",
+   "modelo_id": "mazda-mx5-2027",
+   "marca": "Mazda",
+   "modelo": "MX-5 RF",
+   "version": "Club",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 717900,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "motor": {
+    "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 181,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "torque": {
+    "valor": 151,
+    "fuente": "mazda-rfclub-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.8,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "fuente": "mazda-mx5rf-web",
+    "nota": "La página del MX-5 RF dice 'dos plazas'; el Club es una versión del RF."
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mazda-rfclub-web",
+    "nota": "La página lo llama 'convertible'."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1124,
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "Peso en vacío, según la ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.5,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.8,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3915,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1918,
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "Medido de espejo a espejo, según la ficha."
+   },
+   "alto_mm": {
+    "valor": 1245,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "17\" BBS",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/45 R17",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera Multi-link",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Brembo de 4 pistones",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales y laterales",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "La ficha no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 8.8,
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel Nappa y Alcantara",
+    "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-ecoboost",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "EcoBoost",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 951500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "2.3 L EcoBoost turbo",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 315,
+    "fuente": "ford-mustang-2026-web"
+   },
+   "torque": {
+    "valor": 350,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "notas": [
+    "En el catálogo esta versión aparece como 'EcoBoost Premium'."
+   ],
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "18 x 8\"",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "235/50 ZR18",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "suspension": {
+    "valor": "Trasera independiente",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Cálipers de 4 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con Stop & Go."
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-ecoboost-conv",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "EcoBoost Convertible",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1001500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "2.3 L EcoBoost turbo",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 315,
+    "fuente": "ford-mustang-2026-web"
+   },
+   "torque": {
+    "valor": 350,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "18 x 8\"",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "235/50 ZR18",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "suspension": {
+    "valor": "Trasera independiente",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Cálipers de 4 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con Stop & Go."
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-gt-mt",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "GT Manual",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1333500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "5.0 L V8",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 486,
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "torque": {
+    "valor": 418,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19 x 8.5\"",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "255/40 R19",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "suspension": {
+    "valor": "Trasera independiente",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Cálipers de 4 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-gt-at",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "GT Automático",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1333500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "5.0 L V8",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 486,
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "torque": {
+    "valor": 418,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19 x 8.5\"",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "255/40 R19",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "suspension": {
+    "valor": "Trasera independiente",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Cálipers de 4 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con Stop & Go."
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-gt-conv-mt",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "GT Convertible Manual",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1403500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "5.0 L V8",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 486,
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "torque": {
+    "valor": 418,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19 x 8.5\"",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "255/40 R19",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "suspension": {
+    "valor": "Trasera independiente",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Cálipers de 4 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-gt-conv-at",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "GT Convertible Automático",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1403500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "5.0 L V8",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 486,
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "torque": {
+    "valor": 418,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19 x 8.5\"",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "255/40 R19",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "suspension": {
+    "valor": "Trasera independiente",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Cálipers de 4 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con Stop & Go."
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-dh-mt",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "Dark Horse Manual",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1603500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "5.0 L V8 Coyote",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 500,
+    "fuente": "ford-mustang-2026-web"
+   },
+   "torque": {
+    "valor": 418,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19 x 9.5\" negro opaco",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "MagneRide",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Brembo de 6 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel, asientos RECARO",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "ford-mustang-2026-dh-at",
+   "modelo_id": "ford-mustang-2026",
+   "marca": "Ford",
+   "modelo": "Mustang",
+   "version": "Dark Horse Automático",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1603500,
+    "fuente": "ford-mustang-2026-precios"
+   },
+   "motor": {
+    "valor": "5.0 L V8 Coyote",
+    "fuente": "ford-mustang-2026-web"
+   },
+   "potencia_hp": {
+    "valor": 500,
+    "fuente": "ford-mustang-2026-web"
+   },
+   "torque": {
+    "valor": 418,
+    "fuente": "ford-mustang-2026-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "19 x 9.5\" negro opaco",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "MagneRide",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "frenos": {
+    "valor": "Brembo de 6 pistones",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla, laterales y de cortina",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo no dice cuántas; cambian entre coupé y convertible."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Asistencia de pre-colisión con freno de emergencia automático y detección de peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con sensores."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "BLIS."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Con Stop & Go."
+   },
+   "pantalla_pulg": {
+    "valor": 13.2,
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "Además cuadro digital de 12.4\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel, asientos RECARO",
+    "fuente": "ford-mustang-2026-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-z-2026-touring-mt",
+   "modelo_id": "nissan-z-2026",
+   "marca": "Nissan",
+   "modelo": "Z",
+   "version": "Touring MT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1380100,
+    "fuente": "nissan-z-web",
+    "nota": "Promoción en la página: bono de $100,000 vigente del 3 dic 2026 al 4 ene 2027."
+   },
+   "motor": {
+    "valor": "3.0 L V6 biturbo",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 400,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "torque": {
+    "valor": 350,
+    "fuente": "nissan-z-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.3,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "nissan-z-web"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1601,
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Peso vehicular, según el catálogo."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 9.7,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.0,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "tanque_l": {
+    "valor": 62,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 4380,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1845,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1315,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2550,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 241,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "Del. 255/40 R19, tras. 275/35 R19",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Akebono de 4 pistones",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "El catálogo no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Frenado Inteligente de Emergencia con Detección de Peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Control Crucero Inteligente (ICC)."
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Además tablero digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "El catálogo marca 'con piel*'."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-z-2026-touring-at",
+   "modelo_id": "nissan-z-2026",
+   "marca": "Nissan",
+   "modelo": "Z",
+   "version": "Touring AT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página muestra dos tarjetas con $1,380,100 pero ambas describen transmisión manual; falta confirmar el precio de la automática."
+   },
+   "motor": {
+    "valor": "3.0 L V6 biturbo",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 400,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "torque": {
+    "valor": 350,
+    "fuente": "nissan-z-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.5,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "nissan-z-web"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1634,
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Peso vehicular, según el catálogo."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.5,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.3,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "tanque_l": {
+    "valor": 62,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 4380,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1845,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1315,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2550,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 241,
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "Del. 255/40 R19, tras. 275/35 R19",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Akebono de 4 pistones",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "El catálogo no dice cuántas."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Frenado Inteligente de Emergencia con Detección de Peatones."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Control Crucero Inteligente (ICC)."
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "Además tablero digital de 12.3\"."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-z-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "No aparece en el equipo de la ficha oficial."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "El catálogo marca 'con piel*'."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "bmw-m8",
+   "modelo_id": "bmw-m8",
+   "marca": "BMW",
+   "modelo": "M8",
+   "version": "N/D",
+   "anio_modelo": "N/D",
+   "estado": "en_pausa",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "notas": [
+    "No aparece en el catálogo ni en la lista de precios de BMW México (consultado 22 dic 2026)."
+   ],
+   "estado_fuente": [
+    "bmw-modelos",
+    "bmw-lista-precios"
+   ],
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null
+   }
+  },
+  {
+   "id": "toyota-gr86",
+   "modelo_id": "toyota-gr86",
+   "marca": "Toyota",
+   "modelo": "GR86",
+   "version": "N/D",
+   "anio_modelo": "N/D",
+   "estado": "en_pausa",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "notas": [
+    "No aparece en la lista de modelos de Toyota México (consultado 22 dic 2026)."
+   ],
+   "estado_fuente": [
+    "toyota-modelos"
+   ],
+   "carroceria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null
+   }
+  }
+ ]
 }

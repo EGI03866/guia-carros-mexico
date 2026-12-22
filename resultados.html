@@ -1,64 +1,6 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tu top · Guía de carros México</title>
-<meta name="description" content="Los carros nuevos en México que cumplen con lo que buscas, ordenados según lo que más te importa.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
-
-<header class="encabezado">
-  <div class="contenedor">
-    <a class="logo" href="index.html">Guía de carros <span>MX</span></a>
-    <nav class="menu" aria-label="Principal">
-      <a href="index.html" id="linkCuestionario">Cuestionario</a>
-      <a href="resultados.html" aria-current="page">Resultados</a>
-      <a href="comparar.html">Comparar</a>
-    </nav>
-  </div>
-</header>
-
-<section class="portada">
-  <div class="contenedor">
-    <h1 id="titulo">Tu top</h1>
-    <p id="resumenRespuestas">Cargando…</p>
-    <p><a class="boton" id="cambiar" href="index.html">Cambiar respuestas</a></p>
-  </div>
-</section>
-
-<main class="contenedor">
-  <section class="seccion">
-    <p class="nota">El orden sale solo de datos publicados por las marcas, no de opiniones. Precios de lista de referencia; confírmalos en la agencia.</p>
-    <ol id="top" class="lista lista-top"></ol>
-  </section>
-
-  <section class="seccion" id="seccionDuda" hidden>
-    <h2>Por confirmar</h2>
-    <p class="nota">No fallan en nada de lo que pediste, pero la marca no publica algún dato que preguntaste. Revísalo en la agencia.</p>
-    <ol id="duda" class="lista lista-top"></ol>
-  </section>
-
-  <section class="seccion" id="seccionNo" hidden>
-    <details class="tarjeta">
-      <summary id="tituloNo">No cumplen</summary>
-      <ul id="no" class="lista-simple"></ul>
-    </details>
-  </section>
-</main>
-
-<div class="barra-comparar" id="barraComparar" hidden>
-  <span id="textoComparar"></span>
-  <a class="boton principal" href="comparar.html">Comparar</a>
-</div>
-
-<footer class="pie">
-  <div class="contenedor">Datos de los sitios oficiales de cada marca en México. "N/D" significa que la marca no publica ese dato. Los carros que ya no están en agencia no salen en el top.</div>
-</footer>
-
-<script type="module" src="js/resultados.js"></script>
-</body>
-</html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de carros MX</title><meta name="robots" content="noindex">
+<!-- Página vieja: ahora todo vive en index.html. Esto manda a la pantalla nueva. -->
+<script>location.replace("index.html" + ("#/top"));</script>
+</head><body><p><a href="index.html">Ir a la guía</a></p></body></html>
