@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha · Guía de carros México</title>
+<meta name="description" content="Ficha del carro con versiones, precios de lista y especificaciones de la página oficial de la marca en México.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="contenedor">
+    <a class="logo" href="index.html">Guía de carros <span>MX</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html">Cuestionario</a>
+      <a href="resultados.html">Resultados</a>
+      <a href="comparar.html">Comparar</a>
+    </nav>
+  </div>
+</header>
+
+<section class="portada">
+  <div class="contenedor">
+    <h1 id="titulo">Cargando…</h1>
+    <p id="desde" class="precio-portada"></p>
+    <div id="avisoPausa"></div>
+  </div>
+</section>
+
+<main class="contenedor" id="contenido">
+  <section class="seccion">
+    <h2>Versiones y precios de lista</h2>
+    <p class="nota">Marca "Comparar" en las que quieras poner lado a lado.</p>
+    <div id="versiones" class="lista"></div>
+  </section>
+
+  <section class="seccion">
+    <h2>Especificaciones</h2>
+    <p class="nota">Cada número entre corchetes lleva a la fuente oficial de ese dato. Si tu celular no muestra toda la tabla, deslízala de lado.</p>
+    <div class="desliza"><table class="tabla" id="specs"></table></div>
+  </section>
+
+  <section class="seccion" id="seccionNotas" hidden>
+    <h2>Notas</h2>
+    <ul id="notas" class="lista-simple"></ul>
+  </section>
+
+  <section class="seccion" id="seccionOtros" hidden>
+    <h2>Otros años de este modelo</h2>
+    <div id="otros" class="chips"></div>
+  </section>
+
+  <section class="seccion">
+    <h2>Fuentes</h2>
+    <div id="fuentes"></div>
+  </section>
+</main>
+
+<div class="barra-comparar" id="barraComparar" hidden>
+  <span id="textoComparar"></span>
+  <a class="boton principal" href="comparar.html">Comparar</a>
+</div>
+
+<footer class="pie">
+  <div class="contenedor">"N/D" significa que la marca no publica ese dato. Precios de lista de referencia; confírmalos en la agencia.</div>
+</footer>
+
+<script type="module" src="js/ficha.js"></script>
+</body>
+</html>

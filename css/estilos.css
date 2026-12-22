@@ -1,0 +1,159 @@
+/* =========================================================
+   estilos.css — estilos compartidos por TODAS las páginas.
+   Se escribe "celular primero": las reglas base son para
+   pantallas chicas y los @media de abajo ajustan lo grande.
+   ========================================================= */
+
+/* 1) Variables de color. light-dark() elige el color según
+   si el teléfono está en modo claro u oscuro. */
+:root {
+  color-scheme: light dark;
+  --fondo:   light-dark(#f4f6f9, #0b1622);
+  --tarjeta: light-dark(#ffffff, #13243a);
+  --texto:   light-dark(#0b1622, #eef3f8);
+  --suave:   light-dark(#4a5a6c, #9fb1c4);
+  --linea:   light-dark(#d6dee7, #24384f);
+  --azul:    light-dark(#123a63, #0f2a47);
+  --rojo:    #e63946;
+  --rojo-texto: light-dark(#c1121f, #ff6b75); /* rojo legible sobre el fondo */
+  --pausa:   light-dark(#8a5a00, #f0b429);
+  --radio: 14px;
+}
+
+/* 2) Base */
+* { box-sizing: border-box; min-width: 0; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font: 16px/1.55 Barlow, system-ui, sans-serif;
+  overflow-x: clip;
+}
+h1, h2, h3 { font-family: "Barlow Condensed", Barlow, sans-serif; line-height: 1.05; margin: 0; }
+a { color: var(--rojo-texto); }
+.contenedor { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+/* 3) Encabezado y menú. En celular el menú ocupa todo el ancho
+   y, si no cabe en una fila, baja a la siguiente. */
+.encabezado { background: var(--azul); color: #fff; }
+.encabezado .contenedor { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding-top: 12px; padding-bottom: 12px; }
+.logo { font: 800 24px "Barlow Condensed", sans-serif; color: #fff; text-decoration: none; margin-right: auto; }
+.logo span { color: var(--rojo); }
+.menu { display: flex; flex-wrap: wrap; gap: 4px; width: 100%; margin-left: -12px; }
+@media (min-width: 720px) { .menu { width: auto; margin-left: 0; } }
+.menu a { color: #c9d7e6; text-decoration: none; padding: 10px 12px; border-radius: 8px; white-space: nowrap; min-height: 44px; display: flex; align-items: center; }
+.menu a[aria-current="page"] { background: #ffffff1f; color: #fff; font-weight: 600; }
+
+.portada { background: var(--azul); color: #fff; padding: 8px 0 28px; }
+.portada h1 { font-size: clamp(32px, 8vw, 52px); font-weight: 800; }
+.portada p { margin: 8px 0 0; color: #c9d7e6; max-width: 640px; }
+
+/* 4) Secciones y textos */
+.seccion { margin: 28px 0; }
+.seccion > h2 { font-size: clamp(26px, 6vw, 38px); font-weight: 800; margin-bottom: 6px; }
+.nota { color: var(--suave); font-size: 14px; margin: 0 0 14px; }
+
+/* 5) Botones y campos: mínimo 44px de alto para tocarlos fácil */
+button, select, input { font: inherit; font-size: 16px; } /* 16px evita el zoom automático en iPhone */
+.boton {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 16px; border-radius: 10px;
+  border: 1px solid var(--linea); background: var(--tarjeta); color: var(--texto);
+  text-decoration: none; cursor: pointer;
+}
+.boton.principal { background: var(--rojo); border-color: var(--rojo); color: #fff; font-weight: 600; }
+:focus-visible { outline: 3px solid var(--rojo); outline-offset: 2px; }
+
+/* 6) Tarjetas y listas */
+.tarjeta { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: var(--radio); padding: 14px 16px; }
+.lista { display: grid; gap: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.chip { font-size: 13px; border: 1px solid var(--linea); border-radius: 20px; padding: 2px 10px; color: var(--suave); }
+
+/* 7) Datos: "N/D" se ve distinto para que nadie lo confunda con un dato real */
+.nd { color: var(--suave); font-style: italic; }
+.dato-nota { display: block; font-size: 13px; color: var(--suave); }
+
+/* 8) Avisos */
+.aviso { border-left: 4px solid var(--pausa); background: var(--tarjeta); padding: 10px 14px; border-radius: 8px; margin: 10px 0; }
+.aviso.pausa { color: var(--pausa); font-weight: 600; }
+.aviso.error { border-color: var(--rojo); color: var(--rojo-texto); }
+.etiqueta-pausa { display: inline-block; font-size: 12px; font-weight: 600; color: var(--pausa); border: 1px solid currentColor; border-radius: 6px; padding: 0 6px; }
+
+/* 9) Tablas: en celular se deslizan de lado dentro de .desliza */
+.desliza { overflow-x: auto; position: relative; } /* relative: lo oculto (.sr-only) se queda adentro */
+.tabla { width: 100%; border-collapse: collapse; background: var(--tarjeta); font-size: 15px; }
+.tabla th, .tabla td { padding: 10px 12px; border-bottom: 1px solid var(--linea); text-align: left; vertical-align: top; }
+.tabla th { font-family: "Barlow Condensed", sans-serif; font-size: 18px; }
+
+/* 10) Cuestionario */
+.cuestionario { display: grid; gap: 14px; margin-top: -14px; position: relative; }
+.pregunta { margin: 0; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: var(--radio); padding: 14px 16px; }
+.pregunta legend { float: left; width: 100%; font: 800 22px/1.15 "Barlow Condensed", sans-serif; margin-bottom: 8px; padding: 0; }
+.pregunta legend + * { clear: both; }
+.opciones { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Cada opción es una "pastilla" grande y fácil de tocar */
+.opcion {
+  display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px;
+  border: 1px solid var(--linea); border-radius: 22px; background: var(--fondo); cursor: pointer;
+}
+.opcion input { width: 20px; height: 20px; margin: 0; accent-color: var(--rojo); }
+.opcion small { color: var(--suave); }
+/* :has() pinta la pastilla cuando su casilla está marcada */
+.opcion:has(input:checked) { border-color: var(--rojo); background: color-mix(in srgb, var(--rojo) 12%, var(--tarjeta)); font-weight: 600; }
+.cifra { display: block; font: 800 32px "Barlow Condensed", sans-serif; color: var(--rojo-texto); }
+input[type="range"] { width: 100%; height: 44px; accent-color: var(--rojo); }
+/* El botón se queda pegado abajo en el celular para no tener que buscarlo */
+.enviar {
+  position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px;
+  background: var(--tarjeta); border: 1px solid var(--linea); border-radius: var(--radio); padding: 10px 14px; margin-bottom: 10px;
+}
+.enviar .nota { margin: 0; color: var(--texto); }
+.enviar .boton { flex: 1 1 160px; }
+
+/* 11) Resultados */
+.lista-top { list-style: none; padding: 0; margin: 0; }
+.carro { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; }
+.carro h3 { font-size: 24px; font-weight: 800; }
+.lugar { background: var(--rojo); color: #fff; font: 800 22px/1 "Barlow Condensed", sans-serif; border-radius: 8px; padding: 6px 10px; min-width: 38px; text-align: center; }
+.precio { font: 800 24px "Barlow Condensed", sans-serif; margin: 2px 0; }
+.precio-portada { font: 800 26px "Barlow Condensed", sans-serif; margin: 6px 0 0; }
+.razones { margin: 6px 0; padding-left: 18px; font-size: 15px; color: var(--pausa); }
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.lista-simple { margin: 10px 0 0; padding-left: 18px; display: grid; gap: 6px; font-size: 15px; }
+details summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+/* Barra fija abajo cuando hay carros elegidos para comparar */
+.barra-comparar {
+  position: sticky; bottom: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  max-width: 1100px; margin: 0 auto; padding: 10px 16px; background: var(--tarjeta); border-top: 2px solid var(--rojo);
+}
+.barra-comparar[hidden] { display: none; }
+
+/* 12) Ficha y comparador */
+.version h3 { font-size: 22px; font-weight: 800; }
+.version .opcion { margin-top: 8px; width: fit-content; }
+.version:target { border-color: var(--rojo); }
+.ref { text-decoration: none; font-size: 12px; margin-left: 2px; }
+.fuentes { padding-left: 22px; display: grid; gap: 6px; font-size: 15px; }
+.tabla th[scope="row"] { font-family: Barlow, sans-serif; font-size: 15px; color: var(--suave); font-weight: 500; white-space: nowrap; }
+.tabla td, .tabla thead th { min-width: 150px; }
+.tabla thead th a { color: var(--texto); }
+.tabla .mejor { color: var(--rojo-texto); font-weight: 600; }
+.selector { display: grid; gap: 6px; font-weight: 600; }
+.selector select { min-height: 44px; border-radius: 10px; border: 1px solid var(--linea); background: var(--fondo); color: var(--texto); padding: 0 10px; width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 13) Pie de página */
+.pie { background: var(--azul); color: #c9d7e6; padding: 22px 0; font-size: 14px; margin-top: 40px; }
+.pie a { color: #fff; }
+
+/* 14) Pantallas grandes */
+@media (min-width: 720px) {
+  .lista.dos, .lista.selectores { grid-template-columns: repeat(3, 1fr); }
+  .lista.dos { grid-template-columns: 1fr 1fr; }
+}
+
+/* 15) Si la persona pidió menos animaciones, se apagan */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
