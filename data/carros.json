@@ -356,6 +356,46 @@
    "titulo": "Lexus México: especificaciones técnicas IS 350 F SPORT MY 2027 (PDF)",
    "url": "https://www.lexus.mx/content/dam/lexus-mx/documentos/ficha-tecnica/2026/Ficha-Tecnica-IS_v2.pdf",
    "consultado": "2026-12-22"
+  },
+  "honda-city-web": {
+   "titulo": "Honda México: City (precios y versiones)",
+   "url": "https://www.honda.mx/autos/city",
+   "consultado": "2026-12-22"
+  },
+  "honda-city-ficha-2026": {
+   "titulo": "Honda México: catálogo City 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_CITY_2026.pdf",
+   "consultado": "2026-12-22"
+  },
+  "honda-civic-web": {
+   "titulo": "Honda México: Civic (precios y versiones)",
+   "url": "https://www.honda.mx/autos/civic",
+   "consultado": "2026-12-22"
+  },
+  "honda-civic-ficha-2027": {
+   "titulo": "Honda México: catálogo Civic 2027 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_CIVIC_2027.pdf",
+   "consultado": "2026-12-22"
+  },
+  "honda-civic-hev-web": {
+   "titulo": "Honda México: Civic Hybrid (precios y versiones)",
+   "url": "https://www.honda.mx/autos/civic-hibrido",
+   "consultado": "2026-12-22"
+  },
+  "honda-civic-hev-ficha-2027": {
+   "titulo": "Honda México: catálogo Civic Hybrid 2027 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_CIVIC_Hybrid_2027.pdf",
+   "consultado": "2026-12-22"
+  },
+  "honda-accord-hev-web": {
+   "titulo": "Honda México: Accord Hybrid (precios y versiones)",
+   "url": "https://www.honda.mx/autos/accord-hibrido",
+   "consultado": "2026-12-22"
+  },
+  "honda-accord-hev-ficha-2026": {
+   "titulo": "Honda México: catálogo Accord Hybrid 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_ACCORD_Hybrid_2026.pdf",
+   "consultado": "2026-12-22"
   }
  },
  "versiones": [
@@ -16892,6 +16932,1183 @@
    "notas": [
     "Trae diferencial de deslizamiento limitado tipo Torsen, según la ficha.",
     "La ficha no tiene sección de seguridad ni medidas, así que bolsas de aire, frenado de emergencia, punto ciego, crucero adaptativo y medidas quedan como N/D."
+   ]
+  },
+  {
+   "id": "honda-city-2026-sport",
+   "modelo_id": "honda-city-2026",
+   "marca": "Honda",
+   "modelo": "City",
+   "version": "Sport CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 408900,
+    "fuente": "honda-city-web"
+   },
+   "motor": {
+    "valor": "1.5 L, 4 cilindros i-VTEC",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 119,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "torque": {
+    "valor": 107,
+    "fuente": "honda-city-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "CVT",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Honda lo incluye en «nuestros sedanes»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1136,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4583,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1748,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1477,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2600,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 519,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "llantas": {
+    "valor": "185/55 R16",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "carplay": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP tiene una prueba de «Honda City + 2 Airbags», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "notas": [
+    "La versión Sport trae radio con 4 bocinas, sin CarPlay ni Android Auto, según el catálogo."
+   ]
+  },
+  {
+   "id": "honda-city-2026-prime",
+   "modelo_id": "honda-city-2026",
+   "marca": "Honda",
+   "modelo": "City",
+   "version": "Prime CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 440900,
+    "fuente": "honda-city-web"
+   },
+   "motor": {
+    "valor": "1.5 L, 4 cilindros i-VTEC",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 119,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "torque": {
+    "valor": 107,
+    "fuente": "honda-city-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "CVT",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Honda lo incluye en «nuestros sedanes»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1136,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4573,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1748,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1477,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2600,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 519,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "llantas": {
+    "valor": "185/55 R16",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Cámara de reversa de 3 ángulos."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Trae Honda LaneWatch (cámara del lado derecho), que no es alerta de punto ciego."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP tiene una prueba de «Honda City + 2 Airbags», pero no confirma que sea el mismo carro que se vende en México."
+   }
+  },
+  {
+   "id": "honda-city-2026-touring",
+   "modelo_id": "honda-city-2026",
+   "marca": "Honda",
+   "modelo": "City",
+   "version": "Touring CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 471900,
+    "fuente": "honda-city-web"
+   },
+   "motor": {
+    "valor": "1.5 L, 4 cilindros i-VTEC",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 119,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "torque": {
+    "valor": 107,
+    "fuente": "honda-city-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "CVT",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Honda lo incluye en «nuestros sedanes»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1138,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4583,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1748,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1477,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2600,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 519,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "llantas": {
+    "valor": "185/55 R16",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Honda Sensing: CMBS."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Cámara de reversa de 3 ángulos."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Trae Honda LaneWatch (cámara del lado derecho), que no es alerta de punto ciego."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "honda-city-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "honda-city-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP tiene una prueba de «Honda City + 2 Airbags», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "notas": [
+    "Honda anuncia el City Touring 2026 en $401,900 como precio promocional (1 dic 2026 al 4 ene 2027 o hasta agotar existencias)."
+   ]
+  },
+  {
+   "id": "honda-civic-2027-i-style",
+   "modelo_id": "honda-civic-2027",
+   "marca": "Honda",
+   "modelo": "Civic",
+   "version": "i-Style",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 615900,
+    "fuente": "honda-civic-web"
+   },
+   "motor": {
+    "valor": "2.0 L, 4 cilindros i-VTEC",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 150,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "torque": {
+    "valor": 133,
+    "fuente": "honda-civic-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "CVT",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "El catálogo lo describe con cajuela; el Civic Hybrid, con las mismas medidas, Honda lo llama sedán."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 1993,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1278,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 46.9,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4694,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1800,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1415,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2735,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 419,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "llantas": {
+    "valor": "215/50 R17",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Independiente: delantera McPherson, trasera multi-link",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Disco en las cuatro ruedas",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "Honda Sensing: CMBS."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "Cámara de reversa de 3 ángulos."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "BSI."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "Con seguimiento a baja velocidad."
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "honda-civic-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "honda-civic-hev-2027-sport",
+   "modelo_id": "honda-civic-hev-2027",
+   "marca": "Honda",
+   "modelo": "Civic Hybrid",
+   "version": "Sport HEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 719900,
+    "fuente": "honda-civic-hev-web"
+   },
+   "motor": {
+    "valor": "Híbrido de dos motores con 2.0 L, 4 cilindros",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 200,
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Potencia neta del sistema híbrido."
+   },
+   "torque": {
+    "valor": 232,
+    "fuente": "honda-civic-hev-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "E-CVT",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Honda lo llama «uno de los sedanes con mejor diseño»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 1993,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1428,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4694,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1800,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1415,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2735,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 419,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/40 R18",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Independiente: delantera McPherson, trasera multi-link",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Disco en las cuatro ruedas",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Honda Sensing: CMBS."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Cámara de reversa de 3 ángulos."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "BSI."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Con seguimiento a baja velocidad."
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela y piel sintética",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "honda-civic-hev-2027-touring",
+   "modelo_id": "honda-civic-hev-2027",
+   "marca": "Honda",
+   "modelo": "Civic Hybrid",
+   "version": "Touring HEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 769900,
+    "fuente": "honda-civic-hev-web"
+   },
+   "motor": {
+    "valor": "Híbrido de dos motores con 2.0 L, 4 cilindros",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 200,
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Potencia neta del sistema híbrido."
+   },
+   "torque": {
+    "valor": 232,
+    "fuente": "honda-civic-hev-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "E-CVT",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Honda lo llama «uno de los sedanes con mejor diseño»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "cilindrada_cc": {
+    "valor": 1993,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1448,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4694,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1800,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1415,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2735,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 419,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/40 R18",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Independiente: delantera McPherson, trasera multi-link",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Disco en las cuatro ruedas",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Honda Sensing: CMBS."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Cámara de reversa de 3 ángulos."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "BSI."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Con seguimiento a baja velocidad."
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "El Touring agrega audio BOSE de 12 bocinas, cargador inalámbrico y sensores de estacionamiento, según el catálogo."
+   ]
+  },
+  {
+   "id": "honda-accord-hev-2026-touring",
+   "modelo_id": "honda-accord-hev-2026",
+   "marca": "Honda",
+   "modelo": "Accord Hybrid",
+   "version": "Touring HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 935900,
+    "fuente": "honda-accord-hev-web"
+   },
+   "motor": {
+    "valor": "Híbrido de dos motores con 2.0 L, 4 cilindros",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Potencia neta del sistema híbrido."
+   },
+   "torque": {
+    "valor": 247,
+    "fuente": "honda-accord-hev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "E-CVT",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Honda lo incluye en «nuestros sedanes»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "cilindrada_cc": {
+    "valor": 1993,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1642,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 48.5,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4971,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1862,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1459,
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Altura con antena."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2828,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 473,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/40 R19",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Independiente: delantera McPherson, trasera multi-link",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina y de rodilla",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Honda Sensing: CMBS."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Cámara de reversa de 3 ángulos."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "BSI."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Con seguimiento a baja velocidad."
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Honda anuncia un precio promocional de $875,900 (1 dic 2026 al 4 ene 2027 o hasta agotar existencias).",
+    "Trae Head Up Display y audio BOSE de 12 bocinas, según el catálogo."
    ]
   }
  ]
