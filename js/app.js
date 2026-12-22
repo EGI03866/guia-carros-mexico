@@ -48,16 +48,16 @@
   // ---------- Dibujos por tipo de carro ----------
   // No son fotos: son siluetas genéricas. Cuando un carro tenga foto con licencia libre
   // (campo "foto" en el JSON), se usa la foto con su crédito.
-  const llanta = (x, r = 14) => `<circle cx="${x}" cy="78" r="${r}" fill="#0d0f14"/><circle cx="${x}" cy="78" r="${r * 0.42}" fill="#9aa3ad"/>`;
-  const vidrio = d => `<path d="${d}" fill="var(--tarjeta)" opacity=".8"/>`;
+  const llanta = (x, r = 14) => `<circle cx="${x}" cy="78" r="${r}" class="llanta"/><circle cx="${x}" cy="78" r="${r * 0.45}" class="rin"/>`;
+  const vidrio = d => `<path d="${d}" class="vidrio"/>`;
   const SILUETAS = {
-    Coupé: `<path d="M14 72Q16 60 46 57L94 41Q108 35 126 35L144 35Q164 37 196 53L218 57Q228 61 228 72L228 78L14 78Z" fill="currentColor"/>${vidrio("M102 53L110 43Q115 40 124 40L126 53ZM132 40L143 40Q156 42 176 53L132 53Z")}${llanta(62)}${llanta(184)}`,
-    Convertible: `<path d="M12 72Q14 58 44 55L96 52L104 38L108 39L102 52L196 52L216 56Q228 60 228 72L228 78L12 78Z" fill="currentColor"/><path d="M128 52Q130 42 140 42L150 42Q156 43 156 52Z" fill="currentColor" opacity=".75"/>${llanta(60)}${llanta(184)}`,
-    Sedán: `<path d="M10 72Q12 58 40 54L72 52L92 33Q99 28 120 28L150 28Q166 29 180 48L212 52Q230 56 230 70L230 78L10 78Z" fill="currentColor"/>${vidrio("M98 49L106 38Q110 33 120 33L122 49ZM128 33L148 33Q160 34 170 49L128 49Z")}${llanta(58)}${llanta(186)}`,
-    Hatchback: `<path d="M18 72Q20 56 46 52L78 31Q88 26 120 26L176 26Q188 27 192 38L198 52Q210 56 210 70L210 78L18 78Z" fill="currentColor"/>${vidrio("M86 48L98 35Q103 31 116 31L118 48ZM124 31L172 31Q181 32 184 40L186 48L124 48Z")}${llanta(60)}${llanta(172)}`,
-    SUV: `<path d="M12 74Q12 52 38 48L64 24Q70 18 88 18L190 18Q204 18 210 30L218 48Q232 52 232 68L232 78L12 78Z" fill="currentColor"/>${vidrio("M72 46L88 27Q92 23 102 23L122 23L122 46ZM128 23L186 23Q197 23 201 32L207 46L128 46Z")}${llanta(60, 16)}${llanta(186, 16)}`,
-    Pickup: `<path d="M10 74Q10 52 36 48L60 24Q66 19 82 19L130 19L130 48L232 48L232 78L10 78Z" fill="currentColor"/>${vidrio("M68 46L84 26Q88 23 96 23L124 23L124 46Z")}${llanta(58, 16)}${llanta(188, 16)}`,
-    Van: `<path d="M14 74Q14 40 34 26Q44 18 64 18L214 18Q228 18 228 32L228 78L14 78Z" fill="currentColor"/>${vidrio("M40 44Q44 30 56 26L84 26L84 44ZM92 26L140 26L140 44L92 44ZM148 26L196 26L196 44L148 44Z")}${llanta(58, 15)}${llanta(190, 15)}`,
+    Coupé: `<path d="M14 72Q16 60 46 57L94 41Q108 35 126 35L144 35Q164 37 196 53L218 57Q228 61 228 72L228 78L14 78Z" class="cuerpo-carro"/>${vidrio("M102 53L110 43Q115 40 124 40L126 53ZM132 40L143 40Q156 42 176 53L132 53Z")}${llanta(62)}${llanta(184)}`,
+    Convertible: `<path d="M12 72Q14 58 44 55L96 52L104 38L108 39L102 52L196 52L216 56Q228 60 228 72L228 78L12 78Z" class="cuerpo-carro"/><path d="M128 52Q130 42 140 42L150 42Q156 43 156 52Z" class="cuerpo-carro"/>${llanta(60)}${llanta(184)}`,
+    Sedán: `<path d="M10 72Q12 58 40 54L72 52L92 33Q99 28 120 28L150 28Q166 29 180 48L212 52Q230 56 230 70L230 78L10 78Z" class="cuerpo-carro"/>${vidrio("M98 49L106 38Q110 33 120 33L122 49ZM128 33L148 33Q160 34 170 49L128 49Z")}${llanta(58)}${llanta(186)}`,
+    Hatchback: `<path d="M18 72Q20 56 46 52L78 31Q88 26 120 26L176 26Q188 27 192 38L198 52Q210 56 210 70L210 78L18 78Z" class="cuerpo-carro"/>${vidrio("M86 48L98 35Q103 31 116 31L118 48ZM124 31L172 31Q181 32 184 40L186 48L124 48Z")}${llanta(60)}${llanta(172)}`,
+    SUV: `<path d="M12 74Q12 52 38 48L64 24Q70 18 88 18L190 18Q204 18 210 30L218 48Q232 52 232 68L232 78L12 78Z" class="cuerpo-carro"/>${vidrio("M72 46L88 27Q92 23 102 23L122 23L122 46ZM128 23L186 23Q197 23 201 32L207 46L128 46Z")}${llanta(60, 16)}${llanta(186, 16)}`,
+    Pickup: `<path d="M10 74Q10 52 36 48L60 24Q66 19 82 19L130 19L130 48L232 48L232 78L10 78Z" class="cuerpo-carro"/>${vidrio("M68 46L84 26Q88 23 96 23L124 23L124 46Z")}${llanta(58, 16)}${llanta(188, 16)}`,
+    Van: `<path d="M14 74Q14 40 34 26Q44 18 64 18L214 18Q228 18 228 32L228 78L14 78Z" class="cuerpo-carro"/>${vidrio("M40 44Q44 30 56 26L84 26L84 44ZM92 26L140 26L140 44L92 44ZM148 26L196 26L196 44L148 44Z")}${llanta(58, 15)}${llanta(190, 15)}`,
   };
   const dibujo = v => `<svg viewBox="0 0 240 96" role="img" aria-label="Dibujo de referencia, no es foto del carro">${SILUETAS[valor(v?.carroceria)] || SILUETAS.Sedán}</svg>`;
   function imagen(v, extra = "") {
@@ -97,7 +97,7 @@
   function pintarBarra(titulo, atras) {
     barra.innerHTML = titulo
       ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>`
-      : `<a class="logo" href="#/">Guía de carros <b>MX</b></a>`;
+      : `<a class="logo" href="#/"><span class="marca-logo" aria-hidden="true"></span>Guía de carros <b>MX</b></a>`;
   }
   function pintarMenu(actual = menu.dataset.actual) {
     menu.dataset.actual = actual || "";
@@ -210,30 +210,57 @@
   // ---------- Inicio ----------
   function pantallaInicio() {
     pintarBarra();
-    const marcas = [...new Set(VENTA.map(v => v.marca))].sort();
     const hay = Object.values(R).some(x => (Array.isArray(x) ? x.length : x));
+    const fecha = new Date(DATOS.actualizado + "T12:00:00").toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" });
+    const tipos = opcionesDeDatos("tipo", VENTA).filter(([, , c]) => c);
+    const marcas = [...new Set(VENTA.map(v => v.marca))].sort().map(m => {
+      const vs = VENTA.filter(v => v.marca === m);
+      return { m, modelos: new Set(vs.map(v => v.modelo_id)).size, versiones: vs.length, desde: precioDesde(vs) };
+    });
+    const pasos = [["Contesta", "Presupuesto, uso, tipo, equipo y lo que más te importa. Puedes saltar lo que no te importe."],
+      ["Revisa tu top", "Cada carro dice por qué quedó en su lugar y qué datos no publica la marca."],
+      ["Compara", "Hasta 3 versiones lado a lado, con la fuente oficial de cada dato."]];
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="portada">
-        <div class="encabezado"><h1>Encuentra tu próximo carro</h1>
-          <p>Contesta unas preguntas y te armamos un top. Todos los datos salen de las páginas oficiales de cada marca en México.</p></div>
-        <div class="imagen">${dibujo({ carroceria: { valor: "Coupé" } })}</div>
+      <section class="hero">
+        <p class="sobretitulo">Autos nuevos en México</p>
+        <h1>Elige tu próximo carro con datos oficiales</h1>
+        <p class="entrada">Precios de lista, fichas técnicas y equipo sacados de las páginas de cada marca. Cuando un dato no se publica, lo decimos.</p>
+        <form class="buscador" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="Busca un modelo, p. ej. Mustang" autocomplete="off"></form>
         <div class="fila-botones">
-          <a class="boton principal" href="#/preguntas/1">${hay ? "Seguir el cuestionario" : "Empezar"}</a>
-          ${hay ? '<a class="boton" href="#/top">Ver mi top</a>' : '<a class="boton" href="#/catalogo">Ver todos los carros</a>'}
+          <a class="boton principal" href="#/preguntas/1">${hay ? "Seguir el cuestionario" : "Encontrar mi carro"}</a>
+          <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver catálogo"}</a>
         </div>
-        ${hay ? '<button type="button" class="boton texto" data-accion="borrar">Empezar de cero</button>' : ""}
-      </div>
-      <div class="datos-portada">
-        <div><b>${VENTA.length}</b><span>versiones a la venta</span></div>
-        <div><b>${new Set(VENTA.map(v => v.modelo_id)).size}</b><span>modelos</span></div>
-        <div><b>${marcas.length}</b><span>marcas</span></div>
-      </div>
-      <section class="seccion">
-        <div class="seccion-titulo"><h2>Ver por marca</h2><a href="#/catalogo">Ver todos</a></div>
-        <div class="chips">${marcas.map(m => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div>
+        <p class="meta">Precios revisados al ${esc(fecha)} · ${VENTA.length} versiones · ${marcas.length} marcas</p>
       </section>
-      <p class="nota">Cada dato lleva su fuente. "N/D" quiere decir que la marca no lo publica. Precios de lista de referencia: confírmalos en la agencia.</p>
+
+      <section class="seccion">
+        <h2>Cómo funciona</h2>
+        <ol class="pasos">${pasos.map(([t, d], i) => `<li class="tarjeta"><span class="num">${i + 1}</span><div><h3>${t}</h3><p>${d}</p></div></li>`).join("")}</ol>
+      </section>
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Por tipo</h2><a href="#/catalogo">Ver todo</a></div>
+        <div class="tipos">${tipos.map(([t, , c]) => `<a class="tarjeta tipo" href="#/tipo/${encodeURIComponent(t)}"><span class="mini">${dibujo({ carroceria: { valor: t } })}</span><b>${esc(t)}</b><span>${c} ${c === 1 ? "versión" : "versiones"}</span></a>`).join("")}</div>
+      </section>
+
+      <section class="seccion">
+        <h2>Por marca</h2>
+        <div class="tarjeta grupo-marca">${marcas.map(x => `<a class="marca-fila" href="#/catalogo/${encodeURIComponent(x.m)}"><span class="inicial" aria-hidden="true">${esc(x.m[0])}</span>
+          <span><b>${esc(x.m)}</b><span>${x.modelos} ${x.modelos === 1 ? "modelo" : "modelos"} · ${x.versiones} ${x.versiones === 1 ? "versión" : "versiones"}</span></span>
+          <span class="desde">${x.desde ? "desde<br><b>" + pesos(x.desde) + "</b>" : ""}</span></a>`).join("")}</div>
+      </section>
+
+      <section class="tarjeta relleno confianza">
+        <h2>De dónde salen los datos</h2>
+        <ul>
+          <li><b>Solo fuentes oficiales.</b> Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para pruebas de choque.</li>
+          <li><b>Cada dato con su fuente.</b> En las fichas, el número entre corchetes lleva al documento de donde salió.</li>
+          <li><b>Sin inventar.</b> Si la marca no lo publica, sale como N/D.</li>
+        </ul>
+      </section>
+      ${hay ? '<button type="button" class="boton texto" data-accion="borrar">Borrar mis respuestas y empezar de cero</button>' : ""}
     </div>`;
+    $("#buscarInicio").addEventListener("submit", e => { e.preventDefault(); location.hash = "#/catalogo/" + encodeURIComponent(e.target.q.value.trim()); });
   }
 
   // ---------- Top ----------
@@ -286,18 +313,25 @@
   }
 
   // ---------- Catálogo ----------
-  function pantallaCatalogo(marcaFiltro) {
-    pintarBarra("Todos los carros", "#/");
+  function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
+    pintarBarra("Catálogo", "#/");
+    let tipo = tipoInicial;
+    const tipos = opcionesDeDatos("tipo", VS).filter(([, , c]) => c);
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="encabezado"><h1>Todos los carros</h1><p>${GRUPOS.size} modelos y ${VS.length} versiones, incluyendo las que están en pausa.</p></div>
+      <div class="encabezado"><h1>Catálogo</h1><p>${GRUPOS.size} modelos y ${VS.length} versiones, incluyendo las que están en pausa.</p></div>
       <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaFiltro || "")}" autocomplete="off"></label>
+      <div class="versiones" id="filtroTipo">${[["", "Todos"], ...tipos].map(([t, n]) => `<button type="button" class="opcion pequena" data-tipo="${esc(t)}" aria-pressed="${t === tipo}">${esc(n)}</button>`).join("")}</div>
       <div id="resultados" class="lista"></div>
     </div>`;
+    $("#filtroTipo").addEventListener("click", e => {
+      const b = e.target.closest("[data-tipo]"); if (!b) return;
+      tipo = b.dataset.tipo; app.querySelectorAll("#filtroTipo button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar();
+    });
     const pintar = () => {
       const t = $("#buscar").value.trim().toLowerCase();
       const marcas = [...new Set(VS.map(v => v.marca))].sort();
       const html = marcas.map(m => {
-        const filas = [...GRUPOS.entries()].filter(([, g]) => g[0].marca === m && (!t || g.some(v => nombreVersion(v).toLowerCase().includes(t)))).map(([mid, g]) => {
+        const filas = [...GRUPOS.entries()].filter(([, g]) => g[0].marca === m && (!t || g.some(v => nombreVersion(v).toLowerCase().includes(t))) && (!tipo || g.some(v => valor(v.carroceria) === tipo))).map(([mid, g]) => {
           const venta = g.filter(v => !enPausa(v)), desde = precioDesde(venta);
           return `<a class="modelo-fila" href="#/ficha/${esc(mid)}"><span class="mini">${g[0].foto?.url ? `<img src="${esc(g[0].foto.url)}" alt="" loading="lazy">` : dibujo(g[0])}</span>
             <span><b>${esc(g[0].marca)} ${esc(g[0].modelo)}${typeof g[0].anio_modelo === "number" ? " " + g[0].anio_modelo : ""}</b>
@@ -432,6 +466,7 @@
     else if (ruta === "resumen") pantallaResumen();
     else if (ruta === "top") pantallaTop();
     else if (ruta === "catalogo") pantallaCatalogo(a);
+    else if (ruta === "tipo") pantallaCatalogo("", a);
     else if (ruta === "ficha") pantallaFicha(a, b);
     else if (ruta === "comparar") pantallaComparar();
     else if (ruta === "guardados") pantallaGuardados();
