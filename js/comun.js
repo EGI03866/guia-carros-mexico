@@ -222,7 +222,8 @@ export function leerSeleccion() {
   try { return JSON.parse(localStorage.getItem(CLAVE_COMPARAR)) || []; } catch { return []; }
 }
 export function guardarSeleccion(ids) {
-  localStorage.setItem(CLAVE_COMPARAR, JSON.stringify(ids.slice(0, MAX_COMPARAR)));
+  // try/catch: algunos navegadores (modo privado) no dejan guardar; la página sigue funcionando.
+  try { localStorage.setItem(CLAVE_COMPARAR, JSON.stringify(ids.slice(0, MAX_COMPARAR))); } catch {}
 }
 // Agrega o quita un id. Devuelve false si ya había 3 y no cupo.
 export function alternarSeleccion(id) {
