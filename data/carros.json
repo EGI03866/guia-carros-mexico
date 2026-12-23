@@ -2016,6 +2016,116 @@
    "titulo": "Volkswagen México: configurador (precios de lista vigentes del 1 al 31 de diciembre 2026)",
    "url": "https://www.vw.com.mx/es/configurador.html",
    "consultado": "2026-12-23"
+  },
+  "gm-precios-aveo-hatchback": {
+   "titulo": "Chevrolet México: tabla de precios aveo-hatchback 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/aveo-hatchback/CHAVE01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-aveo-sedan": {
+   "titulo": "Chevrolet México: tabla de precios aveo-sedan 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/aveo-sedan/CHAVE02/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-onix": {
+   "titulo": "Chevrolet México: tabla de precios onix 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/onix/CHONI01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-groove": {
+   "titulo": "Chevrolet México: tabla de precios groove 2027 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2027/groove/CHGRO01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-captiva": {
+   "titulo": "Chevrolet México: tabla de precios captiva 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/captiva/CHCAP01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-tracker": {
+   "titulo": "Chevrolet México: tabla de precios tracker 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/tracker/CHTRA01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-trax": {
+   "titulo": "Chevrolet México: tabla de precios trax 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/trax/CHTRX01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-blazer": {
+   "titulo": "Chevrolet México: tabla de precios blazer 2025 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2025/blazer/CHBLA01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-traverse": {
+   "titulo": "Chevrolet México: tabla de precios traverse 2027 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2027/traverse/CHTRA03/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-tahoe": {
+   "titulo": "Chevrolet México: tabla de precios tahoe 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/tahoe/CHTAH01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-suburban": {
+   "titulo": "Chevrolet México: tabla de precios suburban 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/suburban/CHSUB01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-spark-euv": {
+   "titulo": "Chevrolet México: tabla de precios spark-euv 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/spark-euv/CHSPA01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-equinox-ev": {
+   "titulo": "Chevrolet México: tabla de precios equinox-ev 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/equinox-ev/CHEQU01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-blazer-ev": {
+   "titulo": "Chevrolet México: tabla de precios blazer-ev 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/blazer-ev/CHBLA02/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-s10-max": {
+   "titulo": "Chevrolet México: tabla de precios s10-max 2027 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2027/s10-max/CHS1001/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-montana": {
+   "titulo": "Chevrolet México: tabla de precios montana 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/montana/CHMON01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-silverado": {
+   "titulo": "Chevrolet México: tabla de precios silverado 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/silverado/CHSIL01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-colorado": {
+   "titulo": "Chevrolet México: tabla de precios colorado 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/colorado/CHCOL01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-cheyenne": {
+   "titulo": "Chevrolet México: tabla de precios cheyenne 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/cheyenne/CHCHE01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-tornado-van": {
+   "titulo": "Chevrolet México: tabla de precios tornado-van 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/tornado-van/CHTOR01/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-express-max": {
+   "titulo": "Chevrolet México: tabla de precios express-max 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/express-max/CHEXP03/precios.html",
+   "consultado": "2026-12-23"
+  },
+  "gm-precios-captiva-hibrida": {
+   "titulo": "Chevrolet México: tabla de precios captiva-hibrida 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/captiva-hibrida/CHCAP02/precios.html",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -9947,8 +10057,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 239800,
-    "fuente": "chevrolet-aveo-sedan-web"
+    "valor": 337800,
+    "fuente": "gm-precios-aveo-sedan",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LS Manual»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -10113,9 +10224,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 364000,
+    "fuente": "gm-precios-aveo-sedan",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Manual»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -10280,9 +10391,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 395900,
+    "fuente": "gm-precios-aveo-sedan",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Plus»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -10447,8 +10558,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 232900,
-    "fuente": "chevrolet-aveo-hb-web"
+    "valor": 323900,
+    "fuente": "gm-precios-aveo-hatchback",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LS Manual»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -10613,9 +10725,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 351700,
+    "fuente": "gm-precios-aveo-hatchback",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Manual»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -10780,9 +10892,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 357900,
+    "fuente": "gm-precios-aveo-hatchback",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Black Edition»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -10947,9 +11059,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 384600,
+    "fuente": "gm-precios-aveo-hatchback",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Plus»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -11114,8 +11226,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 262400,
-    "fuente": "chevrolet-onix-web"
+    "valor": 358400,
+    "fuente": "gm-precios-onix",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LS Manual»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros",
@@ -11279,9 +11392,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 391300,
+    "fuente": "gm-precios-onix",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LS Automática»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -11445,9 +11558,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 412900,
+    "fuente": "gm-precios-onix",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Manual»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros",
@@ -11611,9 +11724,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 442600,
+    "fuente": "gm-precios-onix",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT Automática»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -11777,9 +11890,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 459100,
+    "fuente": "gm-precios-onix",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Premier Redline»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -11943,8 +12056,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 359800,
-    "fuente": "chevrolet-groove-web"
+    "valor": 427800,
+    "fuente": "gm-precios-groove",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT MT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -12108,9 +12222,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 476300,
+    "fuente": "gm-precios-groove",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT CVT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -12274,9 +12388,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 508900,
+    "fuente": "gm-precios-groove",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («RS»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -12440,8 +12554,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 366800,
-    "fuente": "chevrolet-captiva-web"
+    "valor": 538800,
+    "fuente": "gm-precios-captiva",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT 5 pasajeros»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -12606,9 +12721,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 566200,
+    "fuente": "gm-precios-captiva",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT 7 pasajeros»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -12773,9 +12888,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 611000,
+    "fuente": "gm-precios-captiva",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Premier»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -12941,9 +13056,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 623300,
+    "fuente": "gm-precios-captiva",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Premier Black Edition»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -13109,8 +13224,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 424200,
-    "fuente": "chevrolet-tracker-web"
+    "valor": 545600,
+    "fuente": "gm-precios-tracker",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT (C), TA»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -13276,9 +13392,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 591200,
+    "fuente": "gm-precios-tracker",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («PREMIER (D), TA»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -13445,8 +13561,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 473300,
-    "fuente": "chevrolet-trax-web"
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La versión LS no aparece en la tabla de precios oficial de Chevrolet (solo LT y RS)."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -13615,9 +13732,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 608300,
+    "fuente": "gm-precios-trax",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT - AT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -13785,9 +13902,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 645400,
+    "fuente": "gm-precios-trax",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («RS - AT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -13954,8 +14071,9 @@
    "anio_modelo": 2025,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 990900,
-    "fuente": "chevrolet-blazer-web"
+    "valor": 1174900,
+    "fuente": "gm-precios-blazer",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Blazer RS»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V6",
@@ -14124,7 +14242,8 @@
    "estado": "a_la_venta",
    "precio_lista_mxn": {
     "valor": 1145700,
-    "fuente": "chevrolet-traverse-web"
+    "fuente": "gm-precios-traverse",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT (7 Pasajeros)»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -14295,8 +14414,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 1722100,
-    "fuente": "chevrolet-tahoe-web"
+    "valor": 2089500,
+    "fuente": "gm-precios-tahoe",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («RST»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -14465,9 +14585,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 2162500,
+    "fuente": "gm-precios-tahoe",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Z71»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -14636,9 +14756,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 2171900,
+    "fuente": "gm-precios-tahoe",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («High Country»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -14807,8 +14927,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 1739000,
-    "fuente": "chevrolet-suburban-web"
+    "valor": 2087500,
+    "fuente": "gm-precios-suburban",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -14978,9 +15099,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 2213900,
+    "fuente": "gm-precios-suburban",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («RST»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -15149,9 +15270,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 2294500,
+    "fuente": "gm-precios-suburban",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («High Country»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -15320,8 +15441,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 396700,
-    "fuente": "chevrolet-spark-euv-web"
+    "valor": 471200,
+    "fuente": "gm-precios-spark-euv",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Spark EUV Activ»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "Eléctrico (batería de 40 kWh)",
@@ -15492,8 +15614,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 798500,
-    "fuente": "chevrolet-equinox-ev-web"
+    "valor": 913500,
+    "fuente": "gm-precios-equinox-ev",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Equinox EV RS»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "Eléctrico",
@@ -15668,7 +15791,8 @@
    "estado": "a_la_venta",
    "precio_lista_mxn": {
     "valor": 1245000,
-    "fuente": "chevrolet-blazer-ev-web"
+    "fuente": "gm-precios-blazer-ev",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Blazer EV»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "Eléctrico (batería de 85 kWh)",
@@ -15844,7 +15968,7 @@
    "precio_lista_mxn": {
     "valor": 3311000,
     "fuente": "chevrolet-corvette-stingray-web",
-    "nota": "Precio «desde» de la página."
+    "nota": "Precio «desde» de la página de Chevrolet. No encontramos la tabla oficial para confirmar si es precio de lista o un precio con promoción de crédito."
    },
    "motor": {
     "valor": "V8 central trasero",
@@ -16036,7 +16160,7 @@
    "precio_lista_mxn": {
     "valor": 3754500,
     "fuente": "chevrolet-corvette-grand-sport-web",
-    "nota": "Precio «desde» de la página."
+    "nota": "Precio «desde» de la página de Chevrolet. No encontramos la tabla oficial para confirmar si es precio de lista o un precio con promoción de crédito."
    },
    "motor": {
     "valor": "V8 atmosférico LS6",
@@ -16224,7 +16348,7 @@
    "precio_lista_mxn": {
     "valor": 4418600,
     "fuente": "chevrolet-corvette-z06-web",
-    "nota": "Precio «desde» de la página."
+    "nota": "Precio «desde» de la página de Chevrolet. No encontramos la tabla oficial para confirmar si es precio de lista o un precio con promoción de crédito."
    },
    "motor": {
     "valor": "V8 atmosférico LT6 de cigüeñal plano",
@@ -16406,7 +16530,7 @@
    "precio_lista_mxn": {
     "valor": 5662600,
     "fuente": "chevrolet-corvette-zr1-web",
-    "nota": "Precio «desde» de la página."
+    "nota": "Precio «desde» de la página de Chevrolet. No encontramos la tabla oficial para confirmar si es precio de lista o un precio con promoción de crédito."
    },
    "motor": {
     "valor": "V8 biturbo LT7 de cigüeñal plano",
@@ -16593,7 +16717,7 @@
    "precio_lista_mxn": {
     "valor": 6065500,
     "fuente": "chevrolet-corvette-zr1x-web",
-    "nota": "Precio «desde» de la página."
+    "nota": "Precio «desde» de la página de Chevrolet. No encontramos la tabla oficial para confirmar si es precio de lista o un precio con promoción de crédito."
    },
    "motor": {
     "valor": "V8 biturbo LT7 más motor eléctrico en el eje delantero",
@@ -16788,9 +16912,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 413900,
-    "fuente": "chevrolet-s10-max-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 488300,
+    "fuente": "gm-precios-s10-max",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Chasis Cabina 4x2»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -16962,9 +17086,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 491300,
+    "fuente": "gm-precios-s10-max",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Cabina Regular 2.4 4X2»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -17136,9 +17260,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 510800,
+    "fuente": "gm-precios-s10-max",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Crew Cab 2.4 4x2»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -17309,9 +17433,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 492300,
-    "fuente": "chevrolet-montana-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 580300,
+    "fuente": "gm-precios-montana",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -17481,9 +17605,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 650500,
+    "fuente": "gm-precios-montana",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («RS»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "3 cilindros, turbo",
@@ -17654,9 +17778,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 843500,
-    "fuente": "chevrolet-silverado-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 1014500,
+    "fuente": "gm-precios-silverado",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Cabina Regular V8 4X2 Motor 5.3L»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -17829,9 +17953,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 1074200,
+    "fuente": "gm-precios-silverado",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Cabina Regular V8 4X4 Motor 5.3L»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -18004,9 +18128,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 1239700,
+    "fuente": "gm-precios-silverado",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Custom Doble Cabina 4X4 Motor 5.3L»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -18178,9 +18302,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 1013900,
-    "fuente": "chevrolet-colorado-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 1138900,
+    "fuente": "gm-precios-colorado",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Z71»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -18352,9 +18476,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 1274600,
+    "fuente": "gm-precios-colorado",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («ZR2»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros, turbo",
@@ -18528,9 +18652,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 1069700,
-    "fuente": "chevrolet-cheyenne-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 1258700,
+    "fuente": "gm-precios-cheyenne",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Cabina Regular 4X4 LT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -18703,9 +18827,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 1475100,
+    "fuente": "gm-precios-cheyenne",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Crew Cab 4X4 RST»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -18876,9 +19000,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 1864300,
+    "fuente": "gm-precios-cheyenne",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Crew Cab 4X4 ZR2»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -19049,9 +19173,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 2037000,
+    "fuente": "gm-precios-cheyenne",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Crew Cab 4X4 ZR2 BISON»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -19221,9 +19345,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 1799500,
+    "fuente": "gm-precios-cheyenne",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Crew Cab 4X4 High Country 6.2L»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "V8",
@@ -19393,9 +19517,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 315600,
-    "fuente": "chevrolet-tornado-van-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 361600,
+    "fuente": "gm-precios-tornado-van",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Tornado Van LS»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -19566,9 +19690,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 749500,
-    "fuente": "chevrolet-express-max-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 799500,
+    "fuente": "gm-precios-express-max",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Express Max»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "4 cilindros turbo diésel",
@@ -21148,9 +21272,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 528600,
-    "fuente": "chevrolet-captiva-hibrida-web",
-    "nota": "Precio «desde» de la página."
+    "valor": 586200,
+    "fuente": "gm-precios-captiva-hibrida",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («LT»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "Híbrido conectable: 4 cilindros (105 HP) más motor eléctrico, batería de 20.5 kWh",
@@ -21321,9 +21445,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Chevrolet solo publica el precio «desde», que es el de la versión de entrada; el de esta versión se cotiza aparte."
+    "valor": 617100,
+    "fuente": "gm-precios-captiva-hibrida",
+    "nota": "Precio de lista de la tabla oficial de Chevrolet («Premier»). Ojo: la página del modelo a veces anuncia un precio menor, que es el precio financiado con bono de GM Financial."
    },
    "motor": {
     "valor": "Híbrido conectable: 4 cilindros (105 HP) más motor eléctrico, batería de 20.5 kWh",
