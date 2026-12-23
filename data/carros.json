@@ -1451,6 +1451,71 @@
    "titulo": "Volkswagen México: ficha técnica GTI 2026 (PDF)",
    "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2026/vw-ficha-tecnica-gti-2026.pdf",
    "consultado": "2026-12-23"
+  },
+  "toyota-menu-pickup": {
+   "titulo": "Toyota México: menú de modelos (Pickup’s & Comerciales)",
+   "url": "https://www.toyota.mx/modelos/pickup/hilux/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-hilux-web": {
+   "titulo": "Toyota México: Hilux",
+   "url": "https://www.toyota.mx/modelos/pickup/hilux/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-hilux-ficha-2027": {
+   "titulo": "Toyota México: ficha técnica Hilux 2027 (PDF)",
+   "url": "https://www.toyota.mx/content/dam/tmex/hilux/ficha/2027/Ficha_HILUX_27_web.pdf.coredownload.pdf",
+   "consultado": "2026-12-23"
+  },
+  "toyota-tacoma-web": {
+   "titulo": "Toyota México: Tacoma",
+   "url": "https://www.toyota.mx/modelos/pickup/tacoma/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-tacoma-ficha-2026": {
+   "titulo": "Toyota México: ficha técnica Tacoma 2026 (PDF)",
+   "url": "https://www.toyota.mx/content/dam/tmex/tacoma/ficha-t%C3%A9cnica/01Ficha_Tecnica_Tacoma_26_web%20(1).pdf.coredownload.pdf",
+   "consultado": "2026-12-23"
+  },
+  "toyota-tacoma-hev-web": {
+   "titulo": "Toyota México: Tacoma HEV",
+   "url": "https://www.toyota.mx/modelos/hibridos/tacoma-hev/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-tacoma-hev-ficha-2026": {
+   "titulo": "Toyota México: ficha técnica Tacoma HEV 2026 (PDF)",
+   "url": "https://www.toyota.mx/content/dam/tmex/tacoma-hev/ficha/01Ficha_Tecnica_Tacoma_HEV_4x4_26_web.pdf.coredownload.pdf",
+   "consultado": "2026-12-23"
+  },
+  "toyota-tundra-hev-web": {
+   "titulo": "Toyota México: Tundra HEV",
+   "url": "https://www.toyota.mx/modelos/pickup/tundra-hev/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-tundra-hev-ficha-2025": {
+   "titulo": "Toyota México: ficha técnica Tundra HEV 2025 (PDF)",
+   "url": "https://www.toyota.mx/content/dam/tmex/tundra-hev/ficha/Ficha_tecnica_TUNDRA_HV_25_web.pdf.coredownload.pdf",
+   "consultado": "2026-12-23"
+  },
+  "toyota-hiace-web": {
+   "titulo": "Toyota México: Hiace",
+   "url": "https://www.toyota.mx/modelos/pickup/hiace/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-hiace-ficha-2026": {
+   "titulo": "Toyota México: ficha técnica Hiace 2026 (PDF)",
+   "url": "https://www.toyota.mx/content/dam/tmex/hiace/ficha-tecnica/Ficha_Tecnica_HIACE_26_web.pdf.coredownload.pdf",
+   "consultado": "2026-12-23"
+  },
+  "toyota-sienna-hev-web": {
+   "titulo": "Toyota México: Sienna HEV",
+   "url": "https://www.toyota.mx/modelos/suv/sienna-hev/",
+   "consultado": "2026-12-23"
+  },
+  "toyota-sienna-hev-ficha-2026": {
+   "titulo": "Toyota México: ficha técnica Sienna HEV 2026 (PDF)",
+   "url": "https://www.toyota.mx/content/dam/tmex/sienna-hev/ficha/Ficha_Tecnica_SIENNA_26_web_v1.pdf.coredownload.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -5900,6 +5965,3472 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La ficha no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-hilux-2027-doble-cabina-base",
+   "modelo_id": "toyota-hilux-2027",
+   "marca": "Toyota",
+   "modelo": "Hilux",
+   "version": "Doble Cabina Base",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 570900,
+    "fuente": "toyota-hilux-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.7 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 164,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "torque": {
+    "valor": 181,
+    "fuente": "toyota-hilux-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.89,
+    "fuente": "toyota-hilux-web",
+    "nota": "Rendimiento que publica Toyota en la página (Gasolina MT)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1890,
+    "nota": "Con el tanque lleno.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5320,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1855,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1815,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3085,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La batea mide 1,555 × 1,540 × 480 mm (1 m³)."
+   },
+   "rines": {
+    "valor": "Acero de 17\"",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "llantas": {
+    "valor": "265/65 R17",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera de eje rígido con muelles",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó Hilux de generaciones anteriores (prueba de 2019 y antes); no es esta."
+   }
+  },
+  {
+   "id": "toyota-hilux-2027-doble-cabina-sr",
+   "modelo_id": "toyota-hilux-2027",
+   "marca": "Toyota",
+   "modelo": "Hilux",
+   "version": "Doble Cabina SR",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 620900,
+    "fuente": "toyota-hilux-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.7 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 164,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "torque": {
+    "valor": 181,
+    "fuente": "toyota-hilux-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.89,
+    "fuente": "toyota-hilux-web",
+    "nota": "Rendimiento que publica Toyota en la página (Gasolina MT)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1890,
+    "nota": "Con el tanque lleno.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5320,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1855,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1815,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3085,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La batea mide 1,555 × 1,540 × 480 mm (1 m³)."
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "llantas": {
+    "valor": "265/65 R17",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera de eje rígido con muelles",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó Hilux de generaciones anteriores (prueba de 2019 y antes); no es esta."
+   }
+  },
+  {
+   "id": "toyota-hilux-2027-doble-cabina-diesel-mt",
+   "modelo_id": "toyota-hilux-2027",
+   "marca": "Toyota",
+   "modelo": "Hilux",
+   "version": "Doble Cabina Diesel MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 720900,
+    "fuente": "toyota-hilux-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.8 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 201,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "torque": {
+    "valor": 310,
+    "fuente": "toyota-hilux-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD Part time)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.3,
+    "fuente": "toyota-hilux-web",
+    "nota": "Rendimiento que publica Toyota en la página (Diesel MT)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2085,
+    "nota": "Con el tanque lleno.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5320,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1855,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1795,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3085,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La batea mide 1,555 × 1,540 × 480 mm (1 m³)."
+   },
+   "rines": {
+    "valor": "Acero de 17\"",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "llantas": {
+    "valor": "265/65 R17",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera de eje rígido con muelles",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó Hilux de generaciones anteriores (prueba de 2019 y antes); no es esta."
+   }
+  },
+  {
+   "id": "toyota-hilux-2027-doble-cabina-dsl-at-mhev",
+   "modelo_id": "toyota-hilux-2027",
+   "marca": "Toyota",
+   "modelo": "Hilux",
+   "version": "Doble Cabina DSL AT MHEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 880900,
+    "fuente": "toyota-hilux-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel con sistema MHEV",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.8 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 201,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "torque": {
+    "valor": 369,
+    "fuente": "toyota-hilux-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD Part time)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.2,
+    "fuente": "toyota-hilux-web",
+    "nota": "Rendimiento que publica Toyota en la página (Diesel AT)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "nota": "Toyota la llama MHEV (híbrido ligero).",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2185,
+    "nota": "Con el tanque lleno.",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5320,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1855,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1815,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3085,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La batea mide 1,555 × 1,540 × 480 mm (1 m³)."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "llantas": {
+    "valor": "265/60 R18",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera de eje rígido con muelles",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de disco",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla)",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "toyota-hilux-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó Hilux de generaciones anteriores (prueba de 2019 y antes); no es esta."
+   }
+  },
+  {
+   "id": "toyota-tacoma-2026-sr-4x2",
+   "modelo_id": "toyota-tacoma-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma",
+   "version": "SR 4x2",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 790700,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.4 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "torque": {
+    "valor": 243,
+    "fuente": "toyota-tacoma-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.69,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT 2WD)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1940,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 69,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5411,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1954,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1874,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3350,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La ficha no publica las medidas de la caja."
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P245/70 R17",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera de eje rígido con muelles",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se alcanza a leer en la ficha."
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-tacoma-2026-sr-4x4",
+   "modelo_id": "toyota-tacoma-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma",
+   "version": "SR 4x4",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 860700,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.4 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "torque": {
+    "valor": 243,
+    "fuente": "toyota-tacoma-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD part time con reductora)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.71,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT 4WD)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2045,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 69,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5411,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1954,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1874,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3350,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La ficha no publica las medidas de la caja."
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P245/70 R17",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera de eje rígido con muelles",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se alcanza a leer en la ficha."
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-tacoma-2026-trd-sport-4x2",
+   "modelo_id": "toyota-tacoma-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma",
+   "version": "TRD Sport 4x2",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 928200,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.4 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 278,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "torque": {
+    "valor": 317,
+    "fuente": "toyota-tacoma-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.31,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT TRD 2WD)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1965,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 69,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5411,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1980,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1897,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3350,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La ficha no publica las medidas de la caja."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P265/65 R18",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera multi link de eje rígido con amortiguador TRD",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 14,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se alcanza a leer en la ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se distingue en la ficha si es tela o piel sintética."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-tacoma-2026-trd-sport-4x4",
+   "modelo_id": "toyota-tacoma-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma",
+   "version": "TRD Sport 4x4",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 998200,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.4 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 278,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "torque": {
+    "valor": 317,
+    "fuente": "toyota-tacoma-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD part time con reductora)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.47,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT TRD 4WD)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2040,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 69,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5411,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1980,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1897,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3350,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La ficha no publica las medidas de la caja."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P265/65 R18",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera multi link de eje rígido con amortiguador TRD",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 14,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se alcanza a leer en la ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se distingue en la ficha si es tela o piel sintética."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-tacoma-2026-trd-off-road-4x4",
+   "modelo_id": "toyota-tacoma-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma",
+   "version": "TRD Off Road 4x4",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1140300,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.4 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 278,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "torque": {
+    "valor": 317,
+    "fuente": "toyota-tacoma-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD part time con reductora)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.47,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT TRD 4WD)."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2040,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 69,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5411,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1980,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1897,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3350,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La ficha no publica las medidas de la caja."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P265/65 R18",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera de doble horquilla y trasera multi link, con amortiguadores Bilstein",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 14,
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se alcanza a leer en la ficha."
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "toyota-tacoma-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-tacoma-hev-2026-trd-sport-premium-4x4",
+   "modelo_id": "toyota-tacoma-hev-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma HEV",
+   "version": "TRD Sport Premium 4x4 HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1184600,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: 4 cilindros turbo más motor eléctrico",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.4 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 326,
+    "nota": "Potencia total del sistema híbrido.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "torque": {
+    "valor": 465,
+    "nota": "Torque total del sistema híbrido.",
+    "fuente": "toyota-tacoma-hev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (4W part time con reductora)",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.9,
+    "fuente": "toyota-tacoma-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT)."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice configuración de asientos 2/3 pero no el número de pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 69,
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5411,
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1980,
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1897,
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3350,
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La ficha no publica las medidas de la caja."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P265/65 R18",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera de doble horquilla, trasera multi-link de eje rígido, con amortiguadores TRD",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 14,
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "toyota-tacoma-hev-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "La página la vende como «Tacoma TRD Sport Premium 4x4 HEV»; la ficha la llama «TRD Sport 4x4 HEV»."
+   ]
+  },
+  {
+   "id": "toyota-tacoma-hev-2026-trd-pro-4x4",
+   "modelo_id": "toyota-tacoma-hev-2026",
+   "marca": "Toyota",
+   "modelo": "Tacoma HEV",
+   "version": "TRD PRO 4x4 HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1392200,
+    "fuente": "toyota-tacoma-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-tacoma-hev-web",
+    "nota": "Toyota la vende en su sección de híbridos."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-tundra-hev-2025-platinum",
+   "modelo_id": "toyota-tundra-hev-2025",
+   "marca": "Toyota",
+   "modelo": "Tundra HEV",
+   "version": "Platinum HEV",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1715900,
+    "fuente": "toyota-tundra-hev-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: V6 biturbo más motor eléctrico (i-Force Max)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "potencia_hp": {
+    "valor": 437,
+    "nota": "Potencia total i-Force Max.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "torque": {
+    "valor": 479,
+    "nota": "Del motor de gasolina; el eléctrico agrega 184 lb-pie.",
+    "fuente": "toyota-tundra-hev-ficha-2025",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD Part-Time con reductora)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.4,
+    "fuente": "toyota-tundra-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT)."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice configuración de asientos 2/3 pero no el número de pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2765,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 122,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "largo_mm": {
+    "valor": 5932,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "ancho_mm": {
+    "valor": 2031,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "alto_mm": {
+    "valor": 1968,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica la distancia entre ejes."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja tiene 1.32 m³."
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "llantas": {
+    "valor": "265/60 R20",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera multilink de eje rígido",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "pantalla_pulg": {
+    "valor": 14,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "La ficha técnica que enlaza Toyota en la página es la del modelo 2025; la página no dice el año."
+   ]
+  },
+  {
+   "id": "toyota-tundra-hev-2025-trd-pro",
+   "modelo_id": "toyota-tundra-hev-2025",
+   "marca": "Toyota",
+   "modelo": "Tundra HEV",
+   "version": "TRD PRO HEV",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1750900,
+    "fuente": "toyota-tundra-hev-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: V6 biturbo más motor eléctrico (i-Force Max)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "potencia_hp": {
+    "valor": 437,
+    "nota": "Potencia total i-Force Max.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "torque": {
+    "valor": 479,
+    "nota": "Del motor de gasolina; el eléctrico agrega 184 lb-pie.",
+    "fuente": "toyota-tundra-hev-ficha-2025",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD Part-Time con reductora)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.4,
+    "fuente": "toyota-tundra-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (AT)."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice configuración de asientos 2/3 pero no el número de pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "toyota-menu-pickup",
+    "nota": "Toyota la pone en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2725,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 122,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "largo_mm": {
+    "valor": 5932,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "ancho_mm": {
+    "valor": 2031,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "alto_mm": {
+    "valor": 1968,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica la distancia entre ejes."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja tiene 1.32 m³."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "llantas": {
+    "valor": "285/65 R18",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera multilink de eje rígido",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales, de rodilla y de cortina)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "pantalla_pulg": {
+    "valor": 14,
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "toyota-tundra-hev-ficha-2025"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "La ficha técnica que enlaza Toyota en la página es la del modelo 2025; la página no dice el año."
+   ]
+  },
+  {
+   "id": "toyota-hiace-2026-ventanas",
+   "modelo_id": "toyota-hiace-2026",
+   "marca": "Toyota",
+   "modelo": "Hiace",
+   "version": "Ventanas",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 739000,
+    "fuente": "toyota-hiace-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 277,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "toyota-hiace-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.3,
+    "fuente": "toyota-hiace-web",
+    "nota": "Rendimiento que publica Toyota en la página (MT Gasolina)."
+   },
+   "pasajeros": {
+    "valor": 3,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-hiace-web",
+    "nota": "Toyota la vende en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-hiace-web",
+    "nota": "La página da el rendimiento por tipo de combustible."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2270,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5915,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1950,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 2280,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3860,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 9300,
+    "nota": "Área de carga de 9.3 m³.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "llantas": {
+    "valor": "215/70 R16",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de eje rígido con muelles",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "3 (frontales y de rodilla)",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-hiace-2026-panel",
+   "modelo_id": "toyota-hiace-2026",
+   "marca": "Toyota",
+   "modelo": "Hiace",
+   "version": "Panel",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 765800,
+    "fuente": "toyota-hiace-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.8 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 174,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "torque": {
+    "valor": 331,
+    "fuente": "toyota-hiace-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 7.82,
+    "fuente": "toyota-hiace-web",
+    "nota": "Rendimiento que publica Toyota en la página (MT Diesel)."
+   },
+   "pasajeros": {
+    "valor": 3,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-hiace-web",
+    "nota": "Toyota la vende en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "toyota-hiace-web",
+    "nota": "La página da el rendimiento por tipo de combustible."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2375,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5915,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1950,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 2280,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3860,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 9300,
+    "nota": "Área de carga de 9.3 m³.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "llantas": {
+    "valor": "215/70 R16",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de eje rígido con muelles",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "3 (frontales y de rodilla)",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-hiace-2026-12-pasajeros",
+   "modelo_id": "toyota-hiace-2026",
+   "marca": "Toyota",
+   "modelo": "Hiace",
+   "version": "12 Pasajeros",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 833300,
+    "fuente": "toyota-hiace-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 277,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "toyota-hiace-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.3,
+    "fuente": "toyota-hiace-web",
+    "nota": "Rendimiento que publica Toyota en la página (MT Gasolina)."
+   },
+   "pasajeros": {
+    "valor": 12,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-hiace-web",
+    "nota": "Toyota la vende en «Pickup’s & Comerciales»."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "toyota-hiace-web",
+    "nota": "La página da el rendimiento por tipo de combustible."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2575,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5915,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1950,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 2280,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3860,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es van de pasajeros."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/65 R16",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de eje rígido con muelles",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "2 (frontales)",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela y piel sintética",
+    "fuente": "toyota-hiace-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-sienna-hev-2026-le",
+   "modelo_id": "toyota-sienna-hev-2026",
+   "marca": "Toyota",
+   "modelo": "Sienna HEV",
+   "version": "LE HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1007600,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: 4 cilindros más motor eléctrico",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 244,
+    "nota": "Potencia total del sistema híbrido.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "torque": {
+    "valor": 175,
+    "nota": "Del motor de gasolina.",
+    "fuente": "toyota-sienna-hev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "e-CVT (6 velocidades simuladas)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 20.5,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (CVT)."
+   },
+   "pasajeros": {
+    "valor": 8,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Minivan; Toyota la pone en su sección de SUV y minivans."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2111,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 68,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5175,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1995,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1755,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3060,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 867,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/65 R17",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de doble horquilla, independientes",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "10 (frontales, laterales, de cortina, de rodilla y cojín)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-sienna-hev-2026-xle",
+   "modelo_id": "toyota-sienna-hev-2026",
+   "marca": "Toyota",
+   "modelo": "Sienna HEV",
+   "version": "XLE HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1052200,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: 4 cilindros más motor eléctrico",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 244,
+    "nota": "Potencia total del sistema híbrido.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "torque": {
+    "valor": 175,
+    "nota": "Del motor de gasolina.",
+    "fuente": "toyota-sienna-hev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "e-CVT (6 velocidades simuladas)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 20.5,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (CVT)."
+   },
+   "pasajeros": {
+    "valor": 8,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Minivan; Toyota la pone en su sección de SUV y minivans."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2127,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 68,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5175,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1995,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1785,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3060,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 867,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/65 R17",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de doble horquilla, independientes",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "10 (frontales, laterales, de cortina, de rodilla y cojín)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-sienna-hev-2026-xse",
+   "modelo_id": "toyota-sienna-hev-2026",
+   "marca": "Toyota",
+   "modelo": "Sienna HEV",
+   "version": "XSE HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1162200,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: 4 cilindros más motor eléctrico",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 244,
+    "nota": "Potencia total del sistema híbrido.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "torque": {
+    "valor": 175,
+    "nota": "Del motor de gasolina.",
+    "fuente": "toyota-sienna-hev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "e-CVT (6 velocidades simuladas)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 20.5,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (CVT)."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Minivan; Toyota la pone en su sección de SUV y minivans."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2141,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 68,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5175,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1995,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1785,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3060,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 867,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/60 R18",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de doble horquilla, independientes",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "10 (frontales, laterales, de cortina, de rodilla y cojín)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel sport",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "toyota-sienna-hev-2026-platinum-awd",
+   "modelo_id": "toyota-sienna-hev-2026",
+   "marca": "Toyota",
+   "modelo": "Sienna HEV",
+   "version": "Platinum AWD HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1201800,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Precio «desde» de la versión en la página."
+   },
+   "motor": {
+    "valor": "Híbrido: 4 cilindros más motor eléctrico",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 244,
+    "nota": "Potencia total del sistema híbrido.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "torque": {
+    "valor": 175,
+    "nota": "Del motor de gasolina.",
+    "fuente": "toyota-sienna-hev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "e-CVT (6 velocidades simuladas)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 20.5,
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Rendimiento que publica Toyota en la página (CVT)."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "toyota-sienna-hev-web",
+    "nota": "Minivan; Toyota la pone en su sección de SUV y minivans."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2204,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 68,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5175,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1995,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1785,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3060,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 867,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "235/60 R18",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera de doble horquilla, independientes",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "10 (frontales, laterales, de cortina, de rodilla y cojín)",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Pre-Colisión (PCS) de Toyota Safety Sense.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "toyota-sienna-hev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel genuina",
+    "fuente": "toyota-sienna-hev-ficha-2026"
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
