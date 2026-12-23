@@ -342,6 +342,71 @@ details.bloque[open] > summary svg { transform: rotate(180deg); }
 .fuentes li:target { background: var(--acento-claro); }
 .fuentes a { word-break: break-word; }
 
+
+/* Ficha: portada oscura con la foto grande */
+.ficha-hero { margin-top: -24px; background: var(--banda); color: #f1f2f4; display: grid; gap: 0; padding-block: 0 26px; }
+.ficha-foto { margin-inline: calc(-1 * max(16px, calc(50vw - var(--ancho) / 2 + 4vw))); }
+.ficha-foto .imagen { aspect-ratio: 16 / 10; position: relative; background: #1b1e24; display: grid; place-items: center; overflow: hidden; }
+.ficha-foto .imagen img { width: 100%; height: 100%; object-fit: cover; }
+.ficha-foto .imagen svg { width: 72%; }
+.ficha-foto .credito { color: #80868f; padding-inline: max(16px, calc(50vw - var(--ancho) / 2 + 4vw)); }
+.ficha-texto { display: grid; gap: 12px; padding-top: 14px; }
+.marca-ficha { font-size: 14px; font-weight: 700; color: #ff5b4a; }
+.ficha-hero h1 { color: #fff; font-size: clamp(38px, 9vw, 64px); }
+.ficha-hero h1 span { color: #80868f; font-weight: 700; }
+.lema { font-size: 17px; color: #c4c8ce; }
+.precio-hero { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 4px; }
+.precio-hero b { font-family: var(--titulos); font-stretch: 105%; font-size: clamp(32px, 7vw, 42px); font-weight: 800; color: #fff; font-variant-numeric: lining-nums tabular-nums; }
+.precio-hero span { flex-basis: 100%; font-size: 14px; color: #9aa0a8; }
+.precio-hero .ref { color: #ff8475; }
+.mensual { display: grid; gap: 2px; padding: 12px 16px; border-radius: var(--radio); background: rgb(255 255 255 / 7%); color: #f1f2f4; text-decoration: none; }
+.mensual b { color: #fff; font-size: 18px; }
+.mensual small { color: #9aa0a8; font-size: 13px; }
+.mensual:hover { background: rgb(255 255 255 / 11%); }
+.ficha-hero .aviso { background: #2e2617; color: #f4e6c8; }
+.ficha-hero .boton { color: #fff; border-color: rgb(255 255 255 / 40%); }
+.ficha-hero .boton[aria-pressed="true"] { background: #fff; color: #0f1115; border-color: #fff; }
+.versiones .opcion small { color: inherit; opacity: .7; font-size: 13px; }
+
+.destacados { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.destacados div { padding: 18px; border-radius: var(--radio); background: var(--tarjeta-2); display: grid; gap: 4px; align-content: start; }
+.destacados b { font-family: var(--titulos); font-stretch: 108%; font-size: clamp(24px, 5.5vw, 32px); font-weight: 800; line-height: 1.05; color: var(--acento); }
+.destacados div > span { font-size: 14px; font-weight: 600; }
+.destacados p { font-size: 14px; color: var(--suave); }
+
+.pista { background: var(--banda); color: #f1f2f4; padding-block: clamp(32px, 5vw, 56px); display: grid; gap: 22px; }
+.pista h2 { color: #fff; }
+.pista .seccion-titulo p, .pista .nota { color: #9aa0a8; }
+.pista .ref { color: #ff8475; }
+.pista-grid { display: grid; gap: 26px; }
+.medidores { display: grid; gap: 18px; }
+.medidor { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: baseline; }
+.medidor span { color: #c4c8ce; font-size: 15px; }
+.medidor b { font-family: var(--titulos); font-stretch: 108%; font-size: 30px; font-weight: 800; color: #fff; }
+.medidor i { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: rgb(255 255 255 / 10%); overflow: hidden; }
+.medidor s { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #8e1d14, #ff5b4a); }
+.medidor small { grid-column: 1 / -1; color: #80868f; font-size: 13px; }
+.lista-pista { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.lista-pista li { display: grid; grid-template-columns: 24px 1fr; gap: 10px; padding: 12px 14px; border-radius: var(--radio); background: rgb(255 255 255 / 6%); }
+.lista-pista svg { width: 22px; height: 22px; color: #ff5b4a; }
+
+.equipo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.equipo div { display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding: 14px; border: 1px solid var(--linea); border-radius: var(--radio); }
+.equipo svg { width: 22px; height: 22px; }
+.equipo .si svg { color: var(--bien); }
+.equipo .no, .equipo .nd-eq { color: var(--suave); }
+.equipo b { display: block; font-size: 15px; }
+.equipo small { font-size: 13px; color: var(--suave); }
+
+.rivales { display: grid; gap: 12px; }
+.rival { display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: center; text-decoration: none; color: var(--texto); padding: 10px; border-radius: var(--radio); background: var(--tarjeta-2); }
+.rival .mini { aspect-ratio: 16 / 10; border-radius: 8px; overflow: hidden; display: grid; place-items: center; background: var(--fondo); }
+.rival .mini img { width: 100%; height: 100%; object-fit: cover; }
+.rival .mini svg { width: 86%; }
+.rival b { display: block; font-size: 16px; }
+.rival small { color: var(--suave); font-size: 14px; }
+.seccion > .boton { justify-self: start; }
+
 /* ---------- 13. Comparador ---------- */
 .selectores { display: grid; gap: 10px; }
 .selector { display: grid; gap: 4px; font-size: 14px; color: var(--suave); }
@@ -446,6 +511,11 @@ details.mas > * + * { margin-top: 12px; }
   .marcas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .puntos-confianza { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
   .pie-cols { grid-template-columns: 2fr 1fr; }
+  .destacados { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .equipo { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rivales { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .rival { grid-template-columns: 1fr; }
+  .pista-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 }
 @media (min-width: 960px) {
   /* En computadora el menú va arriba, como en cualquier página, y el de abajo se esconde. */
@@ -466,6 +536,11 @@ details.mas > * + * { margin-top: 12px; }
   .hero-foto { order: 2; margin: 0 calc(-1 * max(16px, calc(50vw - var(--ancho) / 2 + 4vw))) 0 0; aspect-ratio: 4 / 3; border-radius: 14px 0 0 14px; }
   .hero-foto::after { background: linear-gradient(to right, var(--banda), transparent 22%); }
   .hero-texto { margin-top: 0; }
+  .ficha-hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px; align-items: center; padding-block: 36px; }
+  .ficha-foto { margin: 0; }
+  .ficha-foto .imagen { border-radius: 14px; }
+  .ficha-foto .credito { padding-inline: 2px; }
+  .ficha-texto { padding-top: 0; }
   .carro.portada .imagen { aspect-ratio: 21 / 9; }
   .ficha-arriba { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 36px; align-items: start; }
   .ficha-arriba .carro.portada { position: sticky; top: 80px; }

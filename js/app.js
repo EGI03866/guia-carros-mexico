@@ -455,6 +455,34 @@
   }
 
   // ---------- Ficha ----------
+  // Arriba va lo que hace interesante al carro (destacados, desempeño, equipo, rivales);
+  // abajo, la ficha técnica completa con la fuente de cada dato.
+  const PLURAL = { "Sedán": "sedanes", "Hatchback": "hatchbacks", "Coupé": "coupés", "Convertible": "convertibles", "SUV": "SUVs", "Pickup": "pickups" };
+  const tipoPlural = t => PLURAL[t] || "carros";
+  // Compara un dato contra los carros del mismo tipo: cuántos tienen el dato y a cuántos les gana.
+  function posicion(v, campo, mejor) {
+    const t = valor(v.carroceria), x = num(v[campo]);
+    if (x == null) return null;
+    const grupo = VENTA.filter(o => (esND(v.carroceria) || valor(o.carroceria) === t) && num(o[campo]) != null);
+    const gana = grupo.filter(o => (mejor === "mayor" ? num(o[campo]) < x : num(o[campo]) > x)).length;
+    const mejores = grupo.filter(o => (mejor === "mayor" ? num(o[campo]) > x : num(o[campo]) < x)).length;
+    return { n: grupo.length, gana, primero: mejores === 0, tipo: esND(v.carroceria) ? "carros" : tipoPlural(t) };
+  }
+  const DESTACABLES = [
+    ["potencia_hp", "mayor", n => `${n} hp`, "potencia", (p) => p.primero ? `El más potente de los ${p.n} ${p.tipo} de la guía` : `Más potente que ${p.gana} de los ${p.n} ${p.tipo}`],
+    ["aceleracion_0_100_s", "menor", n => `${segundos(n)} s`, "de 0 a 100 km/h", p => p.primero ? `El más rápido de 0 a 100 de los ${p.n} ${p.tipo} con ese dato` : `Más rápido que ${p.gana} de ${p.n} ${p.tipo}`],
+    ["rendimiento_combinado_kml", "mayor", n => `${n} km/l`, "rendimiento combinado", p => p.primero ? `El que menos gasta de los ${p.n} ${p.tipo} con ese dato` : `Gasta menos que ${p.gana} de ${p.n} ${p.tipo}`],
+    ["precio_lista_mxn", "menor", n => pesos(n), "precio de lista", p => p.primero ? `El más barato de los ${p.n} ${p.tipo}` : `Más barato que ${p.gana} de los ${p.n} ${p.tipo}`],
+    ["cajuela_l", "mayor", n => `${n} L`, "de cajuela", p => p.primero ? `La cajuela más grande de los ${p.n} ${p.tipo} con ese dato` : `Más cajuela que ${p.gana} de ${p.n} ${p.tipo}`],
+    ["velocidad_max_kmh", "mayor", n => `${n} km/h`, "velocidad máxima", p => p.primero ? `La más alta de los ${p.n} ${p.tipo} con ese dato` : `Más que ${p.gana} de ${p.n} ${p.tipo}`],
+  ];
+  const EQUIPO = [["crucero_adaptativo", "Crucero adaptativo", "Acelera y frena solo en carretera"], ["frenado_emergencia", "Frenado de emergencia", "Frena si detecta un choque"],
+    ["punto_ciego", "Alerta de punto ciego", "Te avisa si alguien viene a tu lado"], ["camara", "Cámara de reversa", "Para estacionarte"],
+    ["carplay", "Apple CarPlay", "Tu iPhone en la pantalla"], ["android_auto", "Android Auto", "Tu Android en la pantalla"], ["quemacocos", "Quemacocos", "Techo que se abre"]];
+  const SI = ic('<path d="m5 12 5 5 9-10"/>'), NO = ic('<path d="M6 12h12"/>');
+  const minus = t => { t = String(t); return t[0].toLowerCase() + t.slice(1); };
+  const MAX = c => Math.max(...VENTA.map(o => num(o[c]) || 0));
+
   function pantallaFicha(mid, vid) {
     const vs = GRUPOS.get(mid) || (porId(mid) && GRUPOS.get(porId(mid).modelo_id));
     if (!vs) { pintarBarra("Ficha", "#/catalogo"); app.innerHTML = `<div class="contenedor pantalla"><p class="aviso error">No encontramos ese carro.</p><a class="boton" href="#/catalogo">Ver todos los carros</a></div>`; return; }
@@ -463,44 +491,95 @@
     const titulo = `${base.marca} ${base.modelo}${typeof base.anio_modelo === "number" ? " " + base.anio_modelo : ""}`;
     pintarBarra(titulo, "#/catalogo");
     const refs = crearReferencias(DATOS);
-    const venta = vs.filter(x => !enPausa(x)), desde = precioDesde(venta);
+    const venta = vs.filter(x => !enPausa(x));
     const pausadas = vs.filter(enPausa);
     const etiqueta = x => (x.modelo !== base.modelo ? x.modelo + " " : "") + (x.version && x.version !== "N/D" ? x.version : "Versión no publicada");
     const fila = ([nombre, campo, op]) => {
       const d = v[campo];
       return `<div><dt>${esc(nombre)}</dt><dd>${mostrarDato(d, op)}${refs.marca(d)}${d?.nota ? `<span class="dato-nota">${esc(d.nota)}</span>` : ""}</dd></div>`;
     };
+    const precio = num(v.precio_lista_mxn);
+    const mes = precio ? Math.round(mensualidad(precio * 0.8, 13, 60, true)) : null;
+    // Frase de arriba, armada solo con datos publicados.
+    const lema = [valor(v.carroceria) && !esND(v.carroceria) ? valor(v.carroceria) : "", num(v.potencia_hp) ? `de ${num(v.potencia_hp)} hp` : "",
+      !esND(v.transmision) ? "· " + minus(valor(v.transmision)) : "", !esND(v.traccion) ? "· tracción " + minus(valor(v.traccion)) : ""].filter(Boolean).join(" ").replace(/^de /, "De ");
+    // Destacados: solo donde le gana a la mayoría de su tipo.
+    const destacados = DESTACABLES.map(([c, mejor, f, que, frase]) => {
+      const p = posicion(v, c, mejor);
+      return p && p.n >= 3 && (p.primero || p.gana / (p.n - 1) >= 0.6) ? { c, valor: f(num(v[c])), que, frase: frase(p), orden: p.primero ? 0 : 1 - p.gana / p.n } : null;
+    }).filter(Boolean).sort((a, b) => a.orden - b.orden);
+    if (/5 estrellas/.test(valor(v.latin_ncap) || "")) destacados.push({ c: "latin_ncap", valor: "5 ★", que: "Latin NCAP", frase: String(valor(v.latin_ncap)) });
+    const pista = Array.isArray(valor(v.pista)) ? valor(v.pista) : [];
+    const medidores = [["aceleracion_0_100_s", "0 a 100 km/h", n => segundos(n) + " s", "menor"], ["velocidad_max_kmh", "Velocidad máxima", n => n + " km/h", "mayor"], ["potencia_hp", "Potencia", n => n + " hp", "mayor"]]
+      .filter(([c]) => num(v[c]) != null).map(([c, t, f, mejor]) => {
+        const x = num(v[c]), todos = VENTA.map(o => num(o[c])).filter(n => n != null);
+        const pct = mejor === "mayor" ? x / Math.max(...todos) : Math.min(...todos) / x;
+        return `<div class="medidor"><span>${t}</span><b>${f(x)}${refs.marca(v[c])}</b><i><s style="width:${Math.round(pct * 100)}%"></s></i></div>`;
+      });
+    const kgHp = num(v.peso_kg) && num(v.potencia_hp) ? (num(v.peso_kg) / num(v.potencia_hp)).toFixed(1) : null;
+    const deportivo = pista.length || num(v.aceleracion_0_100_s) != null;
+    const rivales = [...GRUPOS.entries()].filter(([m, g]) => m !== base.modelo_id && g[0].marca + g[0].modelo !== base.marca + base.modelo)
+      .map(([m, g]) => g.filter(o => !enPausa(o) && num(o.precio_lista_mxn) != null && (esND(v.carroceria) || valor(o.carroceria) === valor(v.carroceria)))
+        .sort((a, b) => Math.abs(num(a.precio_lista_mxn) - precio) - Math.abs(num(b.precio_lista_mxn) - precio))[0]).filter(Boolean)
+      .sort((a, b) => Math.abs(num(a.precio_lista_mxn) - precio) - Math.abs(num(b.precio_lista_mxn) - precio)).slice(0, 3);
     const otros = [...GRUPOS.entries()].filter(([m, g]) => m !== base.modelo_id && g[0].marca === base.marca && g[0].modelo === base.modelo);
-    const cifra = (t, d, suf = "", f) => `<div><dt>${t}</dt><dd>${num(d) != null ? (f ? f(num(d)) : num(d)) + suf : esND(d) || !d ? '<span class="nd">N/D</span>' : esc(valor(d))}</dd></div>`;
+
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="ficha-arriba">
-      <div class="carro portada">${imagen(v)}</div>
-      <div class="ficha-lado">
-      <div class="encabezado">
-        <h1>${esc(titulo)}</h1>
-        ${desde ? `<p class="precio-chico">Desde ${pesos(desde)}</p>` : ""}
-        ${pausadas.length ? `<p class="aviso">${pausadas.length === vs.length ? "Ya no se vende en agencia." : `${pausadas.length} de ${vs.length} versiones ya no se venden en agencia.`}${[...new Set(pausadas.flatMap(x => x.estado_fuente || []))].map(c => refs.marcaClave(c)).join("")}</p>` : ""}
-        <dl class="ficha-cifras">${cifra("Potencia", v.potencia_hp, " hp")}${cifra("Rendimiento combinado", v.rendimiento_combinado_kml, " km/l")}${cifra("Pasajeros", v.pasajeros)}${cifra("Transmisión", v.transmision)}</dl>
-      </div>
-      ${vs.length > 1 ? `<nav class="versiones" aria-label="Versiones">${vs.map(x => `<a class="opcion pequena" href="#/ficha/${esc(mid)}/${esc(x.id)}" ${x.id === v.id ? 'aria-current="true"' : ""}>${esc(etiqueta(x))}${enPausa(x) ? " · pausa" : ""}</a>`).join("")}</nav>` : ""}
-      <div class="tarjeta relleno">
-        <h2>${esc(etiqueta(v))} ${enPausa(v) ? '<span class="etiqueta-pausa">En pausa</span>' : ""}</h2>
-        <div class="precio">${mostrarDato(v.precio_lista_mxn, { formato: pesos })}${refs.marca(v.precio_lista_mxn)}</div>
-        ${v.precio_lista_mxn?.nota ? `<p class="nota">${esc(v.precio_lista_mxn.nota)}</p>` : ""}
-        ${precioViejo(DATOS, v) ? `<p class="aviso">Este precio tiene más de ${DIAS_PRECIO_VIEJO} días sin revisarse.</p>` : ""}
-        <div class="acciones">${enPausa(v) ? "" : botonComparar(v.id, true)}${botonGuardar(v.id, true)}
-          ${!enPausa(v) && num(v.precio_lista_mxn) != null ? `<a class="boton chico" href="#/simulador/mensualidad/${esc(v.id)}">Simular crédito</a>` : ""}
-          ${venta.length > 1 ? `<button type="button" class="boton chico texto" data-accion="comparar-versiones" data-mid="${esc(mid)}">Comparar versiones</button>` : ""}</div>
-      </div>
-      </div>
-      </div>
-      ${SECCIONES.map(([nombre, filas], i) => {
-        const nd = filas.filter(([, c]) => esND(v[c])).length;
-        return `<details class="tarjeta bloque" ${i < 2 ? "open" : ""}><summary>${esc(nombre)}${nd ? `<small>${nd} N/D</small>` : ""}${ICONOS.abajo}</summary><dl class="datos">${filas.map(fila).join("")}</dl></details>`;
-      }).join("")}
+      <section class="ficha-hero franja">
+        <div class="ficha-foto">${imagen(v)}</div>
+        <div class="ficha-texto">
+          <p class="marca-ficha">${esc(base.marca)}</p>
+          <h1>${esc(base.modelo)}${typeof base.anio_modelo === "number" ? ` <span>${base.anio_modelo}</span>` : ""}</h1>
+          ${lema ? `<p class="lema">${esc(lema)}</p>` : ""}
+          <div class="precio-hero"><b>${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</b>${refs.marca(v.precio_lista_mxn)}<span>${esc(etiqueta(v))}</span></div>
+          ${mes && !enPausa(v) ? `<a class="mensual" href="#/simulador/mensualidad/${esc(v.id)}"><span>o unos <b>${pesos(mes)}</b> al mes</span><small>Ejemplo con 20% de enganche, 60 meses y 13% anual. Calcula el tuyo →</small></a>` : ""}
+          ${pausadas.length ? `<p class="aviso">${pausadas.length === vs.length ? "Ya no se vende en agencia." : `${pausadas.length} de ${vs.length} versiones ya no se venden en agencia.`}${[...new Set(pausadas.flatMap(x => x.estado_fuente || []))].map(c => refs.marcaClave(c)).join("")}</p>` : ""}
+          <div class="acciones">${enPausa(v) ? "" : botonComparar(v.id, true)}${botonGuardar(v.id, true)}
+            ${venta.length > 1 ? `<button type="button" class="boton chico" data-accion="comparar-versiones" data-mid="${esc(mid)}">Comparar versiones</button>` : ""}</div>
+        </div>
+      </section>
+
+      ${vs.length > 1 ? `<nav class="versiones" aria-label="Versiones">${vs.map(x => `<a class="opcion pequena" href="#/ficha/${esc(mid)}/${esc(x.id)}" ${x.id === v.id ? 'aria-current="true"' : ""}>${esc(etiqueta(x))}${enPausa(x) ? " · pausa" : ""}${num(x.precio_lista_mxn) ? ` <small>${pesos(num(x.precio_lista_mxn))}</small>` : ""}</a>`).join("")}</nav>` : ""}
+      ${v.precio_lista_mxn?.nota ? `<p class="nota">${esc(v.precio_lista_mxn.nota)}</p>` : ""}
+      ${precioViejo(DATOS, v) ? `<p class="aviso">Este precio tiene más de ${DIAS_PRECIO_VIEJO} días sin revisarse.</p>` : ""}
+
+      ${destacados.length ? `<section class="seccion">
+        <div class="seccion-titulo"><h2>Por qué te va a gustar</h2><p>Comparado con los demás ${esc(destacados[0].frase.includes("carros") ? "carros" : tipoPlural(valor(v.carroceria)))} de la guía, con datos de las marcas.</p></div>
+        <div class="destacados">${destacados.slice(0, 4).map(x => `<div><b>${esc(x.valor)}${refs.marca(v[x.c])}</b><span>${esc(x.que)}</span><p>${esc(x.frase)}</p></div>`).join("")}</div>
+      </section>` : ""}
+
+      ${deportivo ? `<section class="pista franja">
+        <div class="seccion-titulo"><h2>Hecho para manejar</h2><p>Lo que la marca publica de su desempeño y de lo que trae para la pista.</p></div>
+        <div class="pista-grid">
+          <div class="medidores">${medidores.join("")}${kgHp ? `<div class="medidor"><span>Peso por cada hp</span><b>${kgHp} kg</b><small>Calculado con el peso y la potencia de la marca. Menos es mejor.</small></div>` : ""}
+            ${num(v.aceleracion_0_100_s) == null ? '<p class="nota">La marca no publica el 0 a 100 km/h de esta versión.</p>' : ""}</div>
+          ${pista.length ? `<ul class="lista-pista">${pista.map(t => `<li>${SI}<span>${esc(t)}</span></li>`).join("")}</ul><p class="nota">Fuente${refs.marca(v.pista)}. Tiempos de cuarto de milla y de vuelta en circuito: las marcas no los publican; los agregaremos de pruebas de revistas, marcados como tales.</p>` : ""}
+        </div>
+      </section>` : ""}
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Lo que trae</h2></div>
+        <div class="equipo">${EQUIPO.map(([c, t, d]) => { const x = valor(v[c]); const si = x === "Sí", nd = esND(v[c]);
+          return `<div class="${si ? "si" : nd ? "nd-eq" : "no"}">${si ? SI : NO}<span><b>${t}</b><small>${si ? d : nd ? "La marca no lo dice" : esc(x === "No aparece" ? "No aparece en la ficha de la marca" : x)}</small></span></div>`; }).join("")}</div>
+      </section>
+
+      ${rivales.length ? `<section class="seccion">
+        <div class="seccion-titulo"><h2>Contra quién compite</h2><p>Los ${esc(tipoPlural(valor(v.carroceria)))} de la guía con el precio más parecido.</p></div>
+        <div class="rivales">${rivales.map(r => `<a class="rival" href="#/ficha/${esc(r.modelo_id)}/${esc(r.id)}"><span class="mini">${r.foto?.url ? `<img src="${esc(r.foto.url)}" alt="" loading="lazy">` : dibujo(r)}</span>
+          <span><b>${esc(nombreVersion(r))}</b><small>${pesos(num(r.precio_lista_mxn))}${num(r.potencia_hp) ? ` · ${num(r.potencia_hp)} hp` : ""}</small></span></a>`).join("")}</div>
+        ${!enPausa(v) ? `<button type="button" class="boton" data-accion="comparar-rivales" data-ids="${esc([v.id, ...rivales.map(r => r.id)].slice(0, MAX_COMPARAR).join(","))}">Compararlo con ${rivales.length === 1 ? "este rival" : "estos rivales"}</button>` : ""}
+      </section>` : ""}
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Ficha técnica completa</h2><p>${esc(etiqueta(v))}. El número entre corchetes lleva a la fuente.</p></div>
+        <div>${SECCIONES.map(([nombre, filas], i) => {
+          const nd = filas.filter(([, c]) => esND(v[c])).length;
+          return `<details class="tarjeta bloque" ${i < 1 ? "open" : ""}><summary>${esc(nombre)}${nd ? `<small>${nd} N/D</small>` : ""}${ICONOS.abajo}</summary><dl class="datos">${filas.map(fila).join("")}</dl></details>`;
+        }).join("")}</div>
+      </section>
       ${(v.notas || []).length ? `<section class="seccion"><h2>Notas</h2>${v.notas.map(n => `<p class="aviso">${esc(n)}</p>`).join("")}</section>` : ""}
       ${otros.length ? `<section class="seccion"><h2>Otros años</h2><div class="chips">${otros.map(([m, g]) => `<a class="opcion pequena" href="#/ficha/${esc(m)}">${esc(g[0].anio_modelo)}</a>`).join("")}</div></section>` : ""}
-      <section class="seccion"><h2>Fuentes</h2><p class="nota">Los números entre corchetes [1] de arriba llevan aquí.</p>${refs.lista()}</section>
+      <section class="seccion"><h2>Fuentes</h2>${refs.lista()}</section>
     </div>`;
   }
 
@@ -762,6 +841,7 @@
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
+    if (a === "comparar-rivales") { SEL = b.dataset.ids.split(",").filter(porId); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "comparar-guardados") { SEL = FAV.slice(0, MAX_COMPARAR); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }
   });
