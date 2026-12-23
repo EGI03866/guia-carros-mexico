@@ -409,6 +409,37 @@
     </div>`;
   }
 
+  // ---------- Ordenar (top y catálogo) ----------
+  // [clave, texto, campo, cuál gana, cómo se muestra]. Los que no tienen el dato van al final.
+  const ORDENES = [
+    ["precio-asc", "Precio: de barato a caro", "precio_lista_mxn", "menor", pesos],
+    ["precio-desc", "Precio: de caro a barato", "precio_lista_mxn", "mayor", pesos],
+    ["potencia", "Más potente", "potencia_hp", "mayor", n => `${n} hp`],
+    ["torque", "Más torque", "torque", "mayor", null],
+    ["aceleracion", "Más rápido de 0 a 100", "aceleracion_0_100_s", "menor", n => `0-100 en ${segundos(n)} s`],
+    ["rendimiento", "El que menos gasta", "rendimiento_combinado_kml", "mayor", n => `${n} km/l`],
+    ["cajuela", "Más cajuela", "cajuela_l", "mayor", n => `${n} L de cajuela`],
+    ["velocidad", "Más velocidad máxima", "velocidad_max_kmh", "mayor", n => `${n} km/h máx.`],
+  ];
+  const ordenDe = k => ORDENES.find(o => o[0] === k);
+  // El torque viene en lb-pie o en Nm: para comparar se pasa todo a Nm.
+  const valorOrden = (v, o) => {
+    if (o[2] !== "torque") return num(v[o[2]]);
+    const n = num(v.torque); if (n == null) return null;
+    return v.torque.unidad === "Nm" ? n : Math.round(n * 1.3558);
+  };
+  const mostrarOrden = (v, o) => {
+    const n = valorOrden(v, o); if (n == null) return "";
+    return o[2] === "torque" ? `${n} Nm de torque` : o[4](n);
+  };
+  const compararOrden = o => (a, b) => {
+    const x = valorOrden(a, o), y = valorOrden(b, o);
+    if (x == null || y == null) return x == null && y == null ? 0 : x == null ? 1 : -1;
+    return x === y ? (num(a.precio_lista_mxn) ?? Infinity) - (num(b.precio_lista_mxn) ?? Infinity) : o[3] === "menor" ? x - y : y - x;
+  };
+  const selectorOrden = (primera, actual) => `<label class="selector orden">Ordenar por<select id="orden">${[primera, ...ORDENES].map(([k, t]) =>
+    `<option value="${k}" ${k === actual ? "selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
+
   // ---------- Top ----------
   // Razón en palabras: "Gasta 18 km/l: el 2º mejor de 34".
   const razon = d => {
@@ -462,28 +493,31 @@
     const si = [], duda = [], no = [];
     for (const v of VENTA) { const c = cumple(v, R); (c.estado === "si" ? si : c.estado === "duda" ? duda : no).push({ v, razones: c.razones }); }
     const puntos = new Map(puntuar([...si, ...duda].map(x => x.v), R).map(x => [x.v.id, x]));
-    const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones })).sort((a, b) => b.puntos - a.puntos);
+    const orden = ordenDe(leer("orden-top", "")), cmp = orden && compararOrden(orden);
+    const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones })).sort((a, b) => cmp ? cmp(a.v, b.v) : b.puntos - a.puntos);
     const top = unoPorModelo(ord(si)), porConfirmar = unoPorModelo(ord(duda));
     const w = pesosCriterios(R);
     const criterios = Object.entries(w).sort((a, b) => b[1] - a[1]).map(([c]) => CRITERIOS[c].texto);
     const contesto = Object.entries(R).some(([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x));
-    const [primero, ...resto] = top;
+    const [primero, ...resto] = orden ? [] : top;
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado">
         <h1>${top.length ? (contesto ? `Encontramos ${top.length} ${top.length === 1 ? "modelo" : "modelos"} para ti` : "Todos los carros") : "Ningún carro cumple todo"}</h1>
         ${contesto
           ? `<p>Ordenados por lo que más te importa: ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p><p><a href="#/resumen">Ver o cambiar tus respuestas</a></p>`
-          : `<p>Aún no contestas las preguntas, así que están todos, ordenados por precio.</p><p><a class="boton principal" href="#/preguntas/1">Encontrar mi carro</a></p>`}
+          : `<p>Aún no contestas las preguntas, así que están todos.</p><p><a class="boton principal" href="#/preguntas/1">Encontrar mi carro</a></p>`}
       </div>
-      ${primero ? `<ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
-      ${resto.length ? `<section class="seccion"><h2>Otras buenas opciones</h2><ol class="lista dos" start="2">${resto.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 2)).join("")}</ol></section>` : ""}
-      ${top.length ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro.</p>` : ""}
+      ${top.length || porConfirmar.length ? selectorOrden(["", contesto ? "Lo que más te importa" : "Recomendado"], orden ? orden[0] : "") : ""}
+      ${orden ? `${top.length ? `<p class="nota">Ordenados por: ${esc(minus(orden[1]))}. Los que no publican ese dato van al final.</p><ol class="lista dos">${top.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 1)).join("")}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.</p>`}` : primero ? `<ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
+      ${!orden && resto.length ? `<section class="seccion"><h2>Otras buenas opciones</h2><ol class="lista dos" start="2">${resto.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 2)).join("")}</ol></section>` : ""}
+      ${!orden && top.length ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro.</p>` : ""}
       ${porConfirmar.length ? `<section class="seccion"><h2>Por confirmar (${porConfirmar.length})</h2>
         <p class="nota">No fallan en nada de lo que pediste, pero la marca no publica algo que preguntaste. Pregunta en la agencia.</p>
         <ol class="lista dos">${porConfirmar.map(x => tarjetaCarro(x, "?")).join("")}</ol></section>` : ""}
       ${no.length ? `<details class="tarjeta bloque"><summary>No cumplen (${no.length} versiones) <small>ver por qué</small>${ICONOS.abajo}</summary>
         <dl class="datos">${no.map(({ v, razones }) => `<div><dt><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a></dt><dd>${esc(razones.join(" "))}</dd></div>`).join("")}</dl></details>` : ""}
     </div>`;
+    $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); pantallaTop(); });
   }
 
   // ---------- Catálogo ----------
@@ -495,22 +529,42 @@
       <div class="encabezado"><h1>Catálogo</h1><p>${GRUPOS.size} modelos y ${VS.length} versiones, incluyendo las que están en pausa.</p></div>
       <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaFiltro || "")}" autocomplete="off"></label>
       <div class="versiones" id="filtroTipo">${[["", "Todos"], ...tipos].map(([t, n]) => `<button type="button" class="opcion pequena" data-tipo="${esc(t)}" aria-pressed="${t === tipo}">${esc(n)}</button>`).join("")}</div>
+      ${selectorOrden(["", "Por marca"], ordenDe(leer("orden-catalogo", "")) ? leer("orden-catalogo", "") : "")}
       <div id="resultados" class="lista"></div>
     </div>`;
+    $("#orden").addEventListener("change", e => { guardar("orden-catalogo", e.target.value); pintar(); });
     $("#filtroTipo").addEventListener("click", e => {
       const b = e.target.closest("[data-tipo]"); if (!b) return;
       tipo = b.dataset.tipo; app.querySelectorAll("#filtroTipo button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar();
     });
+    const fila = (mid, g, extra = "") => {
+      const venta = g.filter(v => !enPausa(v)), desde = precioDesde(venta);
+      return `<a class="modelo-fila" href="#/ficha/${esc(mid)}"><span class="mini">${g[0].foto?.url ? `<img src="${esc(g[0].foto.url)}" alt="" loading="lazy">` : dibujo(g[0])}</span>
+            <span><b>${esc(g[0].marca)} ${esc(g[0].modelo)}${typeof g[0].anio_modelo === "number" ? " " + g[0].anio_modelo : ""}</b>
+            <span>${venta.length ? `${venta.length} ${venta.length === 1 ? "versión" : "versiones"}${desde ? " · desde " + pesos(desde) : ""}` : '<span class="etiqueta-pausa">En pausa</span>'}${extra ? `</span><span class="dato-orden">${esc(extra)}` : ""}</span></span>${ICONOS.sig}</a>`;
+    };
     const pintar = () => {
       const t = $("#buscar").value.trim().toLowerCase();
+      const orden = ordenDe($("#orden").value);
+      if (orden) {
+        // Lista plana: cada modelo con su mejor versión en lo elegido (precio de caro a barato: su versión más cara).
+        const cmp = compararOrden(orden);
+        const filas = [...GRUPOS.entries()].map(([mid, g]) => {
+          const vale = g.filter(v => (!t || nombreVersion(v).toLowerCase().includes(t)) && (!tipo || valor(v.carroceria) === tipo));
+          if (!vale.length) return null;
+          const venta = vale.filter(v => !enPausa(v));
+          return { mid, g, v: (venta.length ? venta : vale).slice().sort(cmp)[0], pausa: !venta.length };
+        }).filter(Boolean).sort((a, b) => a.pausa - b.pausa || cmp(a.v, b.v));
+        const html = filas.map(x => {
+          const dato = x.pausa ? "" : mostrarOrden(x.v, orden);
+          return fila(x.mid, x.g, x.pausa ? "" : dato ? `${dato} · ${x.v.version}` : "Sin este dato publicado");
+        }).join("");
+        $("#resultados").innerHTML = html ? `<div class="tarjeta grupo-marca"><h3>${esc(orden[1])}</h3>${html}</div><p class="nota">Cada modelo aparece una vez, con su versión que más destaca en esto. Los que no publican el dato van al final.</p>` : '<p class="aviso">No encontramos ese carro en la guía. Puede que aún no lo agreguemos.</p>';
+        return;
+      }
       const marcas = [...new Set(VS.map(v => v.marca))].sort();
       const html = marcas.map(m => {
-        const filas = [...GRUPOS.entries()].filter(([, g]) => g[0].marca === m && (!t || g.some(v => nombreVersion(v).toLowerCase().includes(t))) && (!tipo || g.some(v => valor(v.carroceria) === tipo))).map(([mid, g]) => {
-          const venta = g.filter(v => !enPausa(v)), desde = precioDesde(venta);
-          return `<a class="modelo-fila" href="#/ficha/${esc(mid)}"><span class="mini">${g[0].foto?.url ? `<img src="${esc(g[0].foto.url)}" alt="" loading="lazy">` : dibujo(g[0])}</span>
-            <span><b>${esc(g[0].marca)} ${esc(g[0].modelo)}${typeof g[0].anio_modelo === "number" ? " " + g[0].anio_modelo : ""}</b>
-            <span>${venta.length ? `${venta.length} ${venta.length === 1 ? "versión" : "versiones"}${desde ? " · desde " + pesos(desde) : ""}` : '<span class="etiqueta-pausa">En pausa</span>'}</span></span>${ICONOS.sig}</a>`;
-        });
+        const filas = [...GRUPOS.entries()].filter(([, g]) => g[0].marca === m && (!t || g.some(v => nombreVersion(v).toLowerCase().includes(t))) && (!tipo || g.some(v => valor(v.carroceria) === tipo))).map(([mid, g]) => fila(mid, g));
         return filas.length ? `<div class="tarjeta grupo-marca"><h3>${esc(m)}</h3>${filas.join("")}</div>` : "";
       }).join("");
       $("#resultados").innerHTML = html || '<p class="aviso">No encontramos ese carro en la guía. Puede que aún no lo agreguemos.</p>';

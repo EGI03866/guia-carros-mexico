@@ -590,3 +590,7 @@ details.mas > * + * { margin-top: 12px; }
   .ficha-arriba .carro.portada .imagen { aspect-ratio: 16 / 10; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* ---------- Ordenar por ---------- */
+.selector.orden { margin: 4px 0 14px; }
+.dato-orden { display: block; color: var(--texto); font-weight: 600; font-size: 13px; }
