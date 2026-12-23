@@ -32,6 +32,8 @@
   let SEL = leer("comparar", []).filter(porId);
   let FAV = leer("guardados", []).filter(porId);
   const guardarR = () => guardar("respuestas", R);
+  delete R.anio; // ya no se pregunta
+  R.pago = R.pago || { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 };
 
   // ---------- Íconos (dibujados con SVG, sin imágenes externas) ----------
   const ic = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -179,30 +181,34 @@
 
   // ---------- Cuestionario ----------
   const visibles = () => PREGUNTAS.filter(q => !q.mostrarSi || q.mostrarSi(R));
-  const opciones = q => opcionesDeDatos(q.id, VENTA) || q.opciones.map(([v, t]) => [v, t, null]);
+  const opciones = q => opcionesDeDatos(q.id, VENTA) || q.opciones.map(([v, t, d]) => [v, t, null, d]);
+  const TASA_PAGO = 13;
+  const alcance = p => Math.floor((p.enganche + prestamoMaximo(p.mensual, TASA_PAGO, p.plazo, true)) / 1000) * 1000;
   function textoRespuesta(q) {
     const r = R[q.id];
-    if (q.id === "presupuesto") return r ? "Hasta " + pesos(r) : "Sin límite";
+    if (q.id === "presupuesto") return R.pago.modo === "credito" ? `A crédito: ${pesos(R.pago.enganche)} de enganche y ${pesos(R.pago.mensual)} al mes (hasta ${pesos(r)})` : r ? "De contado, hasta " + pesos(r) : "Sin límite";
     if (r == null || (Array.isArray(r) && !r.length) || r === "") return "Me da igual";
     const nombre = Object.fromEntries(opciones(q).map(([v, t]) => [v, t]));
     if (q.ordenada) return r.map((x, i) => `${i + 1}. ${nombre[x]}`).join(", ");
     return Array.isArray(r) ? r.map(x => nombre[x] || x).join(", ") : nombre[r] || r;
   }
   function conteo() {
-    let si = 0, duda = 0;
-    for (const v of VENTA) { const e = cumple(v, R).estado; if (e === "si") si++; else if (e === "duda") duda++; }
+    let si = 0, duda = 0; const modelos = new Set();
+    for (const v of VENTA) { const e = cumple(v, R).estado; if (e === "si") { si++; modelos.add(v.modelo_id); } else if (e === "duda") duda++; }
     return si || duda
-      ? `<b>${si}</b> ${si === 1 ? "versión cumple" : "versiones cumplen"}${duda ? ` y <b>${duda}</b> por confirmar` : ""}`
+      ? `Quedan <b>${modelos.size}</b> ${modelos.size === 1 ? "modelo" : "modelos"} <span>(${si} ${si === 1 ? "versión" : "versiones"})</span>${duda ? ` y <b>${duda}</b> por confirmar` : ""}`
       : "Ninguna versión cumple todo. Prueba a cambiar alguna respuesta.";
   }
 
+  const masBarato = () => VENTA.filter(v => num(v.precio_lista_mxn) != null && cumple(v, { ...R, presupuesto: null }).estado === "si").sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn))[0];
+  const notaBarato = b => b && num(b.precio_lista_mxn) > R.presupuesto ? `No te alcanza para ninguno: el más barato que cumple con todo (${nombreVersion(b)}) cuesta ${pesos(num(b.precio_lista_mxn))}. Sube el enganche, la mensualidad o el plazo.` : "";
   function pantallaPregunta(n) {
     const qs = visibles();
     n = Math.min(Math.max(1, n), qs.length);
     const q = qs[n - 1];
     pintarBarra("Cuestionario", n > 1 ? `#/preguntas/${n - 1}` : "#/");
     let cuerpo = "", tope = Infinity;
-    if (q.tipo === "rango") {
+    if (q.tipo === "pago") {
       // La barra va del carro más barato que cumple con lo demás hasta el más caro (= sin límite).
       // Primero los que sí cumplen; si no hay, los que están por confirmar.
       const conPrecio = VENTA.filter(v => num(v.precio_lista_mxn) != null).map(v => [v, cumple(v, { ...R, presupuesto: null }).estado]);
@@ -211,15 +217,30 @@
       const candidatos = (porConfirmar ? conPrecio.filter(([, e]) => e === "duda") : siCumplen).map(([v]) => v)
         .sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn));
       const simular = `<p class="nota"><a href="#/simulador">¿No sabes cuánto puedes gastar? Calcúlalo con el simulador de crédito.</a></p>`;
-      if (!candidatos.length) {
-        cuerpo = `<p class="aviso">Con lo que contestaste no hay ninguna versión, así que el presupuesto no cambia nada. Regresa y quita algún requisito.</p>${simular}`;
+      const P = R.pago;
+      const modos = `<div class="opciones modos-pago">${[["contado", "De contado"], ["credito", "A crédito"]].map(([m, t]) =>
+        `<label class="opcion" data-marca="✓"><input type="radio" name="modo" value="${m}" ${P.modo === m ? "checked" : ""}> ${t}</label>`).join("")}</div>`;
+      if (P.modo === "credito") {
+        R.presupuesto = alcance(P); guardarR();
+        cuerpo = `${modos}
+          <div class="credito-campos">
+            <div class="campo"><label for="pg-enganche">¿Cuánto tienes de enganche?</label><div class="entrada-num"><span>$</span>${entradaPesos("pg-enganche", "enganche", P.enganche)}</div></div>
+            <div class="campo"><label for="pg-mensual">¿Cuánto puedes pagar al mes?</label><div class="entrada-num"><span>$</span>${entradaPesos("pg-mensual", "mensual", P.mensual)}</div></div>
+            <div class="campo"><label for="pg-plazo">¿En cuánto tiempo?</label><select id="pg-plazo" data-k="plazo">${[24, 36, 48, 60, 72].map(m => `<option value="${m}" ${P.plazo === m ? "selected" : ""}>${m} meses (${m / 12} años)</option>`).join("")}</select></div>
+          </div>
+          <div class="alcance"><span>Te alcanza para un carro de hasta</span><output id="alcance">${pesos(R.presupuesto)}</output>
+            <small>Con ${TASA_PAGO}% de interés anual más IVA, sin comisiones ni seguro. Es un estimado: cada banco y agencia da su tasa.</small></div>
+          <p class="nota" id="pg-nota">${esc(notaBarato(candidatos[0]))}</p>
+          <p class="nota"><a href="#/simulador/capacidad">Ver el cálculo completo en el simulador</a></p>`;
+      } else if (!candidatos.length) {
+        cuerpo = `${modos}<p class="aviso">Con lo que contestaste no hay ninguna versión, así que el presupuesto no cambia nada. Regresa y quita algún requisito.</p>${simular}`;
       } else {
         const paso = 10000, barato = candidatos[0], caro = candidatos.at(-1);
         const min = Math.floor(num(barato.precio_lista_mxn) / paso) * paso;
         tope = Math.max(min + paso, Math.ceil(num(caro.precio_lista_mxn) / paso) * paso);
         if (R.presupuesto != null && R.presupuesto < min) { R.presupuesto = min; guardarR(); }
         const val = R.presupuesto == null || R.presupuesto >= tope ? tope : R.presupuesto;
-        cuerpo = `<output class="cifra" id="cifra" for="rango">${val >= tope ? "Sin límite" : pesos(val)}</output>
+        cuerpo = `${modos}<output class="cifra" id="cifra" for="rango">${val >= tope ? "Sin límite" : pesos(val)}</output>
         <input type="range" id="rango" min="${min}" max="${tope}" step="${paso}" value="${val}" aria-label="Presupuesto máximo">
         <div class="rango-extremos"><span>${pesos(min)}</span><span>Sin límite</span></div>
         <p class="nota">${porConfirmar ? "Ninguna versión cumple todo seguro; la barra usa las que están por confirmar. " : ""}El más barato que ${porConfirmar ? "podría cumplir" : "cumple con todo"} es el ${esc(nombreVersion(barato))}, de ${pesos(num(barato.precio_lista_mxn))}. Desde ${pesos(tope)} entran todos.</p>
@@ -229,18 +250,18 @@
       const ops = opciones(q);
       const marcado = x => (q.tipo === "uno" ? R[q.id] === x : (R[q.id] || []).includes(x));
       const input = q.tipo === "uno" ? "radio" : "checkbox";
-      cuerpo = `<div class="opciones">
+      cuerpo = `<div class="opciones${ops.some(o => o[3]) ? " con-texto" : ""}">
         ${q.tipo === "uno" ? `<label class="opcion" data-marca="✓"><input type="radio" name="${q.id}" value="" ${!R[q.id] ? "checked" : ""}> Me da igual</label>` : ""}
-        ${ops.map(([v, t, c], i) => {
+        ${ops.map(([v, t, c, d], i) => {
           const orden = q.ordenada ? (R[q.id] || []).indexOf(v) + 1 : 0;
           const vacia = c === 0;
           return `<label class="opcion" data-marca="${orden || "✓"}"><input type="${input}" name="${q.id}" value="${esc(v)}" id="op-${i}" ${marcado(v) ? "checked" : ""} ${vacia && !marcado(v) ? "disabled" : ""}>
-            ${esc(t)}${c != null ? ` <small>${vacia ? "aún no hay" : c}</small>` : ""}</label>`;
+            <span class="op-texto"><b>${esc(t)}${c != null ? ` <small>${vacia ? "aún no hay" : c}</small>` : ""}</b>${d ? `<span>${esc(d)}</span>` : ""}</span></label>`;
         }).join("")}
       </div>`;
     }
     const ultima = n === qs.length;
-    const contestada = q.tipo === "rango" ? true : Array.isArray(R[q.id]) ? R[q.id].length : !!R[q.id];
+    const contestada = q.tipo === "pago" ? true : Array.isArray(R[q.id]) ? R[q.id].length : !!R[q.id];
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="seccion">
         <div class="paso-info"><span>Pregunta ${n} de ${qs.length}</span><a href="#/resumen">Ver respuestas</a></div>
@@ -263,7 +284,16 @@
     // Al contestar se guarda de inmediato; no hay que darle a "guardar".
     app.querySelector(".pregunta").addEventListener("input", e => {
       const t = e.target;
-      if (q.tipo === "rango") {
+      if (q.tipo === "pago") {
+        if (t.name === "modo") { R.pago.modo = t.value; if (t.value === "contado") R.presupuesto = null; guardarR(); pantallaPregunta(qs.indexOf(q) + 1); return; }
+        if (t.dataset.k) {
+          if (t.dataset.pesos != null) ponerComas(t);
+          R.pago[t.dataset.k] = t.dataset.pesos != null ? leerPesos(t.value) : Number(t.value);
+          R.presupuesto = alcance(R.pago);
+          $("#alcance").textContent = pesos(R.presupuesto);
+          $("#pg-nota").textContent = notaBarato(masBarato());
+          guardarR(); $("#conteo").innerHTML = conteo(); return;
+        }
         const n = Number(t.value);
         R.presupuesto = n >= tope ? null : n;
         $("#cifra").textContent = R.presupuesto ? pesos(n) : "Sin límite";
@@ -280,7 +310,7 @@
       }
       guardarR();
       $("#conteo").innerHTML = conteo();
-      const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "rango" || !!R[q.id];
+      const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!R[q.id];
       if (!ultima) $("#siguiente").textContent = ok ? "Siguiente" : "Saltar";
     });
   }
@@ -373,25 +403,52 @@
   }
 
   // ---------- Top ----------
-  const MAXIMOS = { potencia_hp: Math.max(...VENTA.map(v => num(v.potencia_hp) || 0)), rendimiento_combinado_kml: Math.max(...VENTA.map(v => num(v.rendimiento_combinado_kml) || 0)) };
-  const barraDato = (nombre, d, sufijo) => `<div class="barra">${nombre}<span class="riel">${num(d) ? `<i style="width:${Math.round((num(d) / MAXIMOS[nombre === "Potencia" ? "potencia_hp" : "rendimiento_combinado_kml"]) * 100)}%"></i>` : ""}</span>${num(d) ? `<b>${num(d)}${sufijo}</b>` : '<span class="nd">N/D</span>'}</div>`;
-  function tarjetaCarro(x, lugar) {
+  // Razón en palabras: "Gasta 18 km/l: el 2º mejor de 34".
+  const razon = d => {
+    const k = CRITERIOS[d.criterio];
+    const lugar = d.de > 1 ? (d.lugar === 1 ? ` · el mejor de ${d.de}` : ` · ${d.lugar}º de ${d.de}`) : "";
+    return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}:</b> ${esc(k.mostrar(d.valor))}<span>${lugar}</span></li>`;
+  };
+  function cuentas(v) {
+    const p = num(v.precio_lista_mxn), out = [];
+    if (p && R.pago?.modo === "credito") {
+      const prestamo = Math.max(0, p - R.pago.enganche);
+      out.push(`<div><span>Al mes, con tu enganche</span><b>${pesos(Math.round(mensualidad(prestamo, TASA_PAGO, R.pago.plazo, true)))}</b><small>${R.pago.plazo} meses, ${TASA_PAGO}% + IVA</small></div>`);
+    } else if (p) out.push(`<div><span>Al mes, ejemplo</span><b>${pesos(Math.round(mensualidad(p * 0.8, TASA_PAGO, 60, true)))}</b><small>20% de enganche, 60 meses</small></div>`);
+    const l = litrosMes(v, R.km);
+    if (l) out.push(`<div><span>Gasolina al mes</span><b>≈ ${l} litros</b><small>Con tus km y su rendimiento combinado</small></div>`);
+    return out.length ? `<div class="cuentas">${out.join("")}</div>` : "";
+  }
+  function tarjetaCarro(x, lugar, grande = false) {
     const v = x.v;
-    const razones = (x.detalle || []).slice(0, 3).map(d => `<li><b>${esc(CRITERIOS[d.criterio].texto[0].toUpperCase() + CRITERIOS[d.criterio].texto.slice(1))}:</b> ${esc(CRITERIOS[d.criterio].mostrar(d.valor))}${d.de > 1 ? ` (${d.lugar}º de ${d.de})` : ""}</li>`);
-    const chips = [valor(v.carroceria), valor(v.transmision), valor(v.traccion) && "Tracción " + valor(v.traccion).toLowerCase(), num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
-    return `<li class="tarjeta carro">
-      ${imagen(v, `${lugar ? `<span class="lugar">${lugar}</span>` : ""}${x.puntos != null && lugar !== "?" ? `<span class="puntos">${x.puntos} pts</span>` : ""}`)}
+    const razones = (x.detalle || []).slice(0, grande ? 4 : 3).map(razon);
+    const chips = [valor(v.carroceria), valor(v.transmision), valor(v.traccion) && "Tracción " + minus(valor(v.traccion)), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && num(v.rendimiento_combinado_kml) + " km/l", num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
+    const ficha = `#/ficha/${esc(v.modelo_id)}/${esc(v.id)}`;
+    return `<li class="tarjeta carro${grande ? " ganador" : ""}">
+      ${imagen(v, `${lugar ? `<span class="lugar">${lugar}</span>` : ""}`)}
       <div class="cuerpo">
-        <h3><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a></h3>
+        ${grande ? '<p class="sobretitulo">Tu mejor opción</p>' : ""}
+        <h3><a href="${ficha}">${esc(nombreVersion(v))}</a></h3>
         <div class="precio">${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</div>
-        <div class="barras">${barraDato("Potencia", v.potencia_hp, " hp")}${barraDato("Rendimiento", v.rendimiento_combinado_kml, " km/l")}</div>
         <div class="chips">${chips.map(c => `<span class="chip">${esc(c)}</span>`).join("")}</div>
-        ${x.razones?.length ? `<p class="razones-titulo">Por confirmar</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
-        ${razones.length ? `<p class="razones-titulo">En lo que te importa</p><ul class="razones">${razones.join("")}</ul>` : ""}
+        ${razones.length ? `<p class="razones-titulo">Por qué es para ti</p><ul class="razones">${razones.join("")}</ul>` : ""}
+        ${cuentas(v)}
+        ${x.razones?.length ? `<p class="razones-titulo">Por confirmar en la agencia</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+        ${x.mas ? `<p class="nota">Y ${x.mas} ${x.mas === 1 ? "versión más" : "versiones más"} de este modelo también te sirven. Las ves en la ficha.</p>` : ""}
         ${x.faltan?.length ? `<p class="nota">La marca no publica: ${esc([...new Set(x.faltan)].join(", "))}.</p>` : ""}
-        <div class="acciones"><a class="boton principal chico" href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">Ver ficha</a>${botonComparar(v.id)}${botonGuardar(v.id)}</div>
+        <div class="acciones"><a class="boton principal chico" href="${ficha}">Ver el carro</a>${botonComparar(v.id)}${botonGuardar(v.id)}</div>
       </div>
     </li>`;
+  }
+  // Un lugar por modelo: la mejor versión, y cuántas más del mismo modelo también cumplen.
+  function unoPorModelo(lista) {
+    const vistos = new Map(), out = [];
+    for (const x of lista) {
+      const k = x.v.modelo_id;
+      if (vistos.has(k)) { vistos.get(k).mas++; continue; }
+      const y = { ...x, mas: 0 }; vistos.set(k, y); out.push(y);
+    }
+    return out;
   }
   function pantallaTop() {
     pintarBarra();
@@ -399,24 +456,25 @@
     for (const v of VENTA) { const c = cumple(v, R); (c.estado === "si" ? si : c.estado === "duda" ? duda : no).push({ v, razones: c.razones }); }
     const puntos = new Map(puntuar([...si, ...duda].map(x => x.v), R).map(x => [x.v.id, x]));
     const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones })).sort((a, b) => b.puntos - a.puntos);
-    const top = ord(si), porConfirmar = ord(duda);
+    const top = unoPorModelo(ord(si)), porConfirmar = unoPorModelo(ord(duda));
     const w = pesosCriterios(R);
     const criterios = Object.entries(w).sort((a, b) => b[1] - a[1]).map(([c]) => CRITERIOS[c].texto);
-    const contesto = Object.values(R).some(x => (Array.isArray(x) ? x.length : x));
+    const contesto = Object.entries(R).some(([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x));
+    const [primero, ...resto] = top;
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado">
-        <h1>${top.length ? `Tu top ${top.length}` : "Ningún carro cumple todo"}</h1>
+        <h1>${top.length ? (contesto ? `Encontramos ${top.length} ${top.length === 1 ? "modelo" : "modelos"} para ti` : "Todos los carros") : "Ningún carro cumple todo"}</h1>
         ${contesto
-          ? `<p>Ordenado por ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p><p><a href="#/resumen">Ver o cambiar tus respuestas</a></p>`
-          : `<p>Aún no contestas el cuestionario, así que están todos, ordenados por precio.</p><p><a class="boton principal" href="#/preguntas/1">Contestar el cuestionario</a></p>`}
+          ? `<p>Ordenados por lo que más te importa: ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p><p><a href="#/resumen">Ver o cambiar tus respuestas</a></p>`
+          : `<p>Aún no contestas las preguntas, así que están todos, ordenados por precio.</p><p><a class="boton principal" href="#/preguntas/1">Encontrar mi carro</a></p>`}
       </div>
-      ${top.length ? `<ol class="lista dos">${top.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 1)).join("")}</ol>`
-        : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
-      <p class="nota">Los puntos (de 0 a 100) comparan solo contra los carros de esta lista y solo en lo que te importa: no son una calificación del carro. Salen de datos publicados por las marcas.</p>
+      ${primero ? `<ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
+      ${resto.length ? `<section class="seccion"><h2>Otras buenas opciones</h2><ol class="lista dos" start="2">${resto.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 2)).join("")}</ol></section>` : ""}
+      ${top.length ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro.</p>` : ""}
       ${porConfirmar.length ? `<section class="seccion"><h2>Por confirmar (${porConfirmar.length})</h2>
         <p class="nota">No fallan en nada de lo que pediste, pero la marca no publica algo que preguntaste. Pregunta en la agencia.</p>
         <ol class="lista dos">${porConfirmar.map(x => tarjetaCarro(x, "?")).join("")}</ol></section>` : ""}
-      ${no.length ? `<details class="tarjeta bloque"><summary>No cumplen (${no.length}) <small>ver por qué</small>${ICONOS.abajo}</summary>
+      ${no.length ? `<details class="tarjeta bloque"><summary>No cumplen (${no.length} versiones) <small>ver por qué</small>${ICONOS.abajo}</summary>
         <dl class="datos">${no.map(({ v, razones }) => `<div><dt><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a></dt><dd>${esc(razones.join(" "))}</dd></div>`).join("")}</dl></details>` : ""}
     </div>`;
   }
@@ -840,7 +898,7 @@
     if (a === "borrar") { R = {}; guardarR(); toast("Respuestas borradas."); location.hash = "#/preguntas/1"; }
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
-    if (a === "sim-presupuesto") { R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
+    if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
     if (a === "comparar-rivales") { SEL = b.dataset.ids.split(",").filter(porId); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "comparar-guardados") { SEL = FAV.slice(0, MAX_COMPARAR); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }

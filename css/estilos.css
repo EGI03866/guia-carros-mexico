@@ -138,6 +138,40 @@ button, input, select { font: inherit; color: inherit; }
 .opcion:has(input:disabled) { opacity: .5; cursor: not-allowed; }
 .opcion.pequena { min-height: 44px; padding: 6px 16px; font-size: 14px; }
 
+
+/* Opciones con explicación: tarjetas a todo lo ancho */
+.opciones.con-texto { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.opciones.con-texto .opcion { border-radius: var(--radio); padding: 14px 16px 14px 52px; align-items: flex-start; min-height: 0; }
+.opciones.con-texto .opcion::before { content: ""; position: absolute; left: 16px; top: 15px; width: 22px; height: 22px; border-radius: 6px; border: 1.5px solid var(--linea-fuerte); display: grid; place-items: center; font-size: 13px; }
+.opciones.con-texto .opcion:has(input[type="radio"])::before { border-radius: 50%; }
+.opciones.con-texto .opcion:has(input:checked) { background: var(--tarjeta-2); color: var(--texto); border-color: var(--texto); font-weight: 400; }
+.opciones.con-texto .opcion:has(input:checked)::before { content: attr(data-marca); background: var(--acento); border-color: var(--acento); color: #fff; }
+.op-texto { display: grid; gap: 2px; }
+.op-texto b { font-weight: 650; }
+.op-texto > span { font-size: 14px; color: var(--suave); }
+.conteo span { color: var(--suave); }
+
+/* Pago */
+.modos-pago { margin-bottom: 6px; }
+.credito-campos { display: grid; gap: 14px; }
+.credito-campos select { min-height: 48px; border: 1px solid var(--linea-fuerte); border-radius: var(--radio); padding: 0 12px; background: var(--fondo); }
+.alcance { display: grid; gap: 4px; padding: 18px; border-radius: var(--radio); background: var(--banda); color: #f1f2f4; }
+.alcance span { color: #c4c8ce; font-size: 15px; }
+.alcance output { font-family: var(--titulos); font-stretch: 108%; font-size: clamp(32px, 8vw, 44px); font-weight: 800; color: #fff; }
+.alcance small { color: #9aa0a8; font-size: 13px; }
+
+/* Resultados */
+.sobretitulo { font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--acento); margin-bottom: -6px; }
+.razones span { color: var(--suave); }
+.cuentas { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.cuentas div { display: grid; gap: 2px; padding: 12px 14px; border-radius: var(--radio); background: var(--tarjeta-2); }
+.cuentas span { font-size: 13px; color: var(--suave); }
+.cuentas b { font-size: 18px; }
+.cuentas small { font-size: 12px; color: var(--suave); }
+.carro.ganador { border: 2px solid var(--acento); }
+.carro.ganador h3 { font-size: clamp(24px, 5.5vw, 32px); }
+.carro.ganador .precio { font-size: 24px; }
+
 /* ---------- 7. Tarjetas ---------- */
 .tarjeta { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: var(--radio); }
 .tarjeta.relleno { padding: 20px; display: grid; gap: 12px; }
@@ -511,6 +545,12 @@ details.mas > * + * { margin-top: 12px; }
   .marcas { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .puntos-confianza { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
   .pie-cols { grid-template-columns: 2fr 1fr; }
+  .opciones.con-texto { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .carro.ganador { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: 1fr auto; }
+  .carro.ganador > .imagen { grid-area: 1 / 1; aspect-ratio: auto; height: 100%; min-height: 360px; }
+  .carro.ganador > .credito { grid-area: 2 / 1; }
+  .carro.ganador > .cuerpo { grid-area: 1 / 2 / 3 / 3; align-content: start; }
+  .credito-campos { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; }
   .destacados { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .equipo { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .rivales { grid-template-columns: repeat(3, minmax(0, 1fr)); }
