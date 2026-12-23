@@ -991,6 +991,76 @@
    "titulo": "Kia México: folleto EV3 2027 (PDF)",
    "url": "https://www.kia.com/content/dam/kwcms/mx/es/images/showroom/2027/ev3/pdf/Web_BROCHURE_EV3_Agosto_2026_2027_MorningHaze.pdf",
    "consultado": "2026-12-23"
+  },
+  "mazda-cx-3-web": {
+   "titulo": "Mazda México: CX-3 2026",
+   "url": "https://www.mazda.mx/vehiculos/cx-3",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-3-ficha-2026": {
+   "titulo": "Mazda México: ficha técnica CX-3 2026 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2026/mazda-cx-3/ficha-tecnica/ficha-tecnica-mazda-cx-3-2026-v03.pdf",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-30-web": {
+   "titulo": "Mazda México: CX-30 2027",
+   "url": "https://www.mazda.mx/vehiculos/cx-30",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-30-ficha-2027": {
+   "titulo": "Mazda México: ficha técnica CX-30 2027 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-cx-30/ficha-tecnica/ficha-tecnica-mazda-cx-30-2027-v01.pdf",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-5-web": {
+   "titulo": "Mazda México: CX-5 2027",
+   "url": "https://www.mazda.mx/vehiculos/cx-5",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-5-ficha-2027": {
+   "titulo": "Mazda México: ficha técnica CX-5 2027 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-cx-5/ficha-tecnica/ficha-tecnica-mazda-cx-5-2027-v01.pdf",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-50-web": {
+   "titulo": "Mazda México: CX-50 2027",
+   "url": "https://www.mazda.mx/vehiculos/cx-50",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-50-ficha-2027": {
+   "titulo": "Mazda México: ficha técnica CX-50 2027 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-cx-50/ficha-tecnica/ficha-tecnica-mazda-cx-50-2027-v04.pdf",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-70-web": {
+   "titulo": "Mazda México: CX-70 2026",
+   "url": "https://www.mazda.mx/vehiculos/cx-70",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-70-ficha-2026": {
+   "titulo": "Mazda México: ficha técnica CX-70 2026 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2026/mazda-cx-70/ficha-tecnica/ficha-tecnica-mazda-cx-70-2026-v03.pdf",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-90-web": {
+   "titulo": "Mazda México: CX-90 2026",
+   "url": "https://www.mazda.mx/vehiculos/cx-90",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-90-ficha-2026": {
+   "titulo": "Mazda México: ficha técnica CX-90 2026 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2026/mazda-cx-90/ficha-tecnica/ficha-tecnica-mazda-cx-90-2026-v04.pdf",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-90-phev-web": {
+   "titulo": "Mazda México: CX-90 PHEV 2027",
+   "url": "https://www.mazda.mx/vehiculos/cx-90-phev",
+   "consultado": "2026-12-23"
+  },
+  "mazda-cx-90-phev-ficha-2027": {
+   "titulo": "Mazda México: ficha técnica CX-90 PHEV 2027 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2027/mazda-cx-90/ficha-tecnica/ficha-tecnica-mazda-cx-90-phev-2027-v04.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -18925,6 +18995,2431 @@
    "vestiduras": {
     "valor": "Piel sintética",
     "fuente": "kia-ev3-folleto-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-3-2026-i",
+   "modelo_id": "mazda-cx-3-2026",
+   "marca": "Mazda",
+   "modelo": "CX-3",
+   "version": "i",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 403900,
+    "fuente": "mazda-cx-3-ficha-2026",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 148,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "torque": {
+    "valor": 144,
+    "fuente": "mazda-cx-3-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-3-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo dice que el motor es SKYACTIV-G; no escribe el tipo de combustible."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1310,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.0,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.4,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 48,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4275,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 2049,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1545,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 240,
+    "nota": "Sin abatir asientos; 1,150 L abatidos.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aleación de aluminio de 16\"",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P215/60 R16",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 7,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-3-2026-i-sport",
+   "modelo_id": "mazda-cx-3-2026",
+   "marca": "Mazda",
+   "modelo": "CX-3",
+   "version": "i Sport",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 432900,
+    "fuente": "mazda-cx-3-ficha-2026",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 148,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "torque": {
+    "valor": 144,
+    "fuente": "mazda-cx-3-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.3,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-3-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo dice que el motor es SKYACTIV-G; no escribe el tipo de combustible."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1310,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.3,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.6,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 48,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4275,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 2049,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1545,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 240,
+    "nota": "Sin abatir asientos; 1,150 L abatidos.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aleación de aluminio de 18\"",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P215/50 R18",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control crucero normal, no adaptativo.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 7,
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mazda-cx-3-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-30-2027-i",
+   "modelo_id": "mazda-cx-30-2027",
+   "marca": "Mazda",
+   "modelo": "CX-30",
+   "version": "i",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 461900,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 186,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "torque": {
+    "valor": 186,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.6,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-30-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-30-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1450,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.5,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.4,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 51,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4395,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2040,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1560,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 572,
+    "nota": "Sin abatir asientos; 1,280 L abatidos.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "llantas": {
+    "valor": "215/55 R18",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control crucero normal, no adaptativo.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-30-2027-i-sport",
+   "modelo_id": "mazda-cx-30-2027",
+   "marca": "Mazda",
+   "modelo": "CX-30",
+   "version": "i Sport",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 491900,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 186,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "torque": {
+    "valor": 186,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.6,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-30-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-30-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1461,
+    "nota": "Mazda da un solo peso para i Sport e i Grand Touring.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.5,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.4,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 51,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4395,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2040,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1560,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 572,
+    "nota": "Sin abatir asientos; 1,280 L abatidos.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "llantas": {
+    "valor": "215/55 R18",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control crucero normal, no adaptativo.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-30-2027-i-grand-touring",
+   "modelo_id": "mazda-cx-30-2027",
+   "marca": "Mazda",
+   "modelo": "CX-30",
+   "version": "i Grand Touring",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 541900,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 186,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "torque": {
+    "valor": 186,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.6,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-30-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-30-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1461,
+    "nota": "Mazda da un solo peso para i Sport e i Grand Touring.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.5,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.4,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 51,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4395,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2040,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1560,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 572,
+    "nota": "Sin abatir asientos; 1,280 L abatidos.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "llantas": {
+    "valor": "215/55 R18",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-30-2027-signature",
+   "modelo_id": "mazda-cx-30-2027",
+   "marca": "Mazda",
+   "modelo": "CX-30",
+   "version": "Signature",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 591900,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G turbo",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 227,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "torque": {
+    "valor": 310,
+    "fuente": "mazda-cx-30-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (i-ACTIV AWD)",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.4,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-30-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-30-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1583,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.1,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.6,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 48,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4395,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2040,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1560,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 572,
+    "nota": "Sin abatir asientos; 1,280 L abatidos.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio negro brillante de 18\"",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "llantas": {
+    "valor": "215/55 R18",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de visión 360°.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mazda-cx-30-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-5-2027-i-sport",
+   "modelo_id": "mazda-cx-5-2027",
+   "marca": "Mazda",
+   "modelo": "CX-5",
+   "version": "i Sport",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 613900,
+    "fuente": "mazda-cx-5-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 177,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "torque": {
+    "valor": 177,
+    "fuente": "mazda-cx-5-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.3,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-5-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-5-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1650,
+    "nota": "Mazda da un solo peso para i Sport e i Grand Touring.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.4,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.6,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 56,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4690,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2077,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1695,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 954,
+    "nota": "Sin abatir asientos; 1,882 L abatidos.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/65 R17",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-5-2027-i-grand-touring",
+   "modelo_id": "mazda-cx-5-2027",
+   "marca": "Mazda",
+   "modelo": "CX-5",
+   "version": "i Grand Touring",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 673900,
+    "fuente": "mazda-cx-5-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 177,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "torque": {
+    "valor": 177,
+    "fuente": "mazda-cx-5-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.9,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-5-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-5-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1650,
+    "nota": "Mazda da un solo peso para i Sport e i Grand Touring.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.2,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 56,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4690,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2077,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1695,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 954,
+    "nota": "Sin abatir asientos; 1,882 L abatidos.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio mecanizado de 19\"",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/55 R19",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Leatherette con microgamuza",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-5-2027-signature",
+   "modelo_id": "mazda-cx-5-2027",
+   "marca": "Mazda",
+   "modelo": "CX-5",
+   "version": "Signature",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 740900,
+    "fuente": "mazda-cx-5-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 177,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "torque": {
+    "valor": 177,
+    "fuente": "mazda-cx-5-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.9,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-5-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-5-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1678,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.2,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 56,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4690,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2077,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1695,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 954,
+    "nota": "Sin abatir asientos; 1,882 L abatidos.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio negro brillante de 19\"",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/55 R19",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de visión 360°.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 15.6,
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mazda-cx-5-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-50-2027-i-grand-touring",
+   "modelo_id": "mazda-cx-50-2027",
+   "marca": "Mazda",
+   "modelo": "CX-50",
+   "version": "i Grand Touring",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 758900,
+    "fuente": "mazda-cx-50-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "SKYACTIV-G",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 186,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "torque": {
+    "valor": 186,
+    "fuente": "mazda-cx-50-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (i-ACTIV AWD)",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.2,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-50-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mazda-cx-50-web",
+    "nota": "La página de Mazda habla de su consumo de gasolina; el motor es SKYACTIV-G."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1701,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.5,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 17.1,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4720,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2053,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1620,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 889,
+    "nota": "Sin abatir asientos; 1,594 L abatidos.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "llantas": {
+    "valor": "245/45 R20",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de visión 360°.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mazda-cx-50-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-70-2026-carbon-edition-mhev",
+   "modelo_id": "mazda-cx-70-2026",
+   "marca": "Mazda",
+   "modelo": "CX-70",
+   "version": "Carbon Edition MHEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 996900,
+    "fuente": "mazda-cx-70-ficha-2026",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "3.3L Turbo e-SKYACTIV-G con sistema MHEV",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.3 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 280,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "mazda-cx-70-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Integral (i-ACTIV AWD)",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.4,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-70-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Híbrido ligero (MHEV de 48 V)",
+    "nota": "Mazda dice que trae sistema MHEV de 48 volts (híbrido ligero).",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2196,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 17.0,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 74,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5100,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 2157,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1748,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 1122,
+    "nota": "Sin abatir asientos; 2,132 L con la 2ª fila abatida.",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aleación de aluminio de 21\"",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P275/45 R21",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera de doble horquilla, trasera multibrazo",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Asistencia de frenado inteligente en ciudad (SCBS).",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12,
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel nappa color rojo",
+    "fuente": "mazda-cx-70-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-90-2026-signature-mhev",
+   "modelo_id": "mazda-cx-90-2026",
+   "marca": "Mazda",
+   "modelo": "CX-90",
+   "version": "Signature MHEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1011900,
+    "fuente": "mazda-cx-90-ficha-2026",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "3.3L Turbo e-SKYACTIV-G con sistema MHEV",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.3 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 340,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "torque": {
+    "valor": 369,
+    "fuente": "mazda-cx-90-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Integral (i-ACTIV AWD)",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.1,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "mazda-cx-90-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-90-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Híbrido ligero (MHEV de 48 V)",
+    "nota": "Mazda dice que trae sistema MHEV de 48 volts (híbrido ligero).",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2239,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.1,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.7,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 74,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5100,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 2157,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1750,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 423,
+    "nota": "Con las 3 filas arriba; 1,133 L con la 3ª abatida y 2,101 L con 2ª y 3ª abatidas.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aleación de aluminio de 21\"",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P275/45 R21",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera de doble horquilla, trasera multibrazo",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de visión 360°.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel nappa",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-90-2026-signature-mhev-asientos-capitan",
+   "modelo_id": "mazda-cx-90-2026",
+   "marca": "Mazda",
+   "modelo": "CX-90",
+   "version": "Signature MHEV (asientos capitán)",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1011900,
+    "fuente": "mazda-cx-90-ficha-2026",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "3.3L Turbo e-SKYACTIV-G con sistema MHEV",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.3 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 340,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "torque": {
+    "valor": 369,
+    "fuente": "mazda-cx-90-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Integral (i-ACTIV AWD)",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.1,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Con asientos tipo capitán en la segunda fila; Mazda no publica cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-90-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Híbrido ligero (MHEV de 48 V)",
+    "nota": "Mazda dice que trae sistema MHEV de 48 volts (híbrido ligero).",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2239,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.1,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.7,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 74,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5100,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 2157,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1750,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 423,
+    "nota": "Con las 3 filas arriba; 1,133 L con la 3ª abatida y 2,101 L con 2ª y 3ª abatidas.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aleación de aluminio de 21\"",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "llantas": {
+    "valor": "P275/45 R21",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera de doble horquilla, trasera multibrazo",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de visión 360°.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel nappa",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mazda-cx-90-phev-2027-signature-phev",
+   "modelo_id": "mazda-cx-90-phev-2027",
+   "marca": "Mazda",
+   "modelo": "CX-90 PHEV",
+   "version": "Signature PHEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1119900,
+    "fuente": "mazda-cx-90-phev-ficha-2027",
+    "nota": "Precio de contado que publica Mazda en la ficha técnica."
+   },
+   "motor": {
+    "valor": "2.5L e-SKYACTIV-PHEV (gasolina + motor eléctrico)",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 323,
+    "nota": "Potencia del sistema híbrido.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "torque": {
+    "valor": 369,
+    "fuente": "mazda-cx-90-phev-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (i-ACTIV AWD)",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 30.5,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página dice «7 pasajeros», pero la ficha marca asientos tipo capitán en la segunda fila, que normalmente dejan 6. No lo podemos confirmar."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mazda-cx-90-phev-web",
+    "nota": "Mazda la pone en su sección de SUVs."
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (gasolina y eléctrico)",
+    "fuente": "mazda-cx-90-phev-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2373,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 24.9,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 37.2,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5100,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2157,
+    "nota": "Medido de espejo a espejo, así lo publica Mazda.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1750,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 423,
+    "nota": "Con las 3 filas arriba; 1,133 L con la 3ª abatida y 2,101 L con 2ª y 3ª abatidas.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "llantas": {
+    "valor": "275/45 R21",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera de doble horquilla, trasera multibrazo",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "7 (frontales, laterales, de cortina y de rodilla del conductor)",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de asistencia de frenado inteligente (SBS).",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de visión 360°.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control crucero adaptativo por radar (MRCC).",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel nappa",
+    "fuente": "mazda-cx-90-phev-ficha-2027"
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
