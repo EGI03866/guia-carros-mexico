@@ -125,7 +125,7 @@
   const HERO = dibujo({ carroceria: { valor: "Sedán" } }, "plata", "hero-carro");
   function imagen(v, extra = "") {
     if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
-      <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}${v.foto.pagina ? `, <a href="${esc(v.foto.pagina)}" target="_blank" rel="noopener">ver origen</a>` : ""}</p>`;
+      <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}, Wikimedia Commons</p>`;
     return `<div class="imagen">${dibujo(v)}${extra}<span class="dibujo-aviso">Dibujo de referencia</span></div>`;
   }
 

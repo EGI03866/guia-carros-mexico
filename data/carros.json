@@ -421,6 +421,41 @@
    "titulo": "Ford México: Mustang 2026 Dark Horse Automatico",
    "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/dark-horse-automatico/",
    "consultado": "2026-12-22"
+  },
+  "kia-k4-sedan-us": {
+   "titulo": "Kia Estados Unidos: K4 2027, especificaciones",
+   "url": "https://www.kia.com/us/en/k4/specs-compare",
+   "consultado": "2026-12-23"
+  },
+  "kia-k4-hb-us": {
+   "titulo": "Kia Estados Unidos: K4 Hatchback 2027, especificaciones",
+   "url": "https://www.kia.com/us/en/k4-hatchback/specs-compare",
+   "consultado": "2026-12-23"
+  },
+  "toyota-gr86-us": {
+   "titulo": "Toyota Estados Unidos: GR86 2027, especificaciones",
+   "url": "https://www.toyota.com/gr86/2027/specs/",
+   "consultado": "2026-12-23"
+  },
+  "lexus-es-us": {
+   "titulo": "Lexus Estados Unidos: ES 2027, especificaciones",
+   "url": "https://www.lexus.com/models/ES/specifications",
+   "consultado": "2026-12-23"
+  },
+  "lexus-is-us": {
+   "titulo": "Lexus Estados Unidos: IS 2027, especificaciones",
+   "url": "https://www.lexus.com/models/IS/specifications",
+   "consultado": "2026-12-23"
+  },
+  "nissan-z-us": {
+   "titulo": "Nissan Estados Unidos: Z, versiones y especificaciones",
+   "url": "https://www.nissanusa.com/vehicles/sports-cars/nissan-z/specs-trims.html",
+   "consultado": "2026-12-23"
+  },
+  "mazda-3-us": {
+   "titulo": "Mazda Estados Unidos: Mazda3 Sedán 2027 (incluye Mazda3 Hatchback)",
+   "url": "https://www.mazdausa.com/vehicles/mazda3-sedan",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -4015,8 +4050,9 @@
     "fuente": "nissan-z-catalogo-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2,
+    "fuente": "nissan-z-us",
+    "nota": "La página de Nissan en México no lo publica; viene de la página oficial de Nissan en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Coupé",
@@ -4182,8 +4218,9 @@
     "fuente": "nissan-z-catalogo-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2,
+    "fuente": "nissan-z-us",
+    "nota": "La página de Nissan en México no lo publica; viene de la página oficial de Nissan en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Coupé",
@@ -4482,8 +4519,9 @@
     "fuente": null
    },
    "cilindrada": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "2.4 L",
+    "fuente": "toyota-gr86-us",
+    "nota": "Toyota México no lo publica; viene de la página oficial de Toyota en Estados Unidos."
    },
    "potencia_hp": {
     "valor": "N/D",
@@ -4510,8 +4548,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "toyota-gr86-us",
+    "nota": "La página de Toyota en México no lo publica; viene de la página oficial de Toyota en Estados Unidos, del mismo modelo."
    },
    "notas": [
     "No aparece en la lista de modelos de Toyota México (consultado 22 dic 2026)."
@@ -12251,8 +12290,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -12421,8 +12461,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -12591,8 +12632,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -12761,8 +12803,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -12931,8 +12974,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -13104,8 +13148,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -13278,8 +13323,9 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-sedan-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -13455,8 +13501,9 @@
     "fuente": "kia-k4-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-hb-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -13622,8 +13669,9 @@
     "fuente": "kia-k4-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-hb-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -13790,8 +13838,9 @@
     "fuente": "kia-k4-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k4-hb-us",
+    "nota": "La página de Kia en México no lo publica; viene de la página oficial de Kia en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -15625,8 +15674,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -15798,8 +15848,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -15972,8 +16023,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -16148,8 +16200,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -16325,8 +16378,9 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -16499,8 +16553,9 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -16675,8 +16730,9 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "mazda-3-us",
+    "nota": "La página de Mazda en México no lo publica; viene de la página oficial de Mazda en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -16851,8 +16907,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-es-us",
+    "nota": "La página de Lexus en México no lo publica; viene de la página oficial de Lexus en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -17020,8 +17077,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-es-us",
+    "nota": "La página de Lexus en México no lo publica; viene de la página oficial de Lexus en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -17191,8 +17249,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-is-us",
+    "nota": "La página de Lexus en México no lo publica; viene de la página oficial de Lexus en Estados Unidos, del mismo modelo."
    },
    "carroceria": {
     "valor": "Sedán",
