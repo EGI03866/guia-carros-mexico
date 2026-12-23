@@ -1251,6 +1251,71 @@
    "titulo": "Latin NCAP: Volkswagen Taos + 6 Airbags (prueba 2025)",
    "url": "https://www.latinncap.com/es/resultado/volkswagen-taos-6-airbags-2025",
    "consultado": "2026-12-23"
+  },
+  "jeep-compass-lp-ficha": {
+   "titulo": "Jeep México: ficha técnica Compass 2026 Limited Premium y Altitude (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/compass/FT_JEEP_COMPASS_LIMITED_PREMIUM_%26_ALTITUDE_2026_07MAY2026_V2.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-compass-ha-ficha": {
+   "titulo": "Jeep México: ficha técnica Compass 2026 High Altitude (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/compass/FT_JEEP_COMPASS_HIGH_ALTITUDE_2026_06MAY2026_V2.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-commander-ficha": {
+   "titulo": "Jeep México: ficha técnica Commander 2026 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/commander/FT_JEEP_COMANDER_2026_07MAY2026_V2.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-cherokee-ficha": {
+   "titulo": "Jeep México: ficha técnica Cherokee 2027 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/cherokee/FT_CHEROKEE_2027_06OCT2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-grand-cherokee-ficha": {
+   "titulo": "Jeep México: ficha técnica Grand Cherokee 2027 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/grand-cherokee/ft_grand_cherokee_2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-wrangler-ficha": {
+   "titulo": "Jeep México: ficha técnica Wrangler 2027 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/2027/wrangler/vlp/desktop/FT_JEEP_WRANGLER_2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-grand-wagoneer-l-ficha": {
+   "titulo": "Jeep México: ficha técnica Grand Wagoneer L 2027 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/grand-wagoneer-l/FT_GRAND_WAGONEER_2027_29SEPT2026_V1.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-compass-web": {
+   "titulo": "Jeep México: Compass 2026",
+   "url": "https://www.jeep.com.mx/compass.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-commander-web": {
+   "titulo": "Jeep México: Commander 2026",
+   "url": "https://www.jeep.com.mx/commander.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-cherokee-web": {
+   "titulo": "Jeep México: Cherokee 2027",
+   "url": "https://www.jeep.com.mx/cherokee.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-grand-cherokee-web": {
+   "titulo": "Jeep México: Grand Cherokee 2027",
+   "url": "https://www.jeep.com.mx/grand-cherokee.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-wrangler-web": {
+   "titulo": "Jeep México: Wrangler 2027",
+   "url": "https://www.jeep.com.mx/wrangler.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-grand-wagoneer-l-web": {
+   "titulo": "Jeep México: Grand Wagoneer L 2027",
+   "url": "https://www.jeep.com.mx/grand-wagoneer-l.html",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -47757,6 +47822,2262 @@
    "notas": [
     "La página dice 2026; la ficha técnica que enlaza es del modelo 2025."
    ]
+  },
+  {
+   "id": "jeep-compass-2026-limited-premium",
+   "modelo_id": "jeep-compass-2026",
+   "marca": "Jeep",
+   "modelo": "Compass",
+   "version": "Limited Premium",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 546900,
+    "fuente": "jeep-compass-web",
+    "nota": "Precio «desde» de la página. Jeep dice que está vigente del 4 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "potencia_hp": {
+    "valor": 173,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "torque": {
+    "valor": 199,
+    "fuente": "jeep-compass-lp-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-compass-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1557,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "largo_mm": {
+    "valor": 4404,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1819,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "alto_mm": {
+    "valor": 1625,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2636,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "cajuela_l": {
+    "valor": 476,
+    "nota": "1,180 L con el asiento trasero abatido.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "llantas": {
+    "valor": "225/55 R18",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "suspension": {
+    "valor": "McPherson adelante y atrás, ruedas independientes",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "frenos": {
+    "valor": "De disco adelante y atrás",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales de asiento y de cortina",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control crucero normal, no adaptativo.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice pantalla táctil de 10.1\" pero no dice si trae Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice pantalla táctil de 10.1\" pero no dice si trae Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-compass-2026-altitude",
+   "modelo_id": "jeep-compass-2026",
+   "marca": "Jeep",
+   "modelo": "Compass",
+   "version": "Altitude",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "potencia_hp": {
+    "valor": 173,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "torque": {
+    "valor": 199,
+    "fuente": "jeep-compass-lp-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-compass-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1566,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "largo_mm": {
+    "valor": 4404,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1819,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "alto_mm": {
+    "valor": 1625,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2636,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "cajuela_l": {
+    "valor": 476,
+    "nota": "1,180 L con el asiento trasero abatido.",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "llantas": {
+    "valor": "235/45 R19",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "suspension": {
+    "valor": "McPherson adelante y atrás, ruedas independientes",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "frenos": {
+    "valor": "De disco adelante y atrás",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales de asiento y de cortina",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice pantalla táctil de 10.1\" pero no dice si trae Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice pantalla táctil de 10.1\" pero no dice si trae Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "jeep-compass-lp-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-compass-2026-high-altitude",
+   "modelo_id": "jeep-compass-2026",
+   "marca": "Jeep",
+   "modelo": "Compass",
+   "version": "High Altitude",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "potencia_hp": {
+    "valor": 200,
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "torque": {
+    "valor": 221,
+    "fuente": "jeep-compass-ha-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "traccion": {
+    "valor": "Integral (AWD, Active Drive)",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-compass-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1711,
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de esta versión no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 4404,
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1874,
+    "nota": "Sin espejos.",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "alto_mm": {
+    "valor": 1647,
+    "nota": "Con rieles.",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2636,
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de esta versión no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "llantas": {
+    "valor": "235/45 R19",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera Chapman",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice frenos ABS pero no de qué tipo."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, de rodilla del conductor, laterales y de cortina",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "jeep-compass-ha-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-commander-2026-overland",
+   "modelo_id": "jeep-commander-2026",
+   "marca": "Jeep",
+   "modelo": "Commander",
+   "version": "Overland",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 698900,
+    "fuente": "jeep-commander-web",
+    "nota": "Precio «desde» de la página. Jeep dice que está vigente del 4 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-commander-ficha"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-commander-ficha"
+   },
+   "potencia_hp": {
+    "valor": 173,
+    "fuente": "jeep-commander-ficha"
+   },
+   "torque": {
+    "valor": 199,
+    "fuente": "jeep-commander-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "jeep-commander-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "jeep-commander-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "jeep-commander-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-commander-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-commander-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "jeep-commander-ficha"
+   },
+   "largo_mm": {
+    "valor": 4769,
+    "fuente": "jeep-commander-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1859,
+    "nota": "Sin espejos.",
+    "fuente": "jeep-commander-ficha"
+   },
+   "alto_mm": {
+    "valor": 1685,
+    "fuente": "jeep-commander-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2794,
+    "fuente": "jeep-commander-ficha"
+   },
+   "cajuela_l": {
+    "valor": 661,
+    "fuente": "jeep-commander-ficha"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "jeep-commander-ficha"
+   },
+   "llantas": {
+    "valor": "235/50 R19",
+    "fuente": "jeep-commander-ficha"
+   },
+   "suspension": {
+    "valor": "McPherson adelante y atrás",
+    "fuente": "jeep-commander-ficha"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice frenos ABS pero no de qué tipo."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla del conductor, laterales delanteras y de cortina",
+    "fuente": "jeep-commander-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de frenado con detección de peatones.",
+    "fuente": "jeep-commander-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Sistema de visión 360°.",
+    "fuente": "jeep-commander-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-commander-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-commander-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "jeep-commander-ficha"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice pantalla táctil de 10.1\" pero no dice si trae Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice pantalla táctil de 10.1\" pero no dice si trae Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "jeep-commander-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "jeep-commander-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-cherokee-2027-limited-4x4",
+   "modelo_id": "jeep-cherokee-2027",
+   "marca": "Jeep",
+   "modelo": "Cherokee",
+   "version": "Limited 4x4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 932900,
+    "fuente": "jeep-cherokee-web",
+    "nota": "Precio «desde» de la página. Jeep dice que está vigente del 4 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo híbrido (3 motores)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "potencia_hp": {
+    "valor": 210,
+    "nota": "Potencia máxima combinada.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "torque": {
+    "valor": 230,
+    "nota": "Torque máximo combinado.",
+    "fuente": "jeep-cherokee-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática EVT (híbrida)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Jeep Active Drive I)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.73,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-cherokee-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1945,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 4778,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1898,
+    "nota": "Sin espejos.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "alto_mm": {
+    "valor": 1715,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2869,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "cajuela_l": {
+    "valor": 951,
+    "nota": "Detrás de la segunda fila; 1,934 L abatida.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "llantas": {
+    "valor": "225/60 R18",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera integral link",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontal multietapa, de rodillas del conductor, laterales delanteras y traseras, y de cortina",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de emergencia por detección de peatón y ciclista.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "vestiduras": {
+    "valor": "Leatherette perforado",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-cherokee-2027-overland-4x4",
+   "modelo_id": "jeep-cherokee-2027",
+   "marca": "Jeep",
+   "modelo": "Cherokee",
+   "version": "Overland 4x4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo híbrido (3 motores)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "potencia_hp": {
+    "valor": 210,
+    "nota": "Potencia máxima combinada.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "torque": {
+    "valor": 230,
+    "nota": "Torque máximo combinado.",
+    "fuente": "jeep-cherokee-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática EVT (híbrida)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Jeep Active Drive I)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.73,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-cherokee-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1945,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 4778,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1898,
+    "nota": "Sin espejos.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "alto_mm": {
+    "valor": 1715,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2869,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "cajuela_l": {
+    "valor": 951,
+    "nota": "Detrás de la segunda fila; 1,934 L abatida.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "llantas": {
+    "valor": "235/50 R20",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera integral link",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontal multietapa, de rodillas del conductor, laterales delanteras y traseras, y de cortina",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de emergencia por detección de peatón y ciclista.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Sistema de visión 360°.",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "vestiduras": {
+    "valor": "Leatherette perforado",
+    "fuente": "jeep-cherokee-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-grand-cherokee-2027-altitude-4x2",
+   "modelo_id": "jeep-grand-cherokee-2027",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "version": "Altitude 4x2",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1231900,
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "Precio «desde» de la página. Jeep dice que está vigente del 4 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (Hurricane 4)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "La página lo publica en litros, no en cm³."
+   },
+   "potencia_hp": {
+    "valor": 324,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "jeep-grand-cherokee-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep la publica como 4x2 sin decir qué ruedas mueve."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "llantas": {
+    "valor": "265/50 R20",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "suspension": {
+    "valor": "Delantera independiente, trasera independiente multilink",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco en las 4 ruedas",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, de rodilla (conductor y pasajero), laterales delanteras y de cortina",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado en detección de peatones y ciclistas.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "vestiduras": {
+    "valor": "Leatherette y gamuza",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-grand-cherokee-2027-limited-4x4",
+   "modelo_id": "jeep-grand-cherokee-2027",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "version": "Limited 4x4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (Hurricane 4)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "La página lo publica en litros, no en cm³."
+   },
+   "potencia_hp": {
+    "valor": 324,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "jeep-grand-cherokee-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Quadra-Trac I)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "llantas": {
+    "valor": "265/50 R20",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "suspension": {
+    "valor": "Delantera independiente, trasera independiente multilink",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco en las 4 ruedas",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, de rodilla (conductor y pasajero), laterales delanteras y de cortina",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado en detección de peatones y ciclistas.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Sistema de visión envolvente 360°.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico de doble panel)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel Nappa",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-grand-cherokee-2027-summit-4x4",
+   "modelo_id": "jeep-grand-cherokee-2027",
+   "marca": "Jeep",
+   "modelo": "Grand Cherokee",
+   "version": "Summit 4x4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (Hurricane 4)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "La página lo publica en litros, no en cm³."
+   },
+   "potencia_hp": {
+    "valor": 324,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "jeep-grand-cherokee-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Quadra-Trac II)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-grand-cherokee-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica las medidas."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "llantas": {
+    "valor": "275/45 R21",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "suspension": {
+    "valor": "Neumática Quadra-Lift",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco en las 4 ruedas",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, de rodilla (conductor y pasajero), laterales delanteras y de cortina",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado en detección de peatones y ciclistas.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Sistema de visión envolvente 360°.",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico de doble panel)",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel de Palermo",
+    "fuente": "jeep-grand-cherokee-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-wrangler-2027-willys",
+   "modelo_id": "jeep-wrangler-2027",
+   "marca": "Jeep",
+   "modelo": "Wrangler",
+   "version": "Willys",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1326900,
+    "fuente": "jeep-wrangler-web",
+    "nota": "Precio «desde» de la página. Jeep dice que está vigente del 4 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "potencia_hp": {
+    "valor": 270,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "jeep-wrangler-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Command-Trac)",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-wrangler-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 4785,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1877,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "alto_mm": {
+    "valor": 1868,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3008,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica la medida del rin."
+   },
+   "llantas": {
+    "valor": "LT285/70 R17",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "suspension": {
+    "valor": "De eje sólido con barra estabilizadora",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, laterales y laterales en asientos delanteros",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Jeep la llama «Asistencia de colisión frontal plus».",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae toldo duro de tres piezas.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-wrangler-2027-sahara",
+   "modelo_id": "jeep-wrangler-2027",
+   "marca": "Jeep",
+   "modelo": "Wrangler",
+   "version": "Sahara",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "potencia_hp": {
+    "valor": 270,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "jeep-wrangler-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Command-Trac)",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-wrangler-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 4785,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1877,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "alto_mm": {
+    "valor": 1868,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3008,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica la medida del rin."
+   },
+   "llantas": {
+    "valor": "255/70 R18",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "suspension": {
+    "valor": "Heavy Duty con amortiguadores de gas",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, laterales y laterales en asientos delanteros",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Jeep la llama «Asistencia de colisión frontal plus».",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae toldo duro de tres piezas.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "vestiduras": {
+    "valor": "Tela McKinley",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-wrangler-2027-rubicon",
+   "modelo_id": "jeep-wrangler-2027",
+   "marca": "Jeep",
+   "modelo": "Wrangler",
+   "version": "Rubicon 4 puertas",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "potencia_hp": {
+    "valor": 270,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "jeep-wrangler-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Rock-Trac)",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-wrangler-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo publica el peso bruto vehicular, no el peso del vehículo vacío."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 4785,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1877,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "alto_mm": {
+    "valor": 1868,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3008,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el volumen de cajuela."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica la medida del rin."
+   },
+   "llantas": {
+    "valor": "LT285/70 R17",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "suspension": {
+    "valor": "De eje sólido con barra estabilizadora",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapa, laterales y laterales en asientos delanteros",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Jeep la llama «Asistencia de colisión frontal plus».",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae toldo duro de tres piezas.",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel Nappa",
+    "fuente": "jeep-wrangler-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "jeep-grand-wagoneer-l-2027-limited",
+   "modelo_id": "jeep-grand-wagoneer-l-2027",
+   "marca": "Jeep",
+   "modelo": "Grand Wagoneer L",
+   "version": "Limited",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2221900,
+    "fuente": "jeep-grand-wagoneer-l-web",
+    "nota": "Precio «desde» de la página. Jeep dice que está vigente del 4 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "6 cilindros en línea, biturbo (Hurricane)",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "cilindrada": {
+    "valor": "3.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "potencia_hp": {
+    "valor": 420,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "torque": {
+    "valor": 469,
+    "fuente": "jeep-grand-wagoneer-l-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (caja de transferencia On Demand)",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep no publica el rendimiento de esta versión en la ficha técnica."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-grand-wagoneer-l-web",
+    "nota": "Jeep la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el peso."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el tanque."
+   },
+   "largo_mm": {
+    "valor": 5759,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "ancho_mm": {
+    "valor": 2124,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "alto_mm": {
+    "valor": 2023,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3303,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "cajuela_l": {
+    "valor": 1300,
+    "nota": "Jeep la publica como 1.3 m³; volumen máximo 3.2 m³.",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "rines": {
+    "valor": "Aluminio de 22\"",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "llantas": {
+    "valor": "285/45 R22",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "suspension": {
+    "valor": "Neumática Quadra-Lift",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "frenos": {
+    "valor": "ABS de disco en las 4 ruedas",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontal multietapa, laterales y de cortina",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Detección de peatones y ciclistas con asistencia de colisión frontal.",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Sistema de visión 360°.",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12,
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico de 3 paneles)",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
   },
   {
    "id": "acura-integra-2026-a-spec",
