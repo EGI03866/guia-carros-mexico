@@ -541,6 +541,36 @@
    "titulo": "Latin NCAP: Volkswagen Jetta / Vento + 6 Airbags para Uruguay y Argentina (prueba 2025)",
    "url": "https://www.latinncap.com/es/resultado/volkswagen-jetta-vento-6-airbags-para-uruguay-y-argentina-2025",
    "consultado": "2026-12-23"
+  },
+  "acura-integra-web": {
+   "titulo": "Acura México: Integra 2026",
+   "url": "https://www.honda.mx/acura/integra",
+   "consultado": "2026-12-23"
+  },
+  "acura-integra-catalogo-2026": {
+   "titulo": "Acura México: catálogo Integra 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_INTEGRA_2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "acura-integra-types-web": {
+   "titulo": "Acura México: Integra Type S 2026",
+   "url": "https://www.honda.mx/acura/integra-type-s",
+   "consultado": "2026-12-23"
+  },
+  "acura-integra-types-catalogo-2026": {
+   "titulo": "Acura México: catálogo Integra Type S 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_INTEGRA_Types_2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "acura-tlx-web": {
+   "titulo": "Acura México: TLX 2025",
+   "url": "https://www.honda.mx/acura/tlx",
+   "consultado": "2026-12-23"
+  },
+  "acura-tlx-catalogo-2025": {
+   "titulo": "Acura México: catálogo TLX 2025 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_TLX_2025.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -22502,6 +22532,513 @@
    "vestiduras": {
     "valor": "Piel sintética (leatherette)",
     "fuente": "vw-lamando-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-integra-2026-a-spec",
+   "modelo_id": "acura-integra-2026",
+   "marca": "Acura",
+   "modelo": "Integra",
+   "version": "A-Spec",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 920900,
+    "fuente": "acura-integra-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "1,498 cm³ (1.5 L)",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 200,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "torque": {
+    "valor": 192,
+    "fuente": "acura-integra-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "4 modos de manejo: Cómodo, Normal, Deporte e Individual",
+     "Paletas de cambio en el volante"
+    ],
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1448,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 47,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 4735,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1829,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1410,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2735,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 688,
+    "nota": "Acura publica el volumen máximo de carga (norma SAE J1100).",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "235/40 R18",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa: delantera McPherson, trasera multi-link",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido, con ABS",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "10 (frontales, laterales delanteras y traseras, de rodilla y de cortina)",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética con insertos estilo Alcantara",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-integra-type-s-2026",
+   "modelo_id": "acura-integra-type-s-2026",
+   "marca": "Acura",
+   "modelo": "Integra Type S",
+   "version": "Type S",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1165900,
+    "fuente": "acura-integra-types-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "1,996 cm³ (2.0 L)",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 315,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "torque": {
+    "valor": 310,
+    "fuente": "acura-integra-types-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "Diferencial de deslizamiento limitado (LSD)",
+     "Igualación de revoluciones al cambiar (rev matching)",
+     "4 modos de manejo: Cómodo, Deporte, Deporte+ e Individual",
+     "Frenos Brembo de 13.8\" adelante",
+     "Llantas de verano 265/30 R19",
+     "Suspensión adaptativa"
+    ],
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "acura-integra-catalogo-2026"
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1465,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 47,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 4725,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1900,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1407,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2735,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 688,
+    "nota": "Acura publica el volumen máximo de carga (norma SAE J1100).",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "265/30 ZR19 (de verano)",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa: delantera McPherson de doble eje, trasera multi-link",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "Brembo: delanteros de disco ventilado de 13.8\", traseros sólidos de 12\", con ABS",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "10 (frontales, laterales delanteras y traseras, de rodilla y de cortina)",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética con insertos estilo Alcantara",
+    "fuente": "acura-integra-types-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-tlx-2025-advance",
+   "modelo_id": "acura-tlx-2025",
+   "marca": "Acura",
+   "modelo": "TLX",
+   "version": "Advance",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1134900,
+    "fuente": "acura-tlx-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "cilindrada": {
+    "valor": "1,996 cm³ (2.0 L)",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "potencia_hp": {
+    "valor": 261,
+    "fuente": "acura-tlx-web"
+   },
+   "torque": {
+    "valor": 280,
+    "fuente": "acura-tlx-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "acura-tlx-web"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "4 modos de manejo: Cómodo, Normal, Deporte y Personalizado",
+     "Paletas de cambio en el volante",
+     "Suspensión adaptativa"
+    ],
+    "fuente": "acura-tlx-web"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "combustible": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1750,
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "largo_mm": {
+    "valor": 4942,
+    "nota": "Sin portaplaca.",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "ancho_mm": {
+    "valor": 1910,
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "alto_mm": {
+    "valor": 1442,
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2870,
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "cajuela_l": {
+    "valor": 382,
+    "nota": "Acura publica el volumen máximo de carga (norma SAE J1100).",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "llantas": {
+    "valor": "255/40 R19",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "suspension": {
+    "valor": "Adaptativa",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "frenos": {
+    "valor": "De disco de 17\": delanteros ventilados, traseros sólidos, con ABS",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de rodilla y de cortina",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "acura-tlx-web"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "acura-tlx-catalogo-2025"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "acura-tlx-catalogo-2025"
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
