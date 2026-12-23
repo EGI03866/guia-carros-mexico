@@ -2006,6 +2006,16 @@
    "titulo": "BMW México: ficha técnica Z4 M40i Final Edition 2026 (PDF)",
    "url": "https://www.bmw.com.mx/content/dam/bmw/marketMX/bmw_com_mx/Descargas/Fichas-tecnicas-2027/Julio/19-%20BMW%20Z4%20(G29)/Ficha%20Te%CC%81cnica%20BMW%20Z4%20M40i%20Final%20Edition%202026.pdf.coredownload.pdf",
    "consultado": "2026-12-23"
+  },
+  "vw-app-connect": {
+   "titulo": "Volkswagen (sitio de EUA, en español): App-Connect",
+   "url": "https://www.vw.com/es/models/atlas-cross-sport.html/__cslider/App-Connect/contentslidersection_2107892544/2.cslider",
+   "consultado": "2026-12-23"
+  },
+  "vw-configurador": {
+   "titulo": "Volkswagen México: configurador (precios de lista vigentes del 1 al 31 de diciembre 2026)",
+   "url": "https://www.vw.com.mx/es/configurador.html",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -67770,14 +67780,14 @@
     "fuente": "vw-virtus-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -67936,14 +67946,14 @@
     "fuente": "vw-virtus-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -67968,9 +67978,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 399490,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -68102,14 +68112,14 @@
     "fuente": "vw-virtus-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí",
@@ -68267,14 +68277,14 @@
     "fuente": "vw-jetta-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -68299,9 +68309,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 498290,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -68433,14 +68443,14 @@
     "fuente": "vw-jetta-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -68465,9 +68475,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 565690,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -68599,14 +68609,14 @@
     "fuente": "vw-jetta-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (panorámico)",
@@ -68769,14 +68779,14 @@
     "fuente": "vw-gli-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (panorámico)",
@@ -68938,14 +68948,14 @@
     "fuente": "vw-lamando-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (panorámico)",
@@ -69107,14 +69117,14 @@
     "fuente": "vw-tera-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -69139,9 +69149,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 428990,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -69276,14 +69286,14 @@
     "fuente": "vw-tera-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -69308,9 +69318,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 467990,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -69445,14 +69455,14 @@
     "fuente": "vw-tera-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -69616,14 +69626,14 @@
     "fuente": "vw-nivus-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -69785,14 +69795,14 @@
     "fuente": "vw-taigun-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -69817,9 +69827,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 501990,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "3 cilindros turbo",
@@ -69954,14 +69964,14 @@
     "fuente": "vw-taigun-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -69986,9 +69996,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": 519990,
-    "fuente": "vw-taos-web",
-    "nota": "Precio de lista «desde» que publica Volkswagen."
+    "valor": 508350,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México, que la llama «Trendline Plus». Antes teníamos $519,990, que en la página del Taos es el precio de la Edición Especial GOAL."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -70124,14 +70134,14 @@
     "fuente": "vw-taos-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -70159,9 +70169,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 563350,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -70297,14 +70307,14 @@
     "fuente": "vw-taos-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -70332,9 +70342,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 625450,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -70470,14 +70480,14 @@
     "fuente": "vw-taos-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -70645,14 +70655,14 @@
     "fuente": "vw-tiguan-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -70680,9 +70690,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 701390,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -70820,14 +70830,14 @@
     "fuente": "vw-tiguan-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -70855,9 +70865,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 807790,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -70996,14 +71006,14 @@
     "fuente": "vw-tiguan-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -71169,14 +71179,14 @@
     "fuente": "vw-teramont-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
@@ -71201,9 +71211,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 1083990,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -71339,14 +71349,14 @@
     "fuente": "vw-teramont-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -71371,9 +71381,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 1183990,
+    "fuente": "vw-configurador",
+    "nota": "Precio «desde» de esta versión en el configurador de Volkswagen México."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -71510,14 +71520,14 @@
     "fuente": "vw-teramont-ficha-2027"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -71681,14 +71691,14 @@
     "fuente": "vw-cross-sport-ficha-2025"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -71857,14 +71867,14 @@
     "fuente": "vw-golf-gti-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -72030,14 +72040,14 @@
     "fuente": "vw-golf-gti-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "Sí (techo panorámico)",
@@ -72201,14 +72211,14 @@
     "fuente": "vw-saveiro-ficha-2026"
    },
    "carplay": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "android_auto": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+    "valor": "Sí",
+    "fuente": "vw-app-connect",
+    "nota": "La ficha de VW México dice «App-Connect». Volkswagen explica en su sitio de EUA que App-Connect es compatible con Apple CarPlay y Android Auto."
    },
    "quemacocos": {
     "valor": "No aparece",
