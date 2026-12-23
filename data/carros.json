@@ -1386,6 +1386,46 @@
    "titulo": "Acura México: catálogo MDX Type S 2026 (PDF)",
    "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_MDX_Types_2026.pdf",
    "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-stingray-web": {
+   "titulo": "Chevrolet México: Corvette Stingray 2026",
+   "url": "https://www.chevrolet.com.mx/deportivos/corvette-stingray",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-grand-sport-web": {
+   "titulo": "Chevrolet México: Corvette Grand Sport 2027",
+   "url": "https://www.chevrolet.com.mx/deportivos/corvette-grand-sport",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-grand-sport-ficha-2027": {
+   "titulo": "Chevrolet México: ficha técnica Corvette Grand Sport 2027 (PDF)",
+   "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/performance/2027-corvette-gs/mov/02-pdf/Ficha-Tecnica-Grand-Sport-2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-z06-web": {
+   "titulo": "Chevrolet México: Corvette Z06 2027",
+   "url": "https://www.chevrolet.com.mx/deportivos/corvette-z06",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-z06-ficha-2027": {
+   "titulo": "Chevrolet México: ficha técnica Corvette Z06 2027 (PDF)",
+   "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/performance/2027-corvette-z06/mov/02-pdf/2027-corvette-z06-ficha-tecnica.pdf",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-zr1-web": {
+   "titulo": "Chevrolet México: Corvette ZR1 2027",
+   "url": "https://www.chevrolet.com.mx/deportivos/corvette-zr1",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-zr1-ficha-2027": {
+   "titulo": "Chevrolet México: ficha técnica Corvette ZR1 2027 (PDF)",
+   "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/performance/2027-corvette-zr1/mov/02-files/ficha-tecnica-zr1-2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-corvette-zr1x-web": {
+   "titulo": "Chevrolet México: Corvette ZR1X 2027",
+   "url": "https://www.chevrolet.com.mx/deportivos/corvette-zr1x",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -11736,6 +11776,952 @@
    "notas": [
     "La ficha trae el emblema «RS» en el frente y la cajuela."
    ]
+  },
+  {
+   "id": "chevrolet-corvette-stingray-2026-stingray",
+   "modelo_id": "chevrolet-corvette-stingray-2026",
+   "marca": "Chevrolet",
+   "modelo": "Corvette Stingray",
+   "version": "Stingray",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 3311000,
+    "fuente": "chevrolet-corvette-stingray-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "V8 central trasero",
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "potencia_hp": {
+    "valor": 495,
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "torque": {
+    "valor": 470,
+    "fuente": "chevrolet-corvette-stingray-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 8 vel.",
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.3,
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "pista": {
+    "valor": [
+     "Control de Tracción de Alto Desempeño (PTM)"
+    ],
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "chevrolet-corvette-stingray-web",
+    "nota": "La página también ofrece versión Convertible con techo duro retráctil; el precio «desde» no dice cuál es."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": 312,
+    "fuente": "chevrolet-corvette-stingray-web"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "chevrolet-corvette-grand-sport-2027-grand-sport",
+   "modelo_id": "chevrolet-corvette-grand-sport-2027",
+   "marca": "Chevrolet",
+   "modelo": "Corvette Grand Sport",
+   "version": "Grand Sport",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 3754500,
+    "fuente": "chevrolet-corvette-grand-sport-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "V8 atmosférico LS6",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "6.7 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 535,
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "torque": {
+    "valor": 520,
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 8 vel.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 2.75,
+    "fuente": "chevrolet-corvette-grand-sport-web"
+   },
+   "pista": {
+    "valor": [
+     "Frenos Brembo de carbono cerámico",
+     "Performance Traction Management",
+     "Performance Data & Video Recorder",
+     "Modos Tour, Sport, Track, Weather, My Mode y Z-Mode"
+    ],
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo habla de los asientos de conductor y pasajero.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "chevrolet-corvette-grand-sport-web",
+    "nota": "Chevrolet lo vende en su sección de deportivos; dos puertas con techo desmontable."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rines": {
+    "valor": "20\" adelante, 21\" atrás",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "llantas": {
+    "valor": "275/30 ZR20 adelante, 345/25 ZR21 atrás",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "frenos": {
+    "valor": "Brembo de carbono cerámico en las 4 ruedas",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales (conductor y pasajero)",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de emergencia automático con detección a baja velocidad.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámaras HD frontales y traseras.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "nota": "Chevrolet lo llama «Detección de obstáculos laterales».",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.7,
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae panel de techo de fibra de carbono desmontable.",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Gamuza premium",
+    "fuente": "chevrolet-corvette-grand-sport-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "chevrolet-corvette-z06-2027-z06",
+   "modelo_id": "chevrolet-corvette-z06-2027",
+   "marca": "Chevrolet",
+   "modelo": "Corvette Z06",
+   "version": "Z06",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 4418600,
+    "fuente": "chevrolet-corvette-z06-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "V8 atmosférico LT6 de cigüeñal plano",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "5.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 670,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "torque": {
+    "valor": 460,
+    "fuente": "chevrolet-corvette-z06-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 8 vel.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 2.6,
+    "fuente": "chevrolet-corvette-z06-web"
+   },
+   "pista": {
+    "valor": [
+     "Frenos Brembo de carbono cerámico Z07",
+     "Llantas Michelin Pilot Sport Cup 2R",
+     "Paquete aerodinámico de fibra de carbono (hasta 545 kg de carga)",
+     "Performance Data & Video Recorder"
+    ],
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 7.5,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo habla de los asientos de conductor y pasajero.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "chevrolet-corvette-z06-web",
+    "nota": "Chevrolet lo vende en su sección de deportivos; dos puertas con techo desmontable."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "peso_kg": {
+    "valor": 1588,
+    "nota": "Peso en seco.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 6.1,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 10.8,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4688,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 2025,
+    "nota": "Sin espejos.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1234,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2723,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 356.8,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio o fibra de carbono, 20\" adelante y 21\" atrás",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "llantas": {
+    "valor": "275/30 ZR20 adelante, 345/25 ZR21 atrás",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "frenos": {
+    "valor": "Brembo de carbono cerámico Z07 en las 4 ruedas",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales (conductor y pasajero)",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de emergencia automático con detección a baja velocidad.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámaras HD frontales y traseras.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "nota": "Chevrolet lo llama «Detección de obstáculos laterales».",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.7,
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no lo menciona."
+   },
+   "vestiduras": {
+    "valor": "Gamuza premium",
+    "fuente": "chevrolet-corvette-z06-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "chevrolet-corvette-zr1-2027-zr1",
+   "modelo_id": "chevrolet-corvette-zr1-2027",
+   "marca": "Chevrolet",
+   "modelo": "Corvette ZR1",
+   "version": "ZR1",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 5662600,
+    "fuente": "chevrolet-corvette-zr1-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "V8 biturbo LT7 de cigüeñal plano",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "5.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 1064,
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "torque": {
+    "valor": 828,
+    "fuente": "chevrolet-corvette-zr1-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 8 vel.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 2.3,
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "pista": {
+    "valor": [
+     "Frenos Alcon de carbono cerámico con rotores de 419 mm",
+     "Diferencial de deslizamiento limitado electrónico (eLSD)",
+     "Carter seco",
+     "Magnetic Ride Control",
+     "Custom Launch Control"
+    ],
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo habla de los asientos de conductor y pasajero.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "chevrolet-corvette-zr1-web",
+    "nota": "Chevrolet lo vende en su sección de deportivos; dos puertas con techo desmontable."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 375,
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "cajuela_l": {
+    "valor": 355,
+    "nota": "Espacio delantero más trasero.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio o fibra de carbono, 20\" adelante y 21\" atrás",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "llantas": {
+    "valor": "275/30 ZR20 adelante, 345/25 ZR21 atrás",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Magnetic Ride Control (adaptativa)",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Alcon de carbono cerámico, 10 pistones adelante y 6 atrás",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales (conductor y pasajero)",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de emergencia automático con detección a baja velocidad.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámaras HD frontales y traseras.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "nota": "Chevrolet lo llama «Detección de obstáculos laterales».",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.7,
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo desmontable transparente con oscurecimiento electrónico.",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Gamuza premium",
+    "fuente": "chevrolet-corvette-zr1-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "chevrolet-corvette-zr1x-2027-zr1x",
+   "modelo_id": "chevrolet-corvette-zr1x-2027",
+   "marca": "Chevrolet",
+   "modelo": "Corvette ZR1X",
+   "version": "ZR1X",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 6065500,
+    "fuente": "chevrolet-corvette-zr1x-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "V8 biturbo LT7 más motor eléctrico en el eje delantero",
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "cilindrada": {
+    "valor": "5.5 L",
+    "nota": "La página lo publica en litros, no en cm³.",
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "potencia_hp": {
+    "valor": 1250,
+    "nota": "Combinada: 1,064 hp del V8 más 186 hp del motor eléctrico.",
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "torque": {
+    "valor": 828,
+    "nota": "Del V8; el motor eléctrico agrega 145 lb-pie en las ruedas delanteras.",
+    "fuente": "chevrolet-corvette-zr1x-web",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 8 vel.",
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "traccion": {
+    "valor": "Integral (eAWD)",
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet dice «menos de 2.0 segundos», sin dar la cifra exacta."
+   },
+   "pista": {
+    "valor": [
+     "Eje delantero eléctrico",
+     "Modo Stealth (solo eléctrico)",
+     "Cuarto de milla en menos de 9.0 segundos"
+    ],
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "chevrolet-corvette-zr1x-web",
+    "nota": "Chevrolet lo vende en su sección de deportivos; dos puertas con techo desmontable."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "chevrolet-corvette-zr1x-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Chevrolet no publica ficha técnica de este modelo; la página no da este dato."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
   },
   {
    "id": "nissan-kait-2027-advance",
