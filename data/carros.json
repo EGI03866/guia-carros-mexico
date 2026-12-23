@@ -501,6 +501,46 @@
    "titulo": "Chevrolet México: manual de propietario Onix 2026 (PDF)",
    "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/cars/2026-onix/mov/02-pdf/Manual-de-Propietario-2026.pdf",
    "consultado": "2026-12-23"
+  },
+  "vw-gama-web": {
+   "titulo": "Volkswagen México: autos y SUVs (precios desde)",
+   "url": "https://www.vw.com.mx/es/gama/autos-compactos.html",
+   "consultado": "2026-12-23"
+  },
+  "vw-virtus-ficha-2027": {
+   "titulo": "Volkswagen México: ficha técnica Virtus 2027 (PDF)",
+   "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2027/vw_ficha_tecnica_virtus_2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "vw-jetta-ficha-2027": {
+   "titulo": "Volkswagen México: ficha técnica Jetta 2027 (PDF)",
+   "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2027/ficha-tecnica-volkswagen-jetta-2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "vw-gli-ficha-2027": {
+   "titulo": "Volkswagen México: ficha técnica Jetta GLI 2027 (PDF)",
+   "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2027/ficha-tecnica-volkswagen-jetta-gli-2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "vw-lamando-web": {
+   "titulo": "Volkswagen México: Nuevo Lamando GTS 2027",
+   "url": "https://www.vw.com.mx/es/autos-suvs/lamando.html",
+   "consultado": "2026-12-23"
+  },
+  "vw-lamando-ficha-2027": {
+   "titulo": "Volkswagen México: ficha técnica Nuevo Lamando GTS 2027 (PDF)",
+   "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2027/volkswagen-nuevo-lamando-ficha-tecnica.pdf",
+   "consultado": "2026-12-23"
+  },
+  "latin-ncap-vw-virtus": {
+   "titulo": "Latin NCAP: Volkswagen Nuevo Virtus + 6 Airbags (prueba 2022)",
+   "url": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-virtus-6-airbags",
+   "consultado": "2026-12-23"
+  },
+  "latin-ncap-vw-jetta": {
+   "titulo": "Latin NCAP: Volkswagen Jetta / Vento + 6 Airbags para Uruguay y Argentina (prueba 2025)",
+   "url": "https://www.latinncap.com/es/resultado/volkswagen-jetta-vento-6-airbags-para-uruguay-y-argentina-2025",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -21134,6 +21174,1339 @@
     "autor": "MercurySable99",
     "licencia": "CC BY-SA 4.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:2024_Honda_Accord_EX,_front_left.jpg"
+   }
+  },
+  {
+   "id": "vw-virtus-2027-trendline-tm",
+   "modelo_id": "vw-virtus-2027",
+   "marca": "Volkswagen",
+   "modelo": "Virtus",
+   "version": "Trendline Manual",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 322490,
+    "fuente": "vw-gama-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,598 cm³ (1.6 L)",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 110,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "torque": {
+    "valor": 152,
+    "unidad": "Nm",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.5,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1256,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.2,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.6,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4561,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1752,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1487,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2651,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 521,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rines": {
+    "valor": "Acero de 15\" con tapón",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "llantas": {
+    "valor": "195/65 R15",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 7,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó el «Volkswagen Nuevo Virtus + 6 Airbags» en 2022 (5 estrellas), pero no confirma que sea el mismo carro que se vende en México."
+   }
+  },
+  {
+   "id": "vw-virtus-2027-trendline-at",
+   "modelo_id": "vw-virtus-2027",
+   "marca": "Volkswagen",
+   "modelo": "Virtus",
+   "version": "Trendline Tiptronic",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,598 cm³ (1.6 L)",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 110,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "torque": {
+    "valor": 152,
+    "unidad": "Nm",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática Tiptronic 6 vel.",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.1,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1321,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.8,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.2,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4561,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1752,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1487,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2651,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 521,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rines": {
+    "valor": "Acero de 15\" con tapón",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "llantas": {
+    "valor": "195/65 R15",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 7,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó el «Volkswagen Nuevo Virtus + 6 Airbags» en 2022 (5 estrellas), pero no confirma que sea el mismo carro que se vende en México."
+   }
+  },
+  {
+   "id": "vw-virtus-2027-highline",
+   "modelo_id": "vw-virtus-2027",
+   "marca": "Volkswagen",
+   "modelo": "Virtus",
+   "version": "Highline",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+   },
+   "motor": {
+    "valor": "3 cilindros turbo",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "999 cm³ (1.0 L)",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 114,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "torque": {
+    "valor": 178,
+    "unidad": "Nm",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática Tiptronic 6 vel.",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.5,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1342,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.2,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 21.3,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4561,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1752,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1487,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2651,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 521,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/50 R17",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Parcialmente en piel",
+    "fuente": "vw-virtus-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó el «Volkswagen Nuevo Virtus + 6 Airbags» en 2022 (5 estrellas), pero no confirma que sea el mismo carro que se vende en México."
+   }
+  },
+  {
+   "id": "vw-jetta-2027-trendline",
+   "modelo_id": "vw-jetta-2027",
+   "marca": "Volkswagen",
+   "modelo": "Jetta",
+   "version": "Trendline",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 449290,
+    "fuente": "vw-gama-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,395 cm³ (1.4 L)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 150,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "Nm",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática Tiptronic 8 vel.",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.8,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1418,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 16.2,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.5,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4720,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1459,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2686,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 510,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/60 R16",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 8.25,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó el «Volkswagen Jetta / Vento + 6 Airbags para Uruguay y Argentina» en 2025 (5 estrellas); es la versión para esos países, no confirma que sea igual a la de México."
+   }
+  },
+  {
+   "id": "vw-jetta-2027-comfortline",
+   "modelo_id": "vw-jetta-2027",
+   "marca": "Volkswagen",
+   "modelo": "Jetta",
+   "version": "Comfortline",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,395 cm³ (1.4 L)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 150,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "Nm",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática Tiptronic 8 vel.",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.8,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1418,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 16.2,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.5,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4720,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1459,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2686,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 510,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\" Kiwano",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/60 R16",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó el «Volkswagen Jetta / Vento + 6 Airbags para Uruguay y Argentina» en 2025 (5 estrellas); es la versión para esos países, no confirma que sea igual a la de México."
+   }
+  },
+  {
+   "id": "vw-jetta-2027-sportline",
+   "modelo_id": "vw-jetta-2027",
+   "marca": "Volkswagen",
+   "modelo": "Jetta",
+   "version": "Sportline",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,395 cm³ (1.4 L)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 150,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "Nm",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática Tiptronic 8 vel.",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.8,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1418,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 16.2,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.5,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4720,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1459,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2686,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 510,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\" Singapore",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "llantas": {
+    "valor": "205/55 R17",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí (panorámico)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética (leatherette)",
+    "fuente": "vw-jetta-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó el «Volkswagen Jetta / Vento + 6 Airbags para Uruguay y Argentina» en 2025 (5 estrellas); es la versión para esos países, no confirma que sea igual a la de México."
+   }
+  },
+  {
+   "id": "vw-jetta-gli-2027",
+   "modelo_id": "vw-jetta-gli-2027",
+   "marca": "Volkswagen",
+   "modelo": "Jetta GLI",
+   "version": "GLI",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 675690,
+    "fuente": "vw-gama-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 230,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "torque": {
+    "valor": 350,
+    "unidad": "Nm",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática DSG 7 vel.",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "Launch Control",
+     "Bloqueo del diferencial deportivo (VAQ)",
+     "Selector de modos de manejo",
+     "Monitor de potencia en la pantalla"
+    ],
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.6,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1527,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.2,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.9,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4720,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1459,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2686,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 510,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" Belvedere",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/45 R18",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera independiente Fourlink",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí (panorámico)",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Parcialmente en piel",
+    "fuente": "vw-gli-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "vw-lamando-gts-2027",
+   "modelo_id": "vw-lamando-2027",
+   "marca": "Volkswagen",
+   "modelo": "Lamando",
+   "version": "GTS",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 789940,
+    "fuente": "vw-lamando-web",
+    "nota": "Volkswagen lo publica como \"precio de lanzamiento\"."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 217,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "torque": {
+    "valor": 350,
+    "unidad": "Nm",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "transmision": {
+    "valor": "Automática DSG 7 vel.",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "Selector de modos de manejo"
+    ],
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.8,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1570,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.1,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 21.7,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 51,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4791,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1831,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1448,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2731,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 509,
+    "nota": "La marca publica de 509 a 1,432 L con los asientos traseros abatidos.",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/40 R19",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera independiente Fourlink",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, laterales delanteras y traseras, y de cortina)",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí (panorámico)",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética (leatherette)",
+    "fuente": "vw-lamando-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
    }
   }
  ]

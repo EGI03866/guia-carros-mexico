@@ -624,7 +624,7 @@
 
       <section class="seccion">
         <div class="seccion-titulo"><h2>Lo que trae</h2></div>
-        <div class="equipo">${EQUIPO.map(([c, t, d]) => { const x = valor(v[c]); const si = x === "Sí", nd = esND(v[c]);
+        <div class="equipo">${EQUIPO.map(([c, t, d]) => { const x = valor(v[c]); const si = tiene(v[c]), nd = esND(v[c]);
           return `<div class="${si ? "si" : nd ? "nd-eq" : "no"}">${si ? SI : NO}<span><b>${t}</b><small>${si ? d : nd ? "La marca no lo dice" : esc(x === "No aparece" ? "No aparece en la ficha de la marca" : x)}</small></span></div>`; }).join("")}</div>
       </section>
 
