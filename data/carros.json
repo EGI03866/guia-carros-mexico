@@ -396,6 +396,31 @@
    "titulo": "Honda México: catálogo Accord Hybrid 2026 (PDF)",
    "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_ACCORD_Hybrid_2026.pdf",
    "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-ecoboost": {
+   "titulo": "Ford México: Mustang 2026 Ecoboost",
+   "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/ecoboost/",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-gt-manual": {
+   "titulo": "Ford México: Mustang 2026 Gt Manual",
+   "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/gt-manual/",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-gt-automatico": {
+   "titulo": "Ford México: Mustang 2026 Gt Automatico",
+   "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/gt-automatico/",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-dark-horse-manual": {
+   "titulo": "Ford México: Mustang 2026 Dark Horse Manual",
+   "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/dark-horse-manual/",
+   "consultado": "2026-12-22"
+  },
+  "ford-mustang-2026-dark-horse-automatico": {
+   "titulo": "Ford México: Mustang 2026 Dark Horse Automatico",
+   "url": "https://www.ford.mx/autos/mustang/2026/versiones-precios/dark-horse-automatico/",
+   "consultado": "2026-12-22"
   }
  },
  "versiones": [
@@ -412,8 +437,13 @@
     "fuente": "toyota-gr-yaris-web"
    },
    "motor": {
-    "valor": "1.6 L turbo, 3 cilindros",
+    "valor": "3 cilindros turbo",
     "fuente": "toyota-gr-yaris-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "toyota-gr-yaris-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 296,
@@ -454,10 +484,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-gr-yaris-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -577,8 +603,13 @@
     "nota": "La página dice 'Limitado a 50 unidades' y marca la versión como AGOTADO."
    },
    "motor": {
-    "valor": "3.0 L turbo, 6 cilindros",
+    "valor": "6 cilindros turbo",
     "fuente": "toyota-supra-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.0 L",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 382,
@@ -622,10 +653,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-supra-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -751,8 +778,13 @@
     "nota": "La página no muestra precio, solo 'AGOTADO'."
    },
    "motor": {
-    "valor": "3.0 L turbo, 6 cilindros",
+    "valor": "6 cilindros turbo",
     "fuente": "toyota-supra-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.0 L",
+    "fuente": "toyota-supra-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 382,
@@ -796,10 +828,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-supra-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -924,8 +952,13 @@
     "fuente": "toyota-gr-corolla-web"
    },
    "motor": {
-    "valor": "1.6 L turbo, 3 cilindros",
+    "valor": "3 cilindros turbo",
     "fuente": "toyota-gr-corolla-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "toyota-gr-corolla-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 296,
@@ -963,10 +996,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-gr-corolla-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -1087,7 +1116,11 @@
     "fuente": "bmw-lista-precios"
    },
    "motor": {
-    "valor": "2.0 L turbo, 4 cilindros",
+    "valor": "4 cilindros turbo",
+    "fuente": "bmw-220i-coupe-2027"
+   },
+   "cilindrada": {
+    "valor": "1,998 cm³ (2.0 L)",
     "fuente": "bmw-220i-coupe-2027"
    },
    "potencia_hp": {
@@ -1125,10 +1158,6 @@
    },
    "combustible": {
     "valor": "Gasolina",
-    "fuente": "bmw-220i-coupe-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 1998,
     "fuente": "bmw-220i-coupe-2027"
    },
    "velocidad_max_kmh": {
@@ -1255,7 +1284,11 @@
     "fuente": "bmw-lista-precios"
    },
    "motor": {
-    "valor": "3.0 L turbo, 6 cilindros",
+    "valor": "6 cilindros turbo",
+    "fuente": "bmw-m240i-2027"
+   },
+   "cilindrada": {
+    "valor": "2,998 cm³ (3.0 L)",
     "fuente": "bmw-m240i-2027"
    },
    "potencia_hp": {
@@ -1293,10 +1326,6 @@
    },
    "combustible": {
     "valor": "Gasolina",
-    "fuente": "bmw-m240i-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 2998,
     "fuente": "bmw-m240i-2027"
    },
    "velocidad_max_kmh": {
@@ -1423,7 +1452,11 @@
     "fuente": "bmw-lista-precios"
    },
    "motor": {
-    "valor": "3.0 L turbo, 6 cilindros",
+    "valor": "6 cilindros turbo",
+    "fuente": "bmw-m2-2027"
+   },
+   "cilindrada": {
+    "valor": "2,993 cm³ (3.0 L)",
     "fuente": "bmw-m2-2027"
    },
    "potencia_hp": {
@@ -1461,10 +1494,6 @@
    },
    "combustible": {
     "valor": "Gasolina",
-    "fuente": "bmw-m2-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 2993,
     "fuente": "bmw-m2-2027"
    },
    "velocidad_max_kmh": {
@@ -1591,7 +1620,11 @@
     "fuente": "bmw-lista-precios"
    },
    "motor": {
-    "valor": "3.0 L turbo, 6 cilindros",
+    "valor": "6 cilindros turbo",
+    "fuente": "bmw-m2cs-2027"
+   },
+   "cilindrada": {
+    "valor": "2,993 cm³ (3.0 L)",
     "fuente": "bmw-m2cs-2027"
    },
    "potencia_hp": {
@@ -1629,10 +1662,6 @@
    },
    "combustible": {
     "valor": "Gasolina",
-    "fuente": "bmw-m2cs-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 2993,
     "fuente": "bmw-m2cs-2027"
    },
    "velocidad_max_kmh": {
@@ -1759,7 +1788,11 @@
     "fuente": "bmw-lista-precios"
    },
    "motor": {
-    "valor": "3.0 L turbo, 6 cilindros",
+    "valor": "6 cilindros turbo",
+    "fuente": "bmw-m3c-2027"
+   },
+   "cilindrada": {
+    "valor": "2,993 cm³ (3.0 L)",
     "fuente": "bmw-m3c-2027"
    },
    "potencia_hp": {
@@ -1797,10 +1830,6 @@
    },
    "combustible": {
     "valor": "Gasolina",
-    "fuente": "bmw-m3c-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 2993,
     "fuente": "bmw-m3c-2027"
    },
    "velocidad_max_kmh": {
@@ -1927,7 +1956,11 @@
     "fuente": "bmw-lista-precios"
    },
    "motor": {
-    "valor": "4.4 L turbo V8 + motor eléctrico (híbrido conectable)",
+    "valor": "V8 turbo + motor eléctrico (híbrido conectable)",
+    "fuente": "bmw-m5-2027"
+   },
+   "cilindrada": {
+    "valor": "4,395 cm³ (4.4 L)",
     "fuente": "bmw-m5-2027"
    },
    "potencia_hp": {
@@ -1968,10 +2001,6 @@
    },
    "combustible": {
     "valor": "Híbrido conectable (gasolina y eléctrico)",
-    "fuente": "bmw-m5-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 4395,
     "fuente": "bmw-m5-2027"
    },
    "velocidad_max_kmh": {
@@ -2099,8 +2128,13 @@
     "fuente": "mazda-mx5-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
+    "valor": "4 cilindros (SKYACTIV-G)",
     "fuente": "mazda-mx5-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 181,
@@ -2142,10 +2176,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-mx5-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -2273,8 +2303,13 @@
     "fuente": "mazda-mx5rf-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
+    "valor": "4 cilindros (SKYACTIV-G)",
     "fuente": "mazda-mx5-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mazda-mx5-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 181,
@@ -2316,10 +2351,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-mx5-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -2448,8 +2479,13 @@
     "fuente": "mazda-rfclub-ficha-2027"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros (SKYACTIV-G)",
+    "valor": "4 cilindros (SKYACTIV-G)",
     "fuente": "mazda-rfclub-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mazda-rfclub-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 181,
@@ -2489,10 +2525,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-rfclub-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -2620,8 +2652,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "2.3 L EcoBoost turbo",
+    "valor": "EcoBoost turbo",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "2.3 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 315,
@@ -2649,8 +2686,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-ecoboost"
    },
    "carroceria": {
     "valor": "Coupé",
@@ -2662,10 +2699,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -2788,8 +2821,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "2.3 L EcoBoost turbo",
+    "valor": "EcoBoost turbo",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "2.3 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 315,
@@ -2827,10 +2865,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -2953,8 +2987,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "5.0 L V8",
+    "valor": "V8",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "5.0 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 486,
@@ -2982,8 +3021,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-gt-manual"
    },
    "carroceria": {
     "valor": "Coupé",
@@ -2992,10 +3031,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -3117,8 +3152,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "5.0 L V8",
+    "valor": "V8",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "5.0 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 486,
@@ -3146,8 +3186,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-gt-automatico"
    },
    "carroceria": {
     "valor": "Coupé",
@@ -3156,10 +3196,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -3282,8 +3318,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "5.0 L V8",
+    "valor": "V8",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "5.0 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 486,
@@ -3321,10 +3362,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -3446,8 +3483,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "5.0 L V8",
+    "valor": "V8",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "5.0 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 486,
@@ -3485,10 +3527,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -3611,8 +3649,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "5.0 L V8 Coyote",
+    "valor": "V8 Coyote",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "5.0 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 500,
@@ -3640,8 +3683,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-dark-horse-manual"
    },
    "carroceria": {
     "valor": "N/D",
@@ -3650,10 +3693,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -3775,8 +3814,13 @@
     "fuente": "ford-mustang-2026-precios"
    },
    "motor": {
-    "valor": "5.0 L V8 Coyote",
+    "valor": "V8 Coyote",
     "fuente": "ford-mustang-2026-web"
+   },
+   "cilindrada": {
+    "valor": "5.0 L",
+    "fuente": "ford-mustang-2026-web",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 500,
@@ -3804,8 +3848,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-dark-horse-automatico"
    },
    "carroceria": {
     "valor": "N/D",
@@ -3814,10 +3858,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "ford-mustang-2026-catalogo"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -3941,8 +3981,13 @@
     "nota": "Promoción en la página: bono de $100,000 vigente del 3 dic 2026 al 4 ene 2027."
    },
    "motor": {
-    "valor": "3.0 L V6 biturbo",
+    "valor": "V6 biturbo",
     "fuente": "nissan-z-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3.0 L",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 400,
@@ -3980,10 +4025,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-z-catalogo-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -4107,8 +4148,13 @@
     "nota": "La página muestra dos tarjetas con $1,380,100 pero ambas describen transmisión manual; falta confirmar el precio de la automática."
    },
    "motor": {
-    "valor": "3.0 L V6 biturbo",
+    "valor": "V6 biturbo",
     "fuente": "nissan-z-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3.0 L",
+    "fuente": "nissan-z-catalogo-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 400,
@@ -4146,10 +4192,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-z-catalogo-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -4275,6 +4317,10 @@
     "valor": "N/D",
     "fuente": null
    },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
    "potencia_hp": {
     "valor": "N/D",
     "fuente": null
@@ -4315,10 +4361,6 @@
     "fuente": null
    },
    "combustible": {
-    "valor": "N/D",
-    "fuente": null
-   },
-   "cilindrada_cc": {
     "valor": "N/D",
     "fuente": null
    },
@@ -4439,6 +4481,10 @@
     "valor": "N/D",
     "fuente": null
    },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
    "potencia_hp": {
     "valor": "N/D",
     "fuente": null
@@ -4478,10 +4524,6 @@
     "fuente": null
    },
    "combustible": {
-    "valor": "N/D",
-    "fuente": null
-   },
-   "cilindrada_cc": {
     "valor": "N/D",
     "fuente": null
    },
@@ -4599,8 +4641,13 @@
     "fuente": "toyota-yaris-sedan-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 105,
@@ -4638,10 +4685,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -4758,8 +4801,13 @@
     "fuente": "toyota-yaris-sedan-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 105,
@@ -4797,10 +4845,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -4917,8 +4961,13 @@
     "fuente": "toyota-yaris-sedan-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 105,
@@ -4956,10 +5005,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -5076,8 +5121,13 @@
     "fuente": "toyota-yaris-sedan-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 105,
@@ -5115,10 +5165,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -5235,8 +5281,13 @@
     "fuente": "toyota-yaris-sedan-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 105,
@@ -5274,10 +5325,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -5396,8 +5443,13 @@
     "fuente": "toyota-yaris-hb-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 106,
@@ -5435,10 +5487,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -5556,8 +5604,13 @@
     "fuente": "toyota-yaris-hb-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 106,
@@ -5595,10 +5648,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -5716,8 +5765,13 @@
     "fuente": "toyota-yaris-hb-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-yaris-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 106,
@@ -5755,10 +5809,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-yaris-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -5877,8 +5927,13 @@
     "fuente": "toyota-yaris-sedan-hev-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-yaris-sedan-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "toyota-yaris-sedan-hev-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 110,
@@ -5918,10 +5973,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-yaris-sedan-hev-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -6046,8 +6097,13 @@
     "fuente": "toyota-corolla-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-corolla-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "toyota-corolla-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 168,
@@ -6086,10 +6142,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-corolla-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -6208,8 +6260,13 @@
     "fuente": "toyota-corolla-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-corolla-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "toyota-corolla-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 168,
@@ -6248,10 +6305,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-corolla-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -6370,8 +6423,13 @@
     "fuente": "toyota-corolla-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-corolla-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "toyota-corolla-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 168,
@@ -6410,10 +6468,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-corolla-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -6534,8 +6588,13 @@
     "fuente": "toyota-corolla-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "toyota-corolla-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "toyota-corolla-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 168,
@@ -6574,10 +6633,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "toyota-corolla-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -6698,8 +6753,13 @@
     "fuente": "toyota-corolla-hev-web"
    },
    "motor": {
-    "valor": "1.8 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-corolla-hev-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.8 L",
+    "fuente": "toyota-corolla-hev-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 138,
@@ -6740,10 +6800,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-corolla-hev-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -6862,8 +6918,13 @@
     "fuente": "toyota-corolla-hev-web"
    },
    "motor": {
-    "valor": "1.8 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-corolla-hev-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.8 L",
+    "fuente": "toyota-corolla-hev-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 138,
@@ -6904,10 +6965,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-corolla-hev-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -7029,8 +7086,13 @@
     "fuente": "toyota-camry-hev-web"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-camry-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "toyota-camry-hev-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 225,
@@ -7071,10 +7133,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-camry-hev-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -7202,8 +7260,13 @@
     "fuente": "toyota-camry-hev-web"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-camry-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "toyota-camry-hev-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 225,
@@ -7244,10 +7307,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-camry-hev-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -7376,8 +7435,13 @@
     "fuente": "toyota-camry-hev-web"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-camry-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "toyota-camry-hev-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 225,
@@ -7418,10 +7482,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-camry-hev-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -7550,8 +7610,13 @@
     "fuente": "toyota-camry-hev-web"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-camry-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "toyota-camry-hev-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 225,
@@ -7592,10 +7657,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-camry-hev-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -7728,8 +7789,13 @@
     "fuente": "toyota-prius-web"
    },
    "motor": {
-    "valor": "1.8 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-prius-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.8 L",
+    "fuente": "toyota-prius-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 138,
@@ -7770,10 +7836,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-prius-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -7902,8 +7964,13 @@
     "fuente": "toyota-prius-web"
    },
    "motor": {
-    "valor": "1.8 L, 4 cilindros, híbrido",
+    "valor": "4 cilindros, híbrido",
     "fuente": "toyota-prius-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.8 L",
+    "fuente": "toyota-prius-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 138,
@@ -7944,10 +8011,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "toyota-prius-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -8078,8 +8141,13 @@
     "fuente": "nissan-versa-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-versa-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -8107,8 +8175,9 @@
     "fuente": "nissan-versa-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -8117,10 +8186,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-versa-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -8243,8 +8308,13 @@
     "fuente": "nissan-versa-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-versa-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -8272,8 +8342,9 @@
     "fuente": "nissan-versa-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -8282,10 +8353,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-versa-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -8409,8 +8476,13 @@
     "fuente": "nissan-versa-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-versa-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -8438,8 +8510,9 @@
     "fuente": "nissan-versa-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -8448,10 +8521,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-versa-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -8575,8 +8644,13 @@
     "fuente": "nissan-versa-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-versa-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -8604,8 +8678,9 @@
     "fuente": "nissan-versa-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -8614,10 +8689,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-versa-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -8742,8 +8813,13 @@
     "fuente": "nissan-versa-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-versa-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -8771,8 +8847,9 @@
     "fuente": "nissan-versa-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -8781,10 +8858,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-versa-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -8909,8 +8982,13 @@
     "fuente": "nissan-versa-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-versa-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -8938,8 +9016,9 @@
     "fuente": "nissan-versa-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-versa-ficha-2027",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -8948,10 +9027,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-versa-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -9077,8 +9152,13 @@
     "fuente": "nissan-vdrive-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-vdrive-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-vdrive-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -9116,10 +9196,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-vdrive-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -9240,8 +9316,13 @@
     "fuente": "nissan-vdrive-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-vdrive-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-vdrive-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 118,
@@ -9279,10 +9360,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-vdrive-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -9404,8 +9481,13 @@
     "fuente": "nissan-sentra-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-sentra-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 145,
@@ -9433,8 +9515,9 @@
     "fuente": "nissan-sentra-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La ficha lista cinturones de 3 puntos para los dos de adelante y para los tres lugares de atrás (izquierdo, derecho y central)."
    },
    "carroceria": {
     "valor": "N/D",
@@ -9443,10 +9526,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-sentra-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -9576,8 +9655,13 @@
     "fuente": "nissan-sentra-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-sentra-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 145,
@@ -9605,8 +9689,9 @@
     "fuente": "nissan-sentra-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La ficha lista cinturones de 3 puntos para los dos de adelante y para los tres lugares de atrás (izquierdo, derecho y central)."
    },
    "carroceria": {
     "valor": "N/D",
@@ -9615,10 +9700,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-sentra-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -9750,8 +9831,13 @@
     "fuente": "nissan-sentra-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-sentra-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 145,
@@ -9779,8 +9865,9 @@
     "fuente": "nissan-sentra-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La ficha lista cinturones de 3 puntos para los dos de adelante y para los tres lugares de atrás (izquierdo, derecho y central)."
    },
    "carroceria": {
     "valor": "N/D",
@@ -9789,10 +9876,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-sentra-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -9924,8 +10007,13 @@
     "fuente": "nissan-sentra-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-sentra-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 145,
@@ -9953,8 +10041,9 @@
     "fuente": "nissan-sentra-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-sentra-ficha-2026",
+    "nota": "La ficha lista cinturones de 3 puntos para los dos de adelante y para los tres lugares de atrás (izquierdo, derecho y central)."
    },
    "carroceria": {
     "valor": "N/D",
@@ -9963,10 +10052,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-sentra-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -10101,8 +10186,13 @@
     "fuente": "nissan-march-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-march-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-march-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 106,
@@ -10130,8 +10220,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-march-ficha-2026",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras separadas en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -10140,10 +10231,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-march-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -10264,8 +10351,13 @@
     "fuente": "nissan-march-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "nissan-march-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "nissan-march-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 106,
@@ -10293,8 +10385,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "nissan-march-ficha-2026",
+    "nota": "La ficha no da el número directo: marca 3 cabeceras separadas en el asiento trasero, más conductor y copiloto."
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -10303,10 +10396,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "nissan-march-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -10427,8 +10516,13 @@
     "fuente": "kia-k3-sedan-web"
    },
    "motor": {
-    "valor": "1.4 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.4 L",
+    "fuente": "kia-k3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 98,
@@ -10466,10 +10560,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -10596,8 +10686,13 @@
     "fuente": "kia-k3-sedan-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -10635,10 +10730,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -10765,8 +10856,13 @@
     "fuente": "kia-k3-sedan-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -10804,10 +10900,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -10936,8 +11028,13 @@
     "fuente": "kia-k3-sedan-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -10975,10 +11072,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -11107,8 +11200,13 @@
     "fuente": "kia-k3-sedan-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -11146,10 +11244,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -11278,8 +11372,13 @@
     "fuente": "kia-k3-sedan-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -11317,10 +11416,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -11450,8 +11545,13 @@
     "fuente": "kia-k3-hb-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -11489,10 +11589,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -11615,8 +11711,13 @@
     "fuente": "kia-k3-hb-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -11654,10 +11755,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -11780,8 +11877,13 @@
     "fuente": "kia-k3-hb-web"
    },
    "motor": {
-    "valor": "1.6 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 121,
@@ -11819,10 +11921,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -11949,8 +12047,13 @@
     "fuente": "kia-k3-hb-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 150,
@@ -11988,10 +12091,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -12118,8 +12217,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -12157,10 +12261,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -12287,8 +12387,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -12326,10 +12431,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -12456,8 +12557,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -12495,10 +12601,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -12625,8 +12727,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -12664,10 +12771,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -12794,8 +12897,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -12833,10 +12941,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -12966,8 +13070,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -13005,10 +13114,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -13139,8 +13244,13 @@
     "fuente": "kia-k4-sedan-web"
    },
    "motor": {
-    "valor": "1.6 L turbo, 4 cilindros",
+    "valor": "4 cilindros turbo",
     "fuente": "kia-k4-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k4-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 190,
@@ -13178,10 +13288,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -13315,8 +13421,13 @@
     "fuente": "kia-k4-hb-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -13354,10 +13465,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -13481,8 +13588,13 @@
     "fuente": "kia-k4-hb-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "kia-k4-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "kia-k4-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 147,
@@ -13520,10 +13632,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -13648,8 +13756,13 @@
     "fuente": "kia-k4-hb-web"
    },
    "motor": {
-    "valor": "1.6 L turbo, 4 cilindros",
+    "valor": "4 cilindros turbo",
     "fuente": "kia-k4-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "kia-k4-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 190,
@@ -13687,10 +13800,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "kia-k4-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -13818,8 +13927,13 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -13857,10 +13971,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -13983,8 +14093,13 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -14022,10 +14137,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -14148,8 +14259,13 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -14187,10 +14303,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -14313,8 +14425,13 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -14352,10 +14469,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -14478,8 +14591,13 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -14517,10 +14635,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -14644,8 +14758,13 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-sedan-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 141,
@@ -14683,10 +14802,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-sedan-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -14810,8 +14925,13 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -14849,10 +14969,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -14975,8 +15091,13 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -15014,10 +15135,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -15140,8 +15257,13 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 109,
@@ -15179,10 +15301,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -15306,8 +15424,13 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-2-hb-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 141,
@@ -15345,10 +15468,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-2-hb-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -15472,8 +15591,13 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 186,
@@ -15511,10 +15635,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -15644,8 +15764,13 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 186,
@@ -15683,10 +15808,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -15817,8 +15938,13 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 186,
@@ -15856,10 +15982,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -15992,8 +16114,13 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L turbo, 4 cilindros",
+    "valor": "4 cilindros turbo",
     "fuente": "mazda-3-sedan-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 227,
@@ -16031,10 +16158,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-sedan-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -16168,8 +16291,13 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 186,
@@ -16207,10 +16335,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -16341,8 +16465,13 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L, 4 cilindros",
+    "valor": "4 cilindros",
     "fuente": "mazda-3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 186,
@@ -16380,10 +16509,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -16516,8 +16641,13 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "motor": {
-    "valor": "2.5 L turbo, 4 cilindros",
+    "valor": "4 cilindros turbo",
     "fuente": "mazda-3-hb-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "mazda-3-hb-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 227,
@@ -16555,10 +16685,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "mazda-3-hb-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -16695,6 +16821,10 @@
     "valor": "4 cilindros en línea, híbrido",
     "fuente": "lexus-es-ficha"
    },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
    "potencia_hp": {
     "valor": 244,
     "fuente": "lexus-es-ficha",
@@ -16732,10 +16862,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "lexus-es-ficha"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -16864,6 +16990,10 @@
     "valor": "4 cilindros en línea, híbrido",
     "fuente": "lexus-es-ficha"
    },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
    "potencia_hp": {
     "valor": 244,
     "fuente": "lexus-es-ficha",
@@ -16901,10 +17031,6 @@
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
     "fuente": "lexus-es-ficha"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -17031,8 +17157,13 @@
     "fuente": "lexus-is-web"
    },
    "motor": {
-    "valor": "3.5 L V6",
+    "valor": "V6",
     "fuente": "lexus-is-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "fuente": "lexus-is-ficha-2027",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 311,
@@ -17072,10 +17203,6 @@
     "valor": "Gasolina",
     "fuente": "lexus-menu-modelos",
     "nota": "Lexus no lo incluye en su categoría Hybrids y la ficha no menciona motor eléctrico."
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -17199,8 +17326,13 @@
     "fuente": "honda-city-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros i-VTEC",
+    "valor": "4 cilindros i-VTEC",
     "fuente": "honda-city-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 119,
@@ -17240,10 +17372,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "honda-city-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -17363,8 +17491,13 @@
     "fuente": "honda-city-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros i-VTEC",
+    "valor": "4 cilindros i-VTEC",
     "fuente": "honda-city-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 119,
@@ -17404,10 +17537,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "honda-city-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -17528,8 +17657,13 @@
     "fuente": "honda-city-web"
    },
    "motor": {
-    "valor": "1.5 L, 4 cilindros i-VTEC",
+    "valor": "4 cilindros i-VTEC",
     "fuente": "honda-city-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "honda-city-ficha-2026",
+    "nota": "La marca la publica en litros, no en cm³."
    },
    "potencia_hp": {
     "valor": 119,
@@ -17569,10 +17703,6 @@
    "combustible": {
     "valor": "Gasolina",
     "fuente": "honda-city-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": "N/D",
-    "fuente": null
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -17697,7 +17827,11 @@
     "fuente": "honda-civic-web"
    },
    "motor": {
-    "valor": "2.0 L, 4 cilindros i-VTEC",
+    "valor": "4 cilindros i-VTEC",
+    "fuente": "honda-civic-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,993 cm³ (2.0 L)",
     "fuente": "honda-civic-ficha-2027"
    },
    "potencia_hp": {
@@ -17737,10 +17871,6 @@
    },
    "combustible": {
     "valor": "Gasolina",
-    "fuente": "honda-civic-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 1993,
     "fuente": "honda-civic-ficha-2027"
    },
    "velocidad_max_kmh": {
@@ -17864,7 +17994,11 @@
     "fuente": "honda-civic-hev-web"
    },
    "motor": {
-    "valor": "Híbrido de dos motores con 2.0 L, 4 cilindros",
+    "valor": "Híbrido de dos motores, 4 cilindros",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,993 cm³ (2.0 L)",
     "fuente": "honda-civic-hev-ficha-2027"
    },
    "potencia_hp": {
@@ -17905,10 +18039,6 @@
    },
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
-    "fuente": "honda-civic-hev-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 1993,
     "fuente": "honda-civic-hev-ficha-2027"
    },
    "velocidad_max_kmh": {
@@ -18032,7 +18162,11 @@
     "fuente": "honda-civic-hev-web"
    },
    "motor": {
-    "valor": "Híbrido de dos motores con 2.0 L, 4 cilindros",
+    "valor": "Híbrido de dos motores, 4 cilindros",
+    "fuente": "honda-civic-hev-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,993 cm³ (2.0 L)",
     "fuente": "honda-civic-hev-ficha-2027"
    },
    "potencia_hp": {
@@ -18073,10 +18207,6 @@
    },
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
-    "fuente": "honda-civic-hev-ficha-2027"
-   },
-   "cilindrada_cc": {
-    "valor": 1993,
     "fuente": "honda-civic-hev-ficha-2027"
    },
    "velocidad_max_kmh": {
@@ -18203,7 +18333,11 @@
     "fuente": "honda-accord-hev-web"
    },
    "motor": {
-    "valor": "Híbrido de dos motores con 2.0 L, 4 cilindros",
+    "valor": "Híbrido de dos motores, 4 cilindros",
+    "fuente": "honda-accord-hev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1,993 cm³ (2.0 L)",
     "fuente": "honda-accord-hev-ficha-2026"
    },
    "potencia_hp": {
@@ -18244,10 +18378,6 @@
    },
    "combustible": {
     "valor": "Híbrido (gasolina y eléctrico)",
-    "fuente": "honda-accord-hev-ficha-2026"
-   },
-   "cilindrada_cc": {
-    "valor": 1993,
     "fuente": "honda-accord-hev-ficha-2026"
    },
    "velocidad_max_kmh": {

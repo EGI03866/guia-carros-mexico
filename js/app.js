@@ -509,10 +509,24 @@
     return r;
   }
 
+  // Cantidades en pesos: se escriben con comas de miles ($1,250,000).
+  const conComas = n => Math.round(n).toLocaleString("es-MX");
+  const leerPesos = t => Number(String(t).replace(/[^\d]/g, ""));
+  const entradaPesos = (id, k, valor, etiqueta = "") => `<input id="${id}" ${k ? `data-k="${k}"` : ""} data-pesos type="text" inputmode="numeric" autocomplete="off" value="${conComas(valor)}"${etiqueta ? ` aria-label="${etiqueta}"` : ""}>`;
+  // Al escribir, pone las comas sin mover el cursor de lugar.
+  function ponerComas(e) {
+    const dig = e.value.slice(e.selectionStart ?? e.value.length).replace(/\D/g, "").length;
+    const n = e.value.replace(/\D/g, "");
+    e.value = n ? conComas(Number(n)) : "";
+    let pos = e.value.length;
+    for (let quedan = dig; quedan > 0 && pos > 0; pos--) if (/\d/.test(e.value[pos - 1])) quedan--;
+    if (document.activeElement === e) e.setSelectionRange(pos, pos);
+  }
+
   // Un número con su barra: los dos se mueven juntos.
   const campo = (k, texto, { min, max, step, pre = "$", suf = "", ayuda = "" }) => `<div class="campo">
     <label for="s-${k}">${texto}</label>
-    <div class="entrada-num">${pre ? `<span>${pre}</span>` : ""}<input id="s-${k}" data-k="${k}" type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" value="${SIM[k]}">${suf ? `<span>${suf}</span>` : ""}</div>
+    <div class="entrada-num">${pre ? `<span>${pre}</span>` : ""}${pre === "$" ? entradaPesos(`s-${k}`, k, SIM[k]) : `<input id="s-${k}" data-k="${k}" type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" value="${SIM[k]}">`}${suf ? `<span>${suf}</span>` : ""}</div>
     <input type="range" data-k="${k}" min="${min}" max="${max}" step="${step}" value="${Math.min(SIM[k], max)}" aria-label="${texto}">
     ${ayuda ? `<p class="nota">${ayuda}</p>` : ""}</div>`;
 
@@ -539,7 +553,7 @@
       ${campo("precio", "Precio del carro", { min: 100000, max: 4000000, step: 5000 })}
       ${campo("objetivo", "Mensualidad que quisieras pagar", { min: 0, max: 60000, step: 500 })}
       <div class="campo"><label for="s-engancheP">Enganche</label>
-        <div class="fila-entradas"><div class="entrada-num"><span>$</span><input id="s-engancheD" type="number" inputmode="decimal" min="0" step="1000" value="${Math.round(SIM.precio * SIM.engancheP / 100)}" aria-label="Enganche en pesos"></div>
+        <div class="fila-entradas"><div class="entrada-num"><span>$</span>${entradaPesos("s-engancheD", "", SIM.precio * SIM.engancheP / 100, "Enganche en pesos")}</div>
         <div class="entrada-num"><input id="s-engancheP" data-k="engancheP" type="number" inputmode="decimal" min="0" max="90" step="1" value="${SIM.engancheP}"><span>%</span></div></div>
         <input type="range" data-k="engancheP" min="0" max="90" step="1" value="${SIM.engancheP}" aria-label="Enganche en porcentaje">
         <div class="opciones">${[10, 20, 30].map(p => `<button type="button" class="opcion pequena" data-enganche="${p}">${p}%</button>`).join("")}</div></div>
@@ -558,17 +572,18 @@
       </div>
     </div>`;
     const form = $("#simForm");
-    const sincronizar = k => form.querySelectorAll(`[data-k="${k}"]`).forEach(e => { if (document.activeElement !== e) e.value = SIM[k]; });
-    const engancheD = () => { const d = $("#s-engancheD"); if (d && document.activeElement !== d) d.value = Math.round(SIM.precio * SIM.engancheP / 100); };
+    const sincronizar = k => form.querySelectorAll(`[data-k="${k}"]`).forEach(e => { if (document.activeElement !== e) e.value = "pesos" in e.dataset ? conComas(SIM[k]) : SIM[k]; });
+    const engancheD = () => { const d = $("#s-engancheD"); if (d && document.activeElement !== d) d.value = conComas(SIM.precio * SIM.engancheP / 100); };
     const repintar = () => {
       guardarSim(); $("#simRes").innerHTML = resultadosSim(modo);
       const h = $("#simRes .sim-hero"); $("#simMini").innerHTML = `<span>${h.querySelector("span").textContent}</span><b>${h.querySelector("b").textContent}</b>`;
     };
     form.addEventListener("input", e => {
       const t = e.target, k = t.dataset.k;
-      if (k) { const n = Number(t.value); if (t.value === "" || !Number.isFinite(n) || n < 0) return; SIM[k] = n; sincronizar(k); }
+      if ("pesos" in t.dataset) ponerComas(t);
+      if (k) { const n = "pesos" in t.dataset ? leerPesos(t.value) : Number(t.value); if (t.value === "" || !Number.isFinite(n) || n < 0) return; SIM[k] = n; sincronizar(k); }
       if (k === "precio") { SIM.vid = ""; const sel = $("#s-vid"); if (sel) sel.value = ""; }
-      if (t.id === "s-engancheD" && SIM.precio > 0) { SIM.engancheP = Math.min(90, Math.round(Number(t.value) / SIM.precio * 1000) / 10); sincronizar("engancheP"); }
+      if (t.id === "s-engancheD" && SIM.precio > 0) { SIM.engancheP = Math.min(90, Math.round(leerPesos(t.value) / SIM.precio * 1000) / 10); sincronizar("engancheP"); }
       if (t.id === "s-iva") SIM.iva = t.checked;
       if (t.id === "s-vid" && t.value) { SIM.vid = t.value; SIM.precio = num(porId(t.value).precio_lista_mxn); sincronizar("precio"); }
       engancheD(); repintar();

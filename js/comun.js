@@ -93,7 +93,7 @@ const SECCIONES = [
   ]],
   ["Motor y transmisión", [
     ["Motor", "motor"],
-    ["Cilindrada", "cilindrada_cc", { formato: miles, sufijo: " cm³" }],
+    ["Cilindrada", "cilindrada"],
     ["Potencia", "potencia_hp", { sufijo: " hp" }, "mayor"],
     ["Torque", "torque", {}, "mayor"],
     ["Transmisión", "transmision"],
