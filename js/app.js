@@ -472,6 +472,7 @@
         ${razones.length ? `<p class="razones-titulo">Por qué es para ti</p><ul class="razones">${razones.join("")}</ul>` : ""}
         ${cuentas(v)}
         ${x.razones?.length ? `<p class="razones-titulo">Por confirmar en la agencia</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+        ${x.avisos?.length ? `<p class="razones-titulo">Confirma en la agencia</p><ul class="razones">${x.avisos.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
         ${x.mas ? `<p class="nota">Y ${x.mas} ${x.mas === 1 ? "versión más" : "versiones más"} de este modelo también te sirven. Las ves en la ficha.</p>` : ""}
         ${x.faltan?.length ? `<p class="nota">La marca no publica: ${esc([...new Set(x.faltan)].join(", "))}.</p>` : ""}
         <div class="acciones"><a class="boton principal chico" href="${ficha}">Ver el carro</a>${botonComparar(v.id)}${botonGuardar(v.id)}</div>
@@ -491,10 +492,10 @@
   function pantallaTop() {
     pintarBarra();
     const si = [], duda = [], no = [];
-    for (const v of VENTA) { const c = cumple(v, R); (c.estado === "si" ? si : c.estado === "duda" ? duda : no).push({ v, razones: c.razones }); }
+    for (const v of VENTA) { const c = cumple(v, R); (c.estado === "si" ? si : c.estado === "duda" ? duda : no).push({ v, razones: c.razones, avisos: c.avisos }); }
     const puntos = new Map(puntuar([...si, ...duda].map(x => x.v), R).map(x => [x.v.id, x]));
     const orden = ordenDe(leer("orden-top", "")), cmp = orden && compararOrden(orden);
-    const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones })).sort((a, b) => cmp ? cmp(a.v, b.v) : b.puntos - a.puntos);
+    const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones, avisos: x.avisos })).sort((a, b) => cmp ? cmp(a.v, b.v) : b.puntos - a.puntos);
     const top = unoPorModelo(ord(si)), porConfirmar = unoPorModelo(ord(duda));
     const w = pesosCriterios(R);
     const criterios = Object.entries(w).sort((a, b) => b[1] - a[1]).map(([c]) => CRITERIOS[c].texto);

@@ -215,7 +215,11 @@ function cumple(v, r) {
   if (r.tipo?.length) revisa(r.tipo.includes(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}.`, "La marca no dice el tipo de carrocería.");
   if (r.combustible?.length) revisa(r.combustible.includes(familiaCombustible(v)), esND(v.combustible), `Usa ${familiaCombustible(v)?.toLowerCase()}.`, "La marca no dice el combustible.");
   if (r.marca?.length && !r.marca.includes(v.marca)) no.push(`Es ${v.marca}.`);
-  if (r.pasajeros) revisa(num(v.pasajeros) >= Number(r.pasajeros), num(v.pasajeros) == null, `Es para ${num(v.pasajeros)} personas.`, "La marca no publica para cuántas personas es.");
+  // Sedanes, hatchbacks y SUVs sin el dato de pasajeros no se quedan fuera si pides 5 o menos: pasan con aviso.
+  const avisos = [];
+  if (r.pasajeros && num(v.pasajeros) == null && Number(r.pasajeros) <= 5 && ["Sedán", "Hatchback", "SUV"].includes(valor(v.carroceria)))
+    avisos.push("La marca no publica para cuántas personas es.");
+  else if (r.pasajeros) revisa(num(v.pasajeros) >= Number(r.pasajeros), num(v.pasajeros) == null, `Es para ${num(v.pasajeros)} personas.`, "La marca no publica para cuántas personas es.");
   if (r.transmision?.length) revisa(r.transmision.includes(familiaTransmision(v)), esND(v.transmision), `Es ${familiaTransmision(v)?.toLowerCase()}.`, "La marca no dice la transmisión.");
   if (r.traccion?.length) revisa(r.traccion.includes(familiaTraccion(v)), !familiaTraccion(v), `Tracción ${familiaTraccion(v)?.toLowerCase()}.`, "La marca no dice la tracción.");
   for (const d of r.deportivo || []) {
@@ -232,9 +236,9 @@ function cumple(v, r) {
     else if (e === "pantalla10") revisa(num(v.pantalla_pulg) >= 10, num(v.pantalla_pulg) == null, `Su pantalla es de ${num(v.pantalla_pulg)}".`, "La marca no publica el tamaño de pantalla.");
     else revisa(tiene(v[e]), esND(v[e]), `${n}: ${valor(v[e]) === "No aparece" ? "no aparece en la ficha" : valor(v[e])?.toLowerCase()}.`, `${n}: la marca no lo publica.`);
   }
-  if (no.length) return { estado: "no", razones: no };
-  if (duda.length) return { estado: "duda", razones: duda };
-  return { estado: "si", razones: [] };
+  if (no.length) return { estado: "no", razones: no, avisos };
+  if (duda.length) return { estado: "duda", razones: duda, avisos };
+  return { estado: "si", razones: [], avisos };
 }
 
 // ---------- 8. Puntaje para ordenar el top ----------
