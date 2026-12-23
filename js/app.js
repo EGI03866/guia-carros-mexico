@@ -44,6 +44,8 @@
     sig: ic('<path d="m9 18 6-6-6-6"/>'),
     abajo: ic('<path d="m6 9 6 6 6-6"/>'),
     lista: ic('<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'),
+    ajustes: ic('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>'),
+    catalogo: ic('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'),
     credito: ic('<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h4"/>'),
   };
 
@@ -89,7 +91,7 @@
   }
   function dibujo(v, pintura, clase = "") {
     const t = FORMAS[valor(v?.carroceria)] ? valor(v.carroceria) : "Sedán";
-    const f = FORMAS[t], p = pintura || pinturaDe(v?.modelo_id || v?.id || t), [c1, c2, c3] = PINTURAS[p];
+    const f = FORMAS[t], p = pintura || "plata", [c1, c2, c3] = PINTURAS[p];
     const fondoCarro = Number(f.cuerpo.match(/^M\d+ (\d+)/)[1]);
     const r = f.arco - 5, cy = fondoCarro - 4, suelo = cy + r;
     const g = `p-${p}`, clip = `c-${t}`, k = `k-${t}`;
@@ -122,11 +124,11 @@
       ${f.ruedas.map(x => rueda(x, cy, r)).join("")}
     </svg>`;
   }
-  const HERO = dibujo({ carroceria: { valor: "Sedán" } }, "plata", "hero-carro");
+
   function imagen(v, extra = "") {
     if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
       <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}, Wikimedia Commons</p>`;
-    return `<div class="imagen">${dibujo(v)}${extra}<span class="dibujo-aviso">Dibujo de referencia</span></div>`;
+    return `<div class="imagen">${dibujo(v)}${extra}<span class="dibujo-aviso">Dibujo: aún sin foto</span></div>`;
   }
 
   // ---------- Avisos cortos ----------
@@ -157,15 +159,21 @@
   // ---------- Barra de arriba y menú de abajo ----------
   const barra = document.getElementById("barra");
   const menu = document.getElementById("menu");
+  const navSup = document.getElementById("navSup");
+  const LOGO = `<a class="logo" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#e1301f"/><path d="M7.5 21a8.5 8.5 0 1 1 17 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16 21l5-6.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="21" r="2.2" fill="#fff"/></svg><b>Guía de carros</b><span>México</span></a>`;
   function pintarBarra(titulo, atras) {
     barra.innerHTML = titulo
       ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>`
-      : `<a class="logo" href="#/">Guía de carros<span>México</span></a><a class="barra-link" href="#/catalogo">Catálogo</a>`;
+      : `${LOGO}<a class="barra-link" href="#/catalogo">Catálogo</a>`;
   }
   function pintarMenu(actual = menu.dataset.actual) {
     menu.dataset.actual = actual || "";
     const items = [["inicio", "#/", "Buscar", ICONOS.buscar, 0], ["top", "#/top", "Mi top", ICONOS.top, 0],
       ["simulador", "#/simulador", "Crédito", ICONOS.credito, 0], ["comparar", "#/comparar", "Comparar", ICONOS.comparar, SEL.length], ["guardados", "#/guardados", "Guardados", ICONOS.guardar, FAV.length]];
+    // En computadora el mismo menú va arriba, con el botón principal al final.
+    if (navSup) navSup.innerHTML = [["catalogo", "#/catalogo", "Catálogo", ICONOS.catalogo, 0], ...items.slice(1)].map(([k, href, t, i, n]) =>
+      `<a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a>`).join("")
+      + `<a class="cta" href="#/preguntas/1">${ICONOS.ajustes}Encontrar mi carro</a>`;
     menu.innerHTML = `<ul>${items.map(([k, href, t, i, n]) => `<li><a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a></li>`).join("")}</ul>`;
   }
 
@@ -296,62 +304,72 @@
     const tipos = opcionesDeDatos("tipo", VENTA).filter(([, , c]) => c);
     const marcas = [...new Set(VENTA.map(v => v.marca))].sort().map(m => {
       const vs = VENTA.filter(v => v.marca === m);
-      return { m, modelos: new Set(vs.map(v => v.modelo_id)).size, versiones: vs.length, desde: precioDesde(vs) };
+      return { m, modelos: new Set(vs.map(v => v.modelo_id)).size, desde: precioDesde(vs) };
     });
-    const pasos = [["Contesta", "Presupuesto, uso, tipo, equipo y lo que más te importa. Puedes saltar lo que no te importe."],
-      ["Revisa tu top", "Cada carro dice por qué quedó en su lugar y qué datos no publica la marca."],
-      ["Compara", "Hasta 3 versiones lado a lado, con la fuente oficial de cada dato."]];
+    const modelos = new Set(VENTA.map(v => v.modelo_id)).size;
+    // Foto de portada: la primera de esta lista que tenga foto.
+    const portada = ["bmw-m2-2027", "toyota-supra-2026", "mazda-mx5-2027"].map(m => VS.find(v => v.modelo_id === m && v.foto?.url)).find(Boolean) || VS.find(v => v.foto?.url);
+    const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
+    const herramientas = [
+      ["destacada", "#/preguntas/1", ICONOS.ajustes, hay ? "Seguir el cuestionario" : "Encontrar mi carro", "Contesta qué buscas y te damos tu top, con el porqué de cada lugar."],
+      ["", "#/catalogo", ICONOS.catalogo, "Ver catálogo", `Los ${GRUPOS.size} modelos con su ficha técnica completa.`],
+      ["", "#/comparar", ICONOS.comparar, "Comparar", "Hasta 3 versiones lado a lado; se marca cuál gana en cada dato."],
+      ["", "#/simulador", ICONOS.credito, "Simulador de crédito", "Cuánto carro te alcanza o cuánto pagarías al mes."],
+    ];
     app.innerHTML = `<div class="contenedor pantalla">
-      <section class="hero">
+      <section class="hero franja">
+        <div class="hero-foto">${portada ? `<img src="${esc(portada.foto.url)}" alt="${esc(nombreVersion(portada))}">` : ""}</div>
         <div class="hero-texto">
-          <h1>Elige tu próximo carro con datos oficiales</h1>
-          <p class="entrada">Precios de lista, fichas técnicas y equipo de las páginas de cada marca en México. Si un dato no se publica, lo decimos.</p>
-          <form class="buscador" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="Busca un modelo, p. ej. Corolla" autocomplete="off"></form>
+          <h1>¿Qué carro nuevo te conviene comprar?</h1>
+          <p class="entrada">Contesta unas preguntas y te mostramos, en orden, las versiones que se venden en México que van con lo que buscas. Cada precio y cada dato técnico sale de la página oficial de la marca.</p>
           <div class="fila-botones">
             <a class="boton principal" href="#/preguntas/1">${hay ? "Seguir el cuestionario" : "Encontrar mi carro"}</a>
             <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver catálogo"}</a>
           </div>
-        </div>
-        ${HERO}
-        <p class="meta">Precios revisados al ${esc(fecha)} · ${VENTA.length} versiones · ${marcas.length} marcas</p>
-      </section>
-
-      <section class="seccion">
-        <h2>Cómo funciona</h2>
-        <div class="pasos">${pasos.map(([t, d]) => `<div><h3>${t}</h3><p>${d}</p></div>`).join("")}</div>
-      </section>
-
-      <section class="seccion">
-        <div class="seccion-titulo"><h2>Por tipo</h2><a href="#/catalogo">Ver todo</a></div>
-        <div class="tipos">${tipos.map(([t, , c]) => `<a class="tipo" href="#/tipo/${encodeURIComponent(t)}"><span><b>${esc(t)}</b><span>${c} ${c === 1 ? "versión" : "versiones"}</span></span><span class="mini">${dibujo({ carroceria: { valor: t } })}</span></a>`).join("")}</div>
-      </section>
-
-      <section class="seccion">
-        <h2>Por marca</h2>
-        <div class="marcas">${marcas.map(x => `<a class="marca-fila" href="#/catalogo/${encodeURIComponent(x.m)}">
-          <span><b>${esc(x.m)}</b><span>${x.modelos} ${x.modelos === 1 ? "modelo" : "modelos"} · ${x.versiones} ${x.versiones === 1 ? "versión" : "versiones"}</span></span>
-          <span class="desde">${x.desde ? "desde <b>" + pesos(x.desde) + "</b>" : ""}</span></a>`).join("")}</div>
-      </section>
-
-      <section class="seccion">
-        <div class="seccion-titulo"><h2>Simulador de crédito</h2><a href="#/simulador">Abrir</a></div>
-        <div class="pasos">
-          <div><h3><a href="#/simulador/capacidad">¿Cuánto me alcanza?</a></h3><p>Con tu mensualidad, enganche, tasa y plazo, te dice el precio máximo del carro.</p></div>
-          <div><h3><a href="#/simulador/mensualidad">¿Cuánto pagaría al mes?</a></h3><p>Elige un carro de la guía y ve tu mensualidad, qué tanto se aleja de tu meta y qué cambiar.</p></div>
+          <dl class="cifras">
+            <div><dt>versiones a la venta</dt><dd>${VENTA.length}</dd></div>
+            <div><dt>modelos</dt><dd>${modelos}</dd></div>
+            <div><dt>marcas</dt><dd>${marcas.length}</dd></div>
+          </dl>
+          <p class="hero-pie">Precios revisados el ${esc(fecha)}.${portada ? ` Foto: ${esc(portada.marca + " " + portada.modelo)}, de ${esc(portada.foto.autor)}, ${esc(portada.foto.licencia)}, Wikimedia Commons.` : ""}</p>
         </div>
       </section>
 
-      <section class="seccion confianza">
-        <h2>De dónde salen los datos</h2>
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Qué puedes hacer aquí</h2></div>
+        <div class="herramientas">${herramientas.map(([c, href, i, t, d]) => `<a class="herramienta ${c}" href="${href}"><span class="ico">${i}</span><b>${t}</b><span>${d}</span>${ICONOS.sig}</a>`).join("")}</div>
+      </section>
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Cómo funciona</h2></div>
         <div class="pasos">
-          <div><h3>Solo fuentes oficiales</h3><p>Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para pruebas de choque.</p></div>
-          <div><h3>Cada dato con su fuente</h3><p>En las fichas, el número entre corchetes lleva al documento de donde salió.</p></div>
-          <div><h3>Sin inventar</h3><p>Si la marca no lo publica, sale como N/D.</p></div>
+          <div><h3>Contesta lo que te importa</h3><p>Presupuesto, para qué lo usas, tipo, combustible, marca y equipo. Lo que no te importe, te lo saltas.</p></div>
+          <div><h3>Revisa tu top</h3><p>Cada carro dice por qué quedó en su lugar y qué datos no publica la marca, para que preguntes en la agencia.</p></div>
+          <div><h3>Compara y calcula</h3><p>Pon tus favoritos lado a lado y calcula la mensualidad antes de ir a la agencia.</p></div>
+        </div>
+      </section>
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Por tipo de carro</h2><a href="#/catalogo">Ver todos</a></div>
+        <div class="tipos">${tipos.map(([t, , c]) => { const f = fotoDe(t); return `<a class="tipo" href="#/tipo/${encodeURIComponent(t)}"><span class="mini">${f ? `<img src="${esc(f.foto.url)}" alt="" loading="lazy">` : dibujo({ carroceria: { valor: t } })}</span><span><b>${esc(t)}</b><small>${c} ${c === 1 ? "versión" : "versiones"}</small></span></a>`; }).join("")}</div>
+      </section>
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Por marca</h2></div>
+        <div class="marcas">${marcas.map(x => `<a class="marca-fila" href="#/catalogo/${encodeURIComponent(x.m)}"><b>${esc(x.m)}</b>
+          <span>${x.modelos} ${x.modelos === 1 ? "modelo" : "modelos"}</span><span class="desde">${x.desde ? "desde <b>" + pesos(x.desde) + "</b>" : ""}</span></a>`).join("")}</div>
+      </section>
+
+      <section class="confianza franja">
+        <div class="seccion-titulo"><h2>Datos de las marcas, no opiniones</h2><p>Esta guía no vende carros ni cobra a las marcas. Solo junta lo que cada una publica.</p></div>
+        <div class="puntos-confianza">
+          <div><i>${Object.keys(DATOS.fuentes).length}</i><b>documentos oficiales</b><p>Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para las pruebas de choque.</p></div>
+          <div><i>[1]</i><b>Cada dato con su fuente</b><p>En las fichas, el número entre corchetes lleva al documento de donde salió.</p></div>
+          <div><i>N/D</i><b>Sin inventar</b><p>Si la marca no publica un dato, sale como N/D en lugar de adivinarlo.</p></div>
         </div>
       </section>
       ${hay ? '<button type="button" class="boton texto" data-accion="borrar">Borrar mis respuestas y empezar de cero</button>' : ""}
     </div>`;
-    $("#buscarInicio").addEventListener("submit", e => { e.preventDefault(); location.hash = "#/catalogo/" + encodeURIComponent(e.target.q.value.trim()); });
   }
 
   // ---------- Top ----------
@@ -453,12 +471,16 @@
       return `<div><dt>${esc(nombre)}</dt><dd>${mostrarDato(d, op)}${refs.marca(d)}${d?.nota ? `<span class="dato-nota">${esc(d.nota)}</span>` : ""}</dd></div>`;
     };
     const otros = [...GRUPOS.entries()].filter(([m, g]) => m !== base.modelo_id && g[0].marca === base.marca && g[0].modelo === base.modelo);
+    const cifra = (t, d, suf = "", f) => `<div><dt>${t}</dt><dd>${num(d) != null ? (f ? f(num(d)) : num(d)) + suf : esND(d) || !d ? '<span class="nd">N/D</span>' : esc(valor(d))}</dd></div>`;
     app.innerHTML = `<div class="contenedor pantalla">
+      <div class="ficha-arriba">
       <div class="carro portada">${imagen(v)}</div>
+      <div class="ficha-lado">
       <div class="encabezado">
         <h1>${esc(titulo)}</h1>
         ${desde ? `<p class="precio-chico">Desde ${pesos(desde)}</p>` : ""}
         ${pausadas.length ? `<p class="aviso">${pausadas.length === vs.length ? "Ya no se vende en agencia." : `${pausadas.length} de ${vs.length} versiones ya no se venden en agencia.`}${[...new Set(pausadas.flatMap(x => x.estado_fuente || []))].map(c => refs.marcaClave(c)).join("")}</p>` : ""}
+        <dl class="ficha-cifras">${cifra("Potencia", v.potencia_hp, " hp")}${cifra("Rendimiento combinado", v.rendimiento_combinado_kml, " km/l")}${cifra("Pasajeros", v.pasajeros)}${cifra("Transmisión", v.transmision)}</dl>
       </div>
       ${vs.length > 1 ? `<nav class="versiones" aria-label="Versiones">${vs.map(x => `<a class="opcion pequena" href="#/ficha/${esc(mid)}/${esc(x.id)}" ${x.id === v.id ? 'aria-current="true"' : ""}>${esc(etiqueta(x))}${enPausa(x) ? " · pausa" : ""}</a>`).join("")}</nav>` : ""}
       <div class="tarjeta relleno">
@@ -469,6 +491,8 @@
         <div class="acciones">${enPausa(v) ? "" : botonComparar(v.id, true)}${botonGuardar(v.id, true)}
           ${!enPausa(v) && num(v.precio_lista_mxn) != null ? `<a class="boton chico" href="#/simulador/mensualidad/${esc(v.id)}">Simular crédito</a>` : ""}
           ${venta.length > 1 ? `<button type="button" class="boton chico texto" data-accion="comparar-versiones" data-mid="${esc(mid)}">Comparar versiones</button>` : ""}</div>
+      </div>
+      </div>
       </div>
       ${SECCIONES.map(([nombre, filas], i) => {
         const nd = filas.filter(([, c]) => esND(v[c])).length;
