@@ -1346,6 +1346,46 @@
    "titulo": "Infiniti México: catálogo QX80 2026 (PDF)",
    "url": "https://www.infiniti.mx/content/dam/Infiniti/infinitilatam/brochuresMX/QX80/2026/Catalogo_QX80.pdf",
    "consultado": "2026-12-23"
+  },
+  "acura-adx-web": {
+   "titulo": "Acura México: ADX 2026",
+   "url": "https://www.honda.mx/acura/adx",
+   "consultado": "2026-12-23"
+  },
+  "acura-adx-catalogo-2026": {
+   "titulo": "Acura México: catálogo ADX 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_ADX_2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "acura-rdx-web": {
+   "titulo": "Acura México: RDX 2026",
+   "url": "https://www.honda.mx/acura/rdx",
+   "consultado": "2026-12-23"
+  },
+  "acura-rdx-catalogo-2026": {
+   "titulo": "Acura México: catálogo RDX 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_RDX_2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "acura-mdx-web": {
+   "titulo": "Acura México: MDX 2026",
+   "url": "https://www.honda.mx/acura/mdx",
+   "consultado": "2026-12-23"
+  },
+  "acura-mdx-catalogo-2026": {
+   "titulo": "Acura México: catálogo MDX 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_MDX_2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "acura-mdx-type-s-web": {
+   "titulo": "Acura México: MDX Type S 2026",
+   "url": "https://www.honda.mx/acura/mdx-type-s",
+   "consultado": "2026-12-23"
+  },
+  "acura-mdx-type-s-catalogo-2026": {
+   "titulo": "Acura México: catálogo MDX Type S 2026 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/acura/Brochure_MDX_Types_2026.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -52626,6 +52666,1040 @@
    "vestiduras": {
     "valor": "Piel",
     "fuente": "acura-tlx-catalogo-2025"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-adx-2026-advance",
+   "modelo_id": "acura-adx-2026",
+   "marca": "Acura",
+   "modelo": "ADX",
+   "version": "Advance",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 909900,
+    "fuente": "acura-adx-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo VTEC",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "1,498 cm³ (1.5 L)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 190,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "torque": {
+    "valor": 179,
+    "fuente": "acura-adx-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD, E-DPS)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Acura no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "acura-adx-web",
+    "nota": "Acura la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1647,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 53,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el largo."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el ancho."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica la altura."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2655,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 656,
+    "nota": "Volumen máximo de carga de la cajuela.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "235/45 R19",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multi-link, independientes",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina y de rodilla (conductor y copiloto)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Mitigación de Colisión con Frenado (CMBS).",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de cámaras de visión 360°.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-adx-2026-a-spec",
+   "modelo_id": "acura-adx-2026",
+   "marca": "Acura",
+   "modelo": "ADX",
+   "version": "A-SPEC",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo da un precio de promoción de $849,900 para la A-SPEC, que ya incluye un bono de $100,000."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo VTEC",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "1,498 cm³ (1.5 L)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 190,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "torque": {
+    "valor": 179,
+    "fuente": "acura-adx-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD, E-DPS)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Acura no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "acura-adx-web",
+    "nota": "Acura la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1647,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 53,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el largo."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el ancho."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica la altura."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2655,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 656,
+    "nota": "Volumen máximo de carga de la cajuela.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "235/45 R19",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multi-link, independientes",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina y de rodilla (conductor y copiloto)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Mitigación de Colisión con Frenado (CMBS).",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de cámaras de visión 360°.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel con Ultrasuede",
+    "fuente": "acura-adx-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-rdx-2026-advance",
+   "modelo_id": "acura-rdx-2026",
+   "marca": "Acura",
+   "modelo": "RDX",
+   "version": "Advance",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1209900,
+    "fuente": "acura-rdx-web",
+    "nota": "Precio de la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo VTEC",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "1,996 cm³ (2.0 L)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 261,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "torque": {
+    "valor": 280,
+    "fuente": "acura-rdx-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (SH-AWD)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Acura no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "acura-rdx-web",
+    "nota": "Acura la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1849,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 4766,
+    "nota": "Con portaplaca.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1926,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1668,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2750,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 835,
+    "nota": "Volumen máximo de la cajuela; 1,668 L con la 2ª fila reclinada.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "235/55 R19",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa; delantera McPherson, trasera multi-link",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla (conductor y copiloto)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "CMBS con detección de peatón.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de cámaras de visión 360°.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 10.2,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel perforada",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-rdx-2026-a-spec",
+   "modelo_id": "acura-rdx-2026",
+   "marca": "Acura",
+   "modelo": "RDX",
+   "version": "A-SPEC",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1234900,
+    "fuente": "acura-rdx-web",
+    "nota": "Precio de la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo VTEC",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "1,996 cm³ (2.0 L)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 261,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "torque": {
+    "valor": 280,
+    "fuente": "acura-rdx-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (SH-AWD)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Acura no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "acura-rdx-web",
+    "nota": "Acura la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1861,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 4766,
+    "nota": "Con portaplaca.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1926,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1668,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2750,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 835,
+    "nota": "Volumen máximo de la cajuela; 1,668 L con la 2ª fila reclinada.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "255/45 R20",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa; delantera McPherson, trasera multi-link",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla (conductor y copiloto)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "CMBS con detección de peatón.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de cámaras de visión 360°.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 10.2,
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel perforada con Alcantara",
+    "fuente": "acura-rdx-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-mdx-2026-advance",
+   "modelo_id": "acura-mdx-2026",
+   "marca": "Acura",
+   "modelo": "MDX",
+   "version": "Advance",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1633900,
+    "fuente": "acura-mdx-web",
+    "nota": "Precio de la página."
+   },
+   "motor": {
+    "valor": "V6 i-VTEC",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3,471 cm³ (3.5 L)",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 290,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "torque": {
+    "valor": 267,
+    "fuente": "acura-mdx-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (SH-AWD)",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Acura no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "acura-mdx-web",
+    "nota": "Acura la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2078,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5054,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 2000,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1724,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2890,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 461.6,
+    "nota": "Detrás de la 3ª fila; 2,690 L detrás de la 1ª fila.",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "255/50 R20",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa; delantera doble horquilla, trasera multi-link",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales y de cortina",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "CMBS con prevención de colisión de transeúntes.",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de cámaras de visión 360°.",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (panorámico)",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel premium",
+    "fuente": "acura-mdx-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "acura-mdx-type-s-2026-type-s",
+   "modelo_id": "acura-mdx-type-s-2026",
+   "marca": "Acura",
+   "modelo": "MDX Type S",
+   "version": "Type S",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1883900,
+    "fuente": "acura-mdx-type-s-web",
+    "nota": "Precio de la página."
+   },
+   "motor": {
+    "valor": "V6 turbo",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "2,997 cm³ (3.0 L)",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 350,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "torque": {
+    "valor": 343,
+    "fuente": "acura-mdx-type-s-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (SH-AWD)",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Acura no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "acura-mdx-type-s-web",
+    "nota": "Acura la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2194,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5061,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 2000,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1724,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2890,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 461.6,
+    "nota": "Detrás de la 3ª fila; 2,690 L detrás de la 1ª fila.",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "275/40 R21",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Neumática adaptativa; delantera doble horquilla, trasera multi-link",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales, de cortina y de rodilla del conductor",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "CMBS con prevención de colisión de transeúntes.",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de cámaras de visión 360°.",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (panorámico)",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel premium",
+    "fuente": "acura-mdx-type-s-catalogo-2026"
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
