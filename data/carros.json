@@ -2126,6 +2126,11 @@
    "titulo": "Chevrolet México: tabla de precios captiva-hibrida 2026 (GM México)",
    "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/captiva-hibrida/CHCAP02/precios.html",
    "consultado": "2026-12-23"
+  },
+  "nissan-xtrail-epower-precios": {
+   "titulo": "Nissan México: X-Trail e-POWER, precios y versiones",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/x-trail-e-power.html",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -14284,8 +14289,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "gm-precios-traverse",
+    "nota": "La tabla de precios oficial nombra la versión «LT (7 Pasajeros)»."
    },
    "carroceria": {
     "valor": "SUV",
@@ -24863,9 +24869,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El precio se carga desde un servidor de Nissan que no pudimos consultar."
+    "valor": 751990,
+    "fuente": "nissan-xtrail-epower-precios",
+    "nota": "Precio «desde» de la versión en la sección «Precios y versiones» de Nissan México."
    },
    "motor": {
     "valor": "3 cilindros, turbo + motor eléctrico (e-POWER)",
@@ -25041,9 +25047,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El precio se carga desde un servidor de Nissan que no pudimos consultar."
+    "valor": 899990,
+    "fuente": "nissan-xtrail-epower-precios",
+    "nota": "Precio «desde» de la versión en la sección «Precios y versiones» de Nissan México."
    },
    "motor": {
     "valor": "3 cilindros, turbo + motor eléctrico (e-POWER)",
