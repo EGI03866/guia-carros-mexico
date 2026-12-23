@@ -5,7 +5,7 @@
   "toyota-gr-yaris-web": {
    "titulo": "Toyota México: GR Yaris",
    "url": "https://www.toyota.mx/modelos/gr/gr-yaris/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-gr-yaris-ficha-2027": {
    "titulo": "Toyota México: ficha técnica GR Yaris 2027 (PDF, act. sept 2026)",
@@ -140,7 +140,7 @@
   "toyota-yaris-sedan-web": {
    "titulo": "Toyota México: Yaris Sedán",
    "url": "https://www.toyota.mx/modelos/sedanes-y-hatchbacks/yaris-sedan/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-yaris-sedan-ficha-2026": {
    "titulo": "Toyota México: ficha técnica Yaris Sedán 2026 (PDF, act. agosto 2025)",
@@ -150,7 +150,7 @@
   "toyota-yaris-hb-web": {
    "titulo": "Toyota México: Yaris Hatchback",
    "url": "https://www.toyota.mx/modelos/sedanes-y-hatchbacks/yaris-hatchback/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-yaris-hb-ficha-2026": {
    "titulo": "Toyota México: ficha técnica Yaris Hatchback 2026 (PDF, act. agosto 2026)",
@@ -160,7 +160,7 @@
   "toyota-corolla-web": {
    "titulo": "Toyota México: Corolla",
    "url": "https://www.toyota.mx/modelos/sedanes-y-hatchbacks/corolla/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-corolla-ficha-2027": {
    "titulo": "Toyota México: ficha técnica Corolla 2027 (PDF, act. sept 2026)",
@@ -170,7 +170,7 @@
   "toyota-yaris-sedan-hev-web": {
    "titulo": "Toyota México: Yaris Sedán HEV",
    "url": "https://www.toyota.mx/modelos/hibridos/yaris-sedan-hev/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-yaris-sedan-hev-ficha-2026": {
    "titulo": "Toyota México: ficha técnica Yaris Sedán HEV 2026 (PDF, act. agosto 2025)",
@@ -180,7 +180,7 @@
   "toyota-corolla-hev-web": {
    "titulo": "Toyota México: Corolla HEV",
    "url": "https://www.toyota.mx/modelos/hibridos/corolla-hev/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-corolla-hev-ficha-2027": {
    "titulo": "Toyota México: ficha técnica Corolla HEV 2027 (PDF, act. sept 2026)",
@@ -190,7 +190,7 @@
   "toyota-camry-hev-web": {
    "titulo": "Toyota México: Camry HEV",
    "url": "https://www.toyota.mx/modelos/hibridos/camry-hev/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-camry-hev-ficha-2026": {
    "titulo": "Toyota México: ficha técnica Camry HEV 2026 (PDF, act. agosto 2025)",
@@ -200,7 +200,7 @@
   "toyota-prius-web": {
    "titulo": "Toyota México: Prius",
    "url": "https://www.toyota.mx/modelos/hibridos/prius/",
-   "consultado": "2026-12-22"
+   "consultado": "2026-12-23"
   },
   "toyota-prius-ficha-2027": {
    "titulo": "Toyota México: ficha técnica Prius 2027 (PDF, act. sept 2026)",
@@ -775,8 +775,9 @@
     "fuente": "toyota-gr-yaris-ficha-2027"
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 13.8,
+    "fuente": "toyota-gr-yaris-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 4,
@@ -10926,8 +10927,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 20.1,
+    "fuente": "toyota-yaris-sedan-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -11090,8 +11092,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 18.54,
+    "fuente": "toyota-yaris-sedan-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -11254,8 +11257,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 20.1,
+    "fuente": "toyota-yaris-sedan-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -11418,8 +11422,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 18.54,
+    "fuente": "toyota-yaris-sedan-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -11582,8 +11587,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 18.54,
+    "fuente": "toyota-yaris-sedan-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -11748,8 +11754,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 19.22,
+    "fuente": "toyota-yaris-hb-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -11913,8 +11920,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 18.13,
+    "fuente": "toyota-yaris-hb-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -12078,8 +12086,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 19.22,
+    "fuente": "toyota-yaris-hb-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -12246,8 +12255,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 29.4,
+    "fuente": "toyota-yaris-sedan-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -12418,8 +12428,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 19.14,
+    "fuente": "toyota-corolla-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -12585,8 +12596,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 19.14,
+    "fuente": "toyota-corolla-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -12752,8 +12764,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 19.14,
+    "fuente": "toyota-corolla-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -12921,8 +12934,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 19.14,
+    "fuente": "toyota-corolla-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -13092,8 +13106,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 31.31,
+    "fuente": "toyota-corolla-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -13261,8 +13276,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 31.31,
+    "fuente": "toyota-corolla-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -13433,8 +13449,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 27.26,
+    "fuente": "toyota-camry-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -13611,8 +13628,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 27.26,
+    "fuente": "toyota-camry-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -13790,8 +13808,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 27.26,
+    "fuente": "toyota-camry-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -13969,8 +13988,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 27.26,
+    "fuente": "toyota-camry-hev-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -14152,8 +14172,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 31.12,
+    "fuente": "toyota-prius-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
@@ -14331,8 +14352,9 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 31.12,
+    "fuente": "toyota-prius-web",
+    "nota": "Rendimiento de combustible que publica Toyota en la página del modelo."
    },
    "pasajeros": {
     "valor": 5,
