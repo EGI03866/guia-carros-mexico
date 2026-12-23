@@ -1316,6 +1316,36 @@
    "titulo": "Jeep México: Grand Wagoneer L 2027",
    "url": "https://www.jeep.com.mx/grand-wagoneer-l.html",
    "consultado": "2026-12-23"
+  },
+  "infiniti-qx60-web": {
+   "titulo": "Infiniti México: QX60",
+   "url": "https://www.infiniti.mx/vehiculos/qx60.html",
+   "consultado": "2026-12-23"
+  },
+  "infiniti-qx60-catalogo-2026": {
+   "titulo": "Infiniti México: catálogo QX60 2026 (PDF)",
+   "url": "https://www.infiniti.mx/content/dam/Infiniti/infinitilatam/brochuresMX/QX60/2026/Catalogo_QX60.pdf",
+   "consultado": "2026-12-23"
+  },
+  "infiniti-qx65-web": {
+   "titulo": "Infiniti México: Nueva QX65 2027",
+   "url": "https://www.infiniti.mx/vehiculos/qx65.html",
+   "consultado": "2026-12-23"
+  },
+  "infiniti-qx65-catalogo-2027": {
+   "titulo": "Infiniti México: catálogo QX65 2027 (PDF)",
+   "url": "https://www.infiniti.mx/content/dam/Infiniti/infinitilatam/brochuresMX/QX65/2027/QX65_Catalogo_Final.pdf",
+   "consultado": "2026-12-23"
+  },
+  "infiniti-qx80-web": {
+   "titulo": "Infiniti México: QX80",
+   "url": "https://www.infiniti.mx/vehiculos/qx80.html",
+   "consultado": "2026-12-23"
+  },
+  "infiniti-qx80-catalogo-2026": {
+   "titulo": "Infiniti México: catálogo QX80 2026 (PDF)",
+   "url": "https://www.infiniti.mx/content/dam/Infiniti/infinitilatam/brochuresMX/QX80/2026/Catalogo_QX80.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -50072,6 +50102,2023 @@
    "vestiduras": {
     "valor": "Piel",
     "fuente": "jeep-grand-wagoneer-l-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx60-2026-luxe-awd",
+   "modelo_id": "infiniti-qx60-2026",
+   "marca": "Infiniti",
+   "modelo": "QX60",
+   "version": "Luxe AWD",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1279900,
+    "fuente": "infiniti-qx60-web",
+    "nota": "Precio de lista de la página."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 279,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "infiniti-qx60-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.7,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "nota": "El catálogo dice 6 o 7 pasajeros; la Autograph es la de asientos tipo capitán.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx60-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el peso."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.5,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5031,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1981,
+    "nota": "Medida del dibujo del catálogo.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1770,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2900,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo solo publica 2,135 L con la segunda y tercera fila dobladas."
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "255/55 R20",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo, independientes",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice frenos ABS pero no de qué tipo."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales delanteras y de cortina para las tres filas",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Predicción y Frenado Inteligente de Colisión Frontal.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Espejo retrovisor inteligente con cámara trasera.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control Crucero Inteligente (ICC) y ProPILOT Assist.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "TailorFit (sintética)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx60-2026-sensory-awd",
+   "modelo_id": "infiniti-qx60-2026",
+   "marca": "Infiniti",
+   "modelo": "QX60",
+   "version": "Sensory AWD",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1399900,
+    "fuente": "infiniti-qx60-web",
+    "nota": "Precio de lista de la página."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 279,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "infiniti-qx60-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.7,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "nota": "El catálogo dice 6 o 7 pasajeros; la Autograph es la de asientos tipo capitán.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx60-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el peso."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.5,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5031,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1981,
+    "nota": "Medida del dibujo del catálogo.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1770,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2900,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo solo publica 2,135 L con la segunda y tercera fila dobladas."
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "255/55 R20",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo, independientes",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice frenos ABS pero no de qué tipo."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales delanteras y de cortina para las tres filas",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Predicción y Frenado Inteligente de Colisión Frontal.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Espejo retrovisor inteligente con cámara trasera.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control Crucero Inteligente (ICC) y ProPILOT Assist.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx60-2026-autograph-awd",
+   "modelo_id": "infiniti-qx60-2026",
+   "marca": "Infiniti",
+   "modelo": "QX60",
+   "version": "Autograph AWD",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1499900,
+    "fuente": "infiniti-qx60-web",
+    "nota": "Precio de lista de la página."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 279,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "infiniti-qx60-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.7,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "pasajeros": {
+    "valor": 6,
+    "nota": "Con asientos tipo capitán en la segunda fila.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx60-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el peso."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.5,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5031,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 1981,
+    "nota": "Medida del dibujo del catálogo.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1770,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2900,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo solo publica 2,135 L con la segunda y tercera fila dobladas."
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "255/55 R20",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo, independientes",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice frenos ABS pero no de qué tipo."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales delanteras y de cortina para las tres filas",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Predicción y Frenado Inteligente de Colisión Frontal.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Espejo retrovisor inteligente con cámara trasera.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control Crucero Inteligente (ICC) y ProPILOT Assist.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel semi-anilina",
+    "fuente": "infiniti-qx60-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx60-2025-luxe-awd",
+   "modelo_id": "infiniti-qx60-2025",
+   "marca": "Infiniti",
+   "modelo": "QX60",
+   "version": "Luxe AWD",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1519900,
+    "fuente": "infiniti-qx60-web",
+    "nota": "Precio de lista de la página. La página todavía vende el modelo 2025 junto con el 2026."
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx60-web",
+    "nota": "La página lo llama AWD."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx60-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx60-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx60-2025-sensory-awd",
+   "modelo_id": "infiniti-qx60-2025",
+   "marca": "Infiniti",
+   "modelo": "QX60",
+   "version": "Sensory AWD",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1649900,
+    "fuente": "infiniti-qx60-web",
+    "nota": "Precio de lista de la página. La página todavía vende el modelo 2025 junto con el 2026."
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx60-web",
+    "nota": "La página lo llama AWD."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx60-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx60-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx60-2025-autograph-awd",
+   "modelo_id": "infiniti-qx60-2025",
+   "marca": "Infiniti",
+   "modelo": "QX60",
+   "version": "Autograph AWD",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1749900,
+    "fuente": "infiniti-qx60-web",
+    "nota": "Precio de lista de la página. La página todavía vende el modelo 2025 junto con el 2026."
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx60-web",
+    "nota": "La página lo llama AWD."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx60-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx60-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo ni la ficha del QX60 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx65-2027-autograph-awd",
+   "modelo_id": "infiniti-qx65-2027",
+   "marca": "Infiniti",
+   "modelo": "QX65",
+   "version": "Autograph AWD",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1449900,
+    "fuente": "infiniti-qx65-web",
+    "nota": "Precio del cotizador que trae la página; no se ve escrito en la sección de versiones."
+   },
+   "motor": {
+    "valor": "4 cilindros VC Turbo",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "infiniti-qx65-web",
+    "nota": "La página lo publica en litros, no en cm³."
+   },
+   "potencia_hp": {
+    "valor": 268,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "torque": {
+    "valor": 286,
+    "fuente": "infiniti-qx65-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 7.8,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx65-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el peso."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 7.1,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 9.2,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5053,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1981,
+    "nota": "Con los retrovisores cerrados.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1770,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2900,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": 1014,
+    "nota": "1,917 L con la segunda fila abatida.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "265/45 R21",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo, independientes",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice de qué tipo son los frenos."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales delanteras, de cortina y de rodilla del conductor",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Colisión Frontal con Detección de Peatones.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Visión periférica 360°.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control Crucero Inteligente (ICC) y ProPILOT Assist.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel genuina capitonada",
+    "fuente": "infiniti-qx65-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx80-2026-sensory-8-pasajeros",
+   "modelo_id": "infiniti-qx80-2026",
+   "marca": "Infiniti",
+   "modelo": "QX80",
+   "version": "Sensory 4WD 8 pasajeros",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2499900,
+    "fuente": "infiniti-qx80-web",
+    "nota": "Precio de lista de la página. De contado o a 24 MSI la página lo da en $2,099,900."
+   },
+   "motor": {
+    "valor": "V6 biturbo",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3,492 cm³ (3.5 L)",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 450,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "torque": {
+    "valor": 516,
+    "fuente": "infiniti-qx80-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "4WD",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el rendimiento."
+   },
+   "pasajeros": {
+    "valor": 8,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx80-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2638,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 89.3,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5365,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 2350,
+    "nota": "Con espejos.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1955,
+    "nota": "Con rieles.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3075,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 662,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 22\"",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "275/50 R22",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa de aire",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice de qué tipo son los frenos."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, central delantera, de rodilla del conductor, laterales delanteras y de cortina para las tres filas",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Predicción y Frenado Inteligente de Colisión Frontal.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Visión periférica 360°.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control Crucero Inteligente (ICC) y ProPILOT Assist.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 14.3,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel semi-anilina",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx80-2026-autograph-7-pasajeros",
+   "modelo_id": "infiniti-qx80-2026",
+   "marca": "Infiniti",
+   "modelo": "QX80",
+   "version": "Autograph 4WD 7 pasajeros",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2674900,
+    "fuente": "infiniti-qx80-web",
+    "nota": "Precio de lista de la página. De contado o a 24 MSI la página lo da en $2,274,900."
+   },
+   "motor": {
+    "valor": "V6 biturbo",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "cilindrada": {
+    "valor": "3,492 cm³ (3.5 L)",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "potencia_hp": {
+    "valor": 450,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "torque": {
+    "valor": 516,
+    "fuente": "infiniti-qx80-catalogo-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "traccion": {
+    "valor": "4WD",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el rendimiento."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx80-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2638,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 89.3,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "largo_mm": {
+    "valor": 5365,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "ancho_mm": {
+    "valor": 2350,
+    "nota": "Con espejos.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "alto_mm": {
+    "valor": 1955,
+    "nota": "Con rieles.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3075,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "cajuela_l": {
+    "valor": 662,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 22\"",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "llantas": {
+    "valor": "275/50 R22",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "suspension": {
+    "valor": "Adaptativa de aire",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice de qué tipo son los frenos."
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, central delantera, de rodilla del conductor, laterales delanteras y de cortina para las tres filas",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Predicción y Frenado Inteligente de Colisión Frontal.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Visión periférica 360°.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Control Crucero Inteligente (ICC) y ProPILOT Assist.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 14.3,
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel semi-anilina",
+    "fuente": "infiniti-qx80-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx80-2025-sensory-7-pasajeros",
+   "modelo_id": "infiniti-qx80-2025",
+   "marca": "Infiniti",
+   "modelo": "QX80",
+   "version": "Sensory 4WD 7 pasajeros",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2494900,
+    "fuente": "infiniti-qx80-web",
+    "nota": "Precio de lista de la página. De contado o a 24 MSI la página lo da en $2,094,900. La página todavía vende el modelo 2025 junto con el 2026."
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "traccion": {
+    "valor": "4WD",
+    "fuente": "infiniti-qx80-web"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "infiniti-qx80-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx80-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx80-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "infiniti-qx80-2025-sensory-8-pasajeros",
+   "modelo_id": "infiniti-qx80-2025",
+   "marca": "Infiniti",
+   "modelo": "QX80",
+   "version": "Sensory 4WD 8 pasajeros",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2494900,
+    "fuente": "infiniti-qx80-web",
+    "nota": "Precio de lista de la página. De contado o a 24 MSI la página lo da en $2,094,900. La página todavía vende el modelo 2025 junto con el 2026."
+   },
+   "motor": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "potencia_hp": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "traccion": {
+    "valor": "4WD",
+    "fuente": "infiniti-qx80-web"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pasajeros": {
+    "valor": 8,
+    "fuente": "infiniti-qx80-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "infiniti-qx80-web",
+    "nota": "Infiniti la vende como SUV."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "infiniti-qx80-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
