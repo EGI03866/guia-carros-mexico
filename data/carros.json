@@ -2131,6 +2131,66 @@
    "titulo": "Nissan México: X-Trail e-POWER, precios y versiones",
    "url": "https://www.nissan.com.mx/vehiculos/todos/x-trail-e-power.html",
    "consultado": "2026-12-23"
+  },
+  "jeep-recon-web": {
+   "titulo": "Jeep México: Jeep Recon 2026",
+   "url": "https://www.jeep.com.mx/recon.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-recon-ficha": {
+   "titulo": "Jeep México: ficha técnica Recon 2026 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/recon/FT-JEEP-RECON-2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "kia-us-sportage-specs": {
+   "titulo": "Kia EUA: sportage specs (Seating Capacity)",
+   "url": "https://www.kia.com/us/en/sportage/specs",
+   "consultado": "2026-12-23"
+  },
+  "kia-us-sportage-hybrid-specs": {
+   "titulo": "Kia EUA: sportage-hybrid specs (Seating Capacity)",
+   "url": "https://www.kia.com/us/en/sportage-hybrid/specs",
+   "consultado": "2026-12-23"
+  },
+  "kia-us-seltos-specs": {
+   "titulo": "Kia EUA: seltos specs (Seating Capacity)",
+   "url": "https://www.kia.com/us/en/seltos/specs",
+   "consultado": "2026-12-23"
+  },
+  "kia-us-niro-specs": {
+   "titulo": "Kia EUA: niro specs (Seating Capacity)",
+   "url": "https://www.kia.com/us/en/niro/specs",
+   "consultado": "2026-12-23"
+  },
+  "kia-us-ev3-specs": {
+   "titulo": "Kia EUA: ev3 specs (Seating Capacity)",
+   "url": "https://www.kia.com/us/en/ev3/specs",
+   "consultado": "2026-12-23"
+  },
+  "lexus-us-ux-specs": {
+   "titulo": "Lexus EUA: UX specifications",
+   "url": "https://www.lexus.com/models/UX/specifications",
+   "consultado": "2026-12-23"
+  },
+  "lexus-us-nx-specs": {
+   "titulo": "Lexus EUA: NX specifications",
+   "url": "https://www.lexus.com/models/NX/specifications",
+   "consultado": "2026-12-23"
+  },
+  "lexus-us-tx-specs": {
+   "titulo": "Lexus EUA: TX specifications",
+   "url": "https://www.lexus.com/models/TX/specifications",
+   "consultado": "2026-12-23"
+  },
+  "bmw-us-serie3": {
+   "titulo": "BMW EUA: 3 Series Sedan (preguntas frecuentes)",
+   "url": "https://www.bmwusa.com/vehicles/3-series/sedan/bmw-3-series-overview.html",
+   "consultado": "2026-12-23"
+  },
+  "bmw-us-serie5": {
+   "titulo": "BMW EUA: 5 Series Sedan (preguntas frecuentes)",
+   "url": "https://www.bmwusa.com/vehicles/5-series/sedan/bmw-5-series-sedan-overview.html",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -15469,9 +15529,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-spark-euv-ficha-2026",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "N/D",
@@ -15642,9 +15702,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-equinox-ev-ficha-2026",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Delantera",
@@ -15818,9 +15878,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-blazer-ev-ficha-2026",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Integral (AWD)",
@@ -19894,9 +19954,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la página no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-express-max-ev-web",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Delantera",
@@ -20067,9 +20127,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la página no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-express-max-ev-web",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Delantera",
@@ -20238,9 +20298,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-brightdrop-ficha-2025",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Delantera",
@@ -20415,9 +20475,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-brightdrop-ficha-2025",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Integral (AWD)",
@@ -20592,9 +20652,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-brightdrop-ficha-2025",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Integral (AWD)",
@@ -20769,9 +20829,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-brightdrop-ficha-2025",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Delantera",
@@ -20946,9 +21006,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-brightdrop-ficha-2025",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Integral (AWD)",
@@ -21123,9 +21183,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es eléctrico; la ficha no habla de transmisión."
+    "valor": "Automática",
+    "fuente": "chevrolet-brightdrop-ficha-2025",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Integral (AWD)",
@@ -24894,9 +24954,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es e-POWER; el catálogo no dice el tipo de transmisión."
+    "valor": "Automática",
+    "fuente": "nissan-xtrail-epower-catalogo-2027",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Delantera",
@@ -25072,9 +25132,9 @@
     "unidad": "lb-pie"
    },
    "transmision": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Es e-POWER; el catálogo no dice el tipo de transmisión."
+    "valor": "Automática",
+    "fuente": "nissan-xtrail-epower-catalogo-2027",
+    "nota": "Lo mueve solo el motor eléctrico, así que no tiene caja manual (es de una sola velocidad). La marca no detalla la transmisión."
    },
    "traccion": {
     "valor": "Integral (e-4ORCE)",
@@ -29565,8 +29625,9 @@
     "fuente": "kia-seltos-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-seltos-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México. En EUA puede traer otro motor, pero la carrocería y los asientos son los mismos."
    },
    "carroceria": {
     "valor": "SUV",
@@ -29740,8 +29801,9 @@
     "fuente": "kia-seltos-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-seltos-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México. En EUA puede traer otro motor, pero la carrocería y los asientos son los mismos."
    },
    "carroceria": {
     "valor": "SUV",
@@ -29914,8 +29976,9 @@
     "fuente": "kia-seltos-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-seltos-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México. En EUA puede traer otro motor, pero la carrocería y los asientos son los mismos."
    },
    "carroceria": {
     "valor": "SUV",
@@ -30088,8 +30151,9 @@
     "fuente": "kia-seltos-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-seltos-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México. En EUA puede traer otro motor, pero la carrocería y los asientos son los mismos."
    },
    "carroceria": {
     "valor": "SUV",
@@ -30264,8 +30328,9 @@
     "fuente": "kia-seltos-hibrida-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-seltos-specs",
+    "nota": "Dato del sitio de Kia EUA para el Seltos; la versión híbrida usa la misma carrocería y asientos."
    },
    "carroceria": {
     "valor": "SUV",
@@ -30439,8 +30504,9 @@
     "fuente": "kia-seltos-hibrida-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-seltos-specs",
+    "nota": "Dato del sitio de Kia EUA para el Seltos; la versión híbrida usa la misma carrocería y asientos."
    },
    "carroceria": {
     "valor": "SUV",
@@ -30615,8 +30681,9 @@
     "fuente": "kia-niro-folleto-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-niro-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -30787,8 +30854,9 @@
     "fuente": "kia-sportage-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -30957,8 +31025,9 @@
     "fuente": "kia-sportage-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -31128,8 +31197,9 @@
     "fuente": "kia-sportage-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -31301,8 +31371,9 @@
     "fuente": "kia-sportage-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -31476,8 +31547,9 @@
     "fuente": "kia-sportage-hibrida-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-hybrid-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -31651,8 +31723,9 @@
     "fuente": "kia-sportage-hibrida-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-hybrid-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -31826,8 +31899,9 @@
     "fuente": "kia-sportage-hibrida-folleto-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-sportage-hybrid-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -32351,8 +32425,9 @@
     "nota": "Es eléctrico: no gasta gasolina. Kia dice que recorre hasta 436 km con una carga."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-ev3-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -32523,8 +32598,9 @@
     "nota": "Es eléctrico: no gasta gasolina. Kia dice que recorre hasta 605 km con una carga."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-us-ev3-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -35293,8 +35369,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-us-ux-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -35466,8 +35543,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-us-ux-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -35636,8 +35714,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-us-nx-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -35806,8 +35885,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-us-nx-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -35976,8 +36056,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-us-nx-specs",
+    "nota": "Dato del sitio oficial de la marca en EUA; es el mismo modelo que se vende en México."
    },
    "carroceria": {
     "valor": "SUV",
@@ -36668,9 +36749,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Tiene tres filas, con asientos tipo capitán en la segunda; Lexus no publica cuántos pasajeros."
+    "valor": 6,
+    "fuente": "lexus-us-tx-specs",
+    "nota": "En EUA el TX 500h F SPORT Performance trae 6 asientos (asientos capitán en la segunda fila)."
    },
    "carroceria": {
     "valor": "SUV",
@@ -58540,8 +58621,9 @@
     "fuente": "bmw-320i-ficha"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-us-serie3",
+    "nota": "BMW EUA: «can seat up to five passengers». Es el mismo Serie 3 sedán."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -58709,8 +58791,9 @@
     "fuente": "bmw-330e-ficha"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-us-serie3",
+    "nota": "BMW EUA: «can seat up to five passengers». Es el mismo Serie 3 sedán."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -58879,8 +58962,9 @@
     "fuente": "bmw-m340i-xdrive-ficha"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-us-serie3",
+    "nota": "BMW EUA: «can seat up to five passengers». Es el mismo Serie 3 sedán."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -59724,8 +59808,9 @@
     "nota": "La ficha dice «Valores por confirmar»."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-us-serie5",
+    "nota": "BMW EUA: «can seat up to five passengers». Es el mismo Serie 5 sedán."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -59896,8 +59981,9 @@
     "nota": "La ficha no publica el rendimiento."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-us-serie5",
+    "nota": "BMW EUA: «can seat up to five passengers». Es el mismo Serie 5 sedán."
    },
    "carroceria": {
     "valor": "Sedán",
@@ -75151,6 +75237,187 @@
    },
    "notas": [
     "Jeep México lo vende como «Jeep JT»; es el mismo modelo que en otros países se llama Gladiator."
+   ]
+  },
+  {
+   "id": "jeep-recon-2026-moab",
+   "modelo_id": "jeep-recon-2026",
+   "marca": "Jeep",
+   "modelo": "Recon",
+   "version": "Moab",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1599900,
+    "fuente": "jeep-recon-web",
+    "nota": "Precio «desde» de la versión Moab, vigente del 4 de diciembre de 2026 al 4 de enero de 2027. Incluye IVA e ISAN."
+   },
+   "motor": {
+    "valor": "Eléctrico, 2 motores (batería de 100.5 kWh)",
+    "fuente": "jeep-recon-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 670,
+    "fuente": "jeep-recon-ficha"
+   },
+   "torque": {
+    "valor": 620,
+    "fuente": "jeep-recon-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: caja de 1 velocidad, adelante y atrás.",
+    "fuente": "jeep-recon-ficha"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "nota": "Un motor adelante y otro atrás, con eje trasero de bloqueo electrónico y Selec-Terrain.",
+    "fuente": "jeep-recon-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.6,
+    "fuente": "jeep-recon-web"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. Jeep México no publica la autonomía; dice que carga de 5% a 80% en 28 minutos."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha dice «Cinturones de seguridad para 5 plazas».",
+    "fuente": "jeep-recon-ficha"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "jeep-recon-web",
+    "nota": "Jeep la llama vehículo utilitario totalmente eléctrico, con certificación Trail Rated."
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "jeep-recon-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "jeep-recon-ficha"
+   },
+   "llantas": {
+    "valor": "265/70 R18 All Terrain",
+    "fuente": "jeep-recon-ficha"
+   },
+   "suspension": {
+    "valor": "Off-road",
+    "fuente": "jeep-recon-ficha"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS",
+    "fuente": "jeep-recon-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, de rodilla del conductor, laterales delanteras y traseras, y de cortina",
+    "fuente": "jeep-recon-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Con detección de peatones y ciclistas.",
+    "fuente": "jeep-recon-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "jeep-recon-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "nota": "Con detección de remolque.",
+    "fuente": "jeep-recon-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Con Stop & Go.",
+    "fuente": "jeep-recon-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 14.5,
+    "fuente": "jeep-recon-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "jeep-recon-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "jeep-recon-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "La ficha dice «Techo con apertura eléctrica de un solo toque».",
+    "fuente": "jeep-recon-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "nota": "Jeep la llama «Leatherette Capri».",
+    "fuente": "jeep-recon-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Edición inaugural en color exterior Joose.",
+    "Neumático de refacción en la compuerta, cofre con maletero delantero (frunk) y cristales traseros removibles."
    ]
   },
   {
