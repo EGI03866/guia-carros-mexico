@@ -1426,6 +1426,31 @@
    "titulo": "Chevrolet México: Corvette ZR1X 2027",
    "url": "https://www.chevrolet.com.mx/deportivos/corvette-zr1x",
    "consultado": "2026-12-23"
+  },
+  "honda-prelude-web": {
+   "titulo": "Honda México: Prelude 2027",
+   "url": "https://www.honda.mx/autos/prelude",
+   "consultado": "2026-12-23"
+  },
+  "honda-prelude-ficha-2027": {
+   "titulo": "Honda México: catálogo Prelude 2027 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_PRELUDE_2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "vw-golf-gti-web": {
+   "titulo": "Volkswagen México: GTI 2026",
+   "url": "https://www.vw.com.mx/es/autos-suvs/golf-gti.html",
+   "consultado": "2026-12-23"
+  },
+  "vw-gti50-web": {
+   "titulo": "Volkswagen México: GTI 50 Aniversario",
+   "url": "https://www.vw.com.mx/es/autos-suvs/gti50.html",
+   "consultado": "2026-12-23"
+  },
+  "vw-golf-gti-ficha-2026": {
+   "titulo": "Volkswagen México: ficha técnica GTI 2026 (PDF)",
+   "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2026/vw-ficha-tecnica-gti-2026.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -26854,6 +26879,183 @@
    }
   },
   {
+   "id": "honda-prelude-2027-prelude",
+   "modelo_id": "honda-prelude-2027",
+   "marca": "Honda",
+   "modelo": "Prelude",
+   "version": "Prelude",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 959900,
+    "fuente": "honda-prelude-web",
+    "nota": "Precio «desde» de la página."
+   },
+   "motor": {
+    "valor": "Híbrido de dos motores, 4 cilindros VTEC",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,993 cm³ (2.0 L)",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 200,
+    "nota": "Potencia neta del sistema híbrido.",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "torque": {
+    "valor": 232,
+    "nota": "Del motor eléctrico de tracción; el de gasolina da 134 lb-pie.",
+    "fuente": "honda-prelude-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática e-CVT",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "Honda S+ Shift",
+     "Modos de manejo Comfort, GT, Deporte e Individual",
+     "Selectores de desaceleración en el volante"
+    ],
+    "fuente": "honda-prelude-web"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en la página ni en el catálogo."
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "honda-prelude-web",
+    "nota": "Honda lo llama «coupé deportivo híbrido»."
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1466,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4532,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no publica el ancho."
+   },
+   "alto_mm": {
+    "valor": 1355,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2605,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 428,
+    "nota": "Volumen máximo de la cajuela.",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio negros de 19\"",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/40 R19",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson de doble eje, trasera multi-link",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales de doble etapa, laterales, de cortina y de rodilla (conductor y copiloto)",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Mitigación de Colisión con Frenado (CMBS).",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "honda-prelude-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
    "id": "bmw-220i-coupe-2027",
    "modelo_id": "bmw-serie2-coupe-2027",
    "marca": "BMW",
@@ -48877,6 +49079,355 @@
    },
    "notas": [
     "La página dice 2026; la ficha técnica que enlaza es del modelo 2025."
+   ]
+  },
+  {
+   "id": "vw-golf-gti-2026-gti",
+   "modelo_id": "vw-golf-gti-2026",
+   "marca": "Volkswagen",
+   "modelo": "GTI",
+   "version": "GTI",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 857990,
+    "fuente": "vw-golf-gti-web",
+    "nota": "Precio de lista «desde» de la página."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 261,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "torque": {
+    "valor": 370,
+    "unidad": "Nm",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "transmision": {
+    "valor": "Automática DSG 7 vel.",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "Bloqueo del diferencial deportivo (VAQ)",
+     "Selector de modos de manejo",
+     "Monitor de potencia",
+     "Paletas de cambios"
+    ],
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.2,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "vw-golf-gti-web",
+    "nota": "Volkswagen lo pone en su sección de deportivos."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1454,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.4,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4289,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1789,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1456,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2627,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 374,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "llantas": {
+    "valor": "225/40 R18",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera independiente de cuatro brazos",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Con detección de peatones y ciclistas.",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Parcialmente en piel",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "vw-golf-gti-2026-50-aniversario",
+   "modelo_id": "vw-golf-gti-2026",
+   "marca": "Volkswagen",
+   "modelo": "GTI",
+   "version": "GTI 50 Aniversario",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 909990,
+    "fuente": "vw-gti50-web",
+    "nota": "Precio de lista «desde» de la página de la edición."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 261,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "torque": {
+    "valor": 370,
+    "unidad": "Nm",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "transmision": {
+    "valor": "Automática DSG 7 vel.",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": [
+     "Bloqueo del diferencial deportivo (VAQ)",
+     "Selector de modos de manejo",
+     "Monitor de potencia",
+     "Paletas de cambios"
+    ],
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.2,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "vw-golf-gti-web",
+    "nota": "Volkswagen lo pone en su sección de deportivos."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1454,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.4,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4289,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1789,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1456,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2627,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": 374,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "llantas": {
+    "valor": "225/40 R18",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera independiente de cuatro brazos",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Con detección de peatones y ciclistas.",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Parcialmente en piel",
+    "fuente": "vw-golf-gti-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Volkswagen enlaza la misma ficha técnica del GTI; la página dice que la edición trae elementos exclusivos y el mismo motor de 261 hp y 370 Nm."
    ]
   },
   {
