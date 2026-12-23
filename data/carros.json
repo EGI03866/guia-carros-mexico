@@ -729,6 +729,12 @@
    "latin_ncap": {
     "valor": "N/D",
     "fuente": null
+   },
+   "foto": {
+    "url": "img/fotos/toyota-supra-2026.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_GR_Supra_3.0_A90_J29_Prominence_Red_(22).jpg"
    }
   },
   {
@@ -897,6 +903,12 @@
    "latin_ncap": {
     "valor": "N/D",
     "fuente": null
+   },
+   "foto": {
+    "url": "img/fotos/toyota-supra-2026.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_GR_Supra_3.0_A90_J29_Prominence_Red_(22).jpg"
    }
   },
   {
@@ -1222,6 +1234,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-serie2-coupe-2027.jpg",
+    "autor": "Calreyn88",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_BMW_230i_M_Sport.jpg"
    }
   },
   {
@@ -1384,6 +1402,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-serie2-coupe-2027.jpg",
+    "autor": "Calreyn88",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_BMW_230i_M_Sport.jpg"
    }
   },
   {
@@ -1546,6 +1570,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-m2-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_M2_(G87)_IMG_8806.jpg"
    }
   },
   {
@@ -1708,6 +1738,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-m2-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_M2_(G87)_IMG_8806.jpg"
    }
   },
   {
@@ -1870,6 +1906,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-m3-2027.jpg",
+    "autor": "Alexandre Prevot",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_Berline_G80_(55211557298).jpg"
    }
   },
   {
@@ -2036,6 +2078,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-m5-2027.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G90_M5_Brooklyn_Grey_Metallic_(7).jpg"
    }
   },
   {
@@ -2204,6 +2252,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-mx5-2027.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2016_Mazda_MX-5_Miata_Grand_Touring,_front_left,_06-13-2026.jpg"
    }
   },
   {
@@ -2373,6 +2427,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-mx5-2027.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2016_Mazda_MX-5_Miata_Grand_Touring,_front_left,_06-13-2026.jpg"
    }
   },
   {
@@ -2539,6 +2599,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-mx5-2027.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2016_Mazda_MX-5_Miata_Grand_Touring,_front_left,_06-13-2026.jpg"
    }
   },
   {
@@ -5959,6 +6025,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP tiene una prueba de «Toyota Yaris Sedan / Hatchback», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-yaris-sedan-hev-2026.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Ativ_NGC101_1.3_E_Metal_Stream_Metallic_03.jpg"
    }
   },
   {
@@ -7109,6 +7181,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-camry-hev-2026.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_E_in_Emotional_Red_01.jpg"
    }
   },
   {
@@ -7277,6 +7355,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-camry-hev-2026.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_E_in_Emotional_Red_01.jpg"
    }
   },
   {
@@ -7445,6 +7529,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-camry-hev-2026.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_E_in_Emotional_Red_01.jpg"
    }
   },
   {
@@ -7617,7 +7707,13 @@
    },
    "notas": [
     "El XLE HEV trae audio JBL de 9 bocinas, según la ficha."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/toyota-camry-hev-2026.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Camry_E_in_Emotional_Red_01.jpg"
+   }
   },
   {
    "id": "toyota-prius-2027-base",
@@ -7785,7 +7881,13 @@
    },
    "notas": [
     "La ficha marca Toyota Safety Sense (TSS) en las dos versiones, pero no dice qué funciones incluye; por eso frenado de emergencia y crucero adaptativo quedan como N/D donde no hay otro dato."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/toyota-prius-2027.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Prius_LE,_front_right,_09-06-2025.jpg"
+   }
   },
   {
    "id": "toyota-prius-2027-premium",
@@ -7955,7 +8057,13 @@
    },
    "notas": [
     "La ficha marca Toyota Safety Sense (TSS) en las dos versiones, pero no dice qué funciones incluye; por eso frenado de emergencia y crucero adaptativo quedan como N/D donde no hay otro dato."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/toyota-prius-2027.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Prius_LE,_front_right,_09-06-2025.jpg"
+   }
   },
   {
    "id": "nissan-versa-2027-sense-base-tm",
@@ -9447,7 +9555,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $389,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-sentra-2026.jpg",
+    "autor": "Charles",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_SL_(2026)_(55212364043).jpg"
+   }
   },
   {
    "id": "nissan-sentra-2026-advance",
@@ -9615,7 +9729,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $404,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-sentra-2026.jpg",
+    "autor": "Charles",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_SL_(2026)_(55212364043).jpg"
+   }
   },
   {
    "id": "nissan-sentra-2026-sr",
@@ -9783,7 +9903,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $468,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-sentra-2026.jpg",
+    "autor": "Charles",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_SL_(2026)_(55212364043).jpg"
+   }
   },
   {
    "id": "nissan-sentra-2026-sr-platinum",
@@ -9954,7 +10080,13 @@
    "notas": [
     "El precio es el de lista. Nissan anuncia $520,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027).",
     "El SR Platinum trae audio BOSE de 8 bocinas, según la ficha."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-sentra-2026.jpg",
+    "autor": "Charles",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Sentra_SL_(2026)_(55212364043).jpg"
+   }
   },
   {
    "id": "nissan-march-2026-sense",
@@ -10443,6 +10575,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k3-sedan-2027.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kia_K3_LX_sedan_in_Steel_Gray_01.jpg"
    }
   },
   {
@@ -10606,6 +10744,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k3-sedan-2027.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kia_K3_LX_sedan_in_Steel_Gray_01.jpg"
    }
   },
   {
@@ -10771,6 +10915,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k3-sedan-2027.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kia_K3_LX_sedan_in_Steel_Gray_01.jpg"
    }
   },
   {
@@ -10936,6 +11086,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k3-sedan-2027.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kia_K3_LX_sedan_in_Steel_Gray_01.jpg"
    }
   },
   {
@@ -11101,6 +11257,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k3-sedan-2027.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kia_K3_LX_sedan_in_Steel_Gray_01.jpg"
    }
   },
   {
@@ -11267,6 +11429,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k3-sedan-2027.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kia_K3_LX_sedan_in_Steel_Gray_01.jpg"
    }
   },
   {
@@ -12098,6 +12266,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-k4",
     "nota": "Latin NCAP probó el K4 Sedán / Hatchback con 6 bolsas de aire. Adulto 92%, niño 90%, peatones 77%, asistencias 84%."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
    }
   },
   {
@@ -12261,6 +12435,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-k4",
     "nota": "Latin NCAP probó el K4 Sedán / Hatchback con 6 bolsas de aire. Adulto 92%, niño 90%, peatones 77%, asistencias 84%."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
    }
   },
   {
@@ -12424,6 +12604,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-k4",
     "nota": "Latin NCAP probó el K4 Sedán / Hatchback con 6 bolsas de aire. Adulto 92%, niño 90%, peatones 77%, asistencias 84%."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
    }
   },
   {
@@ -12587,6 +12773,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-k4",
     "nota": "Latin NCAP probó el K4 Sedán / Hatchback con 6 bolsas de aire. Adulto 92%, niño 90%, peatones 77%, asistencias 84%."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
    }
   },
   {
@@ -12753,6 +12945,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-k4",
     "nota": "Latin NCAP probó el K4 Sedán / Hatchback con 6 bolsas de aire. Adulto 92%, niño 90%, peatones 77%, asistencias 84%."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
    }
   },
   {
@@ -12920,6 +13118,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-k4",
     "nota": "Latin NCAP probó el K4 Sedán / Hatchback con 6 bolsas de aire. Adulto 92%, niño 90%, peatones 77%, asistencias 84%."
+   },
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
    }
   },
   {
@@ -13090,7 +13294,13 @@
    },
    "notas": [
     "El GT-Line Turbo trae audio Harman/Kardon de 8 bocinas, según la ficha."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/kia-k4-sedan-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Dominio público",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Kia_K4_au_salon_auto_Lanaudi%C3%A8re_2025.jpg"
+   }
   },
   {
    "id": "kia-k4-hb-2027-ex",
@@ -15413,7 +15623,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-sedan-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MAZDA3_SEDAN_(BP)_China_(15).jpg"
+   }
   },
   {
    "id": "mazda-3-sedan-2027-i-sport",
@@ -15580,7 +15796,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-sedan-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MAZDA3_SEDAN_(BP)_China_(15).jpg"
+   }
   },
   {
    "id": "mazda-3-sedan-2027-i-gt",
@@ -15749,7 +15971,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-sedan-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MAZDA3_SEDAN_(BP)_China_(15).jpg"
+   }
   },
   {
    "id": "mazda-3-sedan-2027-signature",
@@ -15919,7 +16147,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-sedan-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:MAZDA3_SEDAN_(BP)_China_(15).jpg"
+   }
   },
   {
    "id": "mazda-3-hb-2027-i-sport",
@@ -16086,7 +16320,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-hb-2027.jpg",
+    "autor": "HJUdall",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:24_Mazda_3_Hatchback_2.5_S_Preferred.jpg"
+   }
   },
   {
    "id": "mazda-3-hb-2027-i-gt",
@@ -16255,7 +16495,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-hb-2027.jpg",
+    "autor": "HJUdall",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:24_Mazda_3_Hatchback_2.5_S_Preferred.jpg"
+   }
   },
   {
    "id": "mazda-3-hb-2027-signature",
@@ -16425,7 +16671,13 @@
    },
    "notas": [
     "La ficha da el ancho de espejo a espejo (2,028 mm), no el de la carrocería, así que el ancho queda como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/mazda-3-hb-2027.jpg",
+    "autor": "HJUdall",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:24_Mazda_3_Hatchback_2.5_S_Preferred.jpg"
+   }
   },
   {
    "id": "lexus-es-2027-premium",
@@ -18109,7 +18361,13 @@
    "notas": [
     "Honda anuncia un precio promocional de $875,900 (1 dic 2026 al 4 ene 2027 o hasta agotar existencias).",
     "Trae Head Up Display y audio BOSE de 12 bocinas, según el catálogo."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/honda-accord-hev-2026.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Honda_Accord_EX,_front_left.jpg"
+   }
   }
  ]
 }
