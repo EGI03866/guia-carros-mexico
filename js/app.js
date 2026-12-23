@@ -8,6 +8,7 @@
 //   #/top              tu top
 //   #/catalogo         todos los carros
 //   #/ficha/<modelo>/<versión>
+//   #/simulador/capacidad o /mensualidad[/<versión>]   simulador de crédito
 //   #/comparar         comparador
 //   #/guardados        carros guardados
 // Usa las funciones de comun.js, que se carga antes.
@@ -43,6 +44,7 @@
     sig: ic('<path d="m9 18 6-6-6-6"/>'),
     abajo: ic('<path d="m6 9 6 6 6-6"/>'),
     lista: ic('<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'),
+    credito: ic('<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h4"/>'),
   };
 
   // ---------- Dibujos por tipo de carro ----------
@@ -163,7 +165,7 @@
   function pintarMenu(actual = menu.dataset.actual) {
     menu.dataset.actual = actual || "";
     const items = [["inicio", "#/", "Buscar", ICONOS.buscar, 0], ["top", "#/top", "Mi top", ICONOS.top, 0],
-      ["comparar", "#/comparar", "Comparar", ICONOS.comparar, SEL.length], ["guardados", "#/guardados", "Guardados", ICONOS.guardar, FAV.length]];
+      ["simulador", "#/simulador", "Crédito", ICONOS.credito, 0], ["comparar", "#/comparar", "Comparar", ICONOS.comparar, SEL.length], ["guardados", "#/guardados", "Guardados", ICONOS.guardar, FAV.length]];
     menu.innerHTML = `<ul>${items.map(([k, href, t, i, n]) => `<li><a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a></li>`).join("")}</ul>`;
   }
 
@@ -191,12 +193,30 @@
     n = Math.min(Math.max(1, n), qs.length);
     const q = qs[n - 1];
     pintarBarra("Cuestionario", n > 1 ? `#/preguntas/${n - 1}` : "#/");
-    let cuerpo = "";
+    let cuerpo = "", tope = Infinity;
     if (q.tipo === "rango") {
-      const val = R.presupuesto || PRESUPUESTO_SIN_LIMITE;
-      cuerpo = `<output class="cifra" id="cifra" for="rango">${val >= PRESUPUESTO_SIN_LIMITE ? "Sin límite" : pesos(val)}</output>
-        <input type="range" id="rango" min="300000" max="${PRESUPUESTO_SIN_LIMITE}" step="50000" value="${val}" aria-label="Presupuesto máximo">
-        <div class="rango-extremos"><span>$300,000</span><span>Sin límite</span></div>`;
+      // La barra va del carro más barato que cumple con lo demás hasta el más caro (= sin límite).
+      // Primero los que sí cumplen; si no hay, los que están por confirmar.
+      const conPrecio = VENTA.filter(v => num(v.precio_lista_mxn) != null).map(v => [v, cumple(v, { ...R, presupuesto: null }).estado]);
+      const siCumplen = conPrecio.filter(([, e]) => e === "si");
+      const porConfirmar = !siCumplen.length;
+      const candidatos = (porConfirmar ? conPrecio.filter(([, e]) => e === "duda") : siCumplen).map(([v]) => v)
+        .sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn));
+      const simular = `<p class="nota"><a href="#/simulador">¿No sabes cuánto puedes gastar? Calcúlalo con el simulador de crédito.</a></p>`;
+      if (!candidatos.length) {
+        cuerpo = `<p class="aviso">Con lo que contestaste no hay ninguna versión, así que el presupuesto no cambia nada. Regresa y quita algún requisito.</p>${simular}`;
+      } else {
+        const paso = 10000, barato = candidatos[0], caro = candidatos.at(-1);
+        const min = Math.floor(num(barato.precio_lista_mxn) / paso) * paso;
+        tope = Math.max(min + paso, Math.ceil(num(caro.precio_lista_mxn) / paso) * paso);
+        if (R.presupuesto != null && R.presupuesto < min) { R.presupuesto = min; guardarR(); }
+        const val = R.presupuesto == null || R.presupuesto >= tope ? tope : R.presupuesto;
+        cuerpo = `<output class="cifra" id="cifra" for="rango">${val >= tope ? "Sin límite" : pesos(val)}</output>
+        <input type="range" id="rango" min="${min}" max="${tope}" step="${paso}" value="${val}" aria-label="Presupuesto máximo">
+        <div class="rango-extremos"><span>${pesos(min)}</span><span>Sin límite</span></div>
+        <p class="nota">${porConfirmar ? "Ninguna versión cumple todo seguro; la barra usa las que están por confirmar. " : ""}El más barato que ${porConfirmar ? "podría cumplir" : "cumple con todo"} es el ${esc(nombreVersion(barato))}, de ${pesos(num(barato.precio_lista_mxn))}. Desde ${pesos(tope)} entran todos.</p>
+        ${simular}`;
+      }
     } else {
       const ops = opciones(q);
       const marcado = x => (q.tipo === "uno" ? R[q.id] === x : (R[q.id] || []).includes(x));
@@ -237,7 +257,7 @@
       const t = e.target;
       if (q.tipo === "rango") {
         const n = Number(t.value);
-        R.presupuesto = n >= PRESUPUESTO_SIN_LIMITE ? null : n;
+        R.presupuesto = n >= tope ? null : n;
         $("#cifra").textContent = R.presupuesto ? pesos(n) : "Sin límite";
       } else if (q.tipo === "uno") {
         R[q.id] = t.value || null;
@@ -311,6 +331,14 @@
         <div class="marcas">${marcas.map(x => `<a class="marca-fila" href="#/catalogo/${encodeURIComponent(x.m)}">
           <span><b>${esc(x.m)}</b><span>${x.modelos} ${x.modelos === 1 ? "modelo" : "modelos"} · ${x.versiones} ${x.versiones === 1 ? "versión" : "versiones"}</span></span>
           <span class="desde">${x.desde ? "desde <b>" + pesos(x.desde) + "</b>" : ""}</span></a>`).join("")}</div>
+      </section>
+
+      <section class="seccion">
+        <div class="seccion-titulo"><h2>Simulador de crédito</h2><a href="#/simulador">Abrir</a></div>
+        <div class="pasos">
+          <div><h3><a href="#/simulador/capacidad">¿Cuánto me alcanza?</a></h3><p>Con tu mensualidad, enganche, tasa y plazo, te dice el precio máximo del carro.</p></div>
+          <div><h3><a href="#/simulador/mensualidad">¿Cuánto pagaría al mes?</a></h3><p>Elige un carro de la guía y ve tu mensualidad, qué tanto se aleja de tu meta y qué cambiar.</p></div>
+        </div>
       </section>
 
       <section class="seccion confianza">
@@ -439,6 +467,7 @@
         ${v.precio_lista_mxn?.nota ? `<p class="nota">${esc(v.precio_lista_mxn.nota)}</p>` : ""}
         ${precioViejo(DATOS, v) ? `<p class="aviso">Este precio tiene más de ${DIAS_PRECIO_VIEJO} días sin revisarse.</p>` : ""}
         <div class="acciones">${enPausa(v) ? "" : botonComparar(v.id, true)}${botonGuardar(v.id, true)}
+          ${!enPausa(v) && num(v.precio_lista_mxn) != null ? `<a class="boton chico" href="#/simulador/mensualidad/${esc(v.id)}">Simular crédito</a>` : ""}
           ${venta.length > 1 ? `<button type="button" class="boton chico texto" data-accion="comparar-versiones" data-mid="${esc(mid)}">Comparar versiones</button>` : ""}</div>
       </div>
       ${SECCIONES.map(([nombre, filas], i) => {
@@ -449,6 +478,185 @@
       ${otros.length ? `<section class="seccion"><h2>Otros años</h2><div class="chips">${otros.map(([m, g]) => `<a class="opcion pequena" href="#/ficha/${esc(m)}">${esc(g[0].anio_modelo)}</a>`).join("")}</div></section>` : ""}
       <section class="seccion"><h2>Fuentes</h2><p class="nota">Los números entre corchetes [1] de arriba llevan aquí.</p>${refs.lista()}</section>
     </div>`;
+  }
+
+  // ---------- Simulador de crédito ----------
+  // Dos modos: "capacidad" (cuánto carro me alcanza) y "mensualidad" (cuánto pagaría por un carro).
+  // Los números de ejemplo no son de ningún banco: el usuario pone los de su cotización.
+  const PLAZOS = [12, 24, 36, 48, 60, 72, 84];
+  const SIM_BASE = { pago: 8000, efectivo: 100000, tasa: 13, plazo: 60, iva: true, comision: 0, seguro: 0, precio: 400000, objetivo: 8000, engancheP: 20, vid: "" };
+  let SIM = { ...SIM_BASE, ...leer("simulador", {}) };
+  const guardarSim = () => guardar("simulador", SIM);
+  const redondo = n => pesos(Math.round(n));
+
+  function calcularSim(modo, cambios = {}) {
+    const s = { ...SIM, ...cambios };
+    let prestamo, enganche;
+    if (modo === "capacidad") {
+      // Tu efectivo paga el enganche y la comisión por apertura.
+      prestamo = prestamoMaximo(s.pago, s.tasa, s.plazo, s.iva);
+      if (s.comision > 0) prestamo = Math.min(prestamo, s.efectivo / (s.comision / 100));
+      enganche = Math.max(0, s.efectivo - prestamo * s.comision / 100);
+    } else {
+      enganche = Math.min(s.precio, s.precio * s.engancheP / 100);
+      prestamo = s.precio - enganche;
+    }
+    const filas = tablaPagos(prestamo, s.tasa, s.plazo, s.iva);
+    const suma = k => filas.reduce((a, f) => a + f[k], 0);
+    const r = { precio: prestamo + enganche, enganche, prestamo, pago: mensualidad(prestamo, s.tasa, s.plazo, s.iva), filas,
+      intereses: suma("interes"), ivaInt: suma("iva"), comision: prestamo * s.comision / 100, seguro: s.seguro * Math.ceil(s.plazo / 12) };
+    r.total = r.precio + r.intereses + r.ivaInt + r.comision + r.seguro;
+    return r;
+  }
+
+  // Un número con su barra: los dos se mueven juntos.
+  const campo = (k, texto, { min, max, step, pre = "$", suf = "", ayuda = "" }) => `<div class="campo">
+    <label for="s-${k}">${texto}</label>
+    <div class="entrada-num">${pre ? `<span>${pre}</span>` : ""}<input id="s-${k}" data-k="${k}" type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" value="${SIM[k]}">${suf ? `<span>${suf}</span>` : ""}</div>
+    <input type="range" data-k="${k}" min="${min}" max="${max}" step="${step}" value="${Math.min(SIM[k], max)}" aria-label="${texto}">
+    ${ayuda ? `<p class="nota">${ayuda}</p>` : ""}</div>`;
+
+  function pantallaSimulador(modo, vid) {
+    modo = modo === "mensualidad" ? "mensualidad" : "capacidad";
+    const elegido = vid && porId(vid);
+    if (elegido && num(elegido.precio_lista_mxn) != null) { SIM.vid = elegido.id; SIM.precio = num(elegido.precio_lista_mxn); guardarSim(); }
+    pintarBarra("Simulador de crédito", "#/");
+    const conPrecio = VENTA.filter(v => num(v.precio_lista_mxn) != null).sort((a, b) => nombreVersion(a).localeCompare(nombreVersion(b), "es"));
+    const plazos = `<div class="campo"><span class="etiqueta">Plazo</span><div class="opciones">${PLAZOS.map(p => `<button type="button" class="opcion pequena" data-plazo="${p}" aria-pressed="${SIM.plazo === p}">${p} meses</button>`).join("")}</div></div>`;
+    const extras = `<details class="mas"><summary>Más opciones: IVA, comisión y seguro${ICONOS.abajo}</summary>
+      <label class="check"><input type="checkbox" id="s-iva" ${SIM.iva ? "checked" : ""}> Sumar IVA de 16% a los intereses</label>
+      <p class="nota">En México el banco cobra IVA sobre los intereses. Si tu cotización ya lo incluye en la tasa, quítalo.</p>
+      ${campo("comision", "Comisión por apertura", { min: 0, max: 5, step: 0.1, pre: "", suf: "%", ayuda: "Porcentaje del préstamo que se paga al firmar. Sale de tu efectivo." })}
+      ${campo("seguro", "Seguro del carro al año", { min: 0, max: 60000, step: 500, ayuda: "Muchos créditos piden seguro. Se suma al costo total, no a la mensualidad." })}
+    </details>`;
+    const controles = modo === "capacidad" ? `
+      ${campo("pago", "¿Cuánto puedes pagar al mes?", { min: 0, max: 60000, step: 500 })}
+      ${campo("efectivo", "¿Cuánto tienes para el enganche?", { min: 0, max: 2000000, step: 5000 })}
+      ${campo("tasa", "Tasa de interés anual", { min: 0, max: 35, step: 0.1, pre: "", suf: "%", ayuda: "13% es solo un ejemplo. Pon la de tu banco o agencia." })}
+      ${plazos}${extras}` : `
+      <div class="campo"><label for="s-vid">Carro</label>
+        <select id="s-vid"><option value="">Escribir el precio a mano</option>${conPrecio.map(v => `<option value="${esc(v.id)}" ${SIM.vid === v.id ? "selected" : ""}>${esc(nombreVersion(v))} · ${pesos(num(v.precio_lista_mxn))}</option>`).join("")}</select></div>
+      ${campo("precio", "Precio del carro", { min: 100000, max: 4000000, step: 5000 })}
+      ${campo("objetivo", "Mensualidad que quisieras pagar", { min: 0, max: 60000, step: 500 })}
+      <div class="campo"><label for="s-engancheP">Enganche</label>
+        <div class="fila-entradas"><div class="entrada-num"><span>$</span><input id="s-engancheD" type="number" inputmode="decimal" min="0" step="1000" value="${Math.round(SIM.precio * SIM.engancheP / 100)}" aria-label="Enganche en pesos"></div>
+        <div class="entrada-num"><input id="s-engancheP" data-k="engancheP" type="number" inputmode="decimal" min="0" max="90" step="1" value="${SIM.engancheP}"><span>%</span></div></div>
+        <input type="range" data-k="engancheP" min="0" max="90" step="1" value="${SIM.engancheP}" aria-label="Enganche en porcentaje">
+        <div class="opciones">${[10, 20, 30].map(p => `<button type="button" class="opcion pequena" data-enganche="${p}">${p}%</button>`).join("")}</div></div>
+      ${campo("tasa", "Tasa de interés anual", { min: 0, max: 35, step: 0.1, pre: "", suf: "%", ayuda: "13% es solo un ejemplo. Pon la de tu banco o agencia." })}
+      ${plazos}${extras}`;
+    app.innerHTML = `<div class="contenedor pantalla">
+      <div class="encabezado"><h1>Simulador de crédito</h1><p>Calcula cuánto carro te alcanza o cuánto pagarías al mes por el que te gusta.</p></div>
+      <nav class="pestanas" aria-label="Modo">
+        <a href="#/simulador/capacidad" ${modo === "capacidad" ? 'aria-current="page"' : ""}>¿Cuánto me alcanza?</a>
+        <a href="#/simulador/mensualidad" ${modo === "mensualidad" ? 'aria-current="page"' : ""}>¿Cuánto pagaría al mes?</a>
+      </nav>
+      <div class="sim">
+        <a class="sim-mini" id="simMini" href="#simRes" aria-hidden="true" tabindex="-1"></a>
+        <form class="tarjeta relleno sim-controles" id="simForm" onsubmit="return false">${controles}</form>
+        <div class="sim-resultados" id="simRes" aria-live="polite"></div>
+      </div>
+    </div>`;
+    const form = $("#simForm");
+    const sincronizar = k => form.querySelectorAll(`[data-k="${k}"]`).forEach(e => { if (document.activeElement !== e) e.value = SIM[k]; });
+    const engancheD = () => { const d = $("#s-engancheD"); if (d && document.activeElement !== d) d.value = Math.round(SIM.precio * SIM.engancheP / 100); };
+    const repintar = () => {
+      guardarSim(); $("#simRes").innerHTML = resultadosSim(modo);
+      const h = $("#simRes .sim-hero"); $("#simMini").innerHTML = `<span>${h.querySelector("span").textContent}</span><b>${h.querySelector("b").textContent}</b>`;
+    };
+    form.addEventListener("input", e => {
+      const t = e.target, k = t.dataset.k;
+      if (k) { const n = Number(t.value); if (t.value === "" || !Number.isFinite(n) || n < 0) return; SIM[k] = n; sincronizar(k); }
+      if (k === "precio") { SIM.vid = ""; const sel = $("#s-vid"); if (sel) sel.value = ""; }
+      if (t.id === "s-engancheD" && SIM.precio > 0) { SIM.engancheP = Math.min(90, Math.round(Number(t.value) / SIM.precio * 1000) / 10); sincronizar("engancheP"); }
+      if (t.id === "s-iva") SIM.iva = t.checked;
+      if (t.id === "s-vid" && t.value) { SIM.vid = t.value; SIM.precio = num(porId(t.value).precio_lista_mxn); sincronizar("precio"); }
+      engancheD(); repintar();
+    });
+    form.addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.plazo) { SIM.plazo = Number(b.dataset.plazo); form.querySelectorAll("[data-plazo]").forEach(x => x.setAttribute("aria-pressed", x === b)); }
+      if (b.dataset.enganche) { SIM.engancheP = Number(b.dataset.enganche); sincronizar("engancheP"); engancheD(); }
+      repintar();
+    });
+    // Botones de las sugerencias ("Aplicar"): cambian un valor y redibujan todo.
+    $("#simRes").addEventListener("click", e => {
+      const b = e.target.closest("[data-aplica]"); if (!b) return;
+      const [k, v] = b.dataset.aplica.split(":"); SIM[k] = Number(v); if (k === "precio") SIM.vid = "";
+      guardarSim(); pantallaSimulador(modo);
+    });
+    repintar();
+  }
+
+  function resultadosSim(modo) {
+    const r = calcularSim(modo);
+    const partes = [["Enganche", r.enganche, "c1"], ["Capital financiado", r.prestamo, "c2"], ["Intereses", r.intereses, "c3"], ["IVA de intereses", r.ivaInt, "c4"], ["Comisión y seguro", r.comision + r.seguro, "c5"]].filter(p => p[1] > 0.5);
+    let grados = 0;
+    const pastel = partes.map(([, n, c]) => { const a = grados; grados += n / r.total * 360; return `var(--${c}) ${a}deg ${grados}deg`; }).join(", ");
+    const anios = [];
+    for (let i = 0; i < r.filas.length; i += 12) {
+      const f = r.filas.slice(i, i + 12);
+      anios.push({ n: i / 12 + 1, capital: f.reduce((a, x) => a + x.capital, 0), costo: f.reduce((a, x) => a + x.interes + x.iva, 0), saldo: f.at(-1).saldo });
+    }
+    const maxAnio = Math.max(1, ...anios.map(a => a.capital + a.costo));
+    let cabeza, sugerencias = "", columna, filaPlazo;
+    if (modo === "capacidad") {
+      const alcanza = VENTA.filter(v => num(v.precio_lista_mxn) != null && num(v.precio_lista_mxn) <= r.precio).length;
+      cabeza = `<div class="sim-hero"><span>Precio máximo del carro</span><b class="precio">${redondo(r.precio)}</b>
+        <span>Enganche de ${redondo(r.enganche)} y ${SIM.plazo} mensualidades de ${redondo(r.pago)}</span></div>
+        <p class="nota">${alcanza ? `<b>${alcanza}</b> ${alcanza === 1 ? "versión de la guía cuesta" : "versiones de la guía cuestan"} eso o menos.` : "Ninguna versión de la guía cuesta tan poco todavía."}</p>
+        <div class="fila-botones"><button type="button" class="boton principal" data-accion="sim-presupuesto" data-monto="${Math.floor(r.precio / 1000) * 1000}">Usar como mi presupuesto</button>
+        <a class="boton" href="#/simulador/mensualidad">Probar con un carro</a></div>`;
+      columna = "Precio máximo";
+      filaPlazo = p => { const x = calcularSim(modo, { plazo: p }); return [redondo(x.precio), redondo(x.intereses + x.ivaInt), ""]; };
+    } else {
+      const dif = r.pago - SIM.objetivo, pasa = dif > 0.5;
+      cabeza = `<div class="sim-hero ${pasa ? "pasa" : "entra"}"><span>Mensualidad estimada</span><b class="precio">${redondo(r.pago)}</b>
+        <span>${SIM.objetivo > 0 ? (pasa ? `Se pasa ${redondo(dif)} al mes de tu meta de ${redondo(SIM.objetivo)}` : `Entra en tu meta: te sobran ${redondo(-dif)} al mes`) : "Pon tu mensualidad meta para compararla"}</span></div>`;
+      const ideas = [];
+      if (pasa && SIM.objetivo > 0) {
+        const cabe = prestamoMaximo(SIM.objetivo, SIM.tasa, SIM.plazo, SIM.iva);
+        const engP = Math.ceil((SIM.precio - cabe) / SIM.precio * 1000) / 10;
+        if (engP <= 90) ideas.push(["Dar más enganche", `Con ${engP}% (${redondo(SIM.precio * engP / 100)}) llegas a tu meta.`, `engancheP:${engP}`]);
+        const plazo = PLAZOS.find(p => p > SIM.plazo && mensualidad(r.prestamo, SIM.tasa, p, SIM.iva) <= SIM.objetivo + 0.5);
+        if (plazo) { const x = calcularSim(modo, { plazo }); ideas.push(["Alargar el plazo", `A ${plazo} meses entras, pero pagas ${redondo(x.intereses + x.ivaInt - r.intereses - r.ivaInt)} más de intereses.`, `plazo:${plazo}`]); }
+        if (mensualidad(r.prestamo, 0, SIM.plazo, false) <= SIM.objetivo) {
+          let lo = 0, hi = SIM.tasa;
+          for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (mensualidad(r.prestamo, m, SIM.plazo, SIM.iva) > SIM.objetivo) hi = m; else lo = m; }
+          const t = Math.floor(lo * 10) / 10;
+          ideas.push(["Conseguir mejor tasa", `Con ${t}% anual entras en tu meta. Compara bancos y financieras.`, `tasa:${t}`]);
+        }
+        const precio = Math.floor((cabe / (1 - SIM.engancheP / 100)) / 1000) * 1000;
+        ideas.push(["Buscar un carro más barato", `Con este enganche, tasa y plazo, te alcanza un carro de hasta ${redondo(precio)}.`, `precio:${precio}`]);
+      } else if (r.prestamo > 0) {
+        const corto = [...PLAZOS].reverse().find(p => p < SIM.plazo && mensualidad(r.prestamo, SIM.tasa, p, SIM.iva) <= SIM.objetivo + 0.5);
+        if (corto) { const x = calcularSim(modo, { plazo: corto }); ideas.push(["Pagar en menos tiempo", `A ${corto} meses todavía entras y ahorras ${redondo(r.intereses + r.ivaInt - x.intereses - x.ivaInt)} de intereses.`, `plazo:${corto}`]); }
+      }
+      if (ideas.length) sugerencias = `<section class="seccion"><h2>${pasa ? "Qué cambiar para llegar a tu meta" : "Para ahorrar"}</h2><div class="ideas">${ideas.map(([t, d, a]) => `<div class="tarjeta relleno"><h3>${t}</h3><p>${d}</p><button type="button" class="boton chico" data-aplica="${a}">Aplicar</button></div>`).join("")}</div></section>`;
+      columna = "Mensualidad";
+      filaPlazo = p => { const x = calcularSim(modo, { plazo: p }); return [redondo(x.pago), redondo(x.intereses + x.ivaInt), SIM.objetivo > 0 ? (x.pago <= SIM.objetivo + 0.5 ? "Entra" : "Se pasa") : ""]; };
+    }
+    const conEstado = modo === "mensualidad" && SIM.objetivo > 0;
+    return `${cabeza}
+      <dl class="datos tarjeta relleno resumen-sim">
+        ${partes.map(([t, n]) => `<div><dt>${t}</dt><dd>${redondo(n)}</dd></div>`).join("")}
+        <div class="total"><dt>Total que pagas</dt><dd>${redondo(r.total)}</dd></div>
+      </dl>
+      ${sugerencias}
+      <section class="seccion"><h2>A dónde se va tu dinero</h2>
+        <div class="grafica-pastel"><div class="pastel" style="background: conic-gradient(${pastel || "var(--linea) 0deg 360deg"})" role="img" aria-label="Reparto del costo total"></div>
+        <ul class="leyenda">${partes.map(([t, n, c]) => `<li><i style="background: var(--${c})"></i>${t}<b>${Math.round(n / r.total * 100)}%</b></li>`).join("")}</ul></div>
+      </section>
+      ${anios.length ? `<section class="seccion"><h2>Año por año</h2>
+        <p class="nota"><i class="punto" style="background: var(--c2)"></i>Capital <i class="punto" style="background: var(--c3)"></i>Intereses e IVA</p>
+        <div class="anios">${anios.map(a => `<div class="anio"><span>Año ${a.n}</span>
+          <div class="barra-anio"><i style="width:${a.capital / maxAnio * 100}%; background: var(--c2)"></i><i style="width:${a.costo / maxAnio * 100}%; background: var(--c3)"></i></div>
+          <small>${redondo(a.capital)} + ${redondo(a.costo)} · debes ${redondo(a.saldo)}</small></div>`).join("")}</div></section>` : ""}
+      <section class="seccion"><h2>Con otros plazos</h2>
+        <table class="tabla-plazos"><thead><tr><th>Plazo</th><th>${columna}</th><th>Intereses e IVA</th>${conEstado ? "<th></th>" : ""}</tr></thead>
+        <tbody>${PLAZOS.map(p => { const [a, b, c] = filaPlazo(p); return `<tr ${p === SIM.plazo ? 'class="actual"' : ""}><td>${p} meses</td><td>${a}</td><td>${b}</td>${conEstado ? `<td>${c}</td>` : ""}</tr>`; }).join("")}</tbody></table>
+      </section>
+      <p class="nota">Cálculo aproximado con mensualidad fija. El banco o la agencia te da la tasa, el CAT, las comisiones y el seguro reales.</p>`;
   }
 
   // ---------- Comparador ----------
@@ -514,6 +722,7 @@
     if (a === "borrar") { R = {}; guardarR(); toast("Respuestas borradas."); location.hash = "#/preguntas/1"; }
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
+    if (a === "sim-presupuesto") { R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
     if (a === "comparar-guardados") { SEL = FAV.slice(0, MAX_COMPARAR); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }
   });
@@ -523,7 +732,7 @@
   function mostrar() {
     pasos++;
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
-    const menuDe = { top: "top", comparar: "comparar", guardados: "guardados" };
+    const menuDe = { top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados" };
     pintarMenu(menuDe[ruta] || "inicio");
     if (ruta === "preguntas") pantallaPregunta(Number(a) || 1);
     else if (ruta === "resumen") pantallaResumen();
@@ -531,6 +740,7 @@
     else if (ruta === "catalogo") pantallaCatalogo(a);
     else if (ruta === "tipo") pantallaCatalogo("", a);
     else if (ruta === "ficha") pantallaFicha(a, b);
+    else if (ruta === "simulador") pantallaSimulador(a, b);
     else if (ruta === "comparar") pantallaComparar();
     else if (ruta === "guardados") pantallaGuardados();
     else pantallaInicio();

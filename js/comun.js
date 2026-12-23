@@ -142,10 +142,8 @@ const FILAS = SECCIONES.flatMap(([, filas]) => filas);
 // ---------- 6. El cuestionario ----------
 // tipo: "rango" (barra), "uno" (una opción) o "varios" (puedes marcar varias).
 // Ninguna es obligatoria: "Saltar" = me da igual.
-const PRESUPUESTO_SIN_LIMITE = 3500000;
 const ORDEN_TIPOS = ["Sedán", "Hatchback", "Coupé", "Convertible", "SUV", "Pickup", "Van"];
 const PREGUNTAS = [
-  { id: "presupuesto", tipo: "rango", titulo: "¿Cuánto es lo máximo que quieres gastar?", ayuda: "Precio de lista. Hasta el tope de la barra cuenta como sin límite." },
   { id: "uso", tipo: "varios", titulo: "¿Para qué lo vas a usar?", ayuda: "Marca todo lo que aplique. Esto ajusta el orden de tu top.",
     opciones: [["ciudad", "Ciudad"], ["carretera", "Carretera"], ["familia", "Familia"], ["trabajo", "Trabajo y carga"], ["terraceria", "Terracería"], ["diversion", "Manejo deportivo"], ["pista", "Ir a pista"]] },
   { id: "tipo", tipo: "varios", titulo: "¿Qué tipo de carro buscas?", ayuda: "Si no marcas ninguno, te mostramos todos." },
@@ -165,6 +163,8 @@ const PREGUNTAS = [
     opciones: [["precio", "Gastar menos"], ["potencia", "Potencia"], ["aceleracion", "Aceleración"], ["consumo", "Gastar menos gasolina"], ["espacio", "Espacio y cajuela"],
       ["seguridad", "Seguridad"], ["equipo", "Tecnología y equipo"], ["ligereza", "Que sea ligero"]] },
   { id: "anio", tipo: "uno", titulo: "¿De qué año modelo?", ayuda: "Cuando se venden dos años del mismo modelo, salen los dos." },
+  // El presupuesto va al final: así la barra empieza en el carro más barato que cumple con todo lo demás.
+  { id: "presupuesto", tipo: "rango", titulo: "¿Cuánto es lo máximo que quieres gastar?", ayuda: "Precio de lista. La barra va del carro más barato que cumple con todo lo que contestaste hasta sin límite." },
 ];
 
 // Opciones que salen de los datos (tipos, combustibles, marcas, años), con cuántas versiones hay.
@@ -304,4 +304,32 @@ function leer(clave, porDefecto) {
 }
 function guardar(clave, dato) {
   try { localStorage.setItem("guia-carros-" + clave, JSON.stringify(dato)); } catch {}
+}
+
+// ---------- 9. Crédito automotriz ----------
+// Amortización francesa: misma mensualidad todos los meses.
+// En México el banco cobra IVA (16%) sobre los intereses; con iva = true se suma a la mensualidad.
+const IVA_INTERESES = 0.16;
+function tasaMes(tasaAnual, iva) { return (tasaAnual / 100 / 12) * (iva ? 1 + IVA_INTERESES : 1); }
+function mensualidad(prestamo, tasaAnual, meses, iva) {
+  if (prestamo <= 0) return 0;
+  const i = tasaMes(tasaAnual, iva);
+  return i === 0 ? prestamo / meses : prestamo * i / (1 - (1 + i) ** -meses);
+}
+function prestamoMaximo(pago, tasaAnual, meses, iva) {
+  if (pago <= 0) return 0;
+  const i = tasaMes(tasaAnual, iva);
+  return i === 0 ? pago * meses : pago * (1 - (1 + i) ** -meses) / i;
+}
+// Mes por mes: cuánto va a capital, a intereses y a IVA, y cuánto se debe al final.
+function tablaPagos(prestamo, tasaAnual, meses, iva) {
+  const m = mensualidad(prestamo, tasaAnual, meses, iva), i = tasaAnual / 100 / 12, filas = [];
+  let saldo = prestamo;
+  for (let k = 1; k <= meses && prestamo > 0; k++) {
+    const interes = saldo * i, impuesto = iva ? interes * IVA_INTERESES : 0;
+    const capital = k === meses ? saldo : m - interes - impuesto;
+    saldo = Math.max(0, saldo - capital);
+    filas.push({ mes: k, capital, interes, iva: impuesto, saldo });
+  }
+  return filas;
 }
