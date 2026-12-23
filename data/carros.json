@@ -1671,6 +1671,46 @@
    "titulo": "Nissan México: catálogo Urvan pasajeros 2027 (PDF)",
    "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/urvan/my27/vlp/catalogos/nissan-2027-urvan-pasajeros-catalogo.pdf",
    "consultado": "2026-12-23"
+  },
+  "mazda-bt-50-web": {
+   "titulo": "Mazda México: BT-50",
+   "url": "https://www.mazda.mx/vehiculos/bt-50",
+   "consultado": "2026-12-23"
+  },
+  "mazda-bt-50-ficha-2026": {
+   "titulo": "Mazda México: ficha técnica BT-50 2026 (PDF)",
+   "url": "https://www.mazda.mx/siteassets/descargables-2026/mazda-bt-50/ficha-tecnica/ficha-tecnica-mazda-bt-50-2026-v02.pdf",
+   "consultado": "2026-12-23"
+  },
+  "honda-odyssey-web": {
+   "titulo": "Honda México: Odyssey 2027",
+   "url": "https://www.honda.mx/autos/odyssey",
+   "consultado": "2026-12-23"
+  },
+  "honda-odyssey-ficha-2027": {
+   "titulo": "Honda México: catálogo Odyssey 2027 (PDF)",
+   "url": "https://www.honda.mx/web/pdf/brochure/honda/Brochure_ODYSSEY_2027.pdf",
+   "consultado": "2026-12-23"
+  },
+  "vw-saveiro-web": {
+   "titulo": "Volkswagen México: Saveiro Robust 2026",
+   "url": "https://www.vw.com.mx/es/autos-suvs/saveiro.html",
+   "consultado": "2026-12-23"
+  },
+  "vw-saveiro-ficha-2026": {
+   "titulo": "Volkswagen México: ficha técnica Saveiro Robust 2026 (PDF)",
+   "url": "https://www.vw.com.mx/idhub/content/dam/onehub_pkw/importers/mx/fichas-tecnicas/producto/2026/volkswagen-saveiro-robust-2026-ficha-tecnica-.pdf",
+   "consultado": "2026-12-23"
+  },
+  "jeep-jt-web": {
+   "titulo": "Jeep México: Jeep JT 2027",
+   "url": "https://www.jeep.com.mx/jt.html",
+   "consultado": "2026-12-23"
+  },
+  "jeep-jt-ficha": {
+   "titulo": "Jeep México: ficha técnica Jeep JT 2027 (PDF)",
+   "url": "https://www.jeep.com.mx/content/dam/cross-regional/nafta/jeep/es_mx/paginas-genericas/archivos-descargables/jt/FT_JEEP-JT-2027_V2.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -34594,6 +34634,179 @@
    }
   },
   {
+   "id": "mazda-bt-50-2026-signature",
+   "modelo_id": "mazda-bt-50-2026",
+   "marca": "Mazda",
+   "modelo": "BT-50",
+   "version": "Signature",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 785900,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo diésel",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "3.0 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 188,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "mazda-bt-50-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (2H, 4H y 4L)",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "mazda-bt-50-web",
+    "nota": "Mazda la llama pickup."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2030,
+    "nota": "Peso en vacío.",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.2,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.2,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 76,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 5280,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 2160,
+    "nota": "De espejo a espejo.",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1810,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica la distancia entre ejes."
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. Carga en la batea: 930 kg."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "llantas": {
+    "valor": "265/60 R18",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera independiente, trasera de ballestas",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla (conductor)",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Asistencia de frenado inteligente (AEB).",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
    "id": "lexus-ux-2026-ux-300h",
    "modelo_id": "lexus-ux-2026",
    "marca": "Lexus",
@@ -38878,6 +39091,348 @@
    "vestiduras": {
     "valor": "Piel",
     "fuente": "honda-prelude-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "honda-odyssey-2027-touring",
+   "modelo_id": "honda-odyssey-2027",
+   "marca": "Honda",
+   "modelo": "Odyssey",
+   "version": "Touring",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1212900,
+    "fuente": "honda-odyssey-web",
+    "nota": "Precio de la lista de versiones de la página. Arriba la página anuncia un precio de promoción por tiempo limitado."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 280,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "torque": {
+    "valor": 262,
+    "fuente": "honda-odyssey-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en el catálogo ni en la página."
+   },
+   "pasajeros": {
+    "valor": 8,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "honda-odyssey-web",
+    "nota": "Minivan."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2072,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 73.8,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5213,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1995,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1735,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3000,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 886,
+    "nota": "Detrás de la 3a fila de asientos.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/55 R19",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Independiente en las 4 ruedas: McPherson delantera y multi-link trasera",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS y EBD",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Mitigación de Colisión con Frenado (CMBS).",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "honda-odyssey-2027-black-edition",
+   "modelo_id": "honda-odyssey-2027",
+   "marca": "Honda",
+   "modelo": "Odyssey",
+   "version": "Black Edition",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1242900,
+    "fuente": "honda-odyssey-web",
+    "nota": "Precio de la lista de versiones de la página. Arriba la página anuncia un precio de promoción por tiempo limitado."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "3.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 280,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "torque": {
+    "valor": 262,
+    "fuente": "honda-odyssey-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Honda no publica el rendimiento en el catálogo ni en la página."
+   },
+   "pasajeros": {
+    "valor": 8,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "honda-odyssey-web",
+    "nota": "Minivan."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2072,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 73.8,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 5213,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1995,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1735,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3000,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 886,
+    "nota": "Detrás de la 3a fila de asientos.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio negro de 19\"",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/55 R19",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Independiente en las 4 ruedas: McPherson delantera y multi-link trasera",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS y EBD",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales, de cortina y de rodilla",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Sistema de Mitigación de Colisión con Frenado (CMBS).",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "honda-odyssey-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel con insertos rojos",
+    "fuente": "honda-odyssey-ficha-2027"
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
@@ -61261,6 +61816,174 @@
    ]
   },
   {
+   "id": "vw-saveiro-2026-robust",
+   "modelo_id": "vw-saveiro-2026",
+   "marca": "Volkswagen",
+   "modelo": "Saveiro",
+   "version": "Robust",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 342490,
+    "fuente": "vw-saveiro-web",
+    "nota": "Precio de lista «desde» que publica Volkswagen; es la única versión en la página."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "1,598 cm³ (1.6 L)",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "potencia_hp": {
+    "valor": 109,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "torque": {
+    "valor": 155,
+    "unidad": "Nm",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "vw-saveiro-web"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.9,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "vw-saveiro-web",
+    "nota": "Pickup compacta de una fila de asientos."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.3,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.3,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "largo_mm": {
+    "valor": 4493,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "ancho_mm": {
+    "valor": 1708,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "alto_mm": {
+    "valor": 1576,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2752,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,594 mm de largo y carga 667 kg."
+   },
+   "rines": {
+    "valor": "Acero de 15\"",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "llantas": {
+    "valor": "205/60 R15",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera semi-independiente",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "2 (frontales)",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Volkswagen publica \"Wire & Wireless App-Connect\" para usar apps del celular en la pantalla, pero no dice si es Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "vw-saveiro-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
    "id": "jeep-compass-2026-limited-premium",
    "modelo_id": "jeep-compass-2026",
    "marca": "Jeep",
@@ -63515,6 +64238,539 @@
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
    }
+  },
+  {
+   "id": "jeep-jt-2027-willys",
+   "modelo_id": "jeep-jt-2027",
+   "marca": "Jeep",
+   "modelo": "JT (Gladiator)",
+   "version": "Willys",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1326900,
+    "fuente": "jeep-jt-web",
+    "nota": "Precio «desde» que publica Jeep en su menú de modelos."
+   },
+   "motor": {
+    "valor": "V6 Pentastar",
+    "fuente": "jeep-jt-ficha"
+   },
+   "cilindrada": {
+    "valor": "3.6 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "potencia_hp": {
+    "valor": 285,
+    "fuente": "jeep-jt-ficha"
+   },
+   "torque": {
+    "valor": 260,
+    "fuente": "jeep-jt-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Command-Trac, tiempo parcial)",
+    "fuente": "jeep-jt-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el rendimiento."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "jeep-jt-web",
+    "nota": "Pickup de Jeep; en otros países se llama Gladiator."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-jt-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 5539,
+    "fuente": "jeep-jt-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1875,
+    "fuente": "jeep-jt-ficha"
+   },
+   "alto_mm": {
+    "valor": 1907,
+    "fuente": "jeep-jt-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3488,
+    "fuente": "jeep-jt-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. Capacidad de carga: 511 kg."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "jeep-jt-ficha"
+   },
+   "llantas": {
+    "valor": "LT255/75 R17 On/Off-Road",
+    "fuente": "jeep-jt-ficha"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no la describe."
+   },
+   "frenos": {
+    "valor": "De disco Heavy Duty en las 4 ruedas, con ABS",
+    "fuente": "jeep-jt-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapas, frontales laterales y laterales",
+    "fuente": "jeep-jt-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Jeep la llama «Sistema de prevención de colisión frontal plus».",
+    "fuente": "jeep-jt-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-jt-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-jt-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Con stop.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-jt-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Conectividad inalámbrica.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Conectividad inalámbrica.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae toldo rígido de 3 piezas.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "jeep-jt-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Jeep México lo vende como «Jeep JT»; es el mismo modelo que en otros países se llama Gladiator."
+   ]
+  },
+  {
+   "id": "jeep-jt-2027-rubicon",
+   "modelo_id": "jeep-jt-2027",
+   "marca": "Jeep",
+   "modelo": "JT (Gladiator)",
+   "version": "Rubicon",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "V6 Pentastar",
+    "fuente": "jeep-jt-ficha"
+   },
+   "cilindrada": {
+    "valor": "3.6 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "potencia_hp": {
+    "valor": 285,
+    "fuente": "jeep-jt-ficha"
+   },
+   "torque": {
+    "valor": 260,
+    "fuente": "jeep-jt-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Rock-Trac, tiempo parcial)",
+    "fuente": "jeep-jt-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el rendimiento."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "jeep-jt-web",
+    "nota": "Pickup de Jeep; en otros países se llama Gladiator."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-jt-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 5530,
+    "fuente": "jeep-jt-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1919,
+    "fuente": "jeep-jt-ficha"
+   },
+   "alto_mm": {
+    "valor": 1938,
+    "fuente": "jeep-jt-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3488,
+    "fuente": "jeep-jt-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. Capacidad de carga: 589 kg."
+   },
+   "rines": {
+    "valor": "17\" maquinados",
+    "fuente": "jeep-jt-ficha"
+   },
+   "llantas": {
+    "valor": "LT285/70 R17 A/T",
+    "fuente": "jeep-jt-ficha"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no la describe."
+   },
+   "frenos": {
+    "valor": "De disco Heavy Duty en las 4 ruedas, con ABS",
+    "fuente": "jeep-jt-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapas, frontales laterales y laterales",
+    "fuente": "jeep-jt-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Jeep la llama «Sistema de prevención de colisión frontal plus».",
+    "fuente": "jeep-jt-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-jt-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-jt-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Con stop.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-jt-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Conectividad inalámbrica.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Conectividad inalámbrica.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae toldo rígido de 3 piezas.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel Nappa",
+    "fuente": "jeep-jt-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Jeep México lo vende como «Jeep JT»; es el mismo modelo que en otros países se llama Gladiator."
+   ]
+  },
+  {
+   "id": "jeep-jt-2027-mojave",
+   "modelo_id": "jeep-jt-2027",
+   "marca": "Jeep",
+   "modelo": "JT (Gladiator)",
+   "version": "Mojave",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+   },
+   "motor": {
+    "valor": "V6 Pentastar",
+    "fuente": "jeep-jt-ficha"
+   },
+   "cilindrada": {
+    "valor": "3.6 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "potencia_hp": {
+    "valor": 285,
+    "fuente": "jeep-jt-ficha"
+   },
+   "torque": {
+    "valor": 260,
+    "fuente": "jeep-jt-ficha",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "traccion": {
+    "valor": "4x4 (Selec-Trac, tiempo completo)",
+    "fuente": "jeep-jt-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no publica el rendimiento."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "jeep-jt-web",
+    "nota": "Pickup de Jeep; en otros países se llama Gladiator."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "jeep-jt-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 5530,
+    "fuente": "jeep-jt-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1919,
+    "fuente": "jeep-jt-ficha"
+   },
+   "alto_mm": {
+    "valor": 1933,
+    "fuente": "jeep-jt-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3488,
+    "fuente": "jeep-jt-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. Capacidad de carga: 550 kg."
+   },
+   "rines": {
+    "valor": "17\" maquinados",
+    "fuente": "jeep-jt-ficha"
+   },
+   "llantas": {
+    "valor": "LT285/70 R17 A/T",
+    "fuente": "jeep-jt-ficha"
+   },
+   "suspension": {
+    "valor": "Performance FOX Bypass",
+    "fuente": "jeep-jt-ficha"
+   },
+   "frenos": {
+    "valor": "De disco Heavy Duty en las 4 ruedas, con ABS",
+    "fuente": "jeep-jt-ficha"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales multietapas, frontales laterales y laterales",
+    "fuente": "jeep-jt-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Jeep la llama «Sistema de prevención de colisión frontal plus».",
+    "fuente": "jeep-jt-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "jeep-jt-ficha"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "jeep-jt-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "nota": "Con stop.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "jeep-jt-ficha"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Conectividad inalámbrica.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Conectividad inalámbrica.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Trae toldo rígido de 3 piezas.",
+    "fuente": "jeep-jt-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel Mojave",
+    "fuente": "jeep-jt-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Jeep México lo vende como «Jeep JT»; es el mismo modelo que en otros países se llama Gladiator."
+   ]
   },
   {
    "id": "infiniti-qx60-2026-luxe-awd",
