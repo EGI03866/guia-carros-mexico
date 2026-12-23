@@ -1616,6 +1616,61 @@
    "titulo": "Chevrolet México: ficha técnica Captiva Híbrida 2026 (PDF)",
    "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/electric/2026-captiva-phev/mov/02-pdf/ficha-tecnica-captiva-hibrida-2026.pdf",
    "consultado": "2026-12-23"
+  },
+  "nissan-frontier-web": {
+   "titulo": "Nissan México: Frontier",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/frontier.html",
+   "consultado": "2026-12-23"
+  },
+  "nissan-frontier-catalogo-2027": {
+   "titulo": "Nissan México: catálogo Frontier 2027 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier/my27/vlp/catalogos/nissan-2027-frontier-catalogo.pdf",
+   "consultado": "2026-12-23"
+  },
+  "nissan-np300-web": {
+   "titulo": "Nissan México: NP300",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/np300.html",
+   "consultado": "2026-12-23"
+  },
+  "nissan-np300-catalogo-2027": {
+   "titulo": "Nissan México: catálogo NP300 2027 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/np300/my27/vlp/catalogos/nissan-2027-np300-catalogo.pdf",
+   "consultado": "2026-12-23"
+  },
+  "nissan-frontier-v6-web": {
+   "titulo": "Nissan México: Frontier V6 PRO-4X",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/frontier-v6-pro-4x.html",
+   "consultado": "2026-12-23"
+  },
+  "nissan-frontier-v6-catalogo-2027": {
+   "titulo": "Nissan México: catálogo Frontier V6 PRO-4X 2027 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier_usa/my27/vlp/catalogos/nissan-2027-frontier_v6-catalogo.pdf",
+   "consultado": "2026-12-23"
+  },
+  "nissan-frontier-phev-web": {
+   "titulo": "Nissan México: Frontier PRO PHEV",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/frontier-pro-phev.html",
+   "consultado": "2026-12-23"
+  },
+  "nissan-frontier-phev-catalogo-2027": {
+   "titulo": "Nissan México: catálogo Frontier PRO PHEV 2027 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/frontier_pro_phev/my27/vlp/catalogos/nissan-2027-frontier_pro_phev-catalogo.pdf",
+   "consultado": "2026-12-23"
+  },
+  "nissan-urvan-web": {
+   "titulo": "Nissan México: Urvan",
+   "url": "https://www.nissan.com.mx/vehiculos/todos/urvan.html",
+   "consultado": "2026-12-23"
+  },
+  "nissan-urvan-catalogo-2027": {
+   "titulo": "Nissan México: catálogo Urvan 2027 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/urvan/my27/vlp/catalogos/nissan-2027-urvan-panel-catalogo.pdf",
+   "consultado": "2026-12-23"
+  },
+  "nissan-urvan-pasajeros-catalogo-2027": {
+   "titulo": "Nissan México: catálogo Urvan pasajeros 2027 (PDF)",
+   "url": "https://www.nissan.com.mx/content/dam/Nissan/mexico/assets/urvan/my27/vlp/catalogos/nissan-2027-urvan-pasajeros-catalogo.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -24851,6 +24906,3443 @@
    "vestiduras": {
     "valor": "Piel Napa",
     "fuente": "nissan-pathfinder-catalogo-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-xe-tm",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina XE TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($536,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 157,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 176,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.7,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1796,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.4,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1810,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Acero de 17\"",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/65 R17",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control de velocidad normal, no adaptativo.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-le-tm",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina LE TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($620,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 157,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 176,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.7,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1806,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.4,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1810,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/65 R17",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control de velocidad normal, no adaptativo.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-le-at",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina LE AT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($690,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 157,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 176,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1834,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.5,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.4,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1810,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/65 R17",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control de velocidad normal, no adaptativo.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-platinum-le-at",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina Platinum LE AT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($786,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 157,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 176,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 10.9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1872,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 9.0,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.8,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1840,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/60 R18",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de visión periférica (360°).",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se distingue en el catálogo si esta versión trae alerta de punto ciego."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-pro-4x-at",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina PRO-4X AT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($819,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 157,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 176,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 10.9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1932,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 9.0,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.8,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1850,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 17\" Offroad",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/65 R17 All Terrain",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de visión periférica (360°).",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se distingue en el catálogo si esta versión trae alerta de punto ciego."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-diesel-mt-4x4",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina Diésel MT 4x4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($649,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 188,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.1,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2043,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.1,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.6,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1825,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Acero de 17\"",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/65 R17",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control de velocidad normal, no adaptativo.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-2027-platinum-le-diesel-at-4x4",
+   "modelo_id": "nissan-frontier-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier",
+   "version": "Doble Cabina Platinum LE Diésel AT 4x4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($862,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 188,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "torque": {
+    "valor": 332,
+    "fuente": "nissan-frontier-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD)",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.0,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2143,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.5,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 15.5,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5255,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1878,
+    "nota": "Con espejos abatidos.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1855,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,517 × 1,493 × 522 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "255/60 R18",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de visión periférica (360°).",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No se distingue en el catálogo si esta versión trae alerta de punto ciego."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-np300-2027-chasis-tm",
+   "modelo_id": "nissan-np300-2027",
+   "marca": "Nissan",
+   "modelo": "NP300",
+   "version": "Chasis TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($502,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 166,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "torque": {
+    "valor": 178,
+    "fuente": "nissan-np300-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "Cabina sencilla con 2 asientos delanteros separados.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-np300-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1450,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5065,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1790,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1774,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. Es chasis: no trae caja."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "205 R16C",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-np300-2027-pick-up-base-tm",
+   "modelo_id": "nissan-np300-2027",
+   "marca": "Nissan",
+   "modelo": "NP300",
+   "version": "Pick Up Base TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($504,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 166,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "torque": {
+    "valor": 178,
+    "fuente": "nissan-np300-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "Cabina sencilla con 2 asientos delanteros separados.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-np300-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1651,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5332,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1790,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1774,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 2,367 × 1,573 × 472 mm."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "205 R16C",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-np300-2027-pick-up-tm",
+   "modelo_id": "nissan-np300-2027",
+   "marca": "Nissan",
+   "modelo": "NP300",
+   "version": "Pick Up TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($509,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 166,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "torque": {
+    "valor": 178,
+    "fuente": "nissan-np300-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "Cabina sencilla con 2 asientos delanteros separados.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-np300-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1653,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.1,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5332,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1790,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1755,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 2,367 × 1,573 × 472 mm."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "205 R16C",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de emergencia con detección de peatones.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control de velocidad normal, no adaptativo.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-np300-2027-chasis-diesel-tm",
+   "modelo_id": "nissan-np300-2027",
+   "marca": "Nissan",
+   "modelo": "NP300",
+   "version": "Chasis Diésel TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($534,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 161,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "torque": {
+    "valor": 297,
+    "fuente": "nissan-np300-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.0,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "Cabina sencilla con 2 asientos delanteros separados.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-np300-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1582,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 15.5,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5065,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1790,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1775,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. Es chasis: no trae caja."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "205 R16C",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-np300-2027-pick-up-base-diesel-tm",
+   "modelo_id": "nissan-np300-2027",
+   "marca": "Nissan",
+   "modelo": "NP300",
+   "version": "Pick Up Base Diésel TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($536,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros diésel",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 161,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "torque": {
+    "valor": 297,
+    "fuente": "nissan-np300-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.0,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "Cabina sencilla con 2 asientos delanteros separados.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-np300-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Diésel",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1791,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 15.5,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5332,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1790,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1755,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 2,391 × 1,594 × 473 mm."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "205 R16C",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-np300-2027-frontier-doble-cabina-se-tm",
+   "modelo_id": "nissan-np300-2027",
+   "marca": "Nissan",
+   "modelo": "NP300",
+   "version": "Frontier Doble Cabina SE TM",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($509,990), no el precio de lista."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 166,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "torque": {
+    "valor": 178,
+    "fuente": "nissan-np300-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "Trasera (2WD)",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.9,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "2 cinturones delanteros y 3 traseros.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-np300-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1779,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 10.22,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 14.9,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5253,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1850,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1796,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3150,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,521 × 1,560 × 502 mm."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "205 R16C",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de muelles",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de tambor",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado de Emergencia Frontal.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Trae control de velocidad normal, no adaptativo.",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-np300-web"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Latin NCAP probó una Frontier/NP300 Navara anterior con 2 bolsas de aire; no es esta."
+   }
+  },
+  {
+   "id": "nissan-frontier-v6-pro-4x-2027-pro-4x",
+   "modelo_id": "nissan-frontier-v6-pro-4x-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier V6 PRO-4X",
+   "version": "PRO-4X",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1072990,
+    "fuente": "nissan-frontier-v6-web",
+    "nota": "Precio de lista. Nissan también anuncia un precio menor de contado o con su crédito."
+   },
+   "motor": {
+    "valor": "V6",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "3.8 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 310,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "torque": {
+    "valor": 281,
+    "fuente": "nissan-frontier-v6-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD parcial, shift on the fly)",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.9,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-v6-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2182,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.4,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 12.8,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 80,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5338,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 2135,
+    "nota": "Con espejos.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1852,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3200,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,495 × 1,560 × 494 mm."
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo marca los rines NISMO de 17\" como accesorio instalado."
+   },
+   "llantas": {
+    "valor": "265/70 R17 AT",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Trasera de muelles con amortiguadores Bilstein",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "8 (frontales, de rodilla, laterales y de cortina)",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado inteligente de emergencia con detección de peatones.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Monitor de visión periférica Off-Road.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel genuina",
+    "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Nissan dice que el precio de lista incluye accesorios instalados (rines y llantas NISMO, estribos y otros) y que se puede pedir sin ellos."
+   ]
+  },
+  {
+   "id": "nissan-frontier-pro-phev-2027-le-4wd",
+   "modelo_id": "nissan-frontier-pro-phev-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier PRO PHEV",
+   "version": "LE 4WD",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($899,900), no el precio de lista."
+   },
+   "motor": {
+    "valor": "Híbrido conectable: 4 cilindros turbo más motor eléctrico, batería de 20 kWh",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": 1497,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 209,
+    "nota": "Del sistema eléctrico; el motor de gasolina da 141 hp.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "torque": {
+    "valor": 350,
+    "unidad": "Nm",
+    "nota": "Del sistema eléctrico.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "transmision": {
+    "valor": "Híbrida de 4 velocidades (4DHT)",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD con bloqueo de diferencial)",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.31,
+    "nota": "Con la batería baja. Con la batería cargada recorre hasta 75 km en eléctrico (NEDC).",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-phev-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (PHEV)",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2485,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.69,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 12.86,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 67,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5494,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1960,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1945,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3300,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,520 × 1,535 × 490 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "265/65 R18",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Visión periférica 540° con chasis transparente.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 14.6,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-frontier-pro-phev-2027-platinum-4wd",
+   "modelo_id": "nissan-frontier-pro-phev-2027",
+   "marca": "Nissan",
+   "modelo": "Frontier PRO PHEV",
+   "version": "Platinum 4WD",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Nissan solo publica un precio especial con su crédito ($969,900), no el precio de lista."
+   },
+   "motor": {
+    "valor": "Híbrido conectable: 4 cilindros turbo más motor eléctrico, batería de 20 kWh",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": 1497,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 209,
+    "nota": "Del sistema eléctrico; el motor de gasolina da 141 hp.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "torque": {
+    "valor": 350,
+    "unidad": "Nm",
+    "nota": "Del sistema eléctrico.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "transmision": {
+    "valor": "Híbrida de 4 velocidades (4DHT)",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "4x4 (4WD con bloqueo de diferencial)",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.31,
+    "nota": "Con la batería baja. Con la batería cargada recorre hasta 75 km en eléctrico (NEDC).",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "nissan-frontier-phev-web",
+    "nota": "Nissan la llama pickup."
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (PHEV)",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2485,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 13.69,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 12.86,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 67,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5494,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1960,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 1945,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3300,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja mide 1,520 × 1,535 × 490 mm."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "265/65 R18",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera independiente de doble horquilla, trasera multilink de 5 brazos",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales y de cortina",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Visión periférica 540° con chasis transparente.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 14.6,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "nota": "Inalámbrico.",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel auténtica",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-urvan-2027-panel-ventanas-amplia",
+   "modelo_id": "nissan-urvan-2027",
+   "marca": "Nissan",
+   "modelo": "Urvan",
+   "version": "Panel Ventanas Amplia",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 656990,
+    "fuente": "nissan-urvan-web",
+    "nota": "Precio de lista. Nissan también anuncia un precio menor de contado o con su crédito."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 142,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "torque": {
+    "valor": 157,
+    "fuente": "nissan-urvan-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice la tracción."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.4,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 3,
+    "nota": "Conductor, pasajero y asiento central abatible.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "nissan-urvan-web",
+    "nota": "Nissan la vende para negocio y transporte de pasajeros."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.1,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 11.7,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5230,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "nota": "Sin espejos.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 2285,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2940,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": 9200,
+    "nota": "Capacidad de carga de 9.2 m³.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "rines": {
+    "valor": "Acero de 15\"",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "195/80 R15",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera de doble brazo, trasera de eje rígido con hojas de resorte",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Solo trae limitador de velocidad.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-urvan-2027-panel-amplia-aa",
+   "modelo_id": "nissan-urvan-2027",
+   "marca": "Nissan",
+   "modelo": "Urvan",
+   "version": "Panel Amplia AA",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 658990,
+    "fuente": "nissan-urvan-web",
+    "nota": "Precio de lista. Nissan también anuncia un precio menor de contado o con su crédito."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 142,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "torque": {
+    "valor": 157,
+    "fuente": "nissan-urvan-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice la tracción."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.4,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 3,
+    "nota": "Conductor, pasajero y asiento central abatible.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "nissan-urvan-web",
+    "nota": "Nissan la vende para negocio y transporte de pasajeros."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.1,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 11.7,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5230,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "nota": "Sin espejos.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 2285,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2940,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": 9200,
+    "nota": "Capacidad de carga de 9.2 m³.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "rines": {
+    "valor": "Acero de 15\"",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "195/80 R15",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera de doble brazo, trasera de eje rígido con hojas de resorte",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Solo trae limitador de velocidad.",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-urvan-2027-11-pasajeros-aa",
+   "modelo_id": "nissan-urvan-2027",
+   "marca": "Nissan",
+   "modelo": "Urvan",
+   "version": "11 Pasajeros AA",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 786990,
+    "fuente": "nissan-urvan-web",
+    "nota": "Precio de lista. Nissan también anuncia un precio menor de contado o con su crédito."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 142,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "torque": {
+    "valor": 157,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice la tracción."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.78,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 11,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "nissan-urvan-web",
+    "nota": "Nissan la vende para negocio y transporte de pasajeros."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.3,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 12.5,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5080,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1695,
+    "nota": "Sin espejos.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 2285,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2940,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es van de pasajeros."
+   },
+   "rines": {
+    "valor": "Acero de 15\"",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "195/80 R15",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera de doble brazo, trasera de eje rígido con hojas de resorte",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia (I-EB).",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Solo trae limitador de velocidad.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "nissan-urvan-2027-14-pasajeros-amplia-aa",
+   "modelo_id": "nissan-urvan-2027",
+   "marca": "Nissan",
+   "modelo": "Urvan",
+   "version": "14 Pasajeros Amplia AA",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 843990,
+    "fuente": "nissan-urvan-web",
+    "nota": "Precio de lista. Nissan también anuncia un precio menor de contado o con su crédito."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La marca la publica en litros, no en cm³.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "potencia_hp": {
+    "valor": 142,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "torque": {
+    "valor": 157,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice la tracción."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 9.27,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "pasajeros": {
+    "valor": 14,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "carroceria": {
+    "valor": "Van",
+    "fuente": "nissan-urvan-web",
+    "nota": "Nissan la vende para negocio y transporte de pasajeros."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.0,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 11.5,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "largo_mm": {
+    "valor": 5230,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "nota": "Sin espejos.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "alto_mm": {
+    "valor": 2285,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2940,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es van de pasajeros."
+   },
+   "rines": {
+    "valor": "Acero de 15\"",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "llantas": {
+    "valor": "195/80 R15",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "suspension": {
+    "valor": "Delantera de doble brazo, trasera de eje rígido con hojas de resorte",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frenado Inteligente de Emergencia (I-EB).",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "Solo trae limitador de velocidad.",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.8,
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "nissan-urvan-pasajeros-catalogo-2027"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo no dice el material de los asientos."
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
