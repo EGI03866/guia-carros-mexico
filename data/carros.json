@@ -806,6 +806,36 @@
    "titulo": "Chevrolet México: ficha técnica Suburban 2026 (PDF)",
    "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/crossovers-suvs/2026-suburban/mov/02-pdf/ficha-tecnica-suburban-2026.pdf",
    "consultado": "2026-12-23"
+  },
+  "chevrolet-spark-euv-web": {
+   "titulo": "Chevrolet México: Spark EUV 2026",
+   "url": "https://www.chevrolet.com.mx/vehiculos-electricos/spark-euv",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-spark-euv-ficha-2026": {
+   "titulo": "Chevrolet México: ficha técnica Spark EUV 2026 (PDF)",
+   "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/electric/2026-spark-euv/mov/02-pdf/ficha-tecnica-spark-euv-2026-v2.pdf",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-equinox-ev-web": {
+   "titulo": "Chevrolet México: Equinox EV 2026",
+   "url": "https://www.chevrolet.com.mx/vehiculos-electricos/equinox-ev-suv-electrica-deportiva",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-equinox-ev-ficha-2026": {
+   "titulo": "Chevrolet México: ficha técnica Equinox EV 2026 (PDF)",
+   "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/electric/2026-equinox-ev/mov/02-pdf/Ficha-Tecnica-Equinox-EV-2026.pdf",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-blazer-ev-web": {
+   "titulo": "Chevrolet México: Blazer EV 2026",
+   "url": "https://www.chevrolet.com.mx/vehiculos-electricos/blazer-ev-camioneta-suv-electrica",
+   "consultado": "2026-12-23"
+  },
+  "chevrolet-blazer-ev-ficha-2026": {
+   "titulo": "Chevrolet México: ficha técnica Blazer EV 2026 (PDF)",
+   "url": "https://www.chevrolet.com.mx/content/dam/chevrolet/na/mx/es/index/electric/2026-blazer-ev/mov/02-pdf/ficha-tecnica-blazer-ev-2026-v2.pdf",
+   "consultado": "2026-12-23"
   }
  },
  "versiones": [
@@ -10634,6 +10664,528 @@
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
    }
+  },
+  {
+   "id": "chevrolet-spark-euv-2026",
+   "modelo_id": "chevrolet-spark-euv-2026",
+   "marca": "Chevrolet",
+   "modelo": "Spark EUV",
+   "version": "Versión publicada",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 396700,
+    "fuente": "chevrolet-spark-euv-web"
+   },
+   "motor": {
+    "valor": "Eléctrico (batería de 40 kWh)",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 100,
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "torque": {
+    "valor": 132,
+    "fuente": "chevrolet-spark-euv-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico; la ficha no habla de transmisión."
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. Chevrolet dice que recorre hasta 281 km (norma EPA de EUA) o 360 km (norma NEDC) con una carga."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "chevrolet-spark-euv-web",
+    "nota": "Chevrolet la llama SUV eléctrica."
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS y EBD",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "chevrolet-spark-euv-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Chevrolet no le pone nombre a la versión en su página."
+   ]
+  },
+  {
+   "id": "chevrolet-equinox-ev-2026-rs",
+   "modelo_id": "chevrolet-equinox-ev-2026",
+   "marca": "Chevrolet",
+   "modelo": "Equinox EV",
+   "version": "RS",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 798500,
+    "fuente": "chevrolet-equinox-ev-web"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 241,
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "torque": {
+    "valor": 236,
+    "fuente": "chevrolet-equinox-ev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico; la ficha no habla de transmisión."
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. Chevrolet dice que recorre desde 513 km con una carga."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "chevrolet-equinox-ev-web",
+    "nota": "Chevrolet la llama SUV eléctrica."
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina y 2 de rodilla)",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "nota": "Asistente de dirección en punto ciego.",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 17.7,
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona Google integrado, no Apple CarPlay.",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "android_auto": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona Google integrado, no Android Auto.",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "chevrolet-equinox-ev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "El nombre de la versión (RS) sale de la página de Chevrolet: «Diseño deportivo RS»."
+   ]
+  },
+  {
+   "id": "chevrolet-blazer-ev-2026-rs",
+   "modelo_id": "chevrolet-blazer-ev-2026",
+   "marca": "Chevrolet",
+   "modelo": "Blazer EV",
+   "version": "RS",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1245000,
+    "fuente": "chevrolet-blazer-ev-web"
+   },
+   "motor": {
+    "valor": "Eléctrico (batería de 85 kWh)",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 331,
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "torque": {
+    "valor": 469,
+    "fuente": "chevrolet-blazer-ev-ficha-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico; la ficha no habla de transmisión."
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. Chevrolet dice que recorre desde 449 km con una carga."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "chevrolet-blazer-ev-web",
+    "nota": "Chevrolet la llama SUV eléctrica."
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina y 2 de rodilla)",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "nota": "Detección de obstáculos en punto ciego con asistencia en la dirección.",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 17.7,
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «Compatible con dispositivos Apple», sin decir si es Apple CarPlay."
+   },
+   "android_auto": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona Google integrado.",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "chevrolet-blazer-ev-ficha-2026"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no dice el material de los asientos."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "La ficha trae el emblema «RS» en el frente y la cajuela."
+   ]
   },
   {
    "id": "bmw-220i-coupe-2027",
