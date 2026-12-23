@@ -329,7 +329,13 @@
   // ---------- Inicio ----------
   function pantallaInicio() {
     pintarBarra();
-    const hay = Object.values(R).some(x => (Array.isArray(x) ? x.length : x));
+    // "pago" siempre existe (tiene valores de ejemplo), así que no cuenta como respuesta.
+    const contestada = ([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x);
+    const hay = Object.entries(R).some(contestada);
+    // Seguir = ir a la pregunta que sigue a la última que contestaste.
+    const qs = visibles();
+    const ultima = Math.max(...qs.map((q, i) => (contestada([q.id, R[q.id]]) || (q.id === "presupuesto" && R.pago.modo === "credito") ? i + 1 : 0)));
+    const seguir = ultima >= qs.length ? "#/resumen" : `#/preguntas/${ultima + 1}`;
     const fecha = new Date(DATOS.actualizado + "T12:00:00").toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" });
     const tipos = opcionesDeDatos("tipo", VENTA).filter(([, , c]) => c);
     const marcas = [...new Set(VENTA.map(v => v.marca))].sort().map(m => {
@@ -341,7 +347,7 @@
     const portada = ["bmw-m2-2027", "toyota-supra-2026", "mazda-mx5-2027"].map(m => VS.find(v => v.modelo_id === m && v.foto?.url)).find(Boolean) || VS.find(v => v.foto?.url);
     const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
     const herramientas = [
-      ["destacada", "#/preguntas/1", ICONOS.ajustes, hay ? "Seguir el cuestionario" : "Encontrar mi carro", "Contesta qué buscas y te damos tu top, con el porqué de cada lugar."],
+      ["destacada", hay ? seguir : "#/preguntas/1", ICONOS.ajustes, hay ? "Seguir donde te quedaste" : "Encontrar mi carro", "Contesta qué buscas y te damos tu top, con el porqué de cada lugar."],
       ["", "#/catalogo", ICONOS.catalogo, "Ver catálogo", `Los ${GRUPOS.size} modelos con su ficha técnica completa.`],
       ["", "#/comparar", ICONOS.comparar, "Comparar", "Hasta 3 versiones lado a lado; se marca cuál gana en cada dato."],
       ["", "#/simulador", ICONOS.credito, "Simulador de crédito", "Cuánto carro te alcanza o cuánto pagarías al mes."],
@@ -353,9 +359,10 @@
           <h1>¿Qué carro nuevo te conviene comprar?</h1>
           <p class="entrada">Contesta unas preguntas y te mostramos, en orden, las versiones que se venden en México que van con lo que buscas. Cada precio y cada dato técnico sale de la página oficial de la marca.</p>
           <div class="fila-botones">
-            <a class="boton principal" href="#/preguntas/1">${hay ? "Seguir el cuestionario" : "Encontrar mi carro"}</a>
+            <a class="boton principal" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir donde te quedaste" : "Encontrar mi carro"}</a>
             <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver catálogo"}</a>
           </div>
+          ${hay ? `<p class="nota">Ya habías contestado ${Object.entries(R).filter(contestada).length} preguntas. <button type="button" class="enlace" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
           <dl class="cifras">
             <div><dt>versiones a la venta</dt><dd>${VENTA.length}</dd></div>
             <div><dt>modelos</dt><dd>${modelos}</dd></div>
@@ -895,7 +902,7 @@
     const a = b.dataset.accion;
     if (a === "comparar") { alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); }
     if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); }
-    if (a === "borrar") { R = {}; guardarR(); toast("Respuestas borradas."); location.hash = "#/preguntas/1"; }
+    if (a === "borrar") { R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 } }; guardarR(); toast("Respuestas borradas."); location.hash = "#/preguntas/1"; }
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
