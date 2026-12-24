@@ -597,3 +597,14 @@ details.mas > * + * { margin-top: 12px; }
 #buscarInicio { margin: 18px 0 4px; max-width: 520px; }
 .modo-flex { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--linea); }
 .modo-flex > .nota { margin: 0 0 8px; font-weight: 600; }
+.reinicio { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 14px; }
+.reinicio .nota { margin: 0; }
+.boton.reiniciar { color: var(--acento); border-color: var(--acento); background: none; gap: 8px; }
+.boton.reiniciar:hover { background: color-mix(in srgb, var(--acento) 8%, transparent); }
+.toast { display: flex; align-items: center; gap: 14px; }
+.toast-deshacer { background: none; border: 0; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; padding: 6px 2px; min-height: 36px; cursor: pointer; }
+/* En celular angosto los dos botones del inicio van uno debajo del otro, para que no se corte el texto. */
+@media (max-width: 480px) { .hero .fila-botones .boton { flex-basis: 100%; } }
+.hero .boton.reiniciar { color: #fff; border-color: rgb(255 255 255 / 70%); }
+.hero .boton.reiniciar svg { color: var(--acento); }
+.toast { width: max-content; max-width: calc(100% - 32px); white-space: nowrap; }

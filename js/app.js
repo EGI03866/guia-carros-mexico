@@ -44,6 +44,7 @@
   // ---------- Íconos (dibujados con SVG, sin imágenes externas) ----------
   const ic = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const ICONOS = {
+    reiniciar: ic('<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>'),
     buscar: ic('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
     top: ic('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'),
     comparar: ic('<path d="M16 3h5v5M21 3l-7 7M8 21H3v-5M3 21l7-7"/>'),
@@ -141,12 +142,18 @@
 
   // ---------- Avisos cortos ----------
   let tiempoToast;
-  function toast(texto) {
+  function toast(texto, deshacer) {
     document.querySelector(".toast")?.remove();
     const t = document.createElement("div");
     t.className = "toast"; t.setAttribute("role", "status"); t.textContent = texto;
+    if (deshacer) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "toast-deshacer"; b.textContent = "Deshacer";
+      b.onclick = () => { t.remove(); deshacer(); };
+      t.append(b);
+    }
     document.body.append(t);
-    clearTimeout(tiempoToast); tiempoToast = setTimeout(() => t.remove(), 2600);
+    clearTimeout(tiempoToast); tiempoToast = setTimeout(() => t.remove(), deshacer ? 6000 : 2600);
   }
 
   // ---------- Comparar y guardar ----------
@@ -357,7 +364,7 @@
       <div class="encabezado"><h1>Tus respuestas</h1><p>Toca una para cambiarla.</p></div>
       <div class="tarjeta resumen-respuestas">${qs.map((q, i) => `<a href="#/preguntas/${i + 1}">${esc(q.titulo)}<span>${esc(textoRespuesta(q))}</span>${ICONOS.sig}</a>`).join("")}</div>
       <p class="conteo">${conteo()}</p>
-      <div class="fila-botones"><a class="boton principal" href="#/top">Ver mi top</a><button type="button" class="boton" data-accion="borrar">Borrar respuestas</button></div>
+      <div class="fila-botones"><a class="boton principal" href="#/top">Ver mi top</a><button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Empezar de nuevo</button></div>
     </div>`;
   }
 
@@ -398,7 +405,8 @@
             <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver catálogo"}</a>
           </div>
           <form class="buscador" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="¿Ya sabes cuál? Busca marca o modelo" autocomplete="off"></form>
-          ${hay ? `<p class="nota">Ya habías contestado ${Object.entries(R).filter(contestada).length} preguntas. <button type="button" class="enlace" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
+          ${hay ? `<div class="reinicio"><p class="nota">Ya habías contestado ${Object.entries(R).filter(contestada).length} preguntas.</p>
+            <button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Empezar de nuevo</button></div>` : ""}
           <dl class="cifras">
             <div><dt>versiones a la venta</dt><dd>${VENTA.length}</dd></div>
             <div><dt>modelos</dt><dd>${modelos}</dd></div>
@@ -441,7 +449,7 @@
           <div><i>N/D</i><b>Sin inventar</b><p>Si la marca no publica un dato, sale como N/D en lugar de adivinarlo.</p></div>
         </div>
       </section>
-      ${hay ? '<button type="button" class="boton texto" data-accion="borrar">Borrar mis respuestas y empezar de cero</button>' : ""}
+      ${hay ? `<button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button>` : ""}
     </div>`;
   }
 
@@ -1015,7 +1023,12 @@
     const a = b.dataset.accion;
     if (a === "comparar") { alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); }
     if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); }
-    if (a === "borrar") { R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 }, flex: {} }; guardarR(); toast("Respuestas borradas."); enPantalla = null; location.hash = "#/preguntas/1"; mostrar(); }
+    if (a === "borrar") {
+      const antes = JSON.parse(JSON.stringify(R)), dondeEstaba = location.hash;
+      R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 }, flex: {} }; guardarR();
+      toast("Borramos tus respuestas.", () => { R = antes; guardarR(); enPantalla = null; location.hash = dondeEstaba; mostrar(); toast("Listo, regresaron tus respuestas."); });
+      enPantalla = null; location.hash = "#/preguntas/1"; mostrar();
+    }
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
