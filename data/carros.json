@@ -2321,6 +2321,126 @@
    "titulo": "Range Rover México: Range Rover, modelos y especificaciones (precios, equipo y ficha por versión)",
    "url": "https://www.rangerover.com/es-mx/new-range-rover/models-and-specifications.html",
    "consultado": "2026-12-24"
+  },
+  "gmc-ficha-sierra-2026": {
+   "titulo": "GMC México: Sierra 2026, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/pickups/sierra-pickup-4x4/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-sierra-2026": {
+   "titulo": "GMC México: tabla de precios Sierra 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/sierra/GCSIE01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-canyon-2026": {
+   "titulo": "GMC México: Canyon 2026, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/pickups/canyon-pickup-premium/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-canyon-2026": {
+   "titulo": "GMC México: tabla de precios Canyon 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/canyon/GCCAN01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-canyon-cat": {
+   "titulo": "GMC México: catálogo Canyon 2026 (PDF)",
+   "url": "https://www.gmc.com.mx/content/dam/gmc/na/mx/es/index/trucks/2026-canyon/mov/02-pdf/catalogo-canyon-2026.pdf",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-terrain-2027": {
+   "titulo": "GMC México: Terrain 2027, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/suvs/terrain-suv-premium/especificaciones",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-terrain-2027": {
+   "titulo": "GMC México: tabla de precios Terrain 2027 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2027/terrain/GCTER01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-terrain-cat": {
+   "titulo": "GMC México: catálogo Terrain 2027 (PDF)",
+   "url": "https://www.gmc.com.mx/content/dam/gmc/na/mx/es/index/crossovers-suvs/2027-terrain/mov/02-pdf/catalogo-gmc-terrain-2027-v3.pdf",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-terrain-2026": {
+   "titulo": "GMC México: Terrain 2026, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/suvs/modelo-anterior/terrain/especificaciones",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-terrain-2026": {
+   "titulo": "GMC México: tabla de precios Terrain 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/terrain/GCTER01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-acadia-2027": {
+   "titulo": "GMC México: Acadia 2027, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/suvs/acadia-suv-7-pasajeros/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-acadia-2027": {
+   "titulo": "GMC México: tabla de precios Acadia 2027 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2027/acadia/GCACA01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-acadia-cat": {
+   "titulo": "GMC México: catálogo Acadia 2026 (PDF)",
+   "url": "https://www.gmc.com.mx/content/dam/gmc/na/mx/es/index/crossovers-suvs/2026-acadia/mov/02-pdf/GMC%20Acadia%202026%20Catalogo.pdf",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-acadia-2026": {
+   "titulo": "GMC México: Acadia 2026, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/suvs/modelo-anterior/acadia/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-acadia-2026": {
+   "titulo": "GMC México: tabla de precios Acadia 2026 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/acadia/GCACA01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-yukon-2027": {
+   "titulo": "GMC México: Yukon 2027, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/suvs/yukon-suv-grande/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-yukon-2027": {
+   "titulo": "GMC México: tabla de precios Yukon 2027 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2027/yukon/GCYUK01/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-yukon-cat": {
+   "titulo": "GMC México: catálogo Yukon 2027 (PDF)",
+   "url": "https://www.gmc.com.mx/content/dam/gmc/na/mx/es/index/crossovers-suvs/2027-yukon/mov/02-pdf/2027-gmc-yukon-catalogo-v2.pdf",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-hummer-ev-suv-2025": {
+   "titulo": "GMC México: Hummer EV SUV 2025, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/electricos/hummer-ev/suv/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-hummer-ev-suv-2025": {
+   "titulo": "GMC México: tabla de precios Hummer EV SUV 2025 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2025/hummer-ev-suv/GCHUM02/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-hummer-ev-suv-2025-cat": {
+   "titulo": "GMC México: catálogo Hummer EV SUV 2025 (PDF)",
+   "url": "https://www.gmc.com.mx/content/dam/gmc/na/mx/es/index/electric/hummer-ev/suv/mov/02-pdf/Catalogo-Hummer-25-Desktop.pdf",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-hummer-ev-pickup-2025": {
+   "titulo": "GMC México: Hummer EV Pickup 2025, especificaciones técnicas por versión",
+   "url": "https://www.gmc.com.mx/electricos/hummer-ev/pickup/especificaciones-tecnicas",
+   "consultado": "2026-12-24"
+  },
+  "gmc-precios-hummer-ev-pickup-2025": {
+   "titulo": "GMC México: tabla de precios Hummer EV Pickup 2025 (GM México)",
+   "url": "https://ppigmm.com.mx/servicios/html_gmds/2025/hummer-ev-pickup/GCHUM03/precios.html",
+   "consultado": "2026-12-24"
+  },
+  "gmc-ficha-hummer-ev-pickup-2025-cat": {
+   "titulo": "GMC México: catálogo Hummer EV Pickup 2025 (PDF)",
+   "url": "https://www.gmc.com.mx/content/dam/gmc/na/mx/es/index/electric/hummer-ev/pickup/mov/02-pdf/2025-GMC-Hummer-EV-Pickup-Catalogo.pdf",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -88804,6 +88924,3226 @@
    "vestiduras": {
     "valor": "Piel sintética",
     "fuente": "hyundai-elantra-hev-ficha-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-sierra-2026-regular",
+   "modelo_id": "gmc-sierra-2026",
+   "marca": "GMC",
+   "modelo": "Sierra",
+   "version": "Cabina Regular",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1352500,
+    "fuente": "gmc-precios-sierra-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Sierra Regular»). De contado GMC lo anuncia en $1,102,500 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "V8",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cilindrada": {
+    "valor": "5.3 L",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "potencia_hp": {
+    "valor": 355,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "torque": {
+    "valor": 383,
+    "fuente": "gmc-ficha-sierra-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no dice qué transmisión trae la Cabina Regular; la de 10 velocidades aparece solo en las otras versiones."
+   },
+   "traccion": {
+    "valor": "4x4 (AWD y 4WD con selector)",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 10.3,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2193,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 8.6,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 13.3,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "tanque_l": {
+    "valor": 91,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "largo_mm": {
+    "valor": 5354,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "ancho_mm": {
+    "valor": 2478,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "alto_mm": {
+    "valor": 1927,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3213,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 bolsas de aire",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frena solo por debajo de unos 80 km/h, según GMC.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": 13.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-sierra-2026-at4",
+   "modelo_id": "gmc-sierra-2026",
+   "marca": "GMC",
+   "modelo": "Sierra",
+   "version": "AT4 5.3 L",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1681500,
+    "fuente": "gmc-precios-sierra-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Sierra AT4 5.3 Lt»). De contado GMC lo anuncia en $1,431,500 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "V8",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cilindrada": {
+    "valor": "5.3 L",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "potencia_hp": {
+    "valor": 355,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "torque": {
+    "valor": 383,
+    "fuente": "gmc-ficha-sierra-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (AWD y 4WD con selector)",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.5,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2508,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 7.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 10.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "tanque_l": {
+    "valor": 91,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "largo_mm": {
+    "valor": 5916,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "ancho_mm": {
+    "valor": 2478,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "alto_mm": {
+    "valor": 1999,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3747,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "20\"",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 bolsas de aire",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frena solo por debajo de unos 80 km/h, según GMC.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": 13.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-sierra-2026-denali",
+   "modelo_id": "gmc-sierra-2026",
+   "marca": "GMC",
+   "modelo": "Sierra",
+   "version": "Denali",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1960000,
+    "fuente": "gmc-precios-sierra-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Sierra Denali»). De contado GMC lo anuncia en $1,560,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "V8",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cilindrada": {
+    "valor": "6.2 L",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "potencia_hp": {
+    "valor": 425,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "torque": {
+    "valor": 460,
+    "fuente": "gmc-ficha-sierra-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (AWD y 4WD con selector)",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.5,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2440,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 7.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 10.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "tanque_l": {
+    "valor": 91,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "largo_mm": {
+    "valor": 5916,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "ancho_mm": {
+    "valor": 2478,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "alto_mm": {
+    "valor": 1990,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3747,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "22\"",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 bolsas de aire",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "A todas las velocidades, según GMC.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": 13.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-sierra-2026-denali-ultimate",
+   "modelo_id": "gmc-sierra-2026",
+   "marca": "GMC",
+   "modelo": "Sierra",
+   "version": "Denali Ultimate",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2153500,
+    "fuente": "gmc-precios-sierra-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Sierra Denali Ultimate»). De contado GMC lo anuncia en $1,803,500 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "V8",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cilindrada": {
+    "valor": "6.2 L",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "potencia_hp": {
+    "valor": 425,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "torque": {
+    "valor": 460,
+    "fuente": "gmc-ficha-sierra-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "traccion": {
+    "valor": "4x4 (AWD y 4WD con selector)",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.5,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2440,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 7.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 10.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "tanque_l": {
+    "valor": 91,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "largo_mm": {
+    "valor": 5916,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "ancho_mm": {
+    "valor": 2478,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "alto_mm": {
+    "valor": 1990,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3747,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "22\"",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 bolsas de aire",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "A todas las velocidades, según GMC.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": 13.4,
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "nota": "Detalles únicos para los asientos interiores con diseños exclusivos en piel.",
+    "fuente": "gmc-ficha-sierra-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-canyon-2026-denali",
+   "modelo_id": "gmc-canyon-2026",
+   "marca": "GMC",
+   "modelo": "Canyon",
+   "version": "Denali",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1348000,
+    "fuente": "gmc-precios-canyon-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Canyon Denali»). De contado GMC lo anuncia en $1,278,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "cilindrada": {
+    "valor": "2.7 L",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "potencia_hp": {
+    "valor": 310,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "torque": {
+    "valor": 430,
+    "fuente": "gmc-ficha-canyon-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "traccion": {
+    "valor": "4x4",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 10.8,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC solo publica el peso bruto vehicular (2,835 kg), que incluye la carga máxima."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 9.6,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 12.8,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "tanque_l": {
+    "valor": 81,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "largo_mm": {
+    "valor": 5416,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "ancho_mm": {
+    "valor": 2144,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "alto_mm": {
+    "valor": 2042,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3337,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "20\"",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 bolsas de aire",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frena solo por debajo de unos 80 km/h, según GMC.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-canyon-cat",
+    "nota": "El catálogo lo lista en el equipo de la Denali."
+   },
+   "pantalla_pulg": {
+    "valor": 11.0,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Quemacocos simple, deslizable desde el interior con sombrilla manual.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "nota": "Detalles únicos para los asientos interiores con diseños exclusivos en piel para versión Denali.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-canyon-2026-at4x",
+   "modelo_id": "gmc-canyon-2026",
+   "marca": "GMC",
+   "modelo": "Canyon",
+   "version": "AT4X",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1399000,
+    "fuente": "gmc-precios-canyon-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Canyon AT4X»). De contado GMC lo anuncia en $1,279,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "cilindrada": {
+    "valor": "2.7 L",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "potencia_hp": {
+    "valor": 310,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "torque": {
+    "valor": 430,
+    "fuente": "gmc-ficha-canyon-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "traccion": {
+    "valor": "4x4",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 10.8,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC solo publica el peso bruto vehicular (2,835 kg), que incluye la carga máxima."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 9.6,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 12.8,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "tanque_l": {
+    "valor": 81,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "largo_mm": {
+    "valor": 5416,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "ancho_mm": {
+    "valor": 2144,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "alto_mm": {
+    "valor": 2073,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3337,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 bolsas de aire",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "nota": "Frena solo por debajo de unos 80 km/h, según GMC.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": 11.0,
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Quemacocos simple, deslizable desde el interior con sombrilla manual.",
+    "fuente": "gmc-ficha-canyon-2026"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-terrain-2027-black-edition",
+   "modelo_id": "gmc-terrain-2027",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "version": "Black Edition",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 861900,
+    "fuente": "gmc-precios-terrain-2027",
+    "nota": "Precio de lista de la tabla oficial de GM México («Terrain Black Edition»). De contado GMC lo anuncia en $811,900 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "potencia_hp": {
+    "valor": 175,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "torque": {
+    "valor": 203,
+    "fuente": "gmc-ficha-terrain-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.3,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1563,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.7,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.7,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "largo_mm": {
+    "valor": 4597,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "ancho_mm": {
+    "valor": 1892,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2730,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "cajuela_l": {
+    "valor": 844,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rines": {
+    "valor": "19\"",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "El catálogo lo pone en el equipo de seguridad de la Terrain, sin separar por versión."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "nota": "Asientos de tela premium.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-terrain-2027-at4",
+   "modelo_id": "gmc-terrain-2027",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "version": "AT4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 976900,
+    "fuente": "gmc-precios-terrain-2027",
+    "nota": "Precio de lista de la tabla oficial de GM México («Terrain AT4»). De contado GMC lo anuncia en $926,900 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "potencia_hp": {
+    "valor": 175,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "torque": {
+    "valor": 203,
+    "fuente": "gmc-ficha-terrain-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.4,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1632,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.8,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "largo_mm": {
+    "valor": 4597,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "ancho_mm": {
+    "valor": 1892,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2730,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "cajuela_l": {
+    "valor": 844,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "El catálogo lo pone en el equipo de seguridad de la Terrain, sin separar por versión."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Tela/vinil",
+    "nota": "Asientos de tela/vinil.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-terrain-2027-denali",
+   "modelo_id": "gmc-terrain-2027",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "version": "Denali",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1023400,
+    "fuente": "gmc-precios-terrain-2027",
+    "nota": "Precio de lista de la tabla oficial de GM México («Terrain Denali»). De contado GMC lo anuncia en $973,400 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "potencia_hp": {
+    "valor": 175,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "torque": {
+    "valor": 203,
+    "fuente": "gmc-ficha-terrain-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.4,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1632,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.8,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "largo_mm": {
+    "valor": 4597,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "ancho_mm": {
+    "valor": 1892,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2730,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "cajuela_l": {
+    "valor": 844,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "rines": {
+    "valor": "20\"",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "El catálogo lo pone en el equipo de seguridad de la Terrain, sin separar por versión."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "Techo panorámico eléctrico con parasol, según el catálogo."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "nota": "Asientos con acabado en cuero perforado.",
+    "fuente": "gmc-ficha-terrain-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-terrain-2026-black-edition",
+   "modelo_id": "gmc-terrain-2026",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "version": "Black Edition",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 848900,
+    "fuente": "gmc-precios-terrain-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Terrain Black Edition»). De contado GMC lo anuncia en $748,900 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "potencia_hp": {
+    "valor": 175,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "torque": {
+    "valor": 203,
+    "fuente": "gmc-ficha-terrain-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "CVT",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.3,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1563,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.7,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.7,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "largo_mm": {
+    "valor": 4597,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "ancho_mm": {
+    "valor": 1892,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2730,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "cajuela_l": {
+    "valor": 844,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rines": {
+    "valor": "19\"",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "El catálogo lo pone en el equipo de seguridad de la Terrain, sin separar por versión."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "nota": "Asientos de tela premium.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-terrain-2026-at4",
+   "modelo_id": "gmc-terrain-2026",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "version": "AT4",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 961900,
+    "fuente": "gmc-precios-terrain-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Terrain AT4»). De contado GMC lo anuncia en $861,900 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "potencia_hp": {
+    "valor": 175,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "torque": {
+    "valor": 203,
+    "fuente": "gmc-ficha-terrain-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.4,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1632,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.8,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "largo_mm": {
+    "valor": 4597,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "ancho_mm": {
+    "valor": 1892,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2730,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "cajuela_l": {
+    "valor": 844,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "El catálogo lo pone en el equipo de seguridad de la Terrain, sin separar por versión."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Tela/vinil",
+    "nota": "Asientos de tela/vinil.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-terrain-2026-denali",
+   "modelo_id": "gmc-terrain-2026",
+   "marca": "GMC",
+   "modelo": "Terrain",
+   "version": "Denali",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1007900,
+    "fuente": "gmc-precios-terrain-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Terrain Denali»). De contado GMC lo anuncia en $907,900 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "potencia_hp": {
+    "valor": 175,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "torque": {
+    "valor": 203,
+    "fuente": "gmc-ficha-terrain-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.4,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1632,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.9,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 16.8,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "tanque_l": {
+    "valor": 59,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "largo_mm": {
+    "valor": 4597,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "ancho_mm": {
+    "valor": 1892,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2730,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "cajuela_l": {
+    "valor": 844,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "rines": {
+    "valor": "20\"",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "El catálogo lo pone en el equipo de seguridad de la Terrain, sin separar por versión."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "gmc-terrain-cat",
+    "nota": "Techo panorámico eléctrico con parasol, según el catálogo."
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "nota": "Asientos con acabado en cuero perforado.",
+    "fuente": "gmc-ficha-terrain-2026"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-acadia-2027-denali",
+   "modelo_id": "gmc-acadia-2027",
+   "marca": "GMC",
+   "modelo": "Acadia",
+   "version": "Denali",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1527900,
+    "fuente": "gmc-precios-acadia-2027",
+    "nota": "Precio de lista de la tabla oficial de GM México («Acadia Denali»)."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "potencia_hp": {
+    "valor": 328,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "torque": {
+    "valor": 326,
+    "fuente": "gmc-ficha-acadia-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.6,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.0,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 15.3,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "largo_mm": {
+    "valor": 5181,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "ancho_mm": {
+    "valor": 2021,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "alto_mm": {
+    "valor": 1815,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3072,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "cajuela_l": {
+    "valor": 651,
+    "nota": "Con todos los asientos en su lugar.",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "rines": {
+    "valor": "20\"",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 bolsas de aire",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC lista «Alerta y asistencia de colisión frontal» sin decir si frena sola."
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Quemacocos de doble cristal, deslizable, parasol eléctrico.",
+    "fuente": "gmc-ficha-acadia-2027"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "nota": "GMC dice «asientos forrados en piel» en el catálogo.",
+    "fuente": "gmc-acadia-cat"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-acadia-2026-at4",
+   "modelo_id": "gmc-acadia-2026",
+   "marca": "GMC",
+   "modelo": "Acadia",
+   "version": "AT4",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1432000,
+    "fuente": "gmc-precios-acadia-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Acadia AT4»). De contado GMC lo anuncia en $1,292,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "potencia_hp": {
+    "valor": 328,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "torque": {
+    "valor": 326,
+    "fuente": "gmc-ficha-acadia-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.6,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.0,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 15.3,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "largo_mm": {
+    "valor": 5181,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "ancho_mm": {
+    "valor": 2031,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "alto_mm": {
+    "valor": 1830,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3072,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "cajuela_l": {
+    "valor": 651,
+    "nota": "Con todos los asientos en su lugar.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 bolsas de aire",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC lista «Alerta y asistencia de colisión frontal» sin decir si frena sola."
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Sintética",
+    "nota": "Vinipiel, según el catálogo.",
+    "fuente": "gmc-acadia-cat"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-acadia-2026-denali",
+   "modelo_id": "gmc-acadia-2026",
+   "marca": "GMC",
+   "modelo": "Acadia",
+   "version": "Denali",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1494000,
+    "fuente": "gmc-precios-acadia-2026",
+    "nota": "Precio de lista de la tabla oficial de GM México («Acadia Denali»). De contado GMC lo anuncia en $1,354,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "potencia_hp": {
+    "valor": 328,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "torque": {
+    "valor": 326,
+    "fuente": "gmc-ficha-acadia-2026",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 8 vel.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.6,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 11.0,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 15.3,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "tanque_l": {
+    "valor": 70,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "largo_mm": {
+    "valor": 5181,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "ancho_mm": {
+    "valor": 2021,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "alto_mm": {
+    "valor": 1815,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3072,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "cajuela_l": {
+    "valor": 651,
+    "nota": "Con todos los asientos en su lugar.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "rines": {
+    "valor": "20\"",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 bolsas de aire",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC lista «Alerta y asistencia de colisión frontal» sin decir si frena sola."
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "pantalla_pulg": {
+    "valor": 15.0,
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Quemacocos de doble cristal, deslizable, parasol eléctrico.",
+    "fuente": "gmc-ficha-acadia-2026"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "nota": "GMC dice «asientos forrados en piel» en el catálogo.",
+    "fuente": "gmc-acadia-cat"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-yukon-2027-denali",
+   "modelo_id": "gmc-yukon-2027",
+   "marca": "GMC",
+   "modelo": "Yukon",
+   "version": "Denali",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2419500,
+    "fuente": "gmc-precios-yukon-2027",
+    "nota": "Precio de lista de la tabla oficial de GM México («Yukon Denali SUV»)."
+   },
+   "motor": {
+    "valor": "V8",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "cilindrada": {
+    "valor": "6.2 L",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "potencia_hp": {
+    "valor": 420,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "torque": {
+    "valor": 460,
+    "fuente": "gmc-ficha-yukon-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "traccion": {
+    "valor": "4x4",
+    "nota": "Con interruptor electrónico de cambio de tracción.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.7,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "gmc-yukon-cat",
+    "nota": "«Número de pasajeros 7», según el catálogo."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC solo publica el peso bruto vehicular (2643 kg), que incluye la carga máxima."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 7.2,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 11.8,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "tanque_l": {
+    "valor": 91,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "largo_mm": {
+    "valor": 5334,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "ancho_mm": {
+    "valor": 2057,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "alto_mm": {
+    "valor": 1943,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3071,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "cajuela_l": {
+    "valor": 722,
+    "nota": "Con todos los asientos en su lugar.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "rines": {
+    "valor": "24\"",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 bolsas de aire",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 16.8,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-yukon-cat",
+    "nota": "Inalámbrico, según el catálogo."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-yukon-cat",
+    "nota": "Inalámbrico, según el catálogo."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Quemacocos panorámico: De control eléctrico formados por 2 paneles. Cubierta eléctrica deslizable.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-yukon-2027-denali-xl",
+   "modelo_id": "gmc-yukon-2027",
+   "marca": "GMC",
+   "modelo": "Yukon",
+   "version": "Denali XL",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 2511500,
+    "fuente": "gmc-precios-yukon-2027",
+    "nota": "Precio de lista de la tabla oficial de GM México («Yukon Denali XL»)."
+   },
+   "motor": {
+    "valor": "V8",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "cilindrada": {
+    "valor": "6.2 L",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "potencia_hp": {
+    "valor": 420,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "torque": {
+    "valor": 460,
+    "fuente": "gmc-ficha-yukon-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 10 vel.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "traccion": {
+    "valor": "4x4",
+    "nota": "Con interruptor electrónico de cambio de tracción.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 8.7,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "gmc-yukon-cat",
+    "nota": "«Número de pasajeros 7», según el catálogo."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC solo publica el peso bruto vehicular (2721 kg), que incluye la carga máxima."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 7.2,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 11.8,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "tanque_l": {
+    "valor": 106,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "largo_mm": {
+    "valor": 5720,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "ancho_mm": {
+    "valor": 2057,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "alto_mm": {
+    "valor": 1943,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3406,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "cajuela_l": {
+    "valor": 1175,
+    "nota": "Con todos los asientos en su lugar.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "rines": {
+    "valor": "24\"",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 bolsas de aire",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 16.8,
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-yukon-cat",
+    "nota": "Inalámbrico, según el catálogo."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-yukon-cat",
+    "nota": "Inalámbrico, según el catálogo."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Quemacocos panorámico: De control eléctrico formados por 2 paneles. Cubierta eléctrica deslizable.",
+    "fuente": "gmc-ficha-yukon-2027"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-hummer-ev-suv-2025-version-publicada",
+   "modelo_id": "gmc-hummer-ev-suv-2025",
+   "marca": "GMC",
+   "modelo": "Hummer EV SUV",
+   "version": "Versión publicada",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 3500000,
+    "fuente": "gmc-precios-hummer-ev-suv-2025",
+    "nota": "Precio de lista de la tabla oficial de GM México («Hummer EV SUV»). De contado GMC lo anuncia en $2,650,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "Eléctrico, 3 motores (batería de 178 kWh)",
+    "nota": "Rango de autonomía de 505 km (estimación EPA).",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 830,
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC publica «11,500 lb-pie», pero esa cifra es torque medido en las ruedas, no el del motor, y no se puede comparar con otros carros.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Eléctrico: una sola velocidad.",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "traccion": {
+    "valor": "e4WD (3 motores)",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.5,
+    "nota": "Con el modo Watts to Freedom, según el catálogo oficial.",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025-cat"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico; GMC da autonomía en km, no rendimiento en km/l."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 4531,
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "largo_mm": {
+    "valor": 5250,
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "ancho_mm": {
+    "valor": 2222,
+    "nota": "Con espejos plegados.",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "alto_mm": {
+    "valor": 1976,
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3218,
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "cajuela_l": {
+    "valor": 1017,
+    "nota": "Detrás de la segunda fila.",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "rines": {
+    "valor": "22\"",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "pantalla_pulg": {
+    "valor": 13.4,
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Infinity Roof con Sky Panels.",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "gmc-ficha-hummer-ev-suv-2025-cat",
+    "nota": "Asientos de piel perforada, según el catálogo."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "gmc-hummer-ev-pickup-2025-version-publicada",
+   "modelo_id": "gmc-hummer-ev-pickup-2025",
+   "marca": "GMC",
+   "modelo": "Hummer EV Pickup",
+   "version": "Versión publicada",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 3650000,
+    "fuente": "gmc-precios-hummer-ev-pickup-2025",
+    "nota": "Precio de lista de la tabla oficial de GM México («Hummer EV Pickup»). De contado GMC lo anuncia en $2,930,000 con bono vigente del 1 de diciembre de 2026 al 4 de enero de 2027."
+   },
+   "motor": {
+    "valor": "Eléctrico, 3 motores (batería de 218 kWh)",
+    "nota": "Rango de autonomía de 578 km (estimación EPA).",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 1000,
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC publica «11,500 lb-pie», pero esa cifra es torque medido en las ruedas, no el del motor, y no se puede comparar con otros carros.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Eléctrico: una sola velocidad.",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "traccion": {
+    "valor": "e4WD (3 motores)",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.5,
+    "nota": "Con el modo Watts to Freedom, según el catálogo oficial.",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025-cat"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico; GMC da autonomía en km, no rendimiento en km/l."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "GMC no publica para cuántas personas es esta versión."
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 4762,
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "largo_mm": {
+    "valor": 5507,
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "ancho_mm": {
+    "valor": 2222,
+    "nota": "Con espejos plegados.",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "alto_mm": {
+    "valor": 2009,
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3445,
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara 360°.",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "pantalla_pulg": {
+    "valor": 13.4,
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Infinity Roof con Sky Panels.",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "gmc-ficha-hummer-ev-pickup-2025-cat",
+    "nota": "Asientos de piel perforada, según el catálogo."
    },
    "latin_ncap": {
     "valor": "Sin evaluar",
