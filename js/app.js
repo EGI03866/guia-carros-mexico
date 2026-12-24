@@ -136,7 +136,7 @@
 
   function imagen(v, extra = "") {
     if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
-      <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}, Wikimedia Commons</p>`;
+      <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}, Wikimedia Commons${v.foto.nota ? `. ${esc(v.foto.nota)}` : ""}</p>`;
     return `<div class="imagen">${dibujo(v)}${extra}<span class="dibujo-aviso">Dibujo: aún sin foto</span></div>`;
   }
 
