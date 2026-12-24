@@ -3436,6 +3436,56 @@
    "titulo": "Toyota EE. UU.: Tundra 2026, especificaciones",
    "url": "https://www.toyota.com/tundra/features/",
    "consultado": "2026-12-24"
+  },
+  "mini-c3-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Cooper 3 Puertas 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/Ficha_Tecnica_F66_MINICooper_2027_Digital-2.pdf.asset.1793390598738.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-c5-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Cooper 5 Puertas 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/FichaTecnica_F65_MINI-Cooper-5-Puertas_DIGITAL_2027-2.pdf.asset.1793390606998.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-cv-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Cooper Convertible 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/FichaTecnica_MINI-Cooper_Convertible_2027_F67_Digital.pdf.asset.1793390597867.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-ce-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Cooper Eléctrico 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/Ficha_Tecnica_MINI_Cooper_Electrico_2027_Digital.pdf.asset.0.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-ac-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Aceman Eléctrico 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/Ficha_Tecnica_MINI_Aceman_Electrico_J05_2027_Digital.pdf.asset.1793390600284.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-co-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Countryman 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/Ficha_Tecnica_MINI_Countryman_U25_ICE_2027_Digital.pdf.asset.1793390519541.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-cb-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Countryman Eléctrico 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/noviembre/FichaTecnica_MINI_Countryman_U25_BEV_2027_Digital.pdf.asset.1793390575282.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-ps-ficha": {
+   "titulo": "MINI México: ficha técnica MINI Cooper Paul Smith Edition 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/MINI-Cooper-Paul-Smith-Edition_2027-v2.pdf.asset.1781537414985.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-gp-ficha": {
+   "titulo": "MINI México: ficha técnica MINI JCW GP Inspired Edition 2027",
+   "url": "https://www.mini.com.mx/content/dam/MINI/marketMX/mini_com_mx/FT/ft_2027/mayo/Ficha-Tecnica_MINI-JCW-GP-INSPIRED-EDITION-2027_Digital.pdf.asset.1779834120146.pdf",
+   "consultado": "2026-12-24"
+  },
+  "mini-fichas": {
+   "titulo": "MINI México: fichas técnicas",
+   "url": "https://www.mini.com.mx/es_MX/home/local/ft/ft-2/fichas-tecnicas-modelos-mini.html",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -59381,6 +59431,4164 @@
    "notas": [
     "La ficha de Lexus no publica medidas, peso, cajuela, tanque ni rendimiento, así que esos datos quedan como N/D."
    ]
+  },
+  {
+   "id": "mini-cooper-3p-2027-c",
+   "modelo_id": "mini-cooper-3p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 3 Puertas",
+   "version": "C",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 702000,
+    "fuente": "mini-c3-ficha"
+   },
+   "motor": {
+    "valor": "3 cilindros turbo",
+    "fuente": "mini-c3-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 156,
+    "fuente": "mini-c3-ficha"
+   },
+   "torque": {
+    "valor": 230,
+    "unidad": "Nm",
+    "fuente": "mini-c3-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-c3-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-c3-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.7,
+    "fuente": "mini-c3-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 19.9,
+    "fuente": "mini-c3-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-c3-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-c3-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 225,
+    "fuente": "mini-c3-ficha"
+   },
+   "peso_kg": {
+    "valor": 1260,
+    "fuente": "mini-c3-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-c3-ficha"
+   },
+   "largo_mm": {
+    "valor": 3876,
+    "fuente": "mini-c3-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-c3-ficha"
+   },
+   "alto_mm": {
+    "valor": 1452,
+    "fuente": "mini-c3-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-c3-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 725 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-c3-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-c3-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-c3-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-c3-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-c3-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-c3-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-c3-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-c3-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-c3-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-c3-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-3p-2027-s",
+   "modelo_id": "mini-cooper-3p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 3 Puertas",
+   "version": "S",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 768000,
+    "fuente": "mini-c3-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-c3-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "mini-c3-ficha"
+   },
+   "torque": {
+    "valor": 300,
+    "unidad": "Nm",
+    "fuente": "mini-c3-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-c3-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-c3-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.6,
+    "fuente": "mini-c3-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.7,
+    "fuente": "mini-c3-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-c3-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-c3-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 242,
+    "fuente": "mini-c3-ficha"
+   },
+   "peso_kg": {
+    "valor": 1285,
+    "fuente": "mini-c3-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-c3-ficha"
+   },
+   "largo_mm": {
+    "valor": 3876,
+    "fuente": "mini-c3-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-c3-ficha"
+   },
+   "alto_mm": {
+    "valor": 1452,
+    "fuente": "mini-c3-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-c3-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 725 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-c3-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-c3-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-c3-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-c3-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-c3-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-c3-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-c3-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-c3-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-c3-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-c3-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-3p-2027-jcw",
+   "modelo_id": "mini-cooper-3p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 3 Puertas",
+   "version": "JCW",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 865000,
+    "fuente": "mini-c3-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-c3-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 231,
+    "fuente": "mini-c3-ficha"
+   },
+   "torque": {
+    "valor": 380,
+    "unidad": "Nm",
+    "fuente": "mini-c3-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-c3-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-c3-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.1,
+    "fuente": "mini-c3-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "mini-c3-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-c3-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-c3-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "mini-c3-ficha"
+   },
+   "peso_kg": {
+    "valor": 1330,
+    "fuente": "mini-c3-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-c3-ficha"
+   },
+   "largo_mm": {
+    "valor": 3876,
+    "fuente": "mini-c3-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-c3-ficha"
+   },
+   "alto_mm": {
+    "valor": 1452,
+    "fuente": "mini-c3-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-c3-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 725 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-c3-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-c3-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-c3-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-c3-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-c3-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-c3-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-c3-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-c3-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-c3-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela (asientos deportivos)",
+    "fuente": "mini-c3-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-3p-2027-s-paul-smith-edition",
+   "modelo_id": "mini-cooper-3p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 3 Puertas",
+   "version": "S Paul Smith Edition",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 799000,
+    "fuente": "mini-ps-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-ps-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "mini-ps-ficha"
+   },
+   "torque": {
+    "valor": 300,
+    "unidad": "Nm",
+    "fuente": "mini-ps-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-ps-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ps-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.6,
+    "fuente": "mini-ps-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.7,
+    "fuente": "mini-ps-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-ps-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-ps-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 242,
+    "fuente": "mini-ps-ficha"
+   },
+   "peso_kg": {
+    "valor": 1285,
+    "fuente": "mini-ps-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-ps-ficha"
+   },
+   "largo_mm": {
+    "valor": 3876,
+    "fuente": "mini-ps-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ps-ficha"
+   },
+   "alto_mm": {
+    "valor": 1452,
+    "fuente": "mini-ps-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-ps-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 725 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ps-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ps-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ps-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ps-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ps-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ps-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ps-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ps-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ps-ficha"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice «asientos deportivos JCW en color Nightshade Blue», sin decir el material."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-3p-2027-jcw-gp-inspired-edition",
+   "modelo_id": "mini-cooper-3p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 3 Puertas",
+   "version": "JCW GP Inspired Edition",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 919000,
+    "fuente": "mini-gp-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-gp-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 231,
+    "fuente": "mini-gp-ficha"
+   },
+   "torque": {
+    "valor": 380,
+    "unidad": "Nm",
+    "fuente": "mini-gp-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-gp-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-gp-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.1,
+    "fuente": "mini-gp-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "mini-gp-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-gp-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-gp-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "mini-gp-ficha"
+   },
+   "peso_kg": {
+    "valor": 1330,
+    "fuente": "mini-gp-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-gp-ficha"
+   },
+   "largo_mm": {
+    "valor": 3876,
+    "fuente": "mini-gp-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-gp-ficha"
+   },
+   "alto_mm": {
+    "valor": 1452,
+    "fuente": "mini-gp-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-gp-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 725 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-gp-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-gp-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-gp-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-gp-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-gp-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-gp-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-gp-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-gp-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-gp-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela (asientos deportivos)",
+    "fuente": "mini-gp-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-5p-2027-c",
+   "modelo_id": "mini-cooper-5p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 5 Puertas",
+   "version": "C",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 723000,
+    "fuente": "mini-c5-ficha"
+   },
+   "motor": {
+    "valor": "3 cilindros turbo",
+    "fuente": "mini-c5-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 156,
+    "fuente": "mini-c5-ficha"
+   },
+   "torque": {
+    "valor": 230,
+    "unidad": "Nm",
+    "fuente": "mini-c5-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-c5-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-c5-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 8.0,
+    "fuente": "mini-c5-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 19.7,
+    "fuente": "mini-c5-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-c5-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-c5-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 225,
+    "fuente": "mini-c5-ficha"
+   },
+   "peso_kg": {
+    "valor": 1320,
+    "fuente": "mini-c5-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-c5-ficha"
+   },
+   "largo_mm": {
+    "valor": 4036,
+    "fuente": "mini-c5-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-c5-ficha"
+   },
+   "alto_mm": {
+    "valor": 1464,
+    "fuente": "mini-c5-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2567,
+    "fuente": "mini-c5-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 925 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-c5-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-c5-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-c5-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-c5-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-c5-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-c5-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-c5-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-c5-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-c5-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-c5-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-5p-2027-s",
+   "modelo_id": "mini-cooper-5p-2027",
+   "marca": "Mini",
+   "modelo": "Cooper 5 Puertas",
+   "version": "S",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 793000,
+    "fuente": "mini-c5-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-c5-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "mini-c5-ficha"
+   },
+   "torque": {
+    "valor": 300,
+    "unidad": "Nm",
+    "fuente": "mini-c5-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-c5-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-c5-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.8,
+    "fuente": "mini-c5-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.9,
+    "fuente": "mini-c5-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-c5-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-c5-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 242,
+    "fuente": "mini-c5-ficha"
+   },
+   "peso_kg": {
+    "valor": 1355,
+    "fuente": "mini-c5-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-c5-ficha"
+   },
+   "largo_mm": {
+    "valor": 4036,
+    "fuente": "mini-c5-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-c5-ficha"
+   },
+   "alto_mm": {
+    "valor": 1464,
+    "fuente": "mini-c5-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2567,
+    "fuente": "mini-c5-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 925 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-c5-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-c5-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-c5-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-c5-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-c5-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-c5-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-c5-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-c5-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-c5-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-c5-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-convertible-2027-c",
+   "modelo_id": "mini-cooper-convertible-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Convertible",
+   "version": "C",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 802000,
+    "fuente": "mini-cv-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-cv-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 163,
+    "fuente": "mini-cv-ficha"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "Nm",
+    "fuente": "mini-cv-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-cv-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-cv-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 8.2,
+    "fuente": "mini-cv-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.7,
+    "fuente": "mini-cv-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mini-cv-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-cv-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 220,
+    "fuente": "mini-cv-ficha"
+   },
+   "peso_kg": {
+    "valor": 1375,
+    "fuente": "mini-cv-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-cv-ficha"
+   },
+   "largo_mm": {
+    "valor": 3879,
+    "fuente": "mini-cv-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-cv-ficha"
+   },
+   "alto_mm": {
+    "valor": 1431,
+    "fuente": "mini-cv-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-cv-ficha"
+   },
+   "cajuela_l": {
+    "valor": 160,
+    "nota": "Así lo da la ficha; no aclara si es con el techo abierto o cerrado.",
+    "fuente": "mini-cv-ficha"
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-cv-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-cv-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-cv-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-cv-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-cv-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-cv-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-cv-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-cv-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Es convertible: el techo es de lona y se abre.",
+    "fuente": "mini-cv-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-cv-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-convertible-2027-s",
+   "modelo_id": "mini-cooper-convertible-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Convertible",
+   "version": "S",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 868000,
+    "fuente": "mini-cv-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-cv-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "mini-cv-ficha"
+   },
+   "torque": {
+    "valor": 300,
+    "unidad": "Nm",
+    "fuente": "mini-cv-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-cv-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-cv-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.9,
+    "fuente": "mini-cv-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.7,
+    "fuente": "mini-cv-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mini-cv-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-cv-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 237,
+    "fuente": "mini-cv-ficha"
+   },
+   "peso_kg": {
+    "valor": 1380,
+    "fuente": "mini-cv-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-cv-ficha"
+   },
+   "largo_mm": {
+    "valor": 3879,
+    "fuente": "mini-cv-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-cv-ficha"
+   },
+   "alto_mm": {
+    "valor": 1431,
+    "fuente": "mini-cv-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-cv-ficha"
+   },
+   "cajuela_l": {
+    "valor": 160,
+    "nota": "Así lo da la ficha; no aclara si es con el techo abierto o cerrado.",
+    "fuente": "mini-cv-ficha"
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-cv-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-cv-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-cv-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-cv-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-cv-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-cv-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-cv-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-cv-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Es convertible: el techo es de lona y se abre.",
+    "fuente": "mini-cv-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-cv-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-convertible-2027-jcw",
+   "modelo_id": "mini-cooper-convertible-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Convertible",
+   "version": "JCW",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 974000,
+    "fuente": "mini-cv-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-cv-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 231,
+    "fuente": "mini-cv-ficha"
+   },
+   "torque": {
+    "valor": 380,
+    "unidad": "Nm",
+    "fuente": "mini-cv-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-cv-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-cv-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.4,
+    "fuente": "mini-cv-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.4,
+    "fuente": "mini-cv-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mini-cv-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-cv-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 245,
+    "fuente": "mini-cv-ficha"
+   },
+   "peso_kg": {
+    "valor": 1425,
+    "fuente": "mini-cv-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 44,
+    "fuente": "mini-cv-ficha"
+   },
+   "largo_mm": {
+    "valor": 3879,
+    "fuente": "mini-cv-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1970,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-cv-ficha"
+   },
+   "alto_mm": {
+    "valor": 1431,
+    "fuente": "mini-cv-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2495,
+    "fuente": "mini-cv-ficha"
+   },
+   "cajuela_l": {
+    "valor": 160,
+    "nota": "Así lo da la ficha; no aclara si es con el techo abierto o cerrado.",
+    "fuente": "mini-cv-ficha"
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-cv-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-cv-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-cv-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-cv-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-cv-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-cv-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-cv-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-cv-ficha"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "nota": "Es convertible: el techo es de lona y se abre.",
+    "fuente": "mini-cv-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela (asientos deportivos)",
+    "fuente": "mini-cv-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-electrico-2027-e-classic",
+   "modelo_id": "mini-cooper-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Eléctrico",
+   "version": "E Classic",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 702000,
+    "fuente": "mini-ce-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 184,
+    "fuente": "mini-ce-ficha"
+   },
+   "torque": {
+    "valor": 290,
+    "unidad": "Nm",
+    "fuente": "mini-ce-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ce-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ce-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.3,
+    "fuente": "mini-ce-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 300 km (norma WLTP) con una carga; batería de 38.5 kWh, consumo de 13.8 a 14.3 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-ce-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 160,
+    "fuente": "mini-ce-ficha"
+   },
+   "peso_kg": {
+    "valor": 1540,
+    "fuente": "mini-ce-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 3858,
+    "fuente": "mini-ce-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "alto_mm": {
+    "valor": 1460,
+    "fuente": "mini-ce-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2526,
+    "fuente": "mini-ce-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 800 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-ce-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ce-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ce-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ce-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ce-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ce-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-ce-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-electrico-2027-se-classic",
+   "modelo_id": "mini-cooper-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Eléctrico",
+   "version": "SE Classic",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 750000,
+    "fuente": "mini-ce-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 218,
+    "fuente": "mini-ce-ficha"
+   },
+   "torque": {
+    "valor": 330,
+    "unidad": "Nm",
+    "fuente": "mini-ce-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ce-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ce-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.7,
+    "fuente": "mini-ce-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 400 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 14.1 a 14.7 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-ce-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 170,
+    "fuente": "mini-ce-ficha"
+   },
+   "peso_kg": {
+    "valor": 1605,
+    "fuente": "mini-ce-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 3858,
+    "fuente": "mini-ce-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "alto_mm": {
+    "valor": 1460,
+    "fuente": "mini-ce-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2526,
+    "fuente": "mini-ce-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 800 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ce-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ce-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ce-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ce-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ce-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ce-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética (asientos deportivos)",
+    "fuente": "mini-ce-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-electrico-2027-se-favoured",
+   "modelo_id": "mini-cooper-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Eléctrico",
+   "version": "SE Favoured",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 808000,
+    "fuente": "mini-ce-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 218,
+    "fuente": "mini-ce-ficha"
+   },
+   "torque": {
+    "valor": 330,
+    "unidad": "Nm",
+    "fuente": "mini-ce-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ce-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ce-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.7,
+    "fuente": "mini-ce-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 400 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 14.1 a 14.7 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-ce-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 170,
+    "fuente": "mini-ce-ficha"
+   },
+   "peso_kg": {
+    "valor": 1605,
+    "fuente": "mini-ce-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 3858,
+    "fuente": "mini-ce-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "alto_mm": {
+    "valor": 1460,
+    "fuente": "mini-ce-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2526,
+    "fuente": "mini-ce-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 800 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ce-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ce-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ce-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ce-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ce-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ce-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética (asientos deportivos)",
+    "fuente": "mini-ce-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-electrico-2027-se-paul-smith-edition",
+   "modelo_id": "mini-cooper-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Eléctrico",
+   "version": "SE Paul Smith Edition",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 839000,
+    "fuente": "mini-ps-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ps-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 218,
+    "fuente": "mini-ps-ficha"
+   },
+   "torque": {
+    "valor": 330,
+    "unidad": "Nm",
+    "fuente": "mini-ps-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ps-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ps-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.7,
+    "fuente": "mini-ps-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 400 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 14.1 a 14.7 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-ps-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ps-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 170,
+    "fuente": "mini-ps-ficha"
+   },
+   "peso_kg": {
+    "valor": 1605,
+    "fuente": "mini-ps-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 3858,
+    "fuente": "mini-ps-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ps-ficha"
+   },
+   "alto_mm": {
+    "valor": 1460,
+    "fuente": "mini-ps-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2526,
+    "fuente": "mini-ps-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 800 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ps-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ps-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ps-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ps-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ps-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ps-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ps-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ps-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ps-ficha"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha dice «asientos deportivos JCW en color Nightshade Blue», sin decir el material."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-cooper-electrico-2027-jcw",
+   "modelo_id": "mini-cooper-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Cooper Eléctrico",
+   "version": "JCW",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 908000,
+    "fuente": "mini-ce-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 258,
+    "fuente": "mini-ce-ficha"
+   },
+   "torque": {
+    "valor": 350,
+    "unidad": "Nm",
+    "fuente": "mini-ce-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ce-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ce-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 5.9,
+    "fuente": "mini-ce-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 371 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 15.3 a 15.5 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mini-ce-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ce-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 200,
+    "fuente": "mini-ce-ficha"
+   },
+   "peso_kg": {
+    "valor": 1655,
+    "fuente": "mini-ce-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 3858,
+    "fuente": "mini-ce-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "alto_mm": {
+    "valor": 1460,
+    "fuente": "mini-ce-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2526,
+    "fuente": "mini-ce-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 800 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ce-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ce-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ce-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ce-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ce-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ce-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ce-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ce-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela (asientos deportivos)",
+    "fuente": "mini-ce-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-aceman-2027-e-classic",
+   "modelo_id": "mini-aceman-2027",
+   "marca": "Mini",
+   "modelo": "Aceman",
+   "version": "E Classic",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 752000,
+    "fuente": "mini-ac-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 184,
+    "fuente": "mini-ac-ficha"
+   },
+   "torque": {
+    "valor": 290,
+    "unidad": "Nm",
+    "fuente": "mini-ac-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ac-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ac-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.9,
+    "fuente": "mini-ac-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 309 km (norma WLTP) con una carga; batería de 38.5 kWh, consumo de 14.1 a 14.6 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-ac-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 160,
+    "fuente": "mini-ac-ficha"
+   },
+   "peso_kg": {
+    "valor": 1645,
+    "fuente": "mini-ac-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 4079,
+    "fuente": "mini-ac-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1991,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "alto_mm": {
+    "valor": 1514,
+    "fuente": "mini-ac-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2606,
+    "fuente": "mini-ac-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,005 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ac-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ac-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-ac-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ac-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-ac-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ac-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-ac-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-aceman-2027-se-classic",
+   "modelo_id": "mini-aceman-2027",
+   "marca": "Mini",
+   "modelo": "Aceman",
+   "version": "SE Classic",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 799000,
+    "fuente": "mini-ac-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 218,
+    "fuente": "mini-ac-ficha"
+   },
+   "torque": {
+    "valor": 330,
+    "unidad": "Nm",
+    "fuente": "mini-ac-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ac-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ac-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.1,
+    "fuente": "mini-ac-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 405 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 14.0 a 14.7 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-ac-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 170,
+    "fuente": "mini-ac-ficha"
+   },
+   "peso_kg": {
+    "valor": 1710,
+    "fuente": "mini-ac-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 4079,
+    "fuente": "mini-ac-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1991,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "alto_mm": {
+    "valor": 1514,
+    "fuente": "mini-ac-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2606,
+    "fuente": "mini-ac-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,005 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-ac-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ac-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ac-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ac-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ac-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ac-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética (asientos deportivos)",
+    "fuente": "mini-ac-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-aceman-2027-se-favoured",
+   "modelo_id": "mini-aceman-2027",
+   "marca": "Mini",
+   "modelo": "Aceman",
+   "version": "SE Favoured",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 872000,
+    "fuente": "mini-ac-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 218,
+    "fuente": "mini-ac-ficha"
+   },
+   "torque": {
+    "valor": 330,
+    "unidad": "Nm",
+    "fuente": "mini-ac-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ac-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ac-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.1,
+    "fuente": "mini-ac-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 405 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 14.0 a 14.7 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-ac-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 170,
+    "fuente": "mini-ac-ficha"
+   },
+   "peso_kg": {
+    "valor": 1710,
+    "fuente": "mini-ac-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 4079,
+    "fuente": "mini-ac-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1991,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "alto_mm": {
+    "valor": 1514,
+    "fuente": "mini-ac-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2606,
+    "fuente": "mini-ac-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,005 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "19\"",
+    "fuente": "mini-ac-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ac-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona alerta de tráfico cruzado con intervención de frenado y prevención de colisión trasera, no frenado de emergencia al frente.",
+    "fuente": "mini-ac-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ac-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona «alerta de cambio de carril», sin decir si vigila el punto ciego.",
+    "fuente": "mini-ac-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ac-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética (asientos deportivos)",
+    "fuente": "mini-ac-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-aceman-2027-jcw",
+   "modelo_id": "mini-aceman-2027",
+   "marca": "Mini",
+   "modelo": "Aceman",
+   "version": "JCW",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 962000,
+    "fuente": "mini-ac-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 258,
+    "fuente": "mini-ac-ficha"
+   },
+   "torque": {
+    "valor": 350,
+    "unidad": "Nm",
+    "fuente": "mini-ac-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-ac-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-ac-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.4,
+    "fuente": "mini-ac-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 355 km (norma WLTP) con una carga; batería de 49.2 kWh, consumo de 16.0 a 16.4 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-ac-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-ac-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 200,
+    "fuente": "mini-ac-ficha"
+   },
+   "peso_kg": {
+    "valor": 1750,
+    "fuente": "mini-ac-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 4079,
+    "fuente": "mini-ac-ficha"
+   },
+   "ancho_mm": {
+    "valor": 1991,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "alto_mm": {
+    "valor": 1514,
+    "fuente": "mini-ac-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2606,
+    "fuente": "mini-ac-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,005 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "19\"",
+    "fuente": "mini-ac-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-ac-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-ac-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-ac-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-ac-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-ac-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-ac-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-ac-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela (asientos deportivos)",
+    "fuente": "mini-ac-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-countryman-2027-c",
+   "modelo_id": "mini-countryman-2027",
+   "marca": "Mini",
+   "modelo": "Countryman",
+   "version": "C",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 853000,
+    "fuente": "mini-co-ficha"
+   },
+   "motor": {
+    "valor": "3 cilindros turbo",
+    "fuente": "mini-co-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 156,
+    "fuente": "mini-co-ficha"
+   },
+   "torque": {
+    "valor": 230,
+    "unidad": "Nm",
+    "fuente": "mini-co-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-co-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-co-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 8.3,
+    "fuente": "mini-co-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.8,
+    "fuente": "mini-co-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-co-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-co-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 212,
+    "fuente": "mini-co-ficha"
+   },
+   "peso_kg": {
+    "valor": 1520,
+    "fuente": "mini-co-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 54,
+    "fuente": "mini-co-ficha"
+   },
+   "largo_mm": {
+    "valor": 4444,
+    "fuente": "mini-co-ficha"
+   },
+   "ancho_mm": {
+    "valor": 2069,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-co-ficha"
+   },
+   "alto_mm": {
+    "valor": 1661,
+    "fuente": "mini-co-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2692,
+    "fuente": "mini-co-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,450 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-co-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-co-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-co-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-co-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-co-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-co-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-co-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-co-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-co-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-co-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-countryman-2027-s-all4",
+   "modelo_id": "mini-countryman-2027",
+   "marca": "Mini",
+   "modelo": "Countryman",
+   "version": "S ALL4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 978000,
+    "fuente": "mini-co-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-co-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "mini-co-ficha"
+   },
+   "torque": {
+    "valor": 300,
+    "unidad": "Nm",
+    "fuente": "mini-co-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-co-ficha"
+   },
+   "traccion": {
+    "valor": "Integral (ALL4)",
+    "fuente": "mini-co-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.1,
+    "fuente": "mini-co-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.2,
+    "fuente": "mini-co-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-co-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-co-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 228,
+    "fuente": "mini-co-ficha"
+   },
+   "peso_kg": {
+    "valor": 1620,
+    "fuente": "mini-co-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 54,
+    "fuente": "mini-co-ficha"
+   },
+   "largo_mm": {
+    "valor": 4444,
+    "fuente": "mini-co-ficha"
+   },
+   "ancho_mm": {
+    "valor": 2069,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-co-ficha"
+   },
+   "alto_mm": {
+    "valor": 1661,
+    "fuente": "mini-co-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2692,
+    "fuente": "mini-co-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,450 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "17\"",
+    "fuente": "mini-co-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-co-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-co-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-co-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-co-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-co-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-co-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-co-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-co-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-co-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-countryman-2027-jcw-all4",
+   "modelo_id": "mini-countryman-2027",
+   "marca": "Mini",
+   "modelo": "Countryman",
+   "version": "JCW ALL4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1112000,
+    "fuente": "mini-co-ficha"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mini-co-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no da la cilindrada."
+   },
+   "potencia_hp": {
+    "valor": 317,
+    "fuente": "mini-co-ficha"
+   },
+   "torque": {
+    "valor": 400,
+    "unidad": "Nm",
+    "fuente": "mini-co-ficha"
+   },
+   "transmision": {
+    "valor": "Automática 7 vel.",
+    "fuente": "mini-co-ficha"
+   },
+   "traccion": {
+    "valor": "Integral (ALL4)",
+    "fuente": "mini-co-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 5.4,
+    "fuente": "mini-co-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.2,
+    "fuente": "mini-co-ficha"
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-co-ficha"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mini-co-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "mini-co-ficha"
+   },
+   "peso_kg": {
+    "valor": 1660,
+    "fuente": "mini-co-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 54,
+    "fuente": "mini-co-ficha"
+   },
+   "largo_mm": {
+    "valor": 4447,
+    "fuente": "mini-co-ficha"
+   },
+   "ancho_mm": {
+    "valor": 2069,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-co-ficha"
+   },
+   "alto_mm": {
+    "valor": 1645,
+    "fuente": "mini-co-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2692,
+    "fuente": "mini-co-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,460 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "19\"",
+    "fuente": "mini-co-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-co-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-co-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-co-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-co-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-co-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-co-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-co-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-co-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela (asientos deportivos)",
+    "fuente": "mini-co-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-countryman-electrico-2027-e",
+   "modelo_id": "mini-countryman-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Countryman Eléctrico",
+   "version": "E",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 982000,
+    "fuente": "mini-cb-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-cb-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 204,
+    "fuente": "mini-cb-ficha"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "Nm",
+    "fuente": "mini-cb-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-cb-ficha"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mini-cb-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 8.6,
+    "fuente": "mini-cb-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 501 km (norma WLTP) con una carga; batería de 64.8 kWh, consumo de 14.7 a 16.4 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-cb-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-cb-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 170,
+    "fuente": "mini-cb-ficha"
+   },
+   "peso_kg": {
+    "valor": 1865,
+    "fuente": "mini-cb-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 4445,
+    "fuente": "mini-cb-ficha"
+   },
+   "ancho_mm": {
+    "valor": 2069,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-cb-ficha"
+   },
+   "alto_mm": {
+    "valor": 1635,
+    "fuente": "mini-cb-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2692,
+    "fuente": "mini-cb-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,450 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-cb-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-cb-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-cb-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-cb-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-cb-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-cb-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-cb-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-cb-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-cb-ficha"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética y tela",
+    "fuente": "mini-cb-ficha"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "mini-countryman-electrico-2027-se-all4",
+   "modelo_id": "mini-countryman-electrico-2027",
+   "marca": "Mini",
+   "modelo": "Countryman Eléctrico",
+   "version": "SE ALL4",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1062000,
+    "fuente": "mini-cb-ficha"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mini-cb-ficha"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico."
+   },
+   "potencia_hp": {
+    "valor": 313,
+    "fuente": "mini-cb-ficha"
+   },
+   "torque": {
+    "valor": 494,
+    "unidad": "Nm",
+    "fuente": "mini-cb-ficha"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "nota": "Es eléctrico: una sola velocidad.",
+    "fuente": "mini-cb-ficha"
+   },
+   "traccion": {
+    "valor": "Integral (ALL4)",
+    "fuente": "mini-cb-ficha"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 5.6,
+    "fuente": "mini-cb-ficha"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico: no gasta gasolina. MINI dice que recorre hasta 467 km (norma WLTP) con una carga; batería de 64.8 kWh, consumo de 15.7 a 17.4 kWh cada 100 km."
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI México no dice cuántos pasajeros."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mini-cb-ficha"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mini-cb-ficha"
+   },
+   "velocidad_max_kmh": {
+    "valor": 180,
+    "fuente": "mini-cb-ficha"
+   },
+   "peso_kg": {
+    "valor": 2000,
+    "fuente": "mini-cb-ficha"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es eléctrico, no tiene tanque de gasolina."
+   },
+   "largo_mm": {
+    "valor": 4445,
+    "fuente": "mini-cb-ficha"
+   },
+   "ancho_mm": {
+    "valor": 2069,
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo.",
+    "fuente": "mini-cb-ficha"
+   },
+   "alto_mm": {
+    "valor": 1635,
+    "fuente": "mini-cb-ficha"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2692,
+    "fuente": "mini-cb-ficha"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de MINI da 1,450 L, una cifra que por el tamaño del carro parece medida con los asientos traseros abatidos. No da la medida con los asientos arriba, así que no la pongo para no compararla mal con otros carros."
+   },
+   "rines": {
+    "valor": "18\"",
+    "fuente": "mini-cb-ficha"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cabeza)",
+    "fuente": "mini-cb-ficha"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mini-cb-ficha"
+   },
+   "camara": {
+    "valor": "Sí",
+    "nota": "Cámara de reversa con sensores de estacionamiento delanteros y traseros.",
+    "fuente": "mini-cb-ficha"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mini-cb-ficha"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "nota": "La ficha menciona control de crucero con función de frenado, no adaptativo.",
+    "fuente": "mini-cb-ficha"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Pantalla central OLED redonda de 440 cm²; la ficha no da las pulgadas."
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mini-cb-ficha"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mini-cb-ficha"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo solar panorámico.",
+    "fuente": "mini-cb-ficha"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha no lo dice para esta versión."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
   },
   {
    "id": "honda-br-v-2026-uniq",
