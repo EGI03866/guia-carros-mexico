@@ -3201,6 +3201,41 @@
    "titulo": "Volvo Suecia Car Tijuana: EX90 Ultra Performance 2025",
    "url": "https://sueciacartijuana.com/EX90-Ultra-Performance-MY25",
    "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-xc40": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el XC40",
+   "url": "https://sueciacartijuana.com/conoce-XC40",
+   "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-xc60": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el XC60",
+   "url": "https://sueciacartijuana.com/conoce-XC60",
+   "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-xc90": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el XC90",
+   "url": "https://sueciacartijuana.com/conoce-XC90",
+   "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-ex30": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el EX30",
+   "url": "https://sueciacartijuana.com/conoce-EX30",
+   "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-ex40": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el EX40",
+   "url": "https://sueciacartijuana.com/conoce-EX40",
+   "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-ec40": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el EC40",
+   "url": "https://sueciacartijuana.com/conoce-EC40",
+   "consultado": "2026-12-24"
+  },
+  "volvo-suecia-conoce-ex90": {
+   "titulo": "Volvo Suecia Car Tijuana (distribuidor oficial Volvo): Conoce el EX90",
+   "url": "https://sueciacartijuana.com/conoce-EX90",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -122581,8 +122616,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -122691,7 +122727,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC60 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -122748,8 +122785,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -122858,7 +122896,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC60 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -122915,8 +122954,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -123025,7 +123065,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC60 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -123082,8 +123123,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -123192,7 +123234,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC60 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -123249,8 +123292,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -123359,7 +123403,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC60 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -123416,8 +123461,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -123525,7 +123571,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -123582,8 +123629,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -123692,7 +123740,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -123749,8 +123798,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -123859,7 +123909,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -123916,8 +123967,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -124026,7 +124078,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -124084,8 +124137,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -124195,7 +124249,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del EC40 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -124253,8 +124308,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -124364,7 +124420,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del EC40 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -124422,8 +124479,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -124533,7 +124591,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del EC40 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -124591,8 +124650,9 @@
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -124702,7 +124762,8 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
+    "Los datos técnicos que publica el distribuidor son del EC40 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
    ]
   },
   {
@@ -124720,7 +124781,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -124729,7 +124791,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -124741,11 +124804,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -124753,15 +124818,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "El distribuidor lo describe como «un SUV distintivo y claramente eléctrico»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -124806,8 +124873,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 318,
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "Dato que publica el distribuidor para el EX30 2026. Hasta 1,000 L con los asientos abatidos."
    },
    "rines": {
     "valor": "Aluminio de 18\"",
@@ -124843,8 +124911,9 @@
     "fuente": null
    },
    "crucero_adaptativo": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí",
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "pantalla_pulg": {
     "valor": "N/D",
@@ -124871,7 +124940,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -124889,7 +124958,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -124898,7 +124968,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -124910,11 +124981,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -124922,15 +124995,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "El distribuidor lo describe como «un SUV distintivo y claramente eléctrico»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -124975,8 +125050,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 318,
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "Dato que publica el distribuidor para el EX30 2026. Hasta 1,000 L con los asientos abatidos."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -125040,7 +125116,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -125058,7 +125134,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -125067,7 +125144,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -125079,11 +125157,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -125091,15 +125171,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica tres motores: Single Motor (272 hp, batería de 51 kWh, hasta 265 km), Single Motor Extended Range (272 hp, 69 kWh, hasta 377 km) y Twin Motor Performance (428 hp, 69 kWh, hasta 490 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "El distribuidor lo describe como «un SUV distintivo y claramente eléctrico»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -125144,8 +125226,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 318,
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "Dato que publica el distribuidor para el EX30 2026. Hasta 1,000 L con los asientos abatidos."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -125173,8 +125256,9 @@
     "fuente": null
    },
    "camara": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (y de 360°)",
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "punto_ciego": {
     "valor": "N/D",
@@ -125197,8 +125281,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-ex30",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -125209,7 +125294,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -125226,16 +125311,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo B4 con híbrido ligero",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Dato que publica el distribuidor para el XC40 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 197,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "145 kW / 197 CV. Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -125250,29 +125337,32 @@
     "fuente": null
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 8.4,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Dato que publica el distribuidor para el XC40 2026."
    },
    "pista": {
     "valor": "N/D",
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 13.7,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Convertido de 7.3 L/100 km (ciclo europeo WLTP, cifra preliminar). No es la cifra de Conuee/Profeco."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "El distribuidor lo describe como «renovado SUV híbrido»."
    },
    "combustible": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El distribuidor lo pone entre los híbridos, pero su ficha se llama «XC40 MHEV» (híbrido ligero); no se pudo confirmar."
+    "valor": "Híbrido ligero (MHEV)",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "El distribuidor lo llama «Mild Hybrid» (híbrido suave B4)."
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -125291,8 +125381,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 54,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Dato que publica el distribuidor para el XC40 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -125344,8 +125435,9 @@
     "fuente": null
    },
    "punto_ciego": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "«BLIS y alerta de tráfico cruzado»."
    },
    "crucero_adaptativo": {
     "valor": "N/D",
@@ -125376,7 +125468,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -125393,16 +125485,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo B4 con híbrido ligero",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Dato que publica el distribuidor para el XC40 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 197,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "145 kW / 197 CV. Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -125417,29 +125511,32 @@
     "fuente": null
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 8.4,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Dato que publica el distribuidor para el XC40 2026."
    },
    "pista": {
     "valor": "N/D",
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 13.7,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Convertido de 7.3 L/100 km (ciclo europeo WLTP, cifra preliminar). No es la cifra de Conuee/Profeco."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "El distribuidor lo describe como «renovado SUV híbrido»."
    },
    "combustible": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El distribuidor lo pone entre los híbridos, pero su ficha se llama «XC40 MHEV» (híbrido ligero); no se pudo confirmar."
+    "valor": "Híbrido ligero (MHEV)",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "El distribuidor lo llama «Mild Hybrid» (híbrido suave B4)."
    },
    "velocidad_max_kmh": {
     "valor": "N/D",
@@ -125458,8 +125555,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 54,
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Dato que publica el distribuidor para el XC40 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -125531,8 +125629,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-xc40",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -125543,7 +125642,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -125560,16 +125659,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC60 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -125580,12 +125681,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4.8,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -125593,15 +125696,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 2.6 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 81.3 km solo eléctrico."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -125625,8 +125730,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -125645,8 +125751,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 483,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Hasta 1,792 L con los asientos traseros abatidos."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -125686,8 +125793,9 @@
     "fuente": null
    },
    "pantalla_pulg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 11.2,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Pantalla central de 11.2 pulgadas."
    },
    "carplay": {
     "valor": "N/D",
@@ -125698,8 +125806,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -125710,7 +125819,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -125727,16 +125836,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC60 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -125747,12 +125858,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4.8,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -125760,15 +125873,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 2.6 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 81.3 km solo eléctrico."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -125792,8 +125907,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -125812,8 +125928,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 483,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Hasta 1,792 L con los asientos traseros abatidos."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -125841,8 +125958,9 @@
     "fuente": null
    },
    "camara": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (y de 360°)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "punto_ciego": {
     "valor": "N/D",
@@ -125877,7 +125995,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -125894,16 +126012,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC60 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -125914,12 +126034,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4.8,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -125927,15 +126049,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 2.6 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 81.3 km solo eléctrico."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -125959,8 +126083,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -125979,8 +126104,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 483,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Hasta 1,792 L con los asientos traseros abatidos."
    },
    "rines": {
     "valor": "Aluminio de 21\"",
@@ -126044,7 +126170,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -126061,16 +126187,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC60 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -126081,12 +126209,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4.8,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -126094,15 +126224,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 2.6 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 81.3 km solo eléctrico."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -126126,8 +126258,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -126146,8 +126279,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 483,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Hasta 1,792 L con los asientos traseros abatidos."
    },
    "rines": {
     "valor": "Aluminio de 21\"",
@@ -126199,8 +126333,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -126211,7 +126346,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -126228,8 +126363,9 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC60 2026."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -126237,7 +126373,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Esta versión trae chasis «Polestar Engineered» y el distribuidor no da su potencia aparte."
    },
    "torque": {
     "valor": "N/D",
@@ -126248,12 +126385,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor no da la aceleración de la versión Polestar."
    },
    "pista": {
     "valor": "N/D",
@@ -126261,15 +126400,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 2.6 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 81.3 km solo eléctrico."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "El distribuidor lo describe como «SUV híbrido»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -126293,8 +126434,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Dato que publica el distribuidor para el XC60 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -126313,8 +126455,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 483,
+    "fuente": "volvo-suecia-conoce-xc60",
+    "nota": "Hasta 1,792 L con los asientos traseros abatidos."
    },
    "rines": {
     "valor": "Aluminio de 22\"",
@@ -126379,7 +126522,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -126396,16 +126539,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC90 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -126416,12 +126561,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5.3,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -126429,15 +126576,18 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 1.8 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 77 km solo eléctrico."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo llama «SUV familiar de 7 plazas»."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -126461,8 +126611,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -126481,8 +126632,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 316,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Con las 3 filas en uso. 967 L con la tercera fila abatida y 1,950 L con todos los asientos abatidos."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -126522,8 +126674,9 @@
     "fuente": null
    },
    "pantalla_pulg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 11.2,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Pantalla central de 11.2 pulgadas."
    },
    "carplay": {
     "valor": "N/D",
@@ -126534,8 +126687,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -126546,7 +126700,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -126563,16 +126717,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC90 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -126583,12 +126739,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5.3,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -126596,15 +126754,18 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 1.8 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 77 km solo eléctrico."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo llama «SUV familiar de 7 plazas»."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -126628,8 +126789,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -126648,8 +126810,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 316,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Con las 3 filas en uso. 967 L con la tercera fila abatida y 1,950 L con todos los asientos abatidos."
    },
    "rines": {
     "valor": "Aluminio de 21\"",
@@ -126677,8 +126840,9 @@
     "fuente": null
    },
    "camara": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (y de 360°)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "punto_ciego": {
     "valor": "N/D",
@@ -126713,7 +126877,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -126730,16 +126894,18 @@
     "nota": "Precio de lista publicado por el distribuidor oficial Volvo Suecia Car Tijuana (diciembre de 2026). Puede haber descuento de contado."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Gasolina turbo + motor eléctrico (T8 AWD)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Motor de gasolina de 317 hp y eléctrico de 145 hp. Dato que publica el distribuidor para el XC90 2026."
    },
    "cilindrada": {
     "valor": "N/D",
     "fuente": null
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 462,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Potencia combinada (gasolina 317 hp + eléctrico 145 hp). Cifra preliminar según el distribuidor."
    },
    "torque": {
     "valor": "N/D",
@@ -126750,12 +126916,14 @@
     "fuente": null
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Integral (AWD)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5.3,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "pista": {
     "valor": "N/D",
@@ -126763,15 +126931,18 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es híbrido conectable. El distribuidor da un consumo «ponderado» de 1.8 L/100 km (gasolina y electricidad juntos), que no se compara con un carro de gasolina. Batería de 18.8 kWh y hasta 77 km solo eléctrico."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo llama «SUV familiar de 7 plazas»."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "El distribuidor lo describe como «SUV familiar de 7 plazas»."
    },
    "combustible": {
     "valor": "Híbrido conectable (PHEV)",
@@ -126795,8 +126966,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 71,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Dato que publica el distribuidor para el XC90 2026."
    },
    "largo_mm": {
     "valor": "N/D",
@@ -126815,8 +126987,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 316,
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Con las 3 filas en uso. 967 L con la tercera fila abatida y 1,950 L con todos los asientos abatidos."
    },
    "rines": {
     "valor": "Aluminio de 22\"",
@@ -126844,8 +127017,9 @@
     "fuente": null
    },
    "camara": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (y de 360°)",
+    "fuente": "volvo-suecia-conoce-xc90",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "punto_ciego": {
     "valor": "N/D",
@@ -126880,7 +127054,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -126898,7 +127072,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -126907,7 +127082,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -126919,11 +127095,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -126931,15 +127109,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "El distribuidor lo describe como «SUV compacto»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -126984,8 +127164,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 536,
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "Dato que publica el distribuidor para el EX40 2026. Hasta 1,400 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -127049,7 +127230,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -127067,7 +127248,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -127076,7 +127258,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -127088,11 +127271,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -127100,15 +127285,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "El distribuidor lo describe como «SUV compacto»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -127153,8 +127340,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 536,
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "Dato que publica el distribuidor para el EX40 2026. Hasta 1,400 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -127206,8 +127394,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -127218,7 +127407,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -127236,7 +127425,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -127245,7 +127435,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -127257,11 +127448,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -127269,15 +127462,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 367.6 km) y Twin Motor (408 CV, 82 kWh, hasta 401.9 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "El distribuidor lo describe como «SUV compacto»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -127322,8 +127517,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 536,
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "Dato que publica el distribuidor para el EX40 2026. Hasta 1,400 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -127351,8 +127547,9 @@
     "fuente": null
    },
    "camara": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (y de 360°)",
+    "fuente": "volvo-suecia-conoce-ex40",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "punto_ciego": {
     "valor": "N/D",
@@ -127387,7 +127584,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -127405,7 +127602,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -127414,7 +127612,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -127426,11 +127625,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -127438,15 +127639,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -127491,8 +127694,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 480,
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Dato que publica el distribuidor para el EC40 2026. Hasta 1,310 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -127544,8 +127748,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -127556,7 +127761,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -127574,7 +127779,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -127583,7 +127789,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -127595,11 +127802,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -127607,15 +127816,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -127660,8 +127871,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 480,
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Dato que publica el distribuidor para el EC40 2026. Hasta 1,310 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -127725,7 +127937,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -127743,7 +127955,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -127752,7 +127965,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -127764,11 +127978,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -127776,15 +127992,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -127829,8 +128047,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 480,
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Dato que publica el distribuidor para el EC40 2026. Hasta 1,310 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -127858,8 +128077,9 @@
     "fuente": null
    },
    "camara": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (y de 360°)",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "punto_ciego": {
     "valor": "N/D",
@@ -127894,7 +128114,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -127912,7 +128132,8 @@
    },
    "motor": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -127921,7 +128142,8 @@
    },
    "potencia_hp": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "torque": {
     "valor": "N/D",
@@ -127933,11 +128155,13 @@
    },
    "traccion": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pista": {
     "valor": "N/D",
@@ -127945,15 +128169,17 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. El distribuidor publica Single Motor (238 CV, batería de 70 kWh, hasta 377.6 km) y Twin Motor (408 CV, 82 kWh, hasta 423.8 km), pero no dice cuál trae cada versión."
    },
    "pasajeros": {
     "valor": "N/D",
     "fuente": null
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "El distribuidor lo describe como «crossover compacto» con techo tipo fastback."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -127998,8 +128224,9 @@
     "fuente": null
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 480,
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Dato que publica el distribuidor para el EC40 2026. Hasta 1,310 L con los asientos abatidos, más 31 L bajo el cofre."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -128051,8 +128278,9 @@
     "fuente": null
    },
    "quemacocos": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Sí (techo panorámico)",
+    "fuente": "volvo-suecia-conoce-ec40",
+    "nota": "Aparece en lo que incluye esta versión."
    },
    "vestiduras": {
     "valor": "N/D",
@@ -128063,7 +128291,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -128080,8 +128308,9 @@
     "nota": "El distribuidor no muestra precio de lista; es el precio que usa para su plan de crédito (en las demás versiones Volvo ese precio es igual al de lista). De contado lo anuncia en $1,569,900 con descuento, hasta el 31 de diciembre de 2026."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Eléctrico",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "«100% eléctrico»."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -128114,15 +128343,18 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. Batería de 111 kWh y hasta 468.7 km por carga (cifra preliminar según el distribuidor)."
    },
    "pasajeros": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor dice que hay de 6 y de 7 asientos, pero no cuántos trae esta versión."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "El distribuidor lo describe como «SUV premium de 7 asientos»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -128151,16 +128383,19 @@
     "nota": "Es eléctrico, no tiene tanque de gasolina."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5037,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1964,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1744,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -128168,7 +128403,8 @@
    },
    "cajuela_l": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor solo da la capacidad máxima de carga, 697 L."
    },
    "rines": {
     "valor": "Aluminio de 21\"",
@@ -128232,7 +128468,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -128244,13 +128480,14 @@
    "anio_modelo": 2025,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El distribuidor tiene esta versión en su lista, pero sin precio."
+    "valor": 2137900,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Precio «desde» que publica el distribuidor en la página del EX90."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Eléctrico",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "«100% eléctrico»."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -128283,7 +128520,8 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. Batería de 111 kWh y hasta 468.7 km por carga (cifra preliminar según el distribuidor)."
    },
    "pasajeros": {
     "valor": 6,
@@ -128291,8 +128529,9 @@
     "nota": "Así se llama la versión: «Ultra 6 Seater»."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "El distribuidor lo describe como «SUV premium de 7 asientos»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -128321,16 +128560,19 @@
     "nota": "Es eléctrico, no tiene tanque de gasolina."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5037,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1964,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1744,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -128338,7 +128580,8 @@
    },
    "cajuela_l": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor solo da la capacidad máxima de carga, 697 L."
    },
    "rines": {
     "valor": "Aluminio de 22\"",
@@ -128402,7 +128645,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -128419,8 +128662,9 @@
     "nota": "El distribuidor no muestra precio de lista; es el precio que usa para su plan de crédito (en las demás versiones Volvo ese precio es igual al de lista). De contado lo anuncia en $1,899,900 con descuento, hasta el 31 de diciembre de 2026."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Eléctrico",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "«100% eléctrico»."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -128453,7 +128697,8 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. Batería de 111 kWh y hasta 468.7 km por carga (cifra preliminar según el distribuidor)."
    },
    "pasajeros": {
     "valor": 7,
@@ -128461,8 +128706,9 @@
     "nota": "Así se llama la versión: «Ultra 7 Seater»."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "El distribuidor lo describe como «SUV premium de 7 asientos»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -128491,16 +128737,19 @@
     "nota": "Es eléctrico, no tiene tanque de gasolina."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5037,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1964,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1744,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -128508,7 +128757,8 @@
    },
    "cajuela_l": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor solo da la capacidad máxima de carga, 697 L."
    },
    "rines": {
     "valor": "Aluminio de 22\"",
@@ -128572,7 +128822,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {
@@ -128589,8 +128839,9 @@
     "nota": "El distribuidor no muestra precio de lista; es el precio que usa para su plan de crédito (en las demás versiones Volvo ese precio es igual al de lista). De contado lo anuncia en $2,099,900 con descuento, hasta el 31 de diciembre de 2026."
    },
    "motor": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Eléctrico",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "«100% eléctrico»."
    },
    "cilindrada": {
     "valor": "N/D",
@@ -128623,15 +128874,18 @@
    },
    "rendimiento_combinado_kml": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "Es eléctrico, no usa gasolina. Batería de 111 kWh y hasta 468.7 km por carga (cifra preliminar según el distribuidor)."
    },
    "pasajeros": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor dice que hay de 6 y de 7 asientos, pero no cuántos trae esta versión."
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "SUV",
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "El distribuidor lo describe como «SUV premium de 7 asientos»."
    },
    "combustible": {
     "valor": "Eléctrico",
@@ -128660,16 +128914,19 @@
     "nota": "Es eléctrico, no tiene tanque de gasolina."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5037,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1964,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1744,
+    "fuente": "volvo-suecia-conoce-ex90",
+    "nota": "Cifra preliminar según el distribuidor."
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -128677,7 +128934,8 @@
    },
    "cajuela_l": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "El distribuidor solo da la capacidad máxima de carga, 697 L."
    },
    "rines": {
     "valor": "Aluminio de 22\"",
@@ -128741,7 +128999,7 @@
     "fuente": null
    },
    "notas": [
-    "Volvo México bloquea las consultas automáticas a su página y las fichas técnicas del distribuidor no abren; por eso casi todos los datos técnicos están en N/D."
+    "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
    ]
   },
   {

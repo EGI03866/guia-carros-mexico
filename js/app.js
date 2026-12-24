@@ -405,6 +405,7 @@
             <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver catálogo"}</a>
           </div>
           <form class="buscador" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="¿Ya sabes cuál? Busca marca o modelo" autocomplete="off"></form>
+          <div class="marcas-inicio" id="marcasInicio" hidden aria-label="Todas las marcas">${marcas.map(({ m }) => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div>
           ${hay ? `<div class="reinicio"><p class="nota">Ya habías contestado ${Object.entries(R).filter(contestada).length} preguntas.</p>
             <button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Empezar de nuevo</button></div>` : ""}
           <dl class="cifras">
@@ -568,19 +569,48 @@
   // ---------- Catálogo ----------
   function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
     pintarBarra("Catálogo", "#/");
-    let tipo = tipoInicial;
-    const tipos = opcionesDeDatos("tipo", VS).filter(([, , c]) => c);
+    // Filtros: cada opción tiene 3 estados al tocarla: sin marcar → "solo esto" (✓) → "descartar" (✕) → sin marcar.
+    const marcaExacta = [...new Set(VS.map(v => v.marca))].find(m => m.toLowerCase() === (marcaFiltro || "").trim().toLowerCase());
+    const F = { tipo: {}, combustible: {}, marca: {} };
+    if (tipoInicial) F.tipo[tipoInicial] = "si";
+    if (marcaExacta) F.marca[marcaExacta] = "si";
+    const GRUPOS_F = [
+      ["tipo", "Tipo", opcionesDeDatos("tipo", VS).filter(([, , c]) => c), v => valor(v.carroceria)],
+      ["combustible", "Combustible", opcionesDeDatos("combustible", VS).filter(([, , c]) => c), v => familiaCombustible(v)],
+      ["marca", "Marca", opcionesDeDatos("marca", VS).filter(([, , c]) => c), v => v.marca],
+    ];
+    const pasaFiltros = v => GRUPOS_F.every(([id, , , fn]) => {
+      const e = F[id], k = fn(v), si = Object.keys(e).filter(x => e[x] === "si");
+      if (e[k] === "no") return false;
+      return !si.length || si.includes(k);
+    });
+    const chip = (id, k, n) => { const e = F[id][k];
+      return `<button type="button" class="opcion pequena filtro" data-f="${id}" data-k="${esc(k)}" data-estado="${e || ""}" aria-pressed="${e === "si"}" aria-label="${esc(n)}${e === "si" ? ", elegido" : e === "no" ? ", descartado" : ""}">${e === "si" ? "✓ " : e === "no" ? "✕ " : ""}${esc(n)}</button>`; };
+    const cuantos = id => Object.keys(F[id]).length;
+    const pintarFiltros = () => {
+      $("#filtros").innerHTML = GRUPOS_F.map(([id, titulo, ops]) => id === "marca"
+        ? `<details class="filtro-grupo" ${cuantos("marca") || marcaExacta ? "open" : ""}><summary>Marca${cuantos("marca") ? ` <small>(${cuantos("marca")})</small>` : ""} <small>ver todas las marcas</small>${ICONOS.abajo}</summary><div class="chips-marca">${ops.map(([k, n]) => chip(id, k, n)).join("")}</div></details>`
+        : `<div class="filtro-grupo"><h3>${titulo}</h3><div class="versiones">${ops.map(([k, n]) => chip(id, k, n)).join("")}</div></div>`).join("") +
+        `<p class="nota">Toca una vez para elegir solo eso (✓), otra vez para descartarlo (✕) y otra para quitarlo.${GRUPOS_F.some(([id]) => cuantos(id)) ? ' <button type="button" class="enlace" id="limpiarFiltros">Quitar filtros</button>' : ""}</p>`;
+    };
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Catálogo</h1><p>${GRUPOS.size} modelos y ${VS.length} versiones, incluyendo las que están en pausa.</p></div>
-      <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaFiltro || "")}" autocomplete="off"></label>
-      <div class="versiones" id="filtroTipo">${[["", "Todos"], ...tipos].map(([t, n]) => `<button type="button" class="opcion pequena" data-tipo="${esc(t)}" aria-pressed="${t === tipo}">${esc(n)}</button>`).join("")}</div>
+      <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaExacta ? "" : marcaFiltro || "")}" autocomplete="off"></label>
+      <div id="filtros" class="filtros"></div>
       ${selectorOrden(["", "Por marca"], ordenDe(leer("orden-catalogo", "")) ? leer("orden-catalogo", "") : "")}
       <div id="resultados" class="lista"></div>
     </div>`;
+    pintarFiltros();
     $("#orden").addEventListener("change", e => { guardar("orden-catalogo", e.target.value); pintar(); });
-    $("#filtroTipo").addEventListener("click", e => {
-      const b = e.target.closest("[data-tipo]"); if (!b) return;
-      tipo = b.dataset.tipo; app.querySelectorAll("#filtroTipo button").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar();
+    $("#filtros").addEventListener("click", e => {
+      if (e.target.closest("#limpiarFiltros")) { F.tipo = {}; F.combustible = {}; F.marca = {}; pintarFiltros(); pintar(); return; }
+      const b = e.target.closest("[data-f]"); if (!b) return;
+      const g = F[b.dataset.f], k = b.dataset.k;
+      if (!g[k]) g[k] = "si"; else if (g[k] === "si") g[k] = "no"; else delete g[k];
+      const abierto = $("#filtros details")?.open;
+      pintarFiltros(); if (abierto) $("#filtros details").open = true;
+      $(`#filtros [data-f="${b.dataset.f}"][data-k="${CSS.escape(k)}"]`)?.focus();
+      pintar();
     });
     const fila = (mid, g, extra = "") => {
       const venta = g.filter(v => !enPausa(v)), desde = precioDesde(venta);
@@ -593,6 +623,7 @@
       const orden = ordenDe($("#orden").value);
       const coincide = v => !t || puntajeBusqueda(v, t) > 0;
       const sinResultados = () => {
+        if (!t) return `<p class="aviso">Ningún carro cumple con esos filtros. Prueba a quitar alguno.</p>`;
         const sug = sugerenciasBusqueda(t, GRUPOS);
         return `<p class="aviso">No encontramos «${esc(t)}» en la guía. Puede que aún no lo agreguemos.</p>` +
           (sug.length ? `<div class="tarjeta grupo-marca"><h3>¿Quisiste decir…?</h3>${sug.map(x => fila(x.mid, x.g)).join("")}</div>` : "");
@@ -601,7 +632,7 @@
         // Lista plana: cada modelo con su mejor versión en lo elegido (precio de caro a barato: su versión más cara).
         const cmp = compararOrden(orden);
         const filas = [...GRUPOS.entries()].map(([mid, g]) => {
-          const vale = g.filter(v => coincide(v) && (!tipo || valor(v.carroceria) === tipo));
+          const vale = g.filter(v => coincide(v) && pasaFiltros(v));
           if (!vale.length) return null;
           const venta = vale.filter(v => !enPausa(v));
           return { mid, g, v: (venta.length ? venta : vale).slice().sort(cmp)[0], pausa: !venta.length };
@@ -613,8 +644,8 @@
         $("#resultados").innerHTML = html ? `<div class="tarjeta grupo-marca"><h3>${esc(orden[1])}</h3>${html}</div><p class="nota">Cada modelo aparece una vez, con su versión que más destaca en esto. Los que no publican el dato van al final.</p>` : sinResultados();
         return;
       }
-      const puntaje = g => t ? Math.max(0, ...g.filter(v => !tipo || valor(v.carroceria) === tipo).map(v => puntajeBusqueda(v, t))) : 1;
-      const vale = [...GRUPOS.entries()].map(([mid, g]) => ({ mid, g, p: puntaje(g) })).filter(x => x.p > 0 && (!tipo || x.g.some(v => valor(v.carroceria) === tipo)));
+      const puntaje = g => t ? Math.max(0, ...g.filter(pasaFiltros).map(v => puntajeBusqueda(v, t))) : 1;
+      const vale = [...GRUPOS.entries()].map(([mid, g]) => ({ mid, g, p: puntaje(g) })).filter(x => x.p > 0 && x.g.some(pasaFiltros));
       let html;
       if (t) {
         // Con búsqueda: primero lo que más se parece a lo que escribiste, sin agrupar por marca si hay pocos.
@@ -1037,6 +1068,15 @@
     if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }
   });
 
+  // Al tocar el buscador del inicio aparecen todas las marcas; se ocultan al escribir.
+  document.addEventListener("focusin", e => {
+    if (!e.target.closest?.("#buscarInicio")) return;
+    const m = $("#marcasInicio"); if (m) m.hidden = !!e.target.value;
+  });
+  document.addEventListener("input", e => {
+    if (!e.target.closest?.("#buscarInicio")) return;
+    const m = $("#marcasInicio"); if (m) m.hidden = !!e.target.value.trim();
+  });
   document.addEventListener("submit", e => {
     if (e.target.id !== "buscarInicio") return;
     e.preventDefault(); const q = e.target.q.value.trim();
