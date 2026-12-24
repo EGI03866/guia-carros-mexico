@@ -308,7 +308,13 @@
     </div>`;
 
     // Al contestar se guarda de inmediato; no hay que darle a "guardar".
-    app.querySelector(".pregunta").addEventListener("input", e => {
+    // Casillas y botones de opción se leen con "change" (Safari en iPhone no siempre manda "input");
+    // barras y cajas de texto, con "input" para que se actualicen mientras escribes.
+    const esMarca = t => t.type === "checkbox" || t.type === "radio";
+    const caja = app.querySelector(".pregunta");
+    caja.addEventListener("change", e => { if (esMarca(e.target)) alContestar(e); });
+    caja.addEventListener("input", e => { if (!esMarca(e.target)) alContestar(e); });
+    function alContestar(e) {
       const t = e.target;
       if (q.tipo === "pago") {
         if (t.name === "modo") { R.pago.modo = t.value; if (t.value === "contado") R.presupuesto = null; guardarR(); pantallaPregunta(qs.indexOf(q) + 1); return; }
@@ -341,7 +347,7 @@
       if (CON_CONTEO.has(q.id)) opciones(q).forEach(([v], i) => { const e = $("#cm-" + i); if (e) e.textContent = textoModelos(modelosSi(q, v)); });
       const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!R[q.id];
       if (!ultima) $("#siguiente").textContent = ok ? "Siguiente" : "Saltar";
-    });
+    }
   }
 
   function pantallaResumen() {
@@ -997,6 +1003,9 @@
 
   // ---------- Clics que se repiten en varias pantallas ----------
   document.addEventListener("click", e => {
+    // Siguiente / Ver resumen: cambia de pantalla aquí mismo, sin depender de que el navegador avise del cambio de #.
+    const sig = e.target.closest("#siguiente");
+    if (sig) { e.preventDefault(); const h = sig.getAttribute("href"); if (location.hash !== h) { location.hash = h; mostrar(); } return; }
     const ref = e.target.closest("a.ref");
     if (ref) { e.preventDefault(); document.getElementById(ref.dataset.ref)?.scrollIntoView({ behavior: "smooth", block: "center" }); return; }
     const atras = e.target.closest("[data-atras]");
@@ -1006,7 +1015,7 @@
     const a = b.dataset.accion;
     if (a === "comparar") { alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); }
     if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); }
-    if (a === "borrar") { R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 } }; guardarR(); toast("Respuestas borradas."); location.hash = "#/preguntas/1"; }
+    if (a === "borrar") { R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 }, flex: {} }; guardarR(); toast("Respuestas borradas."); enPantalla = null; location.hash = "#/preguntas/1"; mostrar(); }
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
@@ -1022,8 +1031,10 @@
   });
 
   // ---------- El "router": qué pantalla toca según el # ----------
-  let pasos = -1;
+  let pasos = -1, enPantalla = null;
   function mostrar() {
+    if (location.hash === enPantalla) return; // ya está pintada (p. ej. Siguiente la pintó antes del aviso)
+    enPantalla = location.hash;
     pasos++;
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
     const menuDe = { top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados" };
