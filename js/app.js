@@ -33,6 +33,10 @@
   let FAV = leer("guardados", []).filter(porId);
   const guardarR = () => guardar("respuestas", R);
   delete R.anio; // ya no se pregunta
+  // «Manual» y «Tracción trasera» ya no van en la pregunta de deportivos: se pasan a su propia pregunta.
+  if (R.deportivo?.includes("manual") && !R.transmision?.length) R.transmision = ["Manual"];
+  if (R.deportivo?.includes("trasera") && !R.traccion?.length) R.traccion = ["Trasera"];
+  for (const q of PREGUNTAS) if (q.opciones && Array.isArray(R[q.id])) { const ok = new Set(q.opciones.map(o => o[0])); R[q.id] = R[q.id].filter(x => ok.has(x)); }
   R.pago = R.pago || { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 };
 
   // ---------- Íconos (dibujados con SVG, sin imágenes externas) ----------
@@ -200,6 +204,17 @@
       : "Ninguna versión cumple todo. Prueba a cambiar alguna respuesta.";
   }
 
+  // Cuántos modelos quedarían si eliges esa opción (con lo demás que ya contestaste).
+  // En «qué no le puede faltar» y «deportivo» se suman requisitos; en las demás, la opción sola.
+  const SE_SUMAN = new Set(["equipo", "deportivo"]);
+  const CON_CONTEO = new Set(["pasajeros", "carga", "transmision", "traccion", "deportivo", "equipo"]);
+  function modelosSi(q, x) {
+    const r = { ...R, [q.id]: q.tipo === "uno" ? x : SE_SUMAN.has(q.id) ? [...new Set([...(R[q.id] || []), x])] : [x] };
+    const m = new Set();
+    for (const v of VENTA) if (cumple(v, r).estado === "si") m.add(v.modelo_id);
+    return m.size;
+  }
+  const textoModelos = n => (n === 0 ? "ninguno" : n + (n === 1 ? " modelo" : " modelos"));
   const masBarato = () => VENTA.filter(v => num(v.precio_lista_mxn) != null && cumple(v, { ...R, presupuesto: null }).estado === "si").sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn))[0];
   const notaBarato = b => b && num(b.precio_lista_mxn) > R.presupuesto ? `No te alcanza para ninguno: el más barato que cumple con todo (${nombreVersion(b)}) cuesta ${pesos(num(b.precio_lista_mxn))}. Sube el enganche, la mensualidad o el plazo.` : "";
   function pantallaPregunta(n) {
@@ -253,10 +268,11 @@
       cuerpo = `<div class="opciones${ops.some(o => o[3]) ? " con-texto" : ""}">
         ${q.tipo === "uno" ? `<label class="opcion" data-marca="✓"><input type="radio" name="${q.id}" value="" ${!R[q.id] ? "checked" : ""}> Me da igual</label>` : ""}
         ${ops.map(([v, t, c, d], i) => {
+          const cm = CON_CONTEO.has(q.id) ? modelosSi(q, v) : null;
           const orden = q.ordenada ? (R[q.id] || []).indexOf(v) + 1 : 0;
           const vacia = c === 0;
           return `<label class="opcion" data-marca="${orden || "✓"}"><input type="${input}" name="${q.id}" value="${esc(v)}" id="op-${i}" ${marcado(v) ? "checked" : ""} ${vacia && !marcado(v) ? "disabled" : ""}>
-            <span class="op-texto"><b>${esc(t)}${c != null ? ` <small>${vacia ? "aún no hay" : c}</small>` : ""}</b>${d ? `<span>${esc(d)}</span>` : ""}</span></label>`;
+            <span class="op-texto"><b>${esc(t)}${c != null ? ` <small>${vacia ? "aún no hay" : c}</small>` : ""}${cm != null ? ` <small class="cm" id="cm-${i}">${textoModelos(cm)}</small>` : ""}</b>${d ? `<span>${esc(d)}</span>` : ""}</span></label>`;
         }).join("")}
       </div>`;
     }
@@ -270,6 +286,7 @@
       <fieldset class="pregunta">
         <legend>${esc(q.titulo)}</legend>
         ${q.ayuda ? `<p class="nota">${esc(q.ayuda)}</p>` : ""}
+        ${n === 1 ? `<p class="nota">Son ${qs.length} preguntas cortas. Puedes saltar las que quieras y cambiar cualquier respuesta después.</p>` : ""}
         ${cuerpo}
       </fieldset>
       <div class="pie-paso">
@@ -310,6 +327,7 @@
       }
       guardarR();
       $("#conteo").innerHTML = conteo();
+      if (CON_CONTEO.has(q.id)) opciones(q).forEach(([v], i) => { const e = $("#cm-" + i); if (e) e.textContent = textoModelos(modelosSi(q, v)); });
       const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!R[q.id];
       if (!ultima) $("#siguiente").textContent = ok ? "Siguiente" : "Saltar";
     });
