@@ -438,14 +438,14 @@
    "consultado": "2026-12-23"
   },
   "lexus-es-us": {
-   "titulo": "Lexus Estados Unidos: ES 2027, especificaciones",
+   "titulo": "Lexus EE. UU.: ES, especificaciones",
    "url": "https://www.lexus.com/models/ES/specifications",
-   "consultado": "2026-12-23"
+   "consultado": "2026-12-24"
   },
   "lexus-is-us": {
-   "titulo": "Lexus Estados Unidos: IS 2027, especificaciones",
+   "titulo": "Lexus EE. UU.: IS, especificaciones",
    "url": "https://www.lexus.com/models/IS/specifications",
-   "consultado": "2026-12-23"
+   "consultado": "2026-12-24"
   },
   "nissan-z-us": {
    "titulo": "Nissan Estados Unidos: Z, versiones y especificaciones",
@@ -3566,6 +3566,51 @@
    "titulo": "Cadillac México: precios Escalade-V 2026 (GM México)",
    "url": "https://ppigmm.com.mx/servicios/html_gmds/2026/escalade-v/CAESCV01/precios.html",
    "consultado": "2026-12-24"
+  },
+  "toyota-corolla-us": {
+   "titulo": "Toyota EE. UU.: Corolla y Corolla Hybrid 2026, especificaciones",
+   "url": "https://www.toyota.com/corolla/features/",
+   "consultado": "2026-12-24"
+  },
+  "toyota-rav4-us": {
+   "titulo": "Toyota EE. UU.: RAV4 2026, especificaciones",
+   "url": "https://www.toyota.com/rav4/features/",
+   "consultado": "2026-12-24"
+  },
+  "toyota-sequoia-us": {
+   "titulo": "Toyota EE. UU.: Sequoia 2026, especificaciones",
+   "url": "https://www.toyota.com/sequoia/features/",
+   "consultado": "2026-12-24"
+  },
+  "lexus-nx-us": {
+   "titulo": "Lexus EE. UU.: NX, especificaciones",
+   "url": "https://www.lexus.com/models/NX/specifications",
+   "consultado": "2026-12-24"
+  },
+  "lexus-rx-us": {
+   "titulo": "Lexus EE. UU.: RX, especificaciones",
+   "url": "https://www.lexus.com/models/RX/specifications",
+   "consultado": "2026-12-24"
+  },
+  "lexus-tx-us": {
+   "titulo": "Lexus EE. UU.: TX, especificaciones",
+   "url": "https://www.lexus.com/models/TX/specifications",
+   "consultado": "2026-12-24"
+  },
+  "lexus-gx-us": {
+   "titulo": "Lexus EE. UU.: GX, especificaciones",
+   "url": "https://www.lexus.com/models/GX/specifications",
+   "consultado": "2026-12-24"
+  },
+  "lexus-lx-us": {
+   "titulo": "Lexus EE. UU.: LX, especificaciones",
+   "url": "https://www.lexus.com/models/LX/specifications",
+   "consultado": "2026-12-24"
+  },
+  "hyundai-santa-fe-hybrid-us": {
+   "titulo": "Hyundai EE. UU.: Santa Fe Hybrid 2027, especificaciones",
+   "url": "https://www.hyundaiusa.com/us/en/vehicles/santa-fe-hybrid/compare-specs",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -5613,8 +5658,9 @@
     "fuente": "toyota-rav4-hev-ficha-2026"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1070,
+    "fuente": "toyota-rav4-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 17\"",
@@ -5790,8 +5836,9 @@
     "fuente": "toyota-rav4-hev-ficha-2026"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1070,
+    "fuente": "toyota-rav4-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 18\"",
@@ -5967,8 +6014,9 @@
     "fuente": "toyota-rav4-hev-ficha-2026"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1070,
+    "fuente": "toyota-rav4-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 18\"",
@@ -6145,8 +6193,9 @@
     "fuente": "toyota-rav4-hev-ficha-2026"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1036,
+    "fuente": "toyota-rav4-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -7582,8 +7631,9 @@
     "fuente": "toyota-sequoia-hev-ficha-2026"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 631,
+    "fuente": "toyota-sequoia-us",
+    "nota": "Detrás de la tercera fila, con esa fila recorrida hacia adelante (recorrida hacia atrás: 326 L). Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -7757,8 +7807,9 @@
     "fuente": "toyota-sequoia-hev-ficha-2026"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 631,
+    "fuente": "toyota-sequoia-us",
+    "nota": "Detrás de la tercera fila, con esa fila recorrida hacia adelante (recorrida hacia atrás: 326 L). Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
@@ -57659,8 +57710,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1851,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -57675,24 +57727,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4661,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1864,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1679,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2690,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 643,
+    "fuente": "lexus-nx-us",
+    "nota": "Detrás de la segunda fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio bitono de 20\"",
@@ -57836,8 +57893,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1851,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -57852,24 +57910,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4661,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1864,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1670,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2690,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 643,
+    "fuente": "lexus-nx-us",
+    "nota": "Detrás de la segunda fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio negro F SPORT de 20\"",
@@ -58013,8 +58076,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1851,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -58029,24 +58093,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4661,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1864,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1679,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2690,
+    "fuente": "lexus-nx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 643,
+    "fuente": "lexus-nx-us",
+    "nota": "Detrás de la segunda fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio bitono de 20\"",
@@ -58174,8 +58243,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -58192,8 +58262,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1955,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -58208,24 +58279,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4890,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1920,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1709,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 838,
+    "fuente": "lexus-rx-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "De 21\"",
@@ -58348,8 +58424,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -58365,8 +58442,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -58381,24 +58459,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4890,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1920,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1709,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 838,
+    "fuente": "lexus-rx-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "De 21\"",
@@ -58521,8 +58604,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -58538,8 +58622,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2155,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -58554,24 +58639,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4890,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1920,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1709,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-rx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 838,
+    "fuente": "lexus-rx-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "De 21\"",
@@ -58712,8 +58802,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2254,
+    "fuente": "lexus-tx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -58728,24 +58819,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5169,
+    "fuente": "lexus-tx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1989,
+    "fuente": "lexus-tx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1781,
+    "fuente": "lexus-tx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2949,
+    "fuente": "lexus-tx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 572,
+    "fuente": "lexus-tx-us",
+    "nota": "Detrás de la tercera fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Negro mate de 22\"",
@@ -58868,8 +58964,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -58886,8 +58983,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2588,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -58902,24 +59000,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5005,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2114,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1960,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1291,
+    "fuente": "lexus-gx-us",
+    "nota": "Detrás de la segunda fila (no tiene tercera fila). Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Negros de 18\"",
@@ -59041,8 +59144,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -59059,8 +59163,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2590,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -59075,24 +59180,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5005,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2114,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1915,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-gx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 292,
+    "fuente": "lexus-gx-us",
+    "nota": "Detrás de la tercera fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Bitono de 22\"",
@@ -59215,8 +59325,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -59248,24 +59359,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5093,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1989,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1895,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 204,
+    "fuente": "lexus-lx-us",
+    "nota": "Detrás de la tercera fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Negros F SPORT",
@@ -59389,8 +59505,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "SUV",
@@ -59406,8 +59523,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2697,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -59422,24 +59540,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5093,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1989,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1895,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2850,
+    "fuente": "lexus-lx-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 204,
+    "fuente": "lexus-lx-us",
+    "nota": "Detrás de la tercera fila. Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Gloss",
@@ -71694,8 +71817,9 @@
     "fuente": "toyota-corolla-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 371,
+    "fuente": "toyota-corolla-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Acero de 16\"",
@@ -71830,8 +71954,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1340,
+    "fuente": "toyota-corolla-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -71862,8 +71987,9 @@
     "fuente": "toyota-corolla-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 371,
+    "fuente": "toyota-corolla-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 16\"",
@@ -72030,8 +72156,9 @@
     "fuente": "toyota-corolla-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 371,
+    "fuente": "toyota-corolla-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 16\"",
@@ -72168,8 +72295,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1411,
+    "fuente": "toyota-corolla-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -72200,8 +72328,9 @@
     "fuente": "toyota-corolla-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 371,
+    "fuente": "toyota-corolla-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 17\"",
@@ -72340,8 +72469,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1293,
+    "fuente": "toyota-corolla-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -72372,8 +72502,9 @@
     "fuente": "toyota-corolla-hev-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 371,
+    "fuente": "toyota-corolla-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 15\"",
@@ -72510,8 +72641,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1420,
+    "fuente": "toyota-corolla-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -72542,8 +72674,9 @@
     "fuente": "toyota-corolla-hev-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 371,
+    "fuente": "toyota-corolla-us",
+    "nota": "Medida SAE con los asientos arriba. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 16\"",
@@ -82770,8 +82903,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1830,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -82786,24 +82920,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5138,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1920,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1554,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2949,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 377,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio bi-tono de 19\"",
@@ -82960,24 +83099,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5138,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1920,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1554,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2949,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 377,
+    "fuente": "lexus-es-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio bi-tono de 19\"",
@@ -83121,8 +83265,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1720,
+    "fuente": "lexus-is-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -83137,24 +83282,29 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4719,
+    "fuente": "lexus-is-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1839,
+    "fuente": "lexus-is-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1435,
+    "fuente": "lexus-is-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2799,
+    "fuente": "lexus-is-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 306,
+    "fuente": "lexus-is-us",
+    "nota": "Dato de Lexus EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "BBS F SPORT de 19\"",
@@ -128045,9 +128195,9 @@
     "fuente": "hyundai-santa-fe-hev-ficha-2027"
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La ficha solo da 992 L con la 3a fila abatida."
+    "valor": 413,
+    "fuente": "hyundai-santa-fe-hybrid-us",
+    "nota": "Detrás de la tercera fila. Dato de Hyundai EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "Aluminio de 20\"",
