@@ -5529,6 +5529,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó la «Toyota RAV4» en 2015 y 2019, que son generaciones anteriores a la que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-rav4-hev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Core_Hybrid_IMG_7545.jpg"
    }
   },
   {
@@ -5700,6 +5706,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó la «Toyota RAV4» en 2015 y 2019, que son generaciones anteriores a la que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-rav4-hev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Core_Hybrid_IMG_7545.jpg"
    }
   },
   {
@@ -5872,6 +5884,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó la «Toyota RAV4» en 2015 y 2019, que son generaciones anteriores a la que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-rav4-hev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Core_Hybrid_IMG_7545.jpg"
    }
   },
   {
@@ -6044,6 +6062,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó la «Toyota RAV4» en 2015 y 2019, que son generaciones anteriores a la que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-rav4-hev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Core_Hybrid_IMG_7545.jpg"
    }
   },
   {
@@ -6216,6 +6240,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó la «Toyota RAV4» en 2015 y 2019, que son generaciones anteriores a la que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-rav4-phev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_RAV4_Core_Plug-in_Hybrid_IMG_7744_(cropped).jpg"
    }
   },
   {
@@ -9733,7 +9763,13 @@
    },
    "notas": [
     "La página la vende como «Tacoma TRD Sport Premium 4x4 HEV»; la ficha la llama «TRD Sport 4x4 HEV»."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/toyota-tacoma-hev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_TRD_Off_Road_(N400)_IMG_4444.jpg"
+   }
   },
   {
    "id": "toyota-tacoma-hev-2026-trd-pro-4x4",
@@ -9928,6 +9964,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-tacoma-hev.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Tacoma_TRD_Off_Road_(N400)_IMG_4444.jpg"
    }
   },
   {
@@ -22015,7 +22057,13 @@
    },
    "notas": [
     "La ficha es la misma para BrightDrop 400 y 600; muestra esta configuración en su tabla de capacidad de carga."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-brightdrop.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Brightdrop_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "chevrolet-brightdrop-2025-400-awd",
@@ -22192,7 +22240,13 @@
    },
    "notas": [
     "La ficha es la misma para BrightDrop 400 y 600; muestra esta configuración en su tabla de capacidad de carga."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-brightdrop.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Brightdrop_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "chevrolet-brightdrop-2025-400-awd-rango-extendido",
@@ -22369,7 +22423,13 @@
    },
    "notas": [
     "La ficha es la misma para BrightDrop 400 y 600; muestra esta configuración en su tabla de capacidad de carga."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-brightdrop.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Brightdrop_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "chevrolet-brightdrop-2025-600-fwd",
@@ -22546,7 +22606,13 @@
    },
    "notas": [
     "La ficha es la misma para BrightDrop 400 y 600; muestra esta configuración en su tabla de capacidad de carga."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-brightdrop.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Brightdrop_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "chevrolet-brightdrop-2025-600-awd",
@@ -22723,7 +22789,13 @@
    },
    "notas": [
     "La ficha es la misma para BrightDrop 400 y 600; muestra esta configuración en su tabla de capacidad de carga."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-brightdrop.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Brightdrop_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "chevrolet-brightdrop-2025-600-awd-rango-extendido",
@@ -22900,7 +22972,13 @@
    },
    "notas": [
     "La ficha es la misma para BrightDrop 400 y 600; muestra esta configuración en su tabla de capacidad de carga."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-brightdrop.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Brightdrop_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "chevrolet-captiva-hibrida-2026-lt",
@@ -23416,7 +23494,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-territory-2027-trend",
@@ -23585,7 +23669,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-territory-2027-titanium",
@@ -23754,7 +23844,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-territory-2027-platinum",
@@ -23923,7 +24019,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-territory-2027-trend-hibrida",
@@ -24092,7 +24194,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-territory-2027-titanium-hibrida",
@@ -24261,7 +24369,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-territory-2027-platinum-hibrida",
@@ -24430,7 +24544,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-territory.jpg",
+    "autor": "Hyins",
+    "licencia": "CC0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Equator_Sport_Territory_CX743MCA2_Front_2025%E6%AC%BE%E7%A6%8F%E7%89%B9%E9%A2%86%E7%9D%BF%E5%89%8D%E9%83%A8.jpg"
+   }
   },
   {
    "id": "ford-ranger-2026-xl-gasolina-4x2",
@@ -25275,7 +25395,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-maverick.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ford_Maverick_(pickup_truck)_IMG_6586_(cropped).jpg"
+   }
   },
   {
    "id": "ford-maverick-2026-lariat-hibrida",
@@ -25444,7 +25570,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-maverick.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ford_Maverick_(pickup_truck)_IMG_6586_(cropped).jpg"
+   }
   },
   {
    "id": "ford-bronco-sport-2026-big-bend",
@@ -25613,7 +25745,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-sport.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Bronco_Sport_Big_Bend,_front_left,_03-29-2026.jpg"
+   }
   },
   {
    "id": "ford-bronco-sport-2026-outer-banks",
@@ -25782,7 +25920,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-sport.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Bronco_Sport_Big_Bend,_front_left,_03-29-2026.jpg"
+   }
   },
   {
    "id": "ford-bronco-sport-2026-badlands",
@@ -25951,7 +26095,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-sport.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Bronco_Sport_Big_Bend,_front_left,_03-29-2026.jpg"
+   }
   },
   {
    "id": "ford-bronco-sport-2026-badlands-sasquatch",
@@ -26120,7 +26270,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-sport.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Bronco_Sport_Big_Bend,_front_left,_03-29-2026.jpg"
+   }
   },
   {
    "id": "ford-ranger-2027-xl-gasolina-4x2",
@@ -28148,7 +28304,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e.jpg",
+    "autor": "Calreyn88",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_Mustang_Mach-E_Extended_Range_AWD.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-premium",
@@ -28317,7 +28479,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e.jpg",
+    "autor": "Calreyn88",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_Mustang_Mach-E_Extended_Range_AWD.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-gt",
@@ -28486,7 +28654,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e.jpg",
+    "autor": "Calreyn88",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_Mustang_Mach-E_Extended_Range_AWD.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-rally",
@@ -28655,7 +28829,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e.jpg",
+    "autor": "Calreyn88",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_Mustang_Mach-E_Extended_Range_AWD.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-base-2-puertas-manual",
@@ -28824,7 +29004,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-base-2-puertas-automatica",
@@ -28993,7 +29179,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-base-4-puertas",
@@ -29162,7 +29354,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-big-bend",
@@ -29331,7 +29529,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-outer-banks",
@@ -29500,7 +29704,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-heritage",
@@ -29669,7 +29879,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-badlands-2-puertas",
@@ -29838,7 +30054,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-badlands-4-puertas",
@@ -30007,7 +30229,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Bronco_2-Door_Big_Bend_with_Sasquatch_Package_in_Oxford_White,_front_left,_2026-10-04.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-van-diesel-techo-mediano",
@@ -30850,7 +31078,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xl-cabina-y-media-v6-4x2-caja-6-5",
@@ -31019,7 +31253,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xl-doble-cabina-v6-4x2-caja-5-5",
@@ -31188,7 +31428,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xl-doble-cabina-v6-4x4-caja-5-5",
@@ -31357,7 +31603,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xl-doble-cabina-v6-4x4-hibrida-caja-5-5",
@@ -31526,7 +31778,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xl-doble-cabina-v8-4x4-caja-5x5",
@@ -31695,7 +31953,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xlt-cabina-y-media-v8-4x4",
@@ -31864,7 +32128,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xlt-doble-cabina-v8-4x2",
@@ -32033,7 +32303,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xlt-doble-cabina-v8-4x4",
@@ -32202,7 +32478,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-150.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg"
+   }
   },
   {
    "id": "ford-transit-2026-van-diesel-jumbo",
@@ -35069,7 +35351,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "ford-lobo-2026-king-ranch",
@@ -35238,7 +35527,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "ford-lobo-2026-tremor-high",
@@ -35407,7 +35703,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "ford-lobo-2026-platinum",
@@ -35576,7 +35879,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "ford-lobo-2026-platinum-plus-hibrida",
@@ -35745,7 +36055,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "ford-explorer-2025-st",
@@ -36083,7 +36400,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-250-super-duty.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg"
+   }
   },
   {
    "id": "ford-f-250-super-duty-2026-king-ranch",
@@ -36252,7 +36575,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-250-super-duty.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg"
+   }
   },
   {
    "id": "ford-f-250-super-duty-2026-platinum-plus",
@@ -36421,7 +36750,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-250-super-duty.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg"
+   }
   },
   {
    "id": "ford-f-250-super-duty-2027-xlt",
@@ -36590,7 +36925,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-250-super-duty.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg"
+   }
   },
   {
    "id": "ford-f-250-super-duty-2027-king-ranch",
@@ -36759,7 +37100,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-250-super-duty.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg"
+   }
   },
   {
    "id": "ford-f-250-super-duty-2027-platinum-plus",
@@ -36928,7 +37275,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-f-250-super-duty.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2026-larga-techo-bajo",
@@ -38445,7 +38798,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-active-max",
@@ -38614,7 +38973,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-platinum",
@@ -38783,7 +39148,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-platinum-max",
@@ -38952,7 +39323,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-platinum-ultimate",
@@ -39121,7 +39498,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-tremor",
@@ -39290,7 +39673,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-king-ranch",
@@ -39459,7 +39848,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-king-ranch-max",
@@ -39628,7 +40023,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-active",
@@ -39797,7 +40198,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-active-max",
@@ -39966,7 +40373,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-platinum",
@@ -40135,7 +40548,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-platinum-max",
@@ -40304,7 +40723,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-platinum-ultimate",
@@ -40473,7 +40898,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-tremor",
@@ -40642,7 +41073,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-king-ranch",
@@ -40811,7 +41248,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-king-ranch-max",
@@ -40980,7 +41423,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2027-platinum-ultimate-max",
@@ -41149,7 +41598,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2025-active-max",
@@ -41318,7 +41773,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2025-platinum",
@@ -41487,7 +41948,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-expedition-2025-platinum-max",
@@ -41656,7 +42123,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-expedition.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_au_SIAM_2025.jpg"
+   }
   },
   {
    "id": "ford-bronco-raptor-2026-raptor",
@@ -42332,7 +42805,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "ford-lobo-2026-raptor-r",
@@ -42501,7 +42981,14 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-lobo.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Ford_F-150_XLT_Super_Crew,_front_NYIAS_2025.jpg",
+    "nota": "Foto de una F-150: en México la Lobo es la F-150 con otro nombre."
+   }
   },
   {
    "id": "nissan-kait-2027-advance",
@@ -43180,6 +43667,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-magnite.jpg",
+    "autor": "NaBUru38",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_09.jpg"
    }
   },
   {
@@ -43350,7 +43843,13 @@
    },
    "notas": [
     "El catálogo no tiene columna para Dark Armour. Los datos de motor y medidas son los de la versión Advance con la misma transmisión; el equipo queda N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-magnite.jpg",
+    "autor": "NaBUru38",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_09.jpg"
+   }
   },
   {
    "id": "nissan-magnite-2026-advance-cvt",
@@ -43520,6 +44019,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-magnite.jpg",
+    "autor": "NaBUru38",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_09.jpg"
    }
   },
   {
@@ -43690,7 +44195,13 @@
    },
    "notas": [
     "El catálogo no tiene columna para Dark Armour. Los datos de motor y medidas son los de la versión Advance con la misma transmisión; el equipo queda N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-magnite.jpg",
+    "autor": "NaBUru38",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_09.jpg"
+   }
   },
   {
    "id": "nissan-magnite-2026-exclusive-mt",
@@ -43860,6 +44371,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-magnite.jpg",
+    "autor": "NaBUru38",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_09.jpg"
    }
   },
   {
@@ -44030,6 +44547,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-magnite.jpg",
+    "autor": "NaBUru38",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Magnite_2025_1.0_Exclusive_at_WTC_Montevideo_-_09.jpg"
    }
   },
   {
@@ -45235,6 +45758,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-x-trail.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_(163PS)_Petrol_-_Gun_Metallic_-_02-2024,_Front.jpg"
    }
   },
   {
@@ -45405,6 +45934,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-x-trail.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_(163PS)_Petrol_-_Gun_Metallic_-_02-2024,_Front.jpg"
    }
   },
   {
@@ -45575,6 +46110,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-x-trail.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_(163PS)_Petrol_-_Gun_Metallic_-_02-2024,_Front.jpg"
    }
   },
   {
@@ -45745,6 +46286,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-x-trail.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Acenta_Premium_DIG-T_-_1497cc_1.5_(163PS)_Petrol_-_Gun_Metallic_-_02-2024,_Front.jpg"
    }
   },
   {
@@ -45923,7 +46470,13 @@
    },
    "notas": [
     "El nombre de las versiones viene de la página de Nissan."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-x-trail-e-power.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:NISSAN_X-TRAIL_ePOWER_(T33)_China.jpg"
+   }
   },
   {
    "id": "nissan-xtrail-epower-2027-platinum-e4orce",
@@ -46101,7 +46654,13 @@
    },
    "notas": [
     "El nombre de las versiones viene de la página de Nissan."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-x-trail-e-power.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:NISSAN_X-TRAIL_ePOWER_(T33)_China.jpg"
+   }
   },
   {
    "id": "nissan-pathfinder-2026-platinum-4wd",
@@ -46273,6 +46832,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-pathfinder.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Pathfinder_Platinum_4WD_in_Baja_Storm_Metallic,_front_left.jpg"
    }
   },
   {
@@ -49236,6 +49801,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-urvan.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_NV350_Urvan_(Pennsylvania),_front_right,_12-10-2022.jpg"
    }
   },
   {
@@ -49408,6 +49979,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-urvan.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_NV350_Urvan_(Pennsylvania),_front_right,_12-10-2022.jpg"
    }
   },
   {
@@ -49580,6 +50157,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-urvan.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_NV350_Urvan_(Pennsylvania),_front_right,_12-10-2022.jpg"
    }
   },
   {
@@ -49752,6 +50335,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-urvan.jpg",
+    "autor": "MercurySable99",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_NV350_Urvan_(Pennsylvania),_front_right,_12-10-2022.jpg"
    }
   },
   {
@@ -51316,6 +51905,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-seltos-hibrida.jpg",
+    "autor": "M Raisfath",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Front-right_look_of_Kia_All-new_Seltos_during_GIIAS_2026_in_Bandung_20260913_162902.jpg"
    }
   },
   {
@@ -51494,6 +52089,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-seltos-hibrida.jpg",
+    "autor": "M Raisfath",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Front-right_look_of_Kia_All-new_Seltos_during_GIIAS_2026_in_Bandung_20260913_162902.jpg"
    }
   },
   {
@@ -51668,6 +52269,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/kia-niro-hibrida.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Kia_Niro_Hybrid_EX_in_Snow_White_Pearl,_front_right.jpg"
    }
   },
   {
@@ -52559,6 +53166,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-sportage",
     "nota": "Latin NCAP probó el Sportage con 6 bolsas de aire en 2025 (Adulto 90%, niño 92%, peatones 71%, asistencias 98%). Dice que también aplica al híbrido."
+   },
+   "foto": {
+    "url": "img/fotos/kia-sportage-hibrida.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2026_Kia_Sportage_X-Line_in_Jungle_Green,_front_left,_2026-04-03.jpg"
    }
   },
   {
@@ -52735,6 +53348,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-sportage",
     "nota": "Latin NCAP probó el Sportage con 6 bolsas de aire en 2025 (Adulto 90%, niño 92%, peatones 71%, asistencias 98%). Dice que también aplica al híbrido."
+   },
+   "foto": {
+    "url": "img/fotos/kia-sportage-hibrida.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2026_Kia_Sportage_X-Line_in_Jungle_Green,_front_left,_2026-04-03.jpg"
    }
   },
   {
@@ -52911,6 +53530,12 @@
     "valor": "5 estrellas (prueba 2025)",
     "fuente": "latin-ncap-kia-sportage",
     "nota": "Latin NCAP probó el Sportage con 6 bolsas de aire en 2025 (Adulto 90%, niño 92%, peatones 71%, asistencias 98%). Dice que también aplica al híbrido."
+   },
+   "foto": {
+    "url": "img/fotos/kia-sportage-hibrida.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2026_Kia_Sportage_X-Line_in_Jungle_Green,_front_left,_2026-04-03.jpg"
    }
   },
   {
@@ -54318,6 +54943,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-30.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-30_Select_in_Platinum_Quartz,_front_left.jpg"
    }
   },
   {
@@ -54491,6 +55122,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-30.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-30_Select_in_Platinum_Quartz,_front_left.jpg"
    }
   },
   {
@@ -54665,6 +55302,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-30.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-30_Select_in_Platinum_Quartz,_front_left.jpg"
    }
   },
   {
@@ -54839,6 +55482,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-30.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Mazda_CX-30_Select_in_Platinum_Quartz,_front_left.jpg"
    }
   },
   {
@@ -55012,6 +55661,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-5.jpg",
+    "autor": "M Raisfath",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Front-right_view_of_Mazda_CX-5_during_GIIAS_2026_in_Bandung_20260911_170341.jpg"
    }
   },
   {
@@ -55185,6 +55840,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-5.jpg",
+    "autor": "M Raisfath",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Front-right_view_of_Mazda_CX-5_during_GIIAS_2026_in_Bandung_20260911_170341.jpg"
    }
   },
   {
@@ -55359,6 +56020,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/mazda-cx-5.jpg",
+    "autor": "M Raisfath",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Front-right_view_of_Mazda_CX-5_during_GIIAS_2026_in_Bandung_20260911_170341.jpg"
    }
   },
   {
@@ -56607,7 +57274,13 @@
    },
    "notas": [
     "La ficha de Lexus no publica medidas, peso, cajuela, tanque ni rendimiento, así que esos datos quedan como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/lexus-ux-hybrid.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Lexus_UX_300h_F_Sport_in_Sonic_Iridium,_front_left.jpg"
+   }
   },
   {
    "id": "lexus-ux-2026-ux-300h-f-sport",
@@ -56781,7 +57454,13 @@
    },
    "notas": [
     "La ficha de Lexus no publica medidas, peso, cajuela, tanque ni rendimiento, así que esos datos quedan como N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/lexus-ux-hybrid.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Lexus_UX_300h_F_Sport_in_Sonic_Iridium,_front_left.jpg"
+   }
   },
   {
    "id": "lexus-nx-2026-nx-350h",
@@ -58868,6 +59547,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-br-v.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Honda_BR-V_Prestige_N7X_Edition_V1_01.jpg"
    }
   },
   {
@@ -59037,6 +59722,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-br-v.jpg",
+    "autor": "Haysnawri10",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Honda_BR-V_Prestige_N7X_Edition_V1_01.jpg"
    }
   },
   {
@@ -60059,6 +60750,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-cr-v-hybrid.jpg",
+    "autor": "Suzuki-Ham",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_eHEV_RS_2025_at_Japan_Mobility_Show_JAPAN_Front.jpg"
    }
   },
   {
@@ -60231,6 +60928,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-cr-v-hybrid.jpg",
+    "autor": "Suzuki-Ham",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Honda_CR-V_eHEV_RS_2025_at_Japan_Mobility_Show_JAPAN_Front.jpg"
    }
   },
   {
@@ -60401,6 +61104,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-pilot.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2026_Honda_Pilot_Elite_in_Sonic_Gray_Pearl,_front_left.jpg"
    }
   },
   {
@@ -60571,6 +61280,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-pilot.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2026_Honda_Pilot_Elite_in_Sonic_Gray_Pearl,_front_left.jpg"
    }
   },
   {
@@ -60919,6 +61634,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-odyssey.jpg",
+    "autor": "Deathpallie325",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Honda_Odyssey_front_view.jpg"
    }
   },
   {
@@ -61090,6 +61811,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/honda-odyssey.jpg",
+    "autor": "Deathpallie325",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Honda_Odyssey_front_view.jpg"
    }
   },
   {
@@ -65210,6 +65937,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP tiene una prueba de «Toyota Yaris Sedan / Hatchback», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-yaris-sedan.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Ativ_NGC101_1.3_E_Metal_Stream_Metallic_03.jpg"
    }
   },
   {
@@ -65375,6 +66108,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP tiene una prueba de «Toyota Yaris Sedan / Hatchback», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-yaris-sedan.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Ativ_NGC101_1.3_E_Metal_Stream_Metallic_03.jpg"
    }
   },
   {
@@ -65540,6 +66279,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP tiene una prueba de «Toyota Yaris Sedan / Hatchback», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-yaris-sedan.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Ativ_NGC101_1.3_E_Metal_Stream_Metallic_03.jpg"
    }
   },
   {
@@ -65705,6 +66450,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP tiene una prueba de «Toyota Yaris Sedan / Hatchback», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-yaris-sedan.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Ativ_NGC101_1.3_E_Metal_Stream_Metallic_03.jpg"
    }
   },
   {
@@ -65872,6 +66623,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP tiene una prueba de «Toyota Yaris Sedan / Hatchback», pero no confirma que sea el mismo carro que se vende en México."
+   },
+   "foto": {
+    "url": "img/fotos/toyota-yaris-sedan.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Toyota_Ativ_NGC101_1.3_E_Metal_Stream_Metallic_03.jpg"
    }
   },
   {
@@ -68821,7 +69578,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $299,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-versa.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Versa_(N18)_IMG_3099.jpg"
+   }
   },
   {
    "id": "nissan-versa-2027-sense-tm",
@@ -68993,7 +69756,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $317,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-versa.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Versa_(N18)_IMG_3099.jpg"
+   }
   },
   {
    "id": "nissan-versa-2027-sense-cvt",
@@ -69165,7 +69934,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $342,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-versa.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Versa_(N18)_IMG_3099.jpg"
+   }
   },
   {
    "id": "nissan-versa-2027-advance-tm",
@@ -69338,7 +70113,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $355,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-versa.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Versa_(N18)_IMG_3099.jpg"
+   }
   },
   {
    "id": "nissan-versa-2027-advance-cvt",
@@ -69511,7 +70292,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $363,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-versa.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Versa_(N18)_IMG_3099.jpg"
+   }
   },
   {
    "id": "nissan-versa-2027-exclusive-cvt",
@@ -69685,7 +70472,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $401,990 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-versa.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Versa_(N18)_IMG_3099.jpg"
+   }
   },
   {
    "id": "nissan-vdrive-2026-base-tm",
@@ -69853,7 +70646,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $286,100 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-v-drive.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2012_Nissan_Versa_Sedan_1.6_SV_in_Titanium,_Front_Left,_2023-12-22.jpg"
+   }
   },
   {
    "id": "nissan-vdrive-2026-tm",
@@ -70022,7 +70821,13 @@
    },
    "notas": [
     "El precio es el de lista. Nissan anuncia $294,100 con CrediNissan (solo a crédito, hasta el 4 ene 2027)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/nissan-v-drive.jpg",
+    "autor": "Elise240SX",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2012_Nissan_Versa_Sedan_1.6_SV_in_Titanium,_Front_Left,_2023-12-22.jpg"
+   }
   },
   {
    "id": "nissan-sentra-2026-sense",
