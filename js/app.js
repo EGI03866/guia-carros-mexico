@@ -362,6 +362,7 @@
             <a class="boton principal" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir donde te quedaste" : "Encontrar mi carro"}</a>
             <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver catálogo"}</a>
           </div>
+          <form class="buscador" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="¿Ya sabes cuál? Busca marca o modelo" autocomplete="off"></form>
           ${hay ? `<p class="nota">Ya habías contestado ${Object.entries(R).filter(contestada).length} preguntas. <button type="button" class="enlace" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
           <dl class="cifras">
             <div><dt>versiones a la venta</dt><dd>${VENTA.length}</dd></div>
@@ -545,13 +546,19 @@
             <span>${venta.length ? `${venta.length} ${venta.length === 1 ? "versión" : "versiones"}${desde ? " · desde " + pesos(desde) : ""}` : '<span class="etiqueta-pausa">En pausa</span>'}${extra ? `</span><span class="dato-orden">${esc(extra)}` : ""}</span></span>${ICONOS.sig}</a>`;
     };
     const pintar = () => {
-      const t = $("#buscar").value.trim().toLowerCase();
+      const t = $("#buscar").value.trim();
       const orden = ordenDe($("#orden").value);
+      const coincide = v => !t || puntajeBusqueda(v, t) > 0;
+      const sinResultados = () => {
+        const sug = sugerenciasBusqueda(t, GRUPOS);
+        return `<p class="aviso">No encontramos «${esc(t)}» en la guía. Puede que aún no lo agreguemos.</p>` +
+          (sug.length ? `<div class="tarjeta grupo-marca"><h3>¿Quisiste decir…?</h3>${sug.map(x => fila(x.mid, x.g)).join("")}</div>` : "");
+      };
       if (orden) {
         // Lista plana: cada modelo con su mejor versión en lo elegido (precio de caro a barato: su versión más cara).
         const cmp = compararOrden(orden);
         const filas = [...GRUPOS.entries()].map(([mid, g]) => {
-          const vale = g.filter(v => (!t || nombreVersion(v).toLowerCase().includes(t)) && (!tipo || valor(v.carroceria) === tipo));
+          const vale = g.filter(v => coincide(v) && (!tipo || valor(v.carroceria) === tipo));
           if (!vale.length) return null;
           const venta = vale.filter(v => !enPausa(v));
           return { mid, g, v: (venta.length ? venta : vale).slice().sort(cmp)[0], pausa: !venta.length };
@@ -560,15 +567,26 @@
           const dato = x.pausa ? "" : mostrarOrden(x.v, orden);
           return fila(x.mid, x.g, x.pausa ? "" : dato ? `${dato} · ${x.v.version}` : "Sin este dato publicado");
         }).join("");
-        $("#resultados").innerHTML = html ? `<div class="tarjeta grupo-marca"><h3>${esc(orden[1])}</h3>${html}</div><p class="nota">Cada modelo aparece una vez, con su versión que más destaca en esto. Los que no publican el dato van al final.</p>` : '<p class="aviso">No encontramos ese carro en la guía. Puede que aún no lo agreguemos.</p>';
+        $("#resultados").innerHTML = html ? `<div class="tarjeta grupo-marca"><h3>${esc(orden[1])}</h3>${html}</div><p class="nota">Cada modelo aparece una vez, con su versión que más destaca en esto. Los que no publican el dato van al final.</p>` : sinResultados();
         return;
       }
-      const marcas = [...new Set(VS.map(v => v.marca))].sort();
-      const html = marcas.map(m => {
-        const filas = [...GRUPOS.entries()].filter(([, g]) => g[0].marca === m && (!t || g.some(v => nombreVersion(v).toLowerCase().includes(t))) && (!tipo || g.some(v => valor(v.carroceria) === tipo))).map(([mid, g]) => fila(mid, g));
-        return filas.length ? `<div class="tarjeta grupo-marca"><h3>${esc(m)}</h3>${filas.join("")}</div>` : "";
-      }).join("");
-      $("#resultados").innerHTML = html || '<p class="aviso">No encontramos ese carro en la guía. Puede que aún no lo agreguemos.</p>';
+      const puntaje = g => t ? Math.max(0, ...g.filter(v => !tipo || valor(v.carroceria) === tipo).map(v => puntajeBusqueda(v, t))) : 1;
+      const vale = [...GRUPOS.entries()].map(([mid, g]) => ({ mid, g, p: puntaje(g) })).filter(x => x.p > 0 && (!tipo || x.g.some(v => valor(v.carroceria) === tipo)));
+      let html;
+      if (t) {
+        // Con búsqueda: primero lo que más se parece a lo que escribiste, sin agrupar por marca si hay pocos.
+        const mejor = Math.max(0, ...vale.map(x => x.p));
+        const top = vale.filter(x => x.p === mejor), resto = vale.filter(x => x.p < mejor);
+        html = vale.length ? `<div class="tarjeta grupo-marca"><h3>${top.length === 1 ? "Resultado" : "Resultados"}</h3>${top.map(x => fila(x.mid, x.g)).join("")}</div>` +
+          (resto.length ? `<div class="tarjeta grupo-marca"><h3>También se parecen</h3>${resto.slice(0, 12).map(x => fila(x.mid, x.g)).join("")}</div>` : "") : "";
+      } else {
+        const marcas = [...new Set(VS.map(v => v.marca))].sort();
+        html = marcas.map(m => {
+          const filas = vale.filter(x => x.g[0].marca === m).map(x => fila(x.mid, x.g));
+          return filas.length ? `<div class="tarjeta grupo-marca"><h3>${esc(m)}</h3>${filas.join("")}</div>` : "";
+        }).join("");
+      }
+      $("#resultados").innerHTML = html || sinResultados();
     };
     $("#buscar").addEventListener("input", pintar);
     pintar();
@@ -964,6 +982,12 @@
     if (a === "comparar-rivales") { SEL = b.dataset.ids.split(",").filter(porId); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "comparar-guardados") { SEL = FAV.slice(0, MAX_COMPARAR); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }
+  });
+
+  document.addEventListener("submit", e => {
+    if (e.target.id !== "buscarInicio") return;
+    e.preventDefault(); const q = e.target.q.value.trim();
+    location.hash = "#/catalogo" + (q ? "/" + encodeURIComponent(q) : "");
   });
 
   // ---------- El "router": qué pantalla toca según el # ----------

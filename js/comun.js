@@ -367,3 +367,59 @@ function tablaPagos(prestamo, tasaAnual, meses, iva) {
   }
   return filas;
 }
+
+// ---------- Buscador tolerante ----------
+// Encuentra el carro aunque lo escribas como suena o con un error: «thao» → Taos, «corola» → Corolla, «chevy» → Chevrolet.
+const APODOS = { vw: "volkswagen", volks: "volkswagen", chevy: "chevrolet", chevi: "chevrolet", mercedes: "mercedes-benz", benz: "mercedes-benz", mb: "mercedes-benz",
+  gladiator: "jt", landrover: "land rover", rangerover: "range rover", rr: "range rover", camioneta: "suv", troca: "pickup", troka: "pickup", pick: "pickup",
+  sedan: "sedán", hatch: "hatchback", electrico: "eléctrico", hibrido: "híbrido" };
+const sinAcentos = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+// Cómo suena en español: la h no suena, v=b, z/ce/ci=s, qu/k=c, ll=y, letras dobles = una.
+const sonido = w => w.replace(/h/g, "").replace(/v/g, "b").replace(/z/g, "s").replace(/c([ei])/g, "s$1").replace(/qu/g, "c").replace(/k/g, "c").replace(/ll/g, "y").replace(/(.)\1+/g, "$1");
+const palabras = s => sinAcentos(s).split(/[^a-z0-9]+/).filter(Boolean);
+function distancia(a, b) {
+  if (Math.abs(a.length - b.length) > 2) return 9;
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
+// Qué tan bien una palabra buscada coincide con una palabra del carro (0 = no coincide).
+function parecido(t, w) {
+  if (w === t) return 5;
+  if (w.startsWith(t)) return 4;
+  if (t.length >= 3 && w.includes(t)) return 3;
+  if (t.length < 3 || /^\d+$/.test(t)) return 0;
+  const st = sonido(t), sw = sonido(w);
+  if (st.length < 3) return 0;
+  if (sw === st) return 4;
+  if (st.length >= 3 && sw.startsWith(st)) return 3;
+  const k = t.length >= 7 ? 2 : 1;
+  if (distancia(st, sw) <= k || distancia(t, w) <= k) return 2;
+  if (t.length >= 4 && (distancia(st, sw.slice(0, st.length)) <= 1)) return 1;
+  return 0;
+}
+const textoBusqueda = v => [v.marca, v.modelo, v.version, typeof v.anio_modelo === "number" ? v.anio_modelo : "", valor(v.carroceria), valor(v.combustible)].join(" ");
+// Puntaje de una versión para lo que escribiste: 0 = no sale. Cada palabra que escribas tiene que coincidir con algo.
+function puntajeBusqueda(v, q) {
+  const ts = palabras(q).flatMap(t => palabras(APODOS[t] || t));
+  if (!ts.length) return 1;
+  const base = palabras(textoBusqueda(v));
+  // También «rav 4» = «rav4» y «crv» = «cr-v»: se juntan palabras vecinas.
+  const ws = [...base, ...base.slice(1).map((w, i) => base[i] + w)];
+  const cuenta = lista => { let total = 0; for (const t of lista) { const p = Math.max(0, ...ws.map(w => parecido(t, w))); if (!p) return 0; total += p; } return total; };
+  const junto = ts.length > 1 ? cuenta([ts.join("")]) : 0;
+  return Math.max(cuenta(ts), junto ? junto * 2 + 1 : 0);
+}
+// Si no sale nada: los modelos que más se parecen a lo que escribiste.
+function sugerenciasBusqueda(q, grupos, max = 4) {
+  const ts = palabras(q).map(t => sonido(APODOS[t] || t)).filter(t => t.length >= 3);
+  if (!ts.length) return [];
+  return [...grupos.entries()].map(([mid, g]) => {
+    const ws = palabras(g[0].marca + " " + g[0].modelo).map(sonido);
+    return { mid, g, d: Math.min(...ts.map(t => Math.min(...ws.map(w => distancia(t, w))))) };
+  }).filter(x => x.d <= Math.max(1, Math.floor(Math.max(...ts.map(t => t.length)) / 3))).sort((a, b) => a.d - b.d).slice(0, max);
+}

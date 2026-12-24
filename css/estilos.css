@@ -594,3 +594,4 @@ details.mas > * + * { margin-top: 12px; }
 /* ---------- Ordenar por ---------- */
 .selector.orden { margin: 4px 0 14px; }
 .dato-orden { display: block; color: var(--texto); font-weight: 600; font-size: 13px; }
+#buscarInicio { margin: 18px 0 4px; max-width: 520px; }
