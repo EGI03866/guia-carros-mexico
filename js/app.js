@@ -236,7 +236,7 @@
   // Cuántos modelos quedarían si eliges esa opción (con lo demás que ya contestaste).
   // En «qué no le puede faltar» y «deportivo» se suman requisitos; en las demás, la opción sola.
   const SE_SUMAN = new Set(["equipo"]);
-  const CON_CONTEO = new Set(["pasajeros", "carga", "transmision", "traccion", "equipo"]);
+  const CON_CONTEO = new Set(["pasajeros", "carga", "cargador", "transmision", "traccion", "equipo"]);
   function modelosSi(q, x) {
     // Se cuenta como si fuera obligatorio, para que se vea cuánto pesa cada opción.
     const r = { ...R, flex: { ...R.flex, [q.id]: false }, [q.id]: q.tipo === "uno" ? x : SE_SUMAN.has(q.id) ? [...new Set([...(R[q.id] || []), x])] : [x] };
