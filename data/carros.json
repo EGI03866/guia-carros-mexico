@@ -80534,8 +80534,8 @@
     "fuente": "bmw-218-gran-coupe-ficha"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-218-gran-coupe-ficha"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -80702,8 +80702,8 @@
     "fuente": "bmw-m235-xdrive-gran-coupe-ficha"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "bmw-m235-xdrive-gran-coupe-ficha"
    },
    "carroceria": {
     "valor": "Sedán",
