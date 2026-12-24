@@ -59,6 +59,7 @@ Luego abre http://localhost:8000
 9. Al actualizar un precio, cambia también la fecha `consultado` de su fuente.
    Si pasan más de 60 días, la página avisa que el precio no se ha revisado.
 10. Fotos: solo con licencia libre (por ejemplo Wikimedia Commons). Van en `"foto": { "url", "autor", "licencia", "pagina" }`.
+11. Compartir: `img/compartir.jpg` es la tarjeta que sale al mandar el link de la página (foto de Alexander Migl, CC BY-SA 4.0, en Wikimedia Commons). `herramientas/partir.py` también arma `c/<modelo>.html`, una página por modelo con su foto, nombre y precio para WhatsApp. Si la página cambia de dirección, cambia `SITIO` en `herramientas/partir.py` y en `js/app.js`.
     Sin foto, la página pone un dibujo según la carrocería y dice que es dibujo.
 11. Latin NCAP: si el modelo no está en sus resultados, va `"Sin evaluar"` con la fuente de Latin NCAP.
 12. Después de cada cambio, abre `revisar.html`: no debe haber nada en rojo.

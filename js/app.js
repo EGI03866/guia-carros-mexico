@@ -58,6 +58,7 @@
     lista: ic('<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'),
     ajustes: ic('<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>'),
     catalogo: ic('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>'),
+    compartir: ic('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>'),
     credito: ic('<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h4"/>'),
   };
 
@@ -176,6 +177,17 @@
     toast(FAV.includes(id) ? "Guardado." : "Quitado de guardados.");
   }
   const botonComparar = (id, texto = false) => `<button type="button" class="${texto ? "boton chico" : "icono-boton"}" data-accion="comparar" data-id="${esc(id)}" aria-pressed="${SEL.includes(id)}" aria-label="Comparar" title="Comparar">${ICONOS.comparar}${texto ? "Comparar" : ""}</button>`;
+  // Compartir: manda la página chica de c/, que trae la foto y el nombre para la tarjeta de WhatsApp.
+  // Si la página cambia de dirección, cambia SITIO aquí y en herramientas/partir.py.
+  const SITIO = "https://egi03866.github.io/guia-carros-mexico/";
+  const botonCompartir = (mid, vid) => `<button type="button" class="icono-boton" data-accion="compartir" data-mid="${esc(mid)}" data-id="${esc(vid)}" aria-label="Compartir" title="Compartir">${ICONOS.compartir}</button>`;
+  async function compartir(mid, vid) {
+    const v = porId(vid), url = `${SITIO}c/${encodeURIComponent(mid)}.html?v=${encodeURIComponent(vid)}`;
+    const titulo = v ? `${v.marca} ${v.modelo} ${v.anio_modelo}` : "Guía de carros MX";
+    if (navigator.share) { try { await navigator.share({ title: titulo, url }); } catch (e) { } return; }
+    try { await navigator.clipboard.writeText(url); toast("Copiamos el enlace. Pégalo en WhatsApp."); }
+    catch (e) { prompt("Copia este enlace:", url); }
+  }
   const botonGuardar = (id, texto = false) => `<button type="button" class="${texto ? "boton chico" : "icono-boton"}" data-accion="guardar" data-id="${esc(id)}" aria-pressed="${FAV.includes(id)}" aria-label="Guardar" title="Guardar">${ICONOS.guardar}${texto ? "Guardar" : ""}</button>`;
 
   // ---------- Barra de arriba y menú de abajo ----------
@@ -770,7 +782,7 @@
             ${mes && !enPausa(v) ? `<span class="mes-hero">o unos <b>${pesos(mes)}</b> al mes, con 20% de enganche, 60 meses y 13% anual</span>` : ""}</div>
           ${clave.length ? `<dl class="ficha-clave">${clave.map(([c, t, fmt]) => `<div><dt>${t}</dt><dd>${esc(fmt(num(v[c])))}</dd></div>`).join("")}</dl>` : ""}
           ${pausadas.length ? `<p class="aviso">${pausadas.length === vs.length ? "Ya no se vende en agencia." : `${pausadas.length} de ${vs.length} versiones ya no se venden en agencia.`}</p>` : ""}
-          <div class="acciones-ficha">${mes && !enPausa(v) ? `<a class="boton principal" href="#/simulador/mensualidad/${esc(v.id)}">${ICONOS.credito}Calcular mensualidad</a>` : ""}${enPausa(v) ? "" : botonComparar(v.id)}${botonGuardar(v.id)}</div>
+          <div class="acciones-ficha">${mes && !enPausa(v) ? `<a class="boton principal" href="#/simulador/mensualidad/${esc(v.id)}">${ICONOS.credito}<span class="ancho">Calcular mensualidad</span><span class="angosto">Mensualidad</span></a>` : ""}${enPausa(v) ? "" : botonComparar(v.id)}${botonGuardar(v.id)}${botonCompartir(v.modelo_id, v.id)}</div>
           ${refs.pie([v.precio_lista_mxn, ...clave.map(([c]) => v[c]), ...[...new Set(pausadas.flatMap(x => x.estado_fuente || []))].map(c => ({ valor: 1, fuente: c }))])}
         </div>
       </section>
@@ -1103,6 +1115,7 @@
     if (!b) return;
     const a = b.dataset.accion;
     if (a === "comparar") { alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); }
+    if (a === "compartir") compartir(b.dataset.mid, b.dataset.id);
     if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); }
     if (a === "borrar") {
       const antes = JSON.parse(JSON.stringify(R)), dondeEstaba = location.hash;

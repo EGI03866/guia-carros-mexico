@@ -660,6 +660,9 @@ details.bloque .fuente-pie { padding: 4px 0 16px; }
 .ficha-clave dd { margin: 0; font-family: var(--titulos); font-stretch: 100%; font-weight: 800; font-size: clamp(15px, 4.3vw, 22px); color: #fff; white-space: nowrap; font-variant-numeric: lining-nums; }
 .acciones-ficha { display: flex; gap: 10px; align-items: center; margin-top: 4px; }
 .acciones-ficha .boton.principal { flex: 1; }
+.acciones-ficha .boton.principal { white-space: nowrap; }
+.acciones-ficha .angosto { display: none; }
+@media (max-width: 430px) { .acciones-ficha .ancho { display: none; } .acciones-ficha .angosto { display: inline; } }
 .ficha-hero .boton.principal { background: #e1301f; border-color: #e1301f; color: #fff; }
 .ficha-hero .icono-boton { width: 48px; height: 48px; color: #fff; border-color: rgb(255 255 255 / 35%); }
 .ficha-hero .icono-boton[aria-pressed="true"] { background: #fff; border-color: #fff; color: #0f1115; }
