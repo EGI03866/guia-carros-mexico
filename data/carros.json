@@ -3611,6 +3611,86 @@
    "titulo": "Hyundai EE. UU.: Santa Fe Hybrid 2027, especificaciones",
    "url": "https://www.hyundaiusa.com/us/en/vehicles/santa-fe-hybrid/compare-specs",
    "consultado": "2026-12-24"
+  },
+  "subaru-precios": {
+   "titulo": "Subaru México: autos nuevos con precio",
+   "url": "https://subaru.com.mx/",
+   "consultado": "2026-12-24"
+  },
+  "subaru-crosstrek-27": {
+   "titulo": "Subaru México: Crosstrek 2027, versiones",
+   "url": "https://subaru.com.mx/CROSSTREK/27/",
+   "consultado": "2026-12-24"
+  },
+  "subaru-crosstrek-catalogo": {
+   "titulo": "Subaru México: catálogo Crosstrek (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Productos/Crosstrek.pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-forester-26": {
+   "titulo": "Subaru México: ficha técnica Forester 2026 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/FORESTER-26.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-forester-26-eboxer": {
+   "titulo": "Subaru México: ficha técnica Forester e-BOXER 2026 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/FORESTER-26-EBOXER.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-brz-26": {
+   "titulo": "Subaru México: ficha técnica BRZ 2026 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/BRZ-26.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-wrx-27": {
+   "titulo": "Subaru México: ficha técnica WRX 2027 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/WRX-27.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-wrx-27-ye": {
+   "titulo": "Subaru México: ficha técnica WRX Yellow Edition 2027 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/WRX-27-YE.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-wrx-27-high": {
+   "titulo": "Subaru México: ficha técnica WRX High 2027 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/WRX-27-HIGTH.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-outback-26": {
+   "titulo": "Subaru México: ficha técnica Outback 2026 (PDF)",
+   "url": "https://subaru.com.mx/Assets/ModelosNuevos/Catalogos/Pdf/OUTBACK-26.Pdf",
+   "consultado": "2026-12-24"
+  },
+  "subaru-us-forester": {
+   "titulo": "Subaru EE. UU.: Forester 2026, especificaciones",
+   "url": "https://www.subaru.com/vehicles/forester/2026/specs-trim.html",
+   "consultado": "2026-12-24"
+  },
+  "subaru-us-forester-hybrid": {
+   "titulo": "Subaru EE. UU.: Forester Hybrid 2026, especificaciones",
+   "url": "https://www.subaru.com/vehicles/forester/hybrid/2026/specs-trim.html",
+   "consultado": "2026-12-24"
+  },
+  "subaru-us-outback": {
+   "titulo": "Subaru EE. UU.: Outback 2026, especificaciones",
+   "url": "https://www.subaru.com/vehicles/outback/2026/specs-trim.html",
+   "consultado": "2026-12-24"
+  },
+  "subaru-us-crosstrek": {
+   "titulo": "Subaru EE. UU.: Crosstrek 2027, especificaciones",
+   "url": "https://www.subaru.com/vehicles/crosstrek/2027/specs-trim.html",
+   "consultado": "2026-12-24"
+  },
+  "subaru-us-brz": {
+   "titulo": "Subaru EE. UU.: BRZ 2026, especificaciones",
+   "url": "https://www.subaru.com/vehicles/brz/2026/specs-trim.html",
+   "consultado": "2026-12-24"
+  },
+  "subaru-us-wrx": {
+   "titulo": "Subaru EE. UU.: WRX 2026, especificaciones",
+   "url": "https://www.subaru.com/vehicles/wrx/2026/specs-trim.html",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -24838,8 +24918,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3100,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -24858,8 +24938,8 @@
     "fuente": "ford-mexicali-ranger-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "alto_mm": {
     "valor": 1886,
@@ -25007,8 +25087,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3100,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -25027,8 +25107,8 @@
     "fuente": "ford-mexicali-ranger-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "alto_mm": {
     "valor": 1886,
@@ -25176,8 +25256,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3230,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -25196,8 +25276,8 @@
     "fuente": "ford-mexicali-ranger-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "alto_mm": {
     "valor": 1886,
@@ -25345,8 +25425,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3230,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -25365,8 +25445,8 @@
     "fuente": "ford-mexicali-ranger-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-26"
    },
    "alto_mm": {
     "valor": 1886,
@@ -25530,8 +25610,8 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5073,
+    "fuente": "ford-mexicali-maverick-hibrida-26"
    },
    "ancho_mm": {
     "valor": "N/D",
@@ -25705,8 +25785,8 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5073,
+    "fuente": "ford-mexicali-maverick-hibrida-26"
    },
    "ancho_mm": {
     "valor": "N/D",
@@ -25880,16 +25960,17 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4394,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2088,
+    "fuente": "ford-mexicali-bronco-sport-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1788,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "distancia_ejes_mm": {
     "valor": 2667,
@@ -26055,16 +26136,17 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4394,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2088,
+    "fuente": "ford-mexicali-bronco-sport-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1788,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "distancia_ejes_mm": {
     "valor": 2667,
@@ -26230,16 +26312,17 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4399,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2088,
+    "fuente": "ford-mexicali-bronco-sport-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1816,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "distancia_ejes_mm": {
     "valor": 2667,
@@ -26405,16 +26488,17 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4399,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2088,
+    "fuente": "ford-mexicali-bronco-sport-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1816,
+    "fuente": "ford-mexicali-bronco-sport-26"
    },
    "distancia_ejes_mm": {
     "valor": 2667,
@@ -26564,8 +26648,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3100,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -26584,8 +26668,8 @@
     "fuente": "ford-mexicali-ranger-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "alto_mm": {
     "valor": 1886,
@@ -26733,8 +26817,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3100,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -26753,8 +26837,8 @@
     "fuente": "ford-mexicali-ranger-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "alto_mm": {
     "valor": 1886,
@@ -26902,8 +26986,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3230,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -26922,8 +27006,8 @@
     "fuente": "ford-mexicali-ranger-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "alto_mm": {
     "valor": 1886,
@@ -27071,8 +27155,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 3230,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -27091,8 +27175,8 @@
     "fuente": "ford-mexicali-ranger-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1910,
+    "fuente": "ford-mexicali-ranger-27"
    },
    "alto_mm": {
     "valor": 1886,
@@ -27260,8 +27344,8 @@
     "fuente": "ford-mexicali-transit-custom-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-transit-custom-26"
    },
    "alto_mm": {
     "valor": 1963,
@@ -27429,8 +27513,8 @@
     "fuente": "ford-mexicali-transit-custom-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-transit-custom-26"
    },
    "alto_mm": {
     "valor": 1961,
@@ -27598,8 +27682,8 @@
     "fuente": "ford-mexicali-transit-custom-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-transit-custom-26"
    },
    "alto_mm": {
     "valor": 1961,
@@ -27763,8 +27847,8 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5010,
+    "fuente": "ford-mexicali-edge-hibrida-26"
    },
    "ancho_mm": {
     "valor": 1961,
@@ -27932,8 +28016,8 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5010,
+    "fuente": "ford-mexicali-edge-hibrida-26"
    },
    "ancho_mm": {
     "valor": 1961,
@@ -28422,8 +28506,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1993,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -28446,8 +28530,8 @@
     "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1626,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -28591,8 +28675,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2232,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -28615,8 +28699,8 @@
     "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1626,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -28760,8 +28844,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2232,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -28784,8 +28868,8 @@
     "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1613,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -28929,8 +29013,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2232,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -28953,8 +29037,8 @@
     "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1613,
+    "fuente": "ford-mexicali-mustang-mach-e-26"
    },
    "distancia_ejes_mm": {
     "valor": "N/D",
@@ -29115,16 +29199,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4412,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1938,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1826,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2550,
@@ -29290,16 +29374,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4412,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1938,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1826,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2550,
@@ -29465,16 +29549,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4811,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1928,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1854,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2949,
@@ -29640,16 +29724,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4811,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1928,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1854,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2949,
@@ -29815,16 +29899,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4811,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1928,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1854,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2949,
@@ -29990,16 +30074,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4811,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1938,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1854,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2949,
@@ -30165,16 +30249,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4412,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1938,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1826,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2550,
@@ -30340,16 +30424,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4811,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "ancho_mm": {
     "valor": 1938,
     "fuente": "ford-mexicali-bronco-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1854,
+    "fuente": "ford-mexicali-bronco-26"
    },
    "distancia_ejes_mm": {
     "valor": 2949,
@@ -30691,8 +30775,8 @@
     "fuente": "ford-mexicali-transit-van-27"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2088,
+    "fuente": "ford-mexicali-transit-van-27"
    },
    "distancia_ejes_mm": {
     "valor": 3276,
@@ -31028,8 +31112,8 @@
     "fuente": "ford-mexicali-transit-van-27"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2736,
+    "fuente": "ford-mexicali-transit-van-27"
    },
    "distancia_ejes_mm": {
     "valor": 3759,
@@ -32763,8 +32847,8 @@
     "fuente": "ford-mexicali-transit-van-26"
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 6703,
+    "fuente": "ford-mexicali-transit-van-26"
    },
    "ancho_mm": {
     "valor": "N/D",
@@ -33772,12 +33856,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1768,
@@ -33941,12 +34026,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1783,
@@ -34110,12 +34196,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1773,
@@ -34279,12 +34366,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1773,
@@ -34448,12 +34536,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1768,
@@ -34617,12 +34706,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1783,
@@ -34786,12 +34876,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1773,
@@ -34955,12 +35046,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1798,
@@ -35108,8 +35200,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2430,
+    "fuente": "ford-mexicali-ranger-raptor-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -35277,8 +35369,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2430,
+    "fuente": "ford-mexicali-ranger-raptor-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -36342,12 +36434,13 @@
     "fuente": "ford-mexicali-explorer-st-25"
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5047,
+    "fuente": "ford-mexicali-explorer-st-25"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2268,
+    "fuente": "ford-mexicali-explorer-st-25",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1773,
@@ -36507,16 +36600,16 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 128,
+    "fuente": "ford-mexicali-f-250-26"
    },
    "largo_mm": {
     "valor": 6350,
     "fuente": "ford-mexicali-f-250-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-f-250-26"
    },
    "alto_mm": {
     "valor": 2070,
@@ -36682,16 +36775,16 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 128,
+    "fuente": "ford-mexicali-f-250-26"
    },
    "largo_mm": {
     "valor": 6350,
     "fuente": "ford-mexicali-f-250-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-f-250-26"
    },
    "alto_mm": {
     "valor": 2070,
@@ -36857,16 +36950,16 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 128,
+    "fuente": "ford-mexicali-f-250-26"
    },
    "largo_mm": {
     "valor": 6350,
     "fuente": "ford-mexicali-f-250-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-f-250-26"
    },
    "alto_mm": {
     "valor": 2070,
@@ -37032,16 +37125,16 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 128,
+    "fuente": "ford-mexicali-f-250-27"
    },
    "largo_mm": {
     "valor": 6350,
     "fuente": "ford-mexicali-f-250-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-f-250-27"
    },
    "alto_mm": {
     "valor": 2070,
@@ -37207,16 +37300,16 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 128,
+    "fuente": "ford-mexicali-f-250-27"
    },
    "largo_mm": {
     "valor": 6350,
     "fuente": "ford-mexicali-f-250-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-f-250-27"
    },
    "alto_mm": {
     "valor": 2070,
@@ -37382,16 +37475,16 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 128,
+    "fuente": "ford-mexicali-f-250-27"
    },
    "largo_mm": {
     "valor": 6350,
     "fuente": "ford-mexicali-f-250-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2032,
+    "fuente": "ford-mexicali-f-250-27"
    },
    "alto_mm": {
     "valor": 2070,
@@ -37544,8 +37637,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2686,
+    "fuente": "ford-mexicali-e-transit-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -37713,8 +37806,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2699,
+    "fuente": "ford-mexicali-e-transit-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -37882,8 +37975,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2745,
+    "fuente": "ford-mexicali-e-transit-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -38051,8 +38144,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2840,
+    "fuente": "ford-mexicali-e-transit-26"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -38219,8 +38312,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2686,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -38243,8 +38336,8 @@
     "fuente": "ford-mexicali-e-transit-27"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2083,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "distancia_ejes_mm": {
     "valor": 3759,
@@ -38387,8 +38480,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2699,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -38555,8 +38648,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2745,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -38579,8 +38672,8 @@
     "fuente": "ford-mexicali-e-transit-27"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2784,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "distancia_ejes_mm": {
     "valor": 3759,
@@ -38723,8 +38816,8 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2840,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -38747,8 +38840,8 @@
     "fuente": "ford-mexicali-e-transit-27"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2784,
+    "fuente": "ford-mexicali-e-transit-27"
    },
    "distancia_ejes_mm": {
     "valor": 3759,
@@ -38910,11 +39003,13 @@
    },
    "largo_mm": {
     "valor": "N/D",
-    "fuente": null
+    "fuente": null,
+    "nota": "La ficha del distribuidor da 5,631 mm, lo mismo que la Active MAX (la versión larga); parece un error, así que no lo usamos."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -39084,12 +39179,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5631,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -39259,12 +39355,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -39434,12 +39531,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5631,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -39609,12 +39707,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5631,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -39784,12 +39883,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -39959,12 +40059,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -40134,12 +40235,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5631,
+    "fuente": "ford-mexicali-expedition-26"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-26",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -40309,12 +40411,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1985,
@@ -40484,12 +40587,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5632,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1982,
@@ -40659,12 +40763,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -40834,12 +40939,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5632,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -41009,12 +41115,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -41184,12 +41291,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 2005,
@@ -41359,12 +41467,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -41534,12 +41643,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5632,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -41709,12 +41819,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5632,
+    "fuente": "ford-mexicali-expedition-27"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2404,
+    "fuente": "ford-mexicali-expedition-27",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -41884,12 +41995,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5631,
+    "fuente": "ford-mexicali-expedition-25"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-25",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -42059,12 +42171,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5331,
+    "fuente": "ford-mexicali-expedition-25"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-25",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1981,
@@ -42234,12 +42347,13 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5631,
+    "fuente": "ford-mexicali-expedition-25"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2070,
+    "fuente": "ford-mexicali-expedition-25",
+    "nota": "Con espejos: la ficha solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1979,
@@ -42409,16 +42523,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4851,
+    "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "ancho_mm": {
     "valor": 2177,
     "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1976,
+    "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "distancia_ejes_mm": {
     "valor": 2959,
@@ -42578,16 +42692,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4851,
+    "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "ancho_mm": {
     "valor": 2177,
     "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1976,
+    "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "distancia_ejes_mm": {
     "valor": 2959,
@@ -42747,16 +42861,16 @@
     "fuente": null
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4851,
+    "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "ancho_mm": {
     "valor": 2177,
     "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1976,
+    "fuente": "ford-mexicali-bronco-raptor-26"
    },
    "distancia_ejes_mm": {
     "valor": 2959,
@@ -142861,6 +142975,3045 @@
    "notas": [
     "BYD no dice el año modelo en la ficha ni en el configurador."
    ]
+  },
+  {
+   "id": "subaru-crosstrek-2027-premium-cvt",
+   "modelo_id": "subaru-crosstrek-2027",
+   "marca": "Subaru",
+   "modelo": "Crosstrek",
+   "version": "Premium CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 554900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La página la da en litros.",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "potencia_hp": {
+    "valor": 184,
+    "fuente": "subaru-crosstrek-27"
+   },
+   "torque": {
+    "valor": 187,
+    "fuente": "subaru-crosstrek-27",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-crosstrek",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina regular (87 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4480,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "ancho_mm": {
+    "valor": 1800,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "alto_mm": {
+    "valor": 1600,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 328,
+    "fuente": "subaru-crosstrek-27"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\" negro brillante",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «EyeSight 4.0»; en las fichas de los otros Subaru ese paquete incluye frenado preventivo de colisión."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «EyeSight 4.0»; en las fichas de los otros Subaru ese paquete incluye crucero adaptativo."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-crosstrek-2027-sport-edition-cvt",
+   "modelo_id": "subaru-crosstrek-2027",
+   "marca": "Subaru",
+   "modelo": "Crosstrek",
+   "version": "Sport Edition CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 599900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La página la da en litros.",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "potencia_hp": {
+    "valor": 184,
+    "fuente": "subaru-crosstrek-27"
+   },
+   "torque": {
+    "valor": 187,
+    "fuente": "subaru-crosstrek-27",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-crosstrek",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina regular (87 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4480,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "ancho_mm": {
+    "valor": 1800,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "alto_mm": {
+    "valor": 1600,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 328,
+    "fuente": "subaru-crosstrek-27"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" negro brillante",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «EyeSight 4.0»; en las fichas de los otros Subaru ese paquete incluye frenado preventivo de colisión."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «EyeSight 4.0»; en las fichas de los otros Subaru ese paquete incluye crucero adaptativo."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-crosstrek-2027-limited-cvt",
+   "modelo_id": "subaru-crosstrek-2027",
+   "marca": "Subaru",
+   "modelo": "Crosstrek",
+   "version": "Limited CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 639900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "cilindrada": {
+    "valor": "2.5 L",
+    "nota": "La página la da en litros.",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "potencia_hp": {
+    "valor": 184,
+    "fuente": "subaru-crosstrek-27"
+   },
+   "torque": {
+    "valor": 187,
+    "fuente": "subaru-crosstrek-27",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-crosstrek",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina regular (87 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4480,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "ancho_mm": {
+    "valor": 1800,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "alto_mm": {
+    "valor": 1600,
+    "fuente": "subaru-crosstrek-catalogo",
+    "nota": "Del catálogo de Subaru México de esta misma generación (versión 2.0); la página del 2027 no publica medidas."
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 328,
+    "fuente": "subaru-crosstrek-27"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" bi-tono",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «EyeSight 4.0»; en las fichas de los otros Subaru ese paquete incluye frenado preventivo de colisión."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La página solo dice «EyeSight 4.0»; en las fichas de los otros Subaru ese paquete incluye crucero adaptativo."
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "subaru-crosstrek-27"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-forester-2026-premium-plus-cvt",
+   "modelo_id": "subaru-forester-2026",
+   "marca": "Subaru",
+   "modelo": "Forester",
+   "version": "Premium Plus CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 689900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-forester-26"
+   },
+   "cilindrada": {
+    "valor": "2,498 cm³",
+    "fuente": "subaru-forester-26"
+   },
+   "potencia_hp": {
+    "valor": 182,
+    "fuente": "subaru-forester-26"
+   },
+   "torque": {
+    "valor": 182,
+    "fuente": "subaru-forester-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (Lineartronic)",
+    "fuente": "subaru-forester-26"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-forester-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.1,
+    "fuente": "subaru-forester-26"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-forester-26"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-forester-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-forester",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina regular (87 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,223 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4655,
+    "fuente": "subaru-forester-26"
+   },
+   "ancho_mm": {
+    "valor": 1830,
+    "fuente": "subaru-forester-26"
+   },
+   "alto_mm": {
+    "valor": 1730,
+    "fuente": "subaru-forester-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" bi-tono",
+    "fuente": "subaru-forester-26"
+   },
+   "llantas": {
+    "valor": "225/55 R18",
+    "fuente": "subaru-forester-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Disco ventilado delantero y trasero",
+    "fuente": "subaru-forester-26"
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-forester-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-forester-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "No",
+    "fuente": "subaru-forester-26"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "subaru-forester-26"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-forester-2026-sport-cvt",
+   "modelo_id": "subaru-forester-2026",
+   "marca": "Subaru",
+   "modelo": "Forester",
+   "version": "Sport CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 749900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-forester-26"
+   },
+   "cilindrada": {
+    "valor": "2,498 cm³",
+    "fuente": "subaru-forester-26"
+   },
+   "potencia_hp": {
+    "valor": 182,
+    "fuente": "subaru-forester-26"
+   },
+   "torque": {
+    "valor": 182,
+    "fuente": "subaru-forester-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (Lineartronic)",
+    "fuente": "subaru-forester-26"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-forester-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.1,
+    "fuente": "subaru-forester-26"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-forester-26"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-forester-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-forester",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina regular (87 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,223 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4655,
+    "fuente": "subaru-forester-26"
+   },
+   "ancho_mm": {
+    "valor": 1830,
+    "fuente": "subaru-forester-26"
+   },
+   "alto_mm": {
+    "valor": 1730,
+    "fuente": "subaru-forester-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" negro brillante",
+    "fuente": "subaru-forester-26"
+   },
+   "llantas": {
+    "valor": "225/55 R18",
+    "fuente": "subaru-forester-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Disco ventilado delantero y trasero",
+    "fuente": "subaru-forester-26"
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-forester-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-forester-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "subaru-forester-26",
+    "nota": "Uretano Grey StarTex."
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-forester-2026-touring-cvt",
+   "modelo_id": "subaru-forester-2026",
+   "marca": "Subaru",
+   "modelo": "Forester",
+   "version": "Touring CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 799900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-forester-26"
+   },
+   "cilindrada": {
+    "valor": "2,498 cm³",
+    "fuente": "subaru-forester-26"
+   },
+   "potencia_hp": {
+    "valor": 182,
+    "fuente": "subaru-forester-26"
+   },
+   "torque": {
+    "valor": 182,
+    "fuente": "subaru-forester-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (Lineartronic)",
+    "fuente": "subaru-forester-26"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-forester-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.1,
+    "fuente": "subaru-forester-26"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-forester-26"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-forester-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-forester",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina regular (87 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,223 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4655,
+    "fuente": "subaru-forester-26"
+   },
+   "ancho_mm": {
+    "valor": 1830,
+    "fuente": "subaru-forester-26"
+   },
+   "alto_mm": {
+    "valor": 1730,
+    "fuente": "subaru-forester-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" bi-tono",
+    "fuente": "subaru-forester-26"
+   },
+   "llantas": {
+    "valor": "225/55 R18",
+    "fuente": "subaru-forester-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Disco ventilado delantero y trasero",
+    "fuente": "subaru-forester-26"
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-forester-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-forester-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "subaru-forester-26"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-forester-hibrida-2026-e-boxer-hev",
+   "modelo_id": "subaru-forester-hibrida-2026",
+   "marca": "Subaru",
+   "modelo": "Forester Híbrida",
+   "version": "e-BOXER HEV",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 849900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) híbrido",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "cilindrada": {
+    "valor": "2,498 cm³",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "potencia_hp": {
+    "valor": 162,
+    "nota": "Solo el motor de gasolina; la ficha no da la potencia combinada.",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "torque": {
+    "valor": 156,
+    "nota": "Solo el motor de gasolina.",
+    "fuente": "subaru-forester-26-eboxer",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 21.4,
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "combustible": {
+    "valor": "Híbrido",
+    "fuente": "subaru-forester-26-eboxer",
+    "nota": "Híbrido de gasolina (e-BOXER)."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,443 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "llantas": {
+    "valor": "235/50 R19",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "subaru-forester-26-eboxer"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-outback-2026-touring-cvt",
+   "modelo_id": "subaru-outback-2026",
+   "marca": "Subaru",
+   "modelo": "Outback",
+   "version": "Touring CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 899900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-outback-26"
+   },
+   "cilindrada": {
+    "valor": "2,498 cm³",
+    "fuente": "subaru-outback-26"
+   },
+   "potencia_hp": {
+    "valor": 180,
+    "fuente": "subaru-outback-26"
+   },
+   "torque": {
+    "valor": 178,
+    "fuente": "subaru-outback-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (Lineartronic)",
+    "fuente": "subaru-outback-26"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-outback-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.1,
+    "fuente": "subaru-outback-26"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-outback-26"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-outback-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-outback-26"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,280 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 63,
+    "fuente": "subaru-outback-26"
+   },
+   "largo_mm": {
+    "valor": 4880,
+    "fuente": "subaru-outback-26"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "fuente": "subaru-outback-26"
+   },
+   "alto_mm": {
+    "valor": 1715,
+    "fuente": "subaru-outback-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" bi-tono",
+    "fuente": "subaru-outback-26"
+   },
+   "llantas": {
+    "valor": "225/60 R18",
+    "fuente": "subaru-outback-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-outback-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "pantalla_pulg": {
+    "valor": 12.1,
+    "fuente": "subaru-outback-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-outback-2026-wilderness-xt-cvt",
+   "modelo_id": "subaru-outback-2026",
+   "marca": "Subaru",
+   "modelo": "Outback",
+   "version": "Wilderness XT CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 959900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) turbo",
+    "fuente": "subaru-outback-26"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-outback-26"
+   },
+   "potencia_hp": {
+    "valor": 260,
+    "fuente": "subaru-outback-26"
+   },
+   "torque": {
+    "valor": 276,
+    "fuente": "subaru-outback-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (Lineartronic)",
+    "fuente": "subaru-outback-26"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-outback-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.0,
+    "fuente": "subaru-outback-26"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-outback-26"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "subaru-outback-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-outback-26"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,333 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 63,
+    "fuente": "subaru-outback-26"
+   },
+   "largo_mm": {
+    "valor": 4880,
+    "fuente": "subaru-outback-26"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "fuente": "subaru-outback-26"
+   },
+   "alto_mm": {
+    "valor": 1715,
+    "fuente": "subaru-outback-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 17\" negro",
+    "fuente": "subaru-outback-26"
+   },
+   "llantas": {
+    "valor": "225/65 R17",
+    "fuente": "subaru-outback-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-outback-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26",
+    "nota": "De visión 360°."
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "pantalla_pulg": {
+    "valor": 12.1,
+    "fuente": "subaru-outback-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26",
+    "nota": "Con cable."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-outback-26"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-brz-2026-limited-6mt",
+   "modelo_id": "subaru-brz-2026",
+   "marca": "Subaru",
+   "modelo": "BRZ",
+   "version": "Limited 6MT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 779900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-brz-26"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-brz-26"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "subaru-brz-26"
+   },
+   "torque": {
+    "valor": 184,
+    "fuente": "subaru-brz-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "subaru-brz-26"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "subaru-brz-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.4,
+    "fuente": "subaru-brz-26"
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "subaru-brz-26"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "subaru-brz-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-brz",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (93 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 1,670 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4265,
+    "fuente": "subaru-brz-26"
+   },
+   "ancho_mm": {
+    "valor": 1775,
+    "fuente": "subaru-brz-26"
+   },
+   "alto_mm": {
+    "valor": 1310,
+    "fuente": "subaru-brz-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" gris grafito",
+    "fuente": "subaru-brz-26"
+   },
+   "llantas": {
+    "valor": "215/40 R18",
+    "fuente": "subaru-brz-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 (2 frontales, 2 laterales, 2 de cortina y 1 de rodilla)",
+    "fuente": "subaru-brz-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "subaru-brz-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Piel y Ultrasuede",
+    "fuente": "subaru-brz-26"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-brz-2026-limited-6at",
+   "modelo_id": "subaru-brz-2026",
+   "marca": "Subaru",
+   "modelo": "BRZ",
+   "version": "Limited 6AT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 809900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-brz-26"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-brz-26"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "subaru-brz-26"
+   },
+   "torque": {
+    "valor": 184,
+    "fuente": "subaru-brz-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática 6 vel.",
+    "fuente": "subaru-brz-26"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "subaru-brz-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 13.8,
+    "fuente": "subaru-brz-26"
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "subaru-brz-26"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "subaru-brz-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-brz",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (93 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 1,700 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4265,
+    "fuente": "subaru-brz-26"
+   },
+   "ancho_mm": {
+    "valor": 1775,
+    "fuente": "subaru-brz-26"
+   },
+   "alto_mm": {
+    "valor": 1310,
+    "fuente": "subaru-brz-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" gris grafito",
+    "fuente": "subaru-brz-26"
+   },
+   "llantas": {
+    "valor": "215/40 R18",
+    "fuente": "subaru-brz-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 (2 frontales, 2 laterales, 2 de cortina y 1 de rodilla)",
+    "fuente": "subaru-brz-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "subaru-brz-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Piel y Ultrasuede",
+    "fuente": "subaru-brz-26"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-brz-2026-ts-6mt",
+   "modelo_id": "subaru-brz-2026",
+   "marca": "Subaru",
+   "modelo": "BRZ",
+   "version": "tS 6MT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 884900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-brz-26"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-brz-26"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "subaru-brz-26"
+   },
+   "torque": {
+    "valor": 184,
+    "fuente": "subaru-brz-26",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "subaru-brz-26"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "subaru-brz-26"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.4,
+    "fuente": "subaru-brz-26"
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "subaru-brz-26"
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "subaru-brz-26"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-brz",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (93 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 1,670 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4265,
+    "fuente": "subaru-brz-26"
+   },
+   "ancho_mm": {
+    "valor": 1775,
+    "fuente": "subaru-brz-26"
+   },
+   "alto_mm": {
+    "valor": 1310,
+    "fuente": "subaru-brz-26"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" negro brillante",
+    "fuente": "subaru-brz-26"
+   },
+   "llantas": {
+    "valor": "215/40 R18",
+    "fuente": "subaru-brz-26"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "7 (2 frontales, 2 laterales, 2 de cortina y 1 de rodilla)",
+    "fuente": "subaru-brz-26"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "subaru-brz-26"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-brz-26"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Piel y Ultrasuede",
+    "fuente": "subaru-brz-26"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-brz-2026-ts-yellow-edition-6mt",
+   "modelo_id": "subaru-brz-2026",
+   "marca": "Subaru",
+   "modelo": "BRZ",
+   "version": "tS Yellow Edition 6MT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 899900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer)",
+    "fuente": "subaru-brz-26",
+    "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition."
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-brz-26",
+    "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition."
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "subaru-brz-26",
+    "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition."
+   },
+   "torque": {
+    "valor": 184,
+    "fuente": "subaru-brz-26",
+    "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition.",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "subaru-precios",
+    "nota": "Según el nombre de la versión."
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "subaru-brz-26",
+    "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition."
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 4,
+    "fuente": "subaru-brz-26",
+    "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition."
+   },
+   "carroceria": {
+    "valor": "Coupé",
+    "fuente": "subaru-precios"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-brz",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (93 octanos) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-wrx-2027-ts-performance-6mt",
+   "modelo_id": "subaru-wrx-2027",
+   "marca": "Subaru",
+   "modelo": "WRX",
+   "version": "tS Performance 6MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 929900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) turbo",
+    "fuente": "subaru-wrx-27"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-wrx-27"
+   },
+   "potencia_hp": {
+    "valor": 271,
+    "fuente": "subaru-wrx-27"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "subaru-wrx-27",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "subaru-wrx-27"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-wrx-27"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-wrx-27"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "subaru-wrx-27"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-wrx",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (91 octanos o más) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,060 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "subaru-wrx-27"
+   },
+   "ancho_mm": {
+    "valor": 1825,
+    "fuente": "subaru-wrx-27"
+   },
+   "alto_mm": {
+    "valor": 1465,
+    "fuente": "subaru-wrx-27"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 19\" gris grafito",
+    "fuente": "subaru-wrx-27"
+   },
+   "llantas": {
+    "valor": "245/35 R19",
+    "fuente": "subaru-wrx-27"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-wrx-27"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "quemacocos": {
+    "valor": "No",
+    "fuente": "subaru-wrx-27"
+   },
+   "vestiduras": {
+    "valor": "Ultrasuede (asientos RECARO)",
+    "fuente": "subaru-wrx-27"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-wrx-2027-ts-cvt",
+   "modelo_id": "subaru-wrx-2027",
+   "marca": "Subaru",
+   "modelo": "WRX",
+   "version": "tS CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 929900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) turbo",
+    "fuente": "subaru-wrx-27"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-wrx-27"
+   },
+   "potencia_hp": {
+    "valor": 271,
+    "fuente": "subaru-wrx-27"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "subaru-wrx-27",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (8 vel. simuladas)",
+    "fuente": "subaru-wrx-27"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-wrx-27"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.0,
+    "fuente": "subaru-wrx-27"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-wrx-27"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "subaru-wrx-27"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-wrx",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (91 octanos o más) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "subaru-wrx-27"
+   },
+   "ancho_mm": {
+    "valor": 1825,
+    "fuente": "subaru-wrx-27"
+   },
+   "alto_mm": {
+    "valor": 1465,
+    "fuente": "subaru-wrx-27"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" negro metálico",
+    "fuente": "subaru-wrx-27"
+   },
+   "llantas": {
+    "valor": "245/40 R18",
+    "fuente": "subaru-wrx-27"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-wrx-27"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-wrx-2027-sport-wagon-cvt",
+   "modelo_id": "subaru-wrx-2027",
+   "marca": "Subaru",
+   "modelo": "WRX",
+   "version": "Sport Wagon CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 909900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) turbo",
+    "fuente": "subaru-wrx-27"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-wrx-27"
+   },
+   "potencia_hp": {
+    "valor": 271,
+    "fuente": "subaru-wrx-27"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "subaru-wrx-27",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática CVT (8 vel. simuladas)",
+    "fuente": "subaru-wrx-27"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-wrx-27"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.3,
+    "fuente": "subaru-wrx-27"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-wrx-27"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "subaru-wrx-27",
+    "nota": "Es una vagoneta (station wagon): la cajuela va pegada a la cabina, como en un hatchback."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-wrx",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (91 octanos o más) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,100 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4755,
+    "fuente": "subaru-wrx-27"
+   },
+   "ancho_mm": {
+    "valor": 1795,
+    "fuente": "subaru-wrx-27"
+   },
+   "alto_mm": {
+    "valor": 1500,
+    "fuente": "subaru-wrx-27"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 18\" bi-tono",
+    "fuente": "subaru-wrx-27"
+   },
+   "llantas": {
+    "valor": "225/45 R18",
+    "fuente": "subaru-wrx-27"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-wrx-27"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-wrx-2027-high-6mt",
+   "modelo_id": "subaru-wrx-2027",
+   "marca": "Subaru",
+   "modelo": "WRX",
+   "version": "High 6MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 829900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) turbo",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "potencia_hp": {
+    "valor": 271,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "subaru-wrx-27-high",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-wrx",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (91 octanos o más) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,100 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "ancho_mm": {
+    "valor": 1825,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "alto_mm": {
+    "valor": 1465,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "llantas": {
+    "valor": "245/40 R18",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27-high"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "vestiduras": {
+    "valor": "Ultrasuede",
+    "fuente": "subaru-wrx-27-high"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "subaru-wrx-2027-yellow-edition-6mt",
+   "modelo_id": "subaru-wrx-2027",
+   "marca": "Subaru",
+   "modelo": "WRX",
+   "version": "Yellow Edition 6MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 949900,
+    "fuente": "subaru-precios",
+    "nota": "Precio de lista publicado en subaru.com.mx."
+   },
+   "motor": {
+    "valor": "4 cilindros (bóxer) turbo",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "cilindrada": {
+    "valor": "2,387 cm³",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "potencia_hp": {
+    "valor": 271,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "torque": {
+    "valor": 258,
+    "fuente": "subaru-wrx-27-ye",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 6 vel.",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "traccion": {
+    "valor": "Integral (Symmetrical AWD)",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "subaru-us-wrx",
+    "nota": "La ficha de México no lo escribe; Subaru EE. UU. pide gasolina premium (91 octanos o más) para el mismo motor."
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha solo da el peso bruto vehicular: 2,060 kg (vehículo cargado al máximo)."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "ancho_mm": {
+    "valor": 1825,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "alto_mm": {
+    "valor": 1465,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 19\" negro",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "llantas": {
+    "valor": "245/35 R19",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "8 (2 frontales, 2 laterales, 2 de cortina, 1 central y 1 de rodilla)",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "pantalla_pulg": {
+    "valor": 11.6,
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-ye",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Ultrasuede",
+    "fuente": "subaru-wrx-27-ye"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
   },
   {
    "id": "range-rover-evoque-s",
