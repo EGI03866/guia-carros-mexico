@@ -75459,8 +75459,9 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1470,
@@ -75629,8 +75630,9 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1470,
@@ -75799,8 +75801,9 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1470,
@@ -75969,8 +75972,9 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1470,
@@ -76139,8 +76143,9 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1470,
@@ -76310,8 +76315,9 @@
     "fuente": "mazda-2-sedan-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-sedan-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1470,
@@ -76481,8 +76487,9 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1495,
@@ -76657,8 +76664,9 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1495,
@@ -76833,8 +76841,9 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1495,
@@ -77010,8 +77019,9 @@
     "fuente": "mazda-2-hb-ficha-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1983,
+    "fuente": "mazda-2-hb-ficha-2026",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1495,
@@ -77188,8 +77198,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1445,
@@ -77366,8 +77377,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1445,
@@ -77545,8 +77557,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1445,
@@ -77726,8 +77739,9 @@
     "fuente": "mazda-3-sedan-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-sedan-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1445,
@@ -77908,8 +77922,9 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-hb-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1440,
@@ -78087,8 +78102,9 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-hb-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1440,
@@ -78268,8 +78284,9 @@
     "fuente": "mazda-3-hb-ficha-2027"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2028,
+    "fuente": "mazda-3-hb-ficha-2027",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho de espejo a espejo."
    },
    "alto_mm": {
     "valor": 1440,
@@ -104122,8 +104139,9 @@
     "fuente": "vwc-caddy-cargo-ficha"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2100,
+    "fuente": "vwc-caddy-cargo-ficha",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho incluyendo espejos."
    },
    "alto_mm": {
     "valor": 1860,
@@ -104297,8 +104315,9 @@
     "fuente": "vwc-caddy-cargo-ficha"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2100,
+    "fuente": "vwc-caddy-cargo-ficha",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho incluyendo espejos."
    },
    "alto_mm": {
     "valor": 1860,
@@ -104471,8 +104490,9 @@
     "fuente": "vwc-caddy-ficha"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2100,
+    "fuente": "vwc-caddy-ficha",
+    "nota": "Con espejos: la ficha de la marca solo da el ancho incluyendo espejos."
    },
    "alto_mm": {
     "valor": 1835,
@@ -116428,9 +116448,8 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+    "valor": 10.6,
+    "fuente": "infiniti-qx80-web"
    },
    "pasajeros": {
     "valor": 7,
@@ -116620,9 +116639,8 @@
     "fuente": null
    },
    "rendimiento_combinado_kml": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Infiniti ya no publica el catálogo del QX80 2025; los datos técnicos del 2026 están en su propia ficha."
+    "valor": 10.6,
+    "fuente": "infiniti-qx80-web"
    },
    "pasajeros": {
     "valor": 8,
@@ -117352,19 +117370,16 @@
     "fuente": "acura-adx-catalogo-2026"
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El catálogo no publica el largo."
+    "valor": 4718,
+    "fuente": "acura-adx-catalogo-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El catálogo no publica el ancho."
+    "valor": 1840,
+    "fuente": "acura-adx-catalogo-2026"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El catálogo no publica la altura."
+    "valor": 1620,
+    "fuente": "acura-adx-catalogo-2026"
    },
    "distancia_ejes_mm": {
     "valor": 2655,
@@ -117526,19 +117541,16 @@
     "fuente": "acura-adx-catalogo-2026"
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El catálogo no publica el largo."
+    "valor": 4718,
+    "fuente": "acura-adx-catalogo-2026"
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El catálogo no publica el ancho."
+    "valor": 1840,
+    "fuente": "acura-adx-catalogo-2026"
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "El catálogo no publica la altura."
+    "valor": 1620,
+    "fuente": "acura-adx-catalogo-2026"
    },
    "distancia_ejes_mm": {
     "valor": 2655,
