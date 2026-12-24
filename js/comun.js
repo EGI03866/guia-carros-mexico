@@ -335,16 +335,28 @@ function litrosMes(v, kmSemana) {
 }
 
 // ---------- 9. Referencias [1], [2]... a las fuentes ----------
-function crearReferencias(datos) {
+// Con { discreto: true } no se pone el [n] junto a cada dato: la fuente va en una línea
+// al final de cada sección (pie) y en la lista completa de abajo.
+function crearReferencias(datos, { discreto = false } = {}) {
   const orden = [];
+  const fuenteDe = d => (!esND(d) && d.fuente && datos.fuentes[d.fuente] ? d.fuente : null);
   return {
     marca(d) {
-      if (esND(d) || !d.fuente || !datos.fuentes[d.fuente]) return "";
-      if (!orden.includes(d.fuente)) orden.push(d.fuente);
+      const c = fuenteDe(d);
+      if (!c) return "";
+      if (!orden.includes(c)) orden.push(c);
+      if (discreto) return "";
       const n = orden.indexOf(d.fuente) + 1;
       return `<sup><a class="ref" href="#fuente-${n}" data-ref="fuente-${n}" title="${esc(datos.fuentes[d.fuente].titulo)}">[${n}]</a></sup>`;
     },
     marcaClave(clave) { return this.marca({ valor: 1, fuente: clave }); },
+    // Una línea con las fuentes de un grupo de datos: «Fuente: Toyota México: RAV4 HEV 2026».
+    pie(ds) {
+      const cs = [...new Set(ds.map(fuenteDe).filter(Boolean))];
+      cs.forEach(c => { if (!orden.includes(c)) orden.push(c); });
+      return cs.length ? `<p class="fuente-pie">${cs.length > 1 ? "Fuentes" : "Fuente"}: ${cs.map(c =>
+        `<a href="${esc(datos.fuentes[c].url)}" target="_blank" rel="noopener">${esc(datos.fuentes[c].titulo)}</a>`).join(" · ")}</p>` : "";
+    },
     lista() {
       return orden.length ? `<ol class="fuentes">${orden.map((c, i) => {
         const f = datos.fuentes[c];
