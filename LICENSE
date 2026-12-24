@@ -1,0 +1,25 @@
+Guía de carros MX
+Copyright (c) 2026 Emiliano (usuario de GitHub EGI03866). Todos los derechos reservados.
+
+El código, el diseño, los textos y la forma en que están organizados los datos de esta
+página son de su autor. Puedes verlos y usar la página para informarte, pero no puedes
+copiarlos, modificarlos, volver a publicarlos ni usarlos en otro sitio o aplicación,
+completos o en parte, sin permiso por escrito del autor.
+
+Excepciones:
+
+1. Fotos (carpeta img/fotos): no son del autor. Cada una conserva su propia licencia
+   libre (por ejemplo CC BY o CC BY-SA), que aparece junto con el nombre de su autor
+   debajo de la foto en la página y en el campo "foto" de data/carros.json.
+
+2. img/compartir.jpg: usa una foto de Alexander Migl (Wikimedia Commons, CC BY-SA 4.0).
+   Por eso esa imagen se comparte bajo la misma licencia, CC BY-SA 4.0:
+   https://creativecommons.org/licenses/by-sa/4.0/deed.es
+
+3. Precios y datos técnicos: salen de las páginas oficiales de cada marca y de las
+   otras fuentes que se indican en cada dato. Los nombres de las marcas y modelos son
+   de sus dueños. Esta página no tiene relación con ninguna marca.
+
+Al estar en GitHub, las reglas de GitHub permiten que otros usuarios vean el proyecto y
+hagan una copia dentro de GitHub (fork). Eso no les da permiso de usarlo fuera de lo que
+dice este aviso.

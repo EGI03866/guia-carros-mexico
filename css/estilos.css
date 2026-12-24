@@ -478,7 +478,8 @@ details.bloque[open] > summary svg { transform: rotate(180deg); }
 .pie-cols p + p { margin-top: 6px; }
 .pie nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .pie nav a { color: #fff; text-decoration: none; font-weight: 600; }
-.pie small { font-size: 13px; border-top: 1px solid rgb(255 255 255 / 12%); padding-top: 16px; }
+.pie small { display: block; font-size: 13px; border-top: 1px solid rgb(255 255 255 / 12%); padding-top: 16px; }
+.pie small + small { border-top: 0; padding-top: 4px; }
 
 /* ---------- Simulador de crédito ---------- */
 .pestanas { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--linea-fuerte); }
