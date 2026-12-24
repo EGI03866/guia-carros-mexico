@@ -154,7 +154,7 @@ const DESC_COMBUSTIBLE = {
   "Híbrido conectable": "Lo conectas para andar unos km en eléctrico y luego sigue con gasolina.", "Eléctrico": "Solo se conecta: ocupas dónde cargarlo.", "Diésel": "Para mucha carga y carretera.",
 };
 const PREGUNTAS = [
-  { id: "uso", tipo: "varios", max: 3, titulo: "¿Cómo va a ser tu vida con este carro?", ayuda: "Marca hasta 3. Con esto decidimos qué pesa más en tu top.",
+  { id: "uso", tipo: "varios", max: 5, titulo: "¿Cómo va a ser tu vida con este carro?", ayuda: "Marca hasta 5. No quita carros: solo decide qué pesa más en tu top.",
     opciones: [["primero", "Es mi primer carro", "Que no cueste mucho, gaste poco y sea seguro."],
       ["ciudad", "Ciudad y tráfico diario", "Que gaste poco en el tráfico y sea fácil de estacionar."],
       ["carretera", "Viajes por carretera", "Que gaste poco en carretera y sea seguro."],
@@ -172,16 +172,13 @@ const PREGUNTAS = [
       ["volumen", "Mucha mercancía o paquetería", "Van de carga."], ["personal", "Gente: personal o turismo", "Van de pasajeros o SUV grande."]] },
   { id: "km", tipo: "uno", titulo: "¿Cuánto manejas a la semana?", ayuda: "Más o menos. Con esto calculamos cuánta gasolina gastarías al mes y, si manejas mucho, pesa más que gaste poco.",
     opciones: [["50", "Menos de 100 km", "Unos cuantos mandados."], ["200", "100 a 300 km", "Ir y venir al trabajo o a la escuela."], ["450", "300 a 600 km", "Diario y lejos."], ["800", "Más de 600 km", "Te la vives manejando."]] },
-  { id: "tipo", tipo: "varios", titulo: "¿Qué forma de carro te late?", ayuda: "Puedes marcar varias. Si no marcas ninguna, entran todas." },
-  { id: "transmision", tipo: "varios", titulo: "¿Manual o automático?", ayuda: "Si te da igual, salta esta.",
+  { id: "tipo", tipo: "varios", flex: true, titulo: "¿Qué forma de carro te late?", ayuda: "Puedes marcar varias. Si no marcas ninguna, entran todas." },
+  { id: "transmision", tipo: "varios", flex: true, titulo: "¿Manual o automático?", ayuda: "Si te da igual, salta esta.",
     opciones: [["Automática", "Automático", "Sin clutch. Lo más cómodo en el tráfico."], ["Manual", "Manual", "Con clutch. Más control y casi siempre más barato."]] },
-  { id: "combustible", tipo: "varios", titulo: "¿Con qué quieres que se mueva?", ayuda: "Puedes marcar varios." },
-  { id: "traccion", tipo: "varios", titulo: "¿Qué tracción?", ayuda: "Te la preguntamos porque marcaste terracería, manejo deportivo o una SUV.",
+  { id: "combustible", tipo: "varios", flex: true, titulo: "¿Con qué quieres que se mueva?", ayuda: "Puedes marcar varios." },
+  { id: "traccion", tipo: "varios", flex: true, titulo: "¿Qué tracción?", ayuda: "Te la preguntamos porque marcaste terracería, manejo deportivo, una SUV o una pickup.",
     mostrarSi: r => (r.uso || []).some(u => ["terraceria", "diversion", "pista"].includes(u)) || (r.tipo || []).some(t => t === "SUV" || t === "Pickup"),
     opciones: [["Delantera", "Delantera", "La de casi todos los carros de diario. Gasta menos."], ["Trasera", "Trasera", "La de los deportivos: se siente al acelerar y sirve para derrapar."], ["Integral", "Integral (AWD / 4x4)", "Las 4 ruedas empujan: lodo, arena, lluvia y terracería."]] },
-  { id: "deportivo", tipo: "varios", titulo: "¿Qué le pides a un deportivo?", ayuda: "Solo cuentan datos publicados por la marca.",
-    mostrarSi: r => (r.uso || []).some(u => u === "diversion" || u === "pista") || (r.tipo || []).some(t => t === "Coupé" || t === "Convertible"),
-    opciones: [["hp300", "Más de 300 hp", "Para que de verdad empuje."], ["acel5", "0 a 100 en menos de 5 s", "Muy pocas marcas lo publican."], ["ligero", "Menos de 1,400 kg", "Ligero se siente más ágil."]] },
   { id: "equipo", tipo: "varios", titulo: "¿Qué no le puede faltar?", ayuda: "Solo marca lo que de verdad no negocias: cada cosa quita carros. Si la marca no publica si lo trae, sale como \"por confirmar\".",
     opciones: [["carplay", "Apple CarPlay", "Tu iPhone en la pantalla."], ["android_auto", "Android Auto", "Tu Android en la pantalla."], ["camara", "Cámara de reversa", "Para estacionarte."],
       ["frenado_emergencia", "Frenado de emergencia", "Frena solo si detecta un choque."], ["punto_ciego", "Alerta de punto ciego", "Te avisa si alguien viene a tu lado."],
@@ -218,21 +215,22 @@ function cumple(v, r) {
   const revisa = (ok, sinDato, textoNo, textoDuda) => { if (sinDato) duda.push(textoDuda); else if (!ok) no.push(textoNo); };
   const p = num(v.precio_lista_mxn);
   if (r.presupuesto) revisa(p <= r.presupuesto, p == null, `Cuesta ${p != null ? pesos(p) : ""}, más que tu presupuesto.`, "La marca no publica el precio.");
-  if (r.tipo?.length) revisa(r.tipo.includes(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}.`, "La marca no dice el tipo de carrocería.");
-  if (r.combustible?.length) revisa(r.combustible.includes(familiaCombustible(v)), esND(v.combustible), `Usa ${familiaCombustible(v)?.toLowerCase()}.`, "La marca no dice el combustible.");
+  const exige = id => r[id]?.length && !r.flex?.[id];
+  if (exige("tipo")) revisa(r.tipo.includes(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}.`, "La marca no dice el tipo de carrocería.");
+  if (exige("combustible")) revisa(r.combustible.includes(familiaCombustible(v)), esND(v.combustible), `Usa ${familiaCombustible(v)?.toLowerCase()}.`, "La marca no dice el combustible.");
   if (r.marca?.length && !r.marca.includes(v.marca)) no.push(`Es ${v.marca}.`);
   // Sedanes, hatchbacks y SUVs sin el dato de pasajeros no se quedan fuera si pides 5 o menos: pasan con aviso.
   const avisos = [];
   if (r.pasajeros && num(v.pasajeros) == null && Number(r.pasajeros) <= 5 && ["Sedán", "Hatchback", "SUV"].includes(valor(v.carroceria)))
     avisos.push("La marca no publica para cuántas personas es.");
-  else if (r.pasajeros) revisa(num(v.pasajeros) >= Number(r.pasajeros), num(v.pasajeros) == null, `Es para ${num(v.pasajeros)} personas.`, "La marca no publica para cuántas personas es.");
+  else if (r.pasajeros && Number(r.pasajeros) > 2) revisa(num(v.pasajeros) >= Number(r.pasajeros), num(v.pasajeros) == null, `Es para ${num(v.pasajeros)} personas.`, "La marca no publica para cuántas personas es.");
   // Lo que vas a mover para tu trabajo decide la forma, si no la escogiste tú.
-  if (r.carga?.length && !r.tipo?.length) {
+  if (r.carga?.length && !exige("tipo")) {
     const ok = new Set(r.carga.flatMap(c => FORMAS_CARGA[c] || []));
     revisa(ok.has(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}; para lo que vas a mover no sirve.`, "La marca no dice el tipo de carrocería.");
   }
-  if (r.transmision?.length) revisa(r.transmision.includes(familiaTransmision(v)), esND(v.transmision), `Es ${familiaTransmision(v)?.toLowerCase()}.`, "La marca no dice la transmisión.");
-  if (r.traccion?.length) revisa(r.traccion.includes(familiaTraccion(v)), !familiaTraccion(v), `Tracción ${familiaTraccion(v)?.toLowerCase()}.`, "La marca no dice la tracción.");
+  if (exige("transmision")) revisa(r.transmision.includes(familiaTransmision(v)), esND(v.transmision), `Es ${familiaTransmision(v)?.toLowerCase()}.`, "La marca no dice la transmisión.");
+  if (exige("traccion")) revisa(r.traccion.includes(familiaTraccion(v)), !familiaTraccion(v), `Tracción ${familiaTraccion(v)?.toLowerCase()}.`, "La marca no dice la tracción.");
   for (const d of r.deportivo || []) {
     if (d === "hp300") revisa(num(v.potencia_hp) > 300, num(v.potencia_hp) == null, `Tiene ${num(v.potencia_hp)} hp.`, "La marca no publica la potencia.");
     if (d === "acel5") revisa(num(v.aceleracion_0_100_s) < 5, num(v.aceleracion_0_100_s) == null, `Hace 0 a 100 en ${segundos(num(v.aceleracion_0_100_s) || 0)} s.`, "La marca no publica el 0 a 100.");
@@ -262,7 +260,8 @@ const contar = (v, campos) => {
   return ds.every(esND) ? null : ds.filter(tiene).length;
 };
 const CRITERIOS = {
-  precio: { texto: "precio", mejor: "menor", leer: v => num(v.precio_lista_mxn), mostrar: pesos },
+  // El precio se compara en escala logarítmica: de $300 mil a $600 mil pesa igual que de $1.5 a $3 millones.
+  precio: { texto: "precio", mejor: "menor", leer: v => num(v.precio_lista_mxn), mostrar: pesos, escala: Math.log },
   potencia: { texto: "potencia", mejor: "mayor", leer: v => num(v.potencia_hp), mostrar: n => n + " hp" },
   aceleracion: { texto: "aceleración", mejor: "menor", leer: v => num(v.aceleracion_0_100_s), mostrar: n => segundos(n) + " s de 0 a 100" },
   consumo: { texto: "rendimiento", mejor: "mayor", leer: v => num(v.rendimiento_combinado_kml), mostrar: n => n + " km/l" },
@@ -276,12 +275,18 @@ const CRITERIOS = {
   peso_potencia: { texto: "peso por caballo", mejor: "menor", leer: v => (num(v.peso_kg) && num(v.potencia_hp) ? num(v.peso_kg) / num(v.potencia_hp) : null), mostrar: n => n.toFixed(1) + " kg por hp" },
   compacto: { texto: "tamaño", mejor: "menor", leer: v => num(v.largo_mm), mostrar: n => miles(n) + " mm de largo" },
   integral: { texto: "tracción integral", mejor: "mayor", leer: v => (familiaTraccion(v) ? (familiaTraccion(v) === "Integral" ? 1 : 0) : null), mostrar: n => (n ? "tracción integral" : "sin tracción integral") },
+  forma: { texto: "forma", sinLugar: true, mejor: "mayor", leer: v => ({ "Coupé": 1, "Convertible": 1, "Hatchback": 0.5, "Sedán": 0.5, "SUV": 0.15, "Pickup": 0, "Van": 0 })[valor(v.carroceria)] ?? null,
+    mostrar: n => (n >= 1 ? "coupé o convertible, de deportivo" : n >= 0.5 ? "sedán o hatchback, bajito" : "no es de forma deportiva") },
+  pref_tipo: { texto: "forma de carro", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.carroceria) ? null : r.tipo.includes(valor(v.carroceria)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
+  pref_transmision: { texto: "transmisión", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.transmision) ? null : r.transmision.includes(familiaTransmision(v)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
+  pref_combustible: { texto: "combustible", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.combustible) ? null : r.combustible.includes(familiaCombustible(v)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
+  pref_traccion: { texto: "tracción", sinLugar: true, mejor: "mayor", leer: (v, r) => (!familiaTraccion(v) ? null : r.traccion.includes(familiaTraccion(v)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
   vmax: { texto: "velocidad máxima", mejor: "mayor", leer: v => num(v.velocidad_max_kmh), mostrar: n => n + " km/h de velocidad máxima" },
 };
 // Qué criterios suma cada uso (pesan menos que tus prioridades).
 const USOS = {
   ciudad: ["consumo_ciudad", "compacto"], carretera: ["consumo_carretera", "seguridad"], familia: ["pasajeros", "espacio", "seguridad"],
-  primero: ["precio", "consumo", "seguridad"], trabajo: ["espacio"], plataformas: ["consumo", "precio", "espacio"], terraceria: ["integral"], diversion: ["peso_potencia", "potencia"], pista: ["potencia", "peso_potencia", "aceleracion"],
+  primero: ["precio", "consumo", "seguridad"], trabajo: ["espacio"], plataformas: ["consumo", "precio", "espacio"], terraceria: ["integral"], diversion: ["peso_potencia", "potencia", "aceleracion"], pista: ["potencia", "peso_potencia", "aceleracion", "vmax"],
 };
 function pesosCriterios(r) {
   const w = {};
@@ -290,6 +295,10 @@ function pesosCriterios(r) {
   // Si manejas mucho, pesa más que gaste poco.
   const extra = { 200: 0.5, 450: 1, 800: 1.5 }[r.km];
   if (extra) w.consumo = (w.consumo || 0) + extra;
+  // Si buscas manejo deportivo, pesa mucho que la forma sea de deportivo (que no gane una SUV solo por potente).
+  if ((r.uso || []).some(u => u === "diversion" || u === "pista")) w.forma = (w.forma || 0) + 3;
+  // Lo que marcaste como «lo prefiero, pero no descarto»: suma puntos al que lo cumple.
+  for (const id of ["tipo", "transmision", "combustible", "traccion"]) if (r.flex?.[id] && r[id]?.length) w["pref_" + id] = 2.5;
   if (!Object.keys(w).length) w.precio = 1;
   return w;
 }
@@ -300,15 +309,17 @@ function puntuar(vs, r) {
   const res = vs.map(v => ({ v, puntos: 0, detalle: [], faltan: [] }));
   for (const [c, peso] of Object.entries(w)) {
     const k = CRITERIOS[c];
-    const vals = res.map(x => k.leer(x.v));
+    const vals = res.map(x => k.leer(x.v, r));
+    const f = k.escala || (x => x);
     const nums = vals.filter(x => x != null);
+    const fn = nums.map(f), fmin = Math.min(...fn), fmax = Math.max(...fn);
     const min = Math.min(...nums), max = Math.max(...nums);
     const orden = [...new Set(nums)].sort((a, b) => (k.mejor === "menor" ? a - b : b - a));
     res.forEach((x, i) => {
       const val = vals[i];
       // Sin dato no se castiga ni se premia: cuenta como término medio, y se avisa.
       if (val == null) { x.faltan.push(k.texto); x.puntos += (0.5 * peso) / total; return; }
-      const rel = max === min ? 1 : k.mejor === "menor" ? (max - val) / (max - min) : (val - min) / (max - min);
+      const fv = f(val), rel = fmax === fmin ? 1 : k.mejor === "menor" ? (fmax - fv) / (fmax - fmin) : (fv - fmin) / (fmax - fmin);
       x.puntos += (rel * peso) / total;
       x.detalle.push({ criterio: c, peso, valor: val, lugar: orden.indexOf(val) + 1, de: orden.length });
     });

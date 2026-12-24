@@ -42954,8 +42954,9 @@
     "fuente": "ford-mustang-2026-dark-horse-manual"
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Coupé",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo ofrece el Mustang en Coupé o Convertible, y la ficha del Dark Horse no tiene versión convertible."
    },
    "combustible": {
     "valor": "Gasolina",
@@ -43133,8 +43134,9 @@
     "fuente": "ford-mustang-2026-dark-horse-automatico"
    },
    "carroceria": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Coupé",
+    "fuente": "ford-mustang-2026-catalogo",
+    "nota": "El catálogo ofrece el Mustang en Coupé o Convertible, y la ficha del Dark Horse no tiene versión convertible."
    },
    "combustible": {
     "valor": "Gasolina",

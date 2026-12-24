@@ -36,6 +36,8 @@
   // «Manual» y «Tracción trasera» ya no van en la pregunta de deportivos: se pasan a su propia pregunta.
   if (R.deportivo?.includes("manual") && !R.transmision?.length) R.transmision = ["Manual"];
   if (R.deportivo?.includes("trasera") && !R.traccion?.length) R.traccion = ["Trasera"];
+  delete R.deportivo; // esa pregunta ya no existe: potencia y aceleración van en «qué pesa más»
+  R.flex = R.flex || {};
   for (const q of PREGUNTAS) if (q.opciones && Array.isArray(R[q.id])) { const ok = new Set(q.opciones.map(o => o[0])); R[q.id] = R[q.id].filter(x => ok.has(x)); }
   R.pago = R.pago || { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 };
 
@@ -194,7 +196,8 @@
     if (r == null || (Array.isArray(r) && !r.length) || r === "") return "Me da igual";
     const nombre = Object.fromEntries(opciones(q).map(([v, t]) => [v, t]));
     if (q.ordenada) return r.map((x, i) => `${i + 1}. ${nombre[x]}`).join(", ");
-    return Array.isArray(r) ? r.map(x => nombre[x] || x).join(", ") : nombre[r] || r;
+    const txt = Array.isArray(r) ? r.map(x => nombre[x] || x).join(", ") : nombre[r] || r;
+    return q.flex && R.flex[q.id] ? txt + " (lo prefiero, no descarto otros)" : txt;
   }
   function conteo() {
     let si = 0, duda = 0; const modelos = new Set();
@@ -206,10 +209,11 @@
 
   // Cuántos modelos quedarían si eliges esa opción (con lo demás que ya contestaste).
   // En «qué no le puede faltar» y «deportivo» se suman requisitos; en las demás, la opción sola.
-  const SE_SUMAN = new Set(["equipo", "deportivo"]);
-  const CON_CONTEO = new Set(["pasajeros", "carga", "transmision", "traccion", "deportivo", "equipo"]);
+  const SE_SUMAN = new Set(["equipo"]);
+  const CON_CONTEO = new Set(["pasajeros", "carga", "transmision", "traccion", "equipo"]);
   function modelosSi(q, x) {
-    const r = { ...R, [q.id]: q.tipo === "uno" ? x : SE_SUMAN.has(q.id) ? [...new Set([...(R[q.id] || []), x])] : [x] };
+    // Se cuenta como si fuera obligatorio, para que se vea cuánto pesa cada opción.
+    const r = { ...R, flex: { ...R.flex, [q.id]: false }, [q.id]: q.tipo === "uno" ? x : SE_SUMAN.has(q.id) ? [...new Set([...(R[q.id] || []), x])] : [x] };
     const m = new Set();
     for (const v of VENTA) if (cumple(v, r).estado === "si") m.add(v.modelo_id);
     return m.size;
@@ -274,7 +278,12 @@
           return `<label class="opcion" data-marca="${orden || "✓"}"><input type="${input}" name="${q.id}" value="${esc(v)}" id="op-${i}" ${marcado(v) ? "checked" : ""} ${vacia && !marcado(v) ? "disabled" : ""}>
             <span class="op-texto"><b>${esc(t)}${c != null ? ` <small>${vacia ? "aún no hay" : c}</small>` : ""}${cm != null ? ` <small class="cm" id="cm-${i}">${textoModelos(cm)}</small>` : ""}</b>${d ? `<span>${esc(d)}</span>` : ""}</span></label>`;
         }).join("")}
-      </div>`;
+      </div>
+      ${q.flex ? `<div class="modo-flex" role="radiogroup" aria-label="Qué tan importante es">
+        <p class="nota">¿Qué tan en serio?</p>
+        <div class="opciones con-texto">${[["", "Solo quiero esto", "Quita los que no lo tienen."], ["1", "Lo prefiero, pero no descarto otros", "Los que lo tienen suben en tu top; los demás no se quitan."]].map(([val, t, d]) =>
+          `<label class="opcion" data-marca="✓"><input type="radio" name="flex" value="${val}" ${!!R.flex[q.id] === !!val ? "checked" : ""}><span class="op-texto"><b>${t}</b><span>${d}</span></span></label>`).join("")}</div>
+      </div>` : ""}`;
     }
     const ultima = n === qs.length;
     const contestada = q.tipo === "pago" ? true : Array.isArray(R[q.id]) ? R[q.id].length : !!R[q.id];
@@ -314,6 +323,8 @@
         const n = Number(t.value);
         R.presupuesto = n >= tope ? null : n;
         $("#cifra").textContent = R.presupuesto ? pesos(n) : "Sin límite";
+      } else if (t.name === "flex") {
+        R.flex[q.id] = !!t.value;
       } else if (q.tipo === "uno") {
         R[q.id] = t.value || null;
       } else {
@@ -463,7 +474,7 @@
   // Razón en palabras: "Gasta 18 km/l: el 2º mejor de 34".
   const razon = d => {
     const k = CRITERIOS[d.criterio];
-    const lugar = d.de > 1 ? (d.lugar === 1 ? ` · el mejor de ${d.de}` : ` · ${d.lugar}º de ${d.de}`) : "";
+    const lugar = !k.sinLugar && d.de > 1 ? (d.lugar === 1 ? ` · el mejor de ${d.de}` : ` · ${d.lugar}º de ${d.de}`) : "";
     return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}:</b> ${esc(k.mostrar(d.valor))}<span>${lugar}</span></li>`;
   };
   function cuentas(v) {
