@@ -590,6 +590,8 @@
     };
     $("#buscar").addEventListener("input", pintar);
     pintar();
+    // Si llegas ya con una búsqueda (desde el inicio o una marca), baja directo a los resultados.
+    if (marcaFiltro) requestAnimationFrame(() => { const r = $("#buscar").closest(".buscador"); window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 70 }); });
   }
 
   // ---------- Ficha ----------
