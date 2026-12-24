@@ -18,6 +18,37 @@ async function cargarDatos() {
   if (!r.ok) throw new Error("No se pudo leer data/carros.json (" + r.status + ")");
   return r.json();
 }
+// La app no baja todo: primero el índice ligero (data/indice.json, sin fuentes ni textos largos)
+// y la ficha completa de un modelo (data/fichas/<modelo>.json) solo cuando la abres.
+// Los dos salen de carros.json con herramientas/partir.py.
+async function cargarIndice() {
+  let ix = window.INDICE_INCRUSTADO;
+  if (!ix) {
+    const r = await fetch("data/indice.json");
+    if (!r.ok) throw new Error("No se pudo leer data/indice.json (" + r.status + ")");
+    ix = await r.json();
+  }
+  // Cada versión trae sus valores en el orden de "campos"; se regresan a la forma { valor, unidad }.
+  const versiones = ix.versiones.map(([base, vals]) => {
+    const v = { ...base };
+    ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D", fuente: null } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; });
+    return v;
+  });
+  return { actualizado: ix.actualizado, nota: ix.nota, n_fuentes: ix.n_fuentes, versiones };
+}
+const FICHAS_LISTAS = new Map(), FICHAS_PEDIDAS = new Map();
+const fichaLista = mid => FICHAS_LISTAS.get(mid) || null;
+function cargarFicha(mid) {
+  if (FICHAS_LISTAS.has(mid)) return Promise.resolve(FICHAS_LISTAS.get(mid));
+  if (!FICHAS_PEDIDAS.has(mid)) {
+    const p = (window.FICHAS_INCRUSTADAS ? Promise.resolve(window.FICHAS_INCRUSTADAS[mid])
+      : fetch("data/fichas/" + encodeURIComponent(mid) + ".json").then(r => { if (!r.ok) throw new Error("No se pudo leer la ficha (" + r.status + ")"); return r.json(); }))
+      .then(f => { if (!f) throw new Error("No encontramos la ficha de este carro"); FICHAS_LISTAS.set(mid, f); return f; })
+      .finally(() => FICHAS_PEDIDAS.delete(mid));
+    FICHAS_PEDIDAS.set(mid, p);
+  }
+  return FICHAS_PEDIDAS.get(mid);
+}
 
 // ---------- 2. Un dato ----------
 // Cada dato es { "valor": 184, "fuente": "clave" }; si no se tiene, { "valor": "N/D", "fuente": null }.

@@ -21,7 +21,8 @@ Es una "app de una sola página": todo pasa en `index.html`. Lo que cambia es lo
 `resultados.html`, `ficha.html` y `comparar.html` solo redirigen a la pantalla nueva (para que no fallen links viejos).
 
 ## Archivos
-- `data/carros.json`: los datos. Una entrada por versión y año modelo.
+- `data/carros.json`: los datos. Una entrada por versión y año modelo. Es el archivo que se edita.
+- `data/indice.json` y `data/fichas/`: copias ligeras que usa la página para cargar rápido (el índice al entrar, la ficha de cada modelo al abrirlo). No se editan a mano: después de cambiar `carros.json` corre `python3 herramientas/partir.py`.
 - `css/estilos.css`: el diseño (celular primero, modo claro y oscuro).
 - `js/comun.js`: reglas de la guía: cómo leer un dato, las preguntas, qué carro cumple y cómo se calculan los puntos.
 - `js/app.js`: dibuja cada pantalla.

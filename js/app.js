@@ -18,7 +18,7 @@
   const $ = s => app.querySelector(s);
 
   let DATOS;
-  try { DATOS = await cargarDatos(); } catch (e) {
+  try { DATOS = await cargarIndice(); } catch (e) {
     app.innerHTML = `<div class="contenedor pantalla"><p class="aviso error">No se pudieron cargar los datos: ${esc(e.message)}</p></div>`;
     return;
   }
@@ -451,7 +451,7 @@
       <section class="confianza franja">
         <div class="seccion-titulo"><h2>Datos de las marcas, no opiniones</h2><p>Esta guía no vende carros ni cobra a las marcas. Solo junta lo que cada una publica.</p></div>
         <div class="puntos-confianza">
-          <div><i>${Object.keys(DATOS.fuentes).length}</i><b>documentos oficiales</b><p>Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para las pruebas de choque.</p></div>
+          <div><i>${DATOS.n_fuentes}</i><b>documentos oficiales</b><p>Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para las pruebas de choque.</p></div>
           <div><i>✓</i><b>Cada dato con su fuente</b><p>Al final de cada sección de la ficha dice de qué documento salieron los datos, con la liga para que lo revises.</p></div>
           <div><i>N/D</i><b>Sin inventar</b><p>Si la marca no publica un dato, sale como N/D en lugar de adivinarlo.</p></div>
         </div>
@@ -703,14 +703,25 @@
   const minus = t => { t = String(t); return t[0].toLowerCase() + t.slice(1); };
   const MAX = c => Math.max(...VENTA.map(o => num(o[c]) || 0));
 
+  // Esqueleto gris mientras se baja algo.
+  const ESQUELETO = `<div class="contenedor pantalla esqueleto" aria-busy="true"><span class="sr-only">Cargando…</span><div class="sk sk-foto"></div><div class="sk sk-titulo"></div><div class="sk sk-linea"></div><div class="sk sk-linea corta"></div><div class="sk sk-boton"></div></div>`;
+  const errorCarga = e => `<div class="contenedor pantalla"><p class="aviso error">${esc(e.message)}. Revisa tu conexión.</p><button type="button" class="boton principal" data-accion="reintentar">Intentar de nuevo</button></div>`;
+  // La ficha completa (con fuentes y textos largos) se baja solo al abrir el carro; la segunda vez ya está guardada.
   function pantallaFicha(mid, vid) {
-    const vs = GRUPOS.get(mid) || (porId(mid) && GRUPOS.get(porId(mid).modelo_id));
-    if (!vs) { pintarBarra("Ficha", "#/catalogo"); app.innerHTML = `<div class="contenedor pantalla"><p class="aviso error">No encontramos ese carro.</p><a class="boton" href="#/catalogo">Ver todos los carros</a></div>`; return; }
+    const ix = GRUPOS.get(mid) || (porId(mid) && GRUPOS.get(porId(mid).modelo_id));
+    if (!ix) { pintarBarra("Ficha", "#/catalogo"); app.innerHTML = `<div class="contenedor pantalla"><p class="aviso error">No encontramos ese carro.</p><a class="boton" href="#/catalogo">Ver todos los carros</a></div>`; return; }
+    const m = ix[0].modelo_id;
+    pintarBarra(`${ix[0].marca} ${ix[0].modelo}${typeof ix[0].anio_modelo === "number" ? " " + ix[0].anio_modelo : ""}`, "#/catalogo");
+    if (fichaLista(m)) return pintarFicha(m, vid, fichaLista(m));
+    const yo = location.hash;
+    app.innerHTML = ESQUELETO;
+    cargarFicha(m).then(f => { if (location.hash === yo) pintarFicha(m, vid, f); }, e => { if (location.hash === yo) app.innerHTML = errorCarga(e); });
+  }
+  function pintarFicha(mid, vid, ficha) {
+    const vs = ficha.versiones;
     const v = vs.find(x => x.id === vid) || vs.find(x => !enPausa(x)) || vs[0];
     const base = vs[0];
-    const titulo = `${base.marca} ${base.modelo}${typeof base.anio_modelo === "number" ? " " + base.anio_modelo : ""}`;
-    pintarBarra(titulo, "#/catalogo");
-    const refs = crearReferencias(DATOS, { discreto: true });
+    const refs = crearReferencias(ficha, { discreto: true });
     const venta = vs.filter(x => !enPausa(x));
     const pausadas = vs.filter(enPausa);
     const etiqueta = x => (x.modelo !== base.modelo ? x.modelo + " " : "") + (x.version && x.version !== "N/D" ? x.version : "Versión no publicada");
@@ -769,7 +780,7 @@
         <nav class="pestanas-version" aria-label="Versiones">${vs.map(x => `<a href="#/ficha/${esc(mid)}/${esc(x.id)}" ${x.id === v.id ? 'aria-current="true"' : ""}><b>${esc(etiqueta(x))}</b><small>${num(x.precio_lista_mxn) ? pesos(num(x.precio_lista_mxn)) : "Precio N/D"}${enPausa(x) ? " · en pausa" : ""}</small></a>`).join("")}</nav>
       </section>` : ""}
       ${v.precio_lista_mxn?.nota ? `<p class="nota">${esc(v.precio_lista_mxn.nota)}</p>` : ""}
-      ${precioViejo(DATOS, v) ? `<p class="aviso">Este precio tiene más de ${DIAS_PRECIO_VIEJO} días sin revisarse.</p>` : ""}
+      ${precioViejo(ficha, v) ? `<p class="aviso">Este precio tiene más de ${DIAS_PRECIO_VIEJO} días sin revisarse.</p>` : ""}
 
       ${destacados.length ? `<section class="seccion">
         <div class="seccion-titulo"><h2>Por qué te va a gustar</h2><p>Comparado con los demás ${esc(destacados[0].frase.includes("carros") ? "carros" : tipoPlural(valor(v.carroceria)))} de la guía, con datos de las marcas.</p></div>
@@ -1022,7 +1033,19 @@
     const marcas = [...new Set(VS.map(v => v.marca))].sort();
     const opcionesCarro = marcas.map(m => `<optgroup label="${esc(m)}">${VS.filter(v => v.marca === m && !SEL.includes(v.id)).map(v => `<option value="${esc(v.id)}">${esc(nombreVersion(v))}${enPausa(v) ? " (en pausa)" : ""}</option>`).join("")}</optgroup>`).join("");
     const vs = SEL.map(porId);
-    const refs = crearReferencias(DATOS, { discreto: true });
+    // La tabla ocupa la ficha completa de cada carro: se baja la que falte y se vuelve a pintar.
+    const mids = [...new Set(vs.map(v => v.modelo_id))];
+    const listas = mids.map(fichaLista);
+    let completas = null, errorTabla = "";
+    const fuentes = {};
+    if (vs.length >= 2 && listas.every(Boolean)) {
+      completas = vs.map(v => fichaLista(v.modelo_id).versiones.find(x => x.id === v.id) || v);
+      listas.forEach(f => Object.assign(fuentes, f.fuentes));
+    } else if (vs.length >= 2) {
+      Promise.all(mids.map(cargarFicha)).then(() => { if (location.hash.startsWith("#/comparar")) pantallaComparar(); },
+        e => { const t = $("#tablaComparar"); if (t) t.innerHTML = `<p class="aviso error">${esc(e.message)}. Revisa tu conexión.</p><button type="button" class="boton" data-accion="reintentar">Intentar de nuevo</button>`; });
+    }
+    const refs = crearReferencias({ fuentes }, { discreto: true });
     // Tres lugares: los carros elegidos y, en los vacíos, una tarjeta «Agregar carro» que abre la lista de carros.
     const lugar = i => {
       const v = vs[i];
@@ -1032,10 +1055,10 @@
       return `<label class="lugar-comparar vacio"><span class="mas" aria-hidden="true">+</span><b>Agregar carro</b>
         <select data-lugar="${i}" aria-label="Agregar carro ${i + 1}"><option value="">Elige un carro</option>${opcionesCarro}</select></label>`;
     };
-    const tabla = vs.length < 2 ? "" : `<div class="tarjeta desliza"><table class="tabla">
-      <thead><tr><th scope="col"><span class="sr-only">Dato</span></th>${vs.map(v => `<th scope="col"><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a>${enPausa(v) ? ' <span class="etiqueta-pausa">Pausa</span>' : ""}</th>`).join("")}</tr></thead>
+    const tabla = vs.length < 2 ? "" : !completas ? `<div id="tablaComparar"><div class="sk" style="height:420px"></div></div>` : `<div class="tarjeta desliza"><table class="tabla">
+      <thead><tr><th scope="col"><span class="sr-only">Dato</span></th>${completas.map(v => `<th scope="col"><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a>${enPausa(v) ? ' <span class="etiqueta-pausa">Pausa</span>' : ""}</th>`).join("")}</tr></thead>
       <tbody>${SECCIONES.map(([nombre, filas]) => `<tr class="seccion-fila"><th colspan="${vs.length + 1}" scope="colgroup">${esc(nombre)}</th></tr>` + filas.map(([t, campo, op, gana]) => {
-        const f = vs.map(v => v[campo]); const g = ganadores(f, gana);
+        const f = completas.map(v => v[campo]); const g = ganadores(f, gana);
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
       }).join("")).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla">
@@ -1045,7 +1068,7 @@
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
       ${tabla}
       ${vs.length ? '<button type="button" class="boton texto" data-accion="limpiar">Quitar todos</button>' : ""}
-      ${vs.length >= 2 ? `<section class="seccion"><h2>De dónde salen los datos</h2>${refs.lista()}</section>` : ""}
+      ${completas ? `<section class="seccion"><h2>De dónde salen los datos</h2>${refs.lista()}</section>` : ""}
     </div>`;
     app.querySelector(".lugares-comparar").addEventListener("change", e => {
       const id = e.target.value;
@@ -1088,6 +1111,7 @@
       enPantalla = null; location.hash = "#/preguntas/1"; mostrar();
     }
     if (a === "quitar-comparar") { SEL = SEL.filter(x => x !== b.dataset.id); guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
+    if (a === "reintentar") { enPantalla = null; mostrar(); }
     if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
