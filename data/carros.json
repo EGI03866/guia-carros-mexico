@@ -2986,6 +2986,36 @@
    "titulo": "Audi México: lista de precios SQ8",
    "url": "https://www.appsaudi.com.mx/editor/precios.aspx?im=SQ8+SUV",
    "consultado": "2026-12-24"
+  },
+  "cupra-leon-ficha-2027": {
+   "titulo": "Cupra México: ficha técnica León 2027 (PDF)",
+   "url": "https://www.cupraoficial.mx/content/dam/countries/mx/cupra-website/descargas/fichas-tecnicas/2027/CUPRA_Leon_2027_cars-models-brochure-KUG-NA-12-2026.pdf",
+   "consultado": "2026-12-24"
+  },
+  "cupra-formentor-ficha-2027": {
+   "titulo": "Cupra México: ficha técnica Formentor 2027 (PDF)",
+   "url": "https://www.cupraoficial.mx/content/dam/countries/mx/cupra-website/descargas/fichas-tecnicas/2027/CUPRA_Formentor_2027_cars-models-brochure-KMP-NA-12-2026.pdf",
+   "consultado": "2026-12-24"
+  },
+  "cupra-terramar-ficha-2027": {
+   "titulo": "Cupra México: ficha técnica Terramar 2027 (PDF)",
+   "url": "https://www.cupraoficial.mx/content/dam/countries/mx/cupra-website/descargas/fichas-tecnicas/2027/CUPRA_Terramar_2027_cars-models-brochure-KP1-NA-11-2026.pdf",
+   "consultado": "2026-12-24"
+  },
+  "cupra-configurador": {
+   "titulo": "Cupra México: configurador (precio por versión)",
+   "url": "https://www.cupraoficial.mx/carshop/w/model?wf=cupra-mx-es",
+   "consultado": "2026-12-24"
+  },
+  "cupra-leon-web": {
+   "titulo": "Cupra México: CUPRA León",
+   "url": "https://www.cupraoficial.mx/autos/leon",
+   "consultado": "2026-12-24"
+  },
+  "cupra-terramar-web": {
+   "titulo": "Cupra México: CUPRA Terramar",
+   "url": "https://www.cupraoficial.mx/autos/terramar",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -111040,6 +111070,1903 @@
     "fuente": null,
     "nota": "Latin NCAP solo probó una «Jeep Renegade + 2 Airbags», que no es la Renegade 2027 que se vende hoy."
    }
+  },
+  {
+   "id": "cupra-leon-190-hp-2027",
+   "modelo_id": "cupra-leon-2027",
+   "marca": "Cupra",
+   "modelo": "León",
+   "version": "190 HP",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 641900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de contado. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 190,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "torque": {
+    "valor": 236,
+    "fuente": "cupra-leon-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.4,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.5,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 226,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1448,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4398,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1444,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2686,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 380,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "llantas": {
+    "valor": "225/40 R18",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras, de cortina, central delantera",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo corredizo.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-leon-vz-2027",
+   "modelo_id": "cupra-leon-2027",
+   "marca": "Cupra",
+   "modelo": "León",
+   "version": "VZ",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 860900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 300,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "cupra-leon-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 5.7,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.0,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1507,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4398,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1444,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2683,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 380,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/35 R19",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco hiperventilado, traseros de disco ventilado",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina, central delantera y de rodilla",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo corredizo.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel negra se ofrece como paquete con costo extra.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-leon-abt-2027",
+   "modelo_id": "cupra-leon-2027",
+   "marca": "Cupra",
+   "modelo": "León",
+   "version": "ABT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 956900,
+    "fuente": "cupra-leon-web",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 325,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "torque": {
+    "valor": 309,
+    "fuente": "cupra-leon-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 5.4,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.0,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1507,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4398,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1799,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1444,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2683,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 380,
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "llantas": {
+    "valor": "235/35 R19",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco hiperventilado, traseros de disco ventilado",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina, central delantera y de rodilla",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "nota": "Techo corredizo.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel negra se ofrece como paquete con costo extra.",
+    "fuente": "cupra-leon-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Versión preparada por ABT (alerón, difusor, splitter y emblemas ABT). El precio sale de la página del León; el configurador no la muestra."
+   ]
+  },
+  {
+   "id": "cupra-formentor-mhev-2027",
+   "modelo_id": "cupra-formentor-2027",
+   "marca": "Cupra",
+   "modelo": "Formentor",
+   "version": "MHEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 672900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI), híbrido ligero",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,498 cm³ (1.5 L)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 150,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "torque": {
+    "valor": 184,
+    "fuente": "cupra-formentor-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 9.0,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.9,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "nota": "Cupra lo presenta como SUV de estilo coupé; mide 1.5 m de alto, más bajo que una SUV común.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Híbrido ligero (MHEV)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 205,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1482,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4451,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1839,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1520,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2679,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 450,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "llantas": {
+    "valor": "245/45 R18",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras, de cortina, central delantera",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-formentor-190-hp-2027",
+   "modelo_id": "cupra-formentor-2027",
+   "marca": "Cupra",
+   "modelo": "Formentor",
+   "version": "190 HP",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 764900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 190,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "torque": {
+    "valor": 236,
+    "fuente": "cupra-formentor-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.6,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.7,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "nota": "Cupra lo presenta como SUV de estilo coupé; mide 1.5 m de alto, más bajo que una SUV común.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 220,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1487,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4451,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1839,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1520,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2679,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 450,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "llantas": {
+    "valor": "245/45 R18",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras, de cortina, central delantera",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-formentor-vz-2027",
+   "modelo_id": "cupra-formentor-2027",
+   "marca": "Cupra",
+   "modelo": "Formentor",
+   "version": "VZ",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1024900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 333,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "torque": {
+    "valor": 309,
+    "fuente": "cupra-formentor-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (4DRIVE)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 4.8,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.1,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "nota": "Cupra lo presenta como SUV de estilo coupé; mide 1.5 m de alto, más bajo que una SUV común.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1634,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4451,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1839,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1505,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2681,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 420,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "llantas": {
+    "valor": "245/40 R19",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco hiperventilado, traseros de disco ventilado",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina, central delantera y de rodilla",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel negra se ofrece como paquete con costo extra.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-formentor-phev-2027",
+   "modelo_id": "cupra-formentor-2027",
+   "marca": "Cupra",
+   "modelo": "Formentor",
+   "version": "PHEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 997900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI) + motor eléctrico",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,498 cm³ (1.5 L)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 272,
+    "nota": "Potencia combinada (motor de gasolina de 177 hp y eléctrico de 116 hp).",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "torque": {
+    "valor": 295,
+    "nota": "Torque combinado del sistema.",
+    "fuente": "cupra-formentor-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 6 vel. (DSG)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.2,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha da 95.3 km/l para el sistema en conjunto con la batería cargada; no da el rendimiento con la batería baja, así que no se puede comparar con un carro de gasolina. Batería de 25.8 kWh; hasta 113-117 km solo con el motor eléctrico; carga completa en 3.5 h a 7.7 kW."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "nota": "Cupra lo presenta como SUV de estilo coupé; mide 1.5 m de alto, más bajo que una SUV común.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (PHEV)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 220,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1742,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 40,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4451,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1839,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1508,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2681,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 345,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "llantas": {
+    "valor": "245/40 R19",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco ventilado",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina, central delantera y de rodilla",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel negra se ofrece como paquete con costo extra.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-formentor-abt-2027",
+   "modelo_id": "cupra-formentor-2027",
+   "marca": "Cupra",
+   "modelo": "Formentor",
+   "version": "ABT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1063900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 333,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "torque": {
+    "valor": 309,
+    "fuente": "cupra-formentor-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (4DRIVE)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 4.8,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 12.1,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "nota": "Cupra lo presenta como SUV de estilo coupé; mide 1.5 m de alto, más bajo que una SUV común.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 250,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1634,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4451,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1839,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1505,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2681,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 420,
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "llantas": {
+    "valor": "245/40 R19",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco hiperventilado, traseros de disco ventilado",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras y traseras, de cortina, central delantera y de rodilla",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel negra se ofrece como paquete con costo extra.",
+    "fuente": "cupra-formentor-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "Versión preparada por ABT (alerón, difusor, splitter, faldones y emblemas ABT)."
+   ]
+  },
+  {
+   "id": "cupra-terramar-2027",
+   "modelo_id": "cupra-terramar-2027",
+   "marca": "Cupra",
+   "modelo": "Terramar",
+   "version": "1.4 TSI",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 730900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de contado. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,395 cm³ (1.4 L)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 150,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "torque": {
+    "valor": 184,
+    "fuente": "cupra-terramar-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 9.3,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 15.8,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 204,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1601,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4519,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1863,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1584,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2681,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 508,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "llantas": {
+    "valor": "255/45 R19",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras, de cortina, central delantera",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela con PVC",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-terramar-vz-2027",
+   "modelo_id": "cupra-terramar-2027",
+   "marca": "Cupra",
+   "modelo": "Terramar",
+   "version": "VZ",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1029900,
+    "fuente": "cupra-configurador",
+    "nota": "Precio de lista. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,984 cm³ (2.0 L)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 265,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "torque": {
+    "valor": 295,
+    "fuente": "cupra-terramar-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel. (DSG)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Integral (4DRIVE)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 5.9,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.1,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 243,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1750,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 60,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4519,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1863,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1584,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2681,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 508,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "llantas": {
+    "valor": "255/40 R20",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco ventilado",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras, de cortina, central delantera",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel con insertos de PVC se ofrece como paquete con costo extra.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   }
+  },
+  {
+   "id": "cupra-terramar-phev-2027",
+   "modelo_id": "cupra-terramar-2027",
+   "marca": "Cupra",
+   "modelo": "Terramar",
+   "version": "PHEV",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1053900,
+    "fuente": "cupra-terramar-web",
+    "nota": "Precio de contado. Precio vigente del 1 al 31 de diciembre de 2026, según Cupra México."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo (TSI) + motor eléctrico",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1,498 cm³ (1.5 L)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 272,
+    "nota": "Potencia combinada (motor de gasolina de 177 hp y eléctrico de 116 hp).",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "torque": {
+    "valor": 295,
+    "nota": "Torque combinado del sistema.",
+    "fuente": "cupra-terramar-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Doble embrague 6 vel. (DSG)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.3,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha da 94.3 km/l para el sistema en conjunto con la batería cargada; no da el rendimiento con la batería baja, así que no se puede comparar con un carro de gasolina. Batería de 25.8 kWh; hasta 123 km solo con el motor eléctrico; carga completa en 3.5 h a 7.7 kW."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (PHEV)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": 215,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "peso_kg": {
+    "valor": 1904,
+    "nota": "Peso en orden de marcha, con conductor.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 4519,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1863,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1584,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2681,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "cajuela_l": {
+    "valor": 400,
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "llantas": {
+    "valor": "255/40 R20",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multilink",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco ventilado",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "Frontales, laterales delanteras, de cortina, central delantera",
+    "nota": "La ficha no dice cuántas.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 12.9,
+    "nota": "Pantalla táctil central; además tablero digital de 10.25\".",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "nota": "«Full Link Wireless»: CarPlay, Android Auto y Mirror Link.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "nota": "Techo corredizo panorámico.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Microfibra Dinámica con PVC",
+    "nota": "La piel con insertos de PVC se ofrece como paquete con costo extra.",
+    "fuente": "cupra-terramar-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "Sin evaluar",
+    "fuente": "latin-ncap-resultados",
+    "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "notas": [
+    "El configurador de Cupra no muestra esta versión; el precio sale de la página del Terramar."
+   ]
   },
   {
    "id": "infiniti-qx60-2026-luxe-awd",
