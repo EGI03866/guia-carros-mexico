@@ -12765,8 +12765,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-onix-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12781,8 +12781,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "chevrolet-onix-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -12931,8 +12931,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-onix-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12947,8 +12947,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "chevrolet-onix-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -13097,8 +13097,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-onix-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -13113,8 +13113,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "chevrolet-onix-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -13263,8 +13263,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-onix-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -13279,8 +13279,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "chevrolet-onix-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -13429,8 +13429,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-onix-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -13445,8 +13445,8 @@
     "fuente": "chevrolet-onix-ficha-2026"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "chevrolet-onix-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -61835,8 +61835,8 @@
     "fuente": "bmw-220i-coupe-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "bmw-220i-coupe-2027"
    },
    "carroceria": {
     "valor": "Coupé",
@@ -62011,8 +62011,8 @@
     "fuente": "bmw-m240i-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "bmw-m240i-2027"
    },
    "carroceria": {
     "valor": "Coupé",
