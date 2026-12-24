@@ -3416,6 +3416,26 @@
    "titulo": "BYD México: página del BYD M9",
    "url": "https://www.byd.com/mx/car/M9",
    "consultado": "2026-12-24"
+  },
+  "toyota-grand-highlander-hybrid-us": {
+   "titulo": "Toyota EE. UU.: Grand Highlander 2026, especificaciones",
+   "url": "https://www.toyota.com/grandhighlander/features/",
+   "consultado": "2026-12-24"
+  },
+  "toyota-4runner-us": {
+   "titulo": "Toyota EE. UU.: 4Runner 2026, especificaciones",
+   "url": "https://www.toyota.com/4runner/features/",
+   "consultado": "2026-12-24"
+  },
+  "toyota-tacoma-us": {
+   "titulo": "Toyota EE. UU.: Tacoma 2026, especificaciones",
+   "url": "https://www.toyota.com/tacoma/features/",
+   "consultado": "2026-12-24"
+  },
+  "toyota-tundra-us": {
+   "titulo": "Toyota EE. UU.: Tundra 2026, especificaciones",
+   "url": "https://www.toyota.com/tundra/features/",
+   "consultado": "2026-12-24"
   }
  },
  "versiones": [
@@ -6685,28 +6705,34 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 65,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5116,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1989,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1831,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2949,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 583,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Detrás de la tercera fila. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "N/D",
@@ -6864,28 +6890,34 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 65,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5116,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1989,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 1831,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2949,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 583,
+    "fuente": "toyota-grand-highlander-hybrid-us",
+    "nota": "Detrás de la tercera fila. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rines": {
     "valor": "N/D",
@@ -7031,8 +7063,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2436,
+    "fuente": "toyota-4runner-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -7043,8 +7076,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 72,
+    "fuente": "toyota-4runner-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "largo_mm": {
     "valor": 4950,
@@ -7209,8 +7243,9 @@
     "fuente": null
    },
    "peso_kg": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 2474,
+    "fuente": "toyota-4runner-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "rendimiento_ciudad_kml": {
     "valor": "N/D",
@@ -7221,8 +7256,9 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 72,
+    "fuente": "toyota-4runner-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "largo_mm": {
     "valor": 4950,
@@ -9641,9 +9677,9 @@
     "nota": "Rendimiento que publica Toyota en la página (AT)."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La ficha dice configuración de asientos 2/3 pero no el número de pasajeros."
+    "valor": 5,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "Pickup",
@@ -9795,14 +9831,14 @@
     "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
    },
    "potencia_hp": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 326,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "torque": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport.",
+    "valor": 465,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Torque total del sistema híbrido. Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas.",
     "unidad": "lb-pie"
    },
    "transmision": {
@@ -9829,9 +9865,9 @@
     "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 5,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "Pickup",
@@ -9861,29 +9897,29 @@
     "fuente": null
    },
    "tanque_l": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 69,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "largo_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 5441,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "ancho_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 2029,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "alto_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 1925,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Toyota no publica ficha técnica de la TRD PRO; la ficha que enlaza es la de la TRD Sport."
+    "valor": 3350,
+    "fuente": "toyota-tacoma-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
     "valor": "N/D",
@@ -10027,9 +10063,9 @@
     "nota": "Rendimiento que publica Toyota en la página (AT)."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La ficha dice configuración de asientos 2/3 pero no el número de pasajeros."
+    "valor": 5,
+    "fuente": "toyota-tundra-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "Pickup",
@@ -10073,9 +10109,9 @@
     "fuente": "toyota-tundra-hev-ficha-2025"
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La ficha no publica la distancia entre ejes."
+    "valor": 3701,
+    "fuente": "toyota-tundra-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
     "valor": "N/D",
@@ -10212,9 +10248,9 @@
     "nota": "Rendimiento que publica Toyota en la página (AT)."
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La ficha dice configuración de asientos 2/3 pero no el número de pasajeros."
+    "valor": 5,
+    "fuente": "toyota-tundra-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "carroceria": {
     "valor": "Pickup",
@@ -10258,9 +10294,9 @@
     "fuente": "toyota-tundra-hev-ficha-2025"
    },
    "distancia_ejes_mm": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La ficha no publica la distancia entre ejes."
+    "valor": 3701,
+    "fuente": "toyota-tundra-us",
+    "nota": "Dato de Toyota EE. UU. (es el mismo modelo), convertido a unidades métricas."
    },
    "cajuela_l": {
     "valor": "N/D",
