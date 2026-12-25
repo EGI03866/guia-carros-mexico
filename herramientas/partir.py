@@ -9,7 +9,7 @@ d = json.loads((raiz / "data/carros.json").read_text())
 # Campos que se usan fuera de la ficha (filtros, cuestionario, puntaje, orden, destacados).
 CAMPOS = ["precio_lista_mxn", "carroceria", "pasajeros", "combustible", "potencia_hp", "torque", "transmision", "traccion",
           "aceleracion_0_100_s", "velocidad_max_kmh", "peso_kg", "rendimiento_combinado_kml", "rendimiento_ciudad_kml",
-          "rendimiento_carretera_kml", "largo_mm", "cajuela_l", "frenado_emergencia", "camara", "punto_ciego",
+          "rendimiento_carretera_kml", "largo_mm", "alto_mm", "distancia_ejes_mm", "rines", "cajuela_l", "frenado_emergencia", "camara", "punto_ciego",
           "crucero_adaptativo", "carplay", "android_auto", "quemacocos", "vestiduras", "pantalla_pulg", "latin_ncap"]
 BASE = ["id", "modelo_id", "marca", "modelo", "version", "anio_modelo", "estado", "foto"]
 

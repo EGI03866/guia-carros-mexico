@@ -722,3 +722,12 @@ details.bloque .fuente-pie { padding: 4px 0 16px; }
 .caja-detalle { display: block; width: 100%; box-sizing: border-box; border: 1px solid var(--linea-fuerte); border-radius: var(--radio); padding: 12px; background: var(--fondo); color: inherit; font: inherit; font-size: 17px; line-height: 1.4; resize: vertical; min-height: 110px; }
 .caja-detalle:focus { outline: 2px solid currentColor; outline-offset: 1px; }
 #entendimos .nota { margin-top: 10px; }
+
+/* Sin foto: el dibujo del carro con sus medidas reales y su nombre abajo. */
+span.sin-foto.con-dibujo { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; padding: 8px 8px 10px; }
+.carro .imagen span.sin-foto.con-dibujo svg, .ficha-foto .imagen span.sin-foto.con-dibujo svg { width: 92%; height: auto; max-height: 72%; flex: 0 1 auto; }
+.sin-foto .pie-dibujo { display: block; text-align: center; line-height: 1.15; }
+.sin-foto .pie-dibujo b { font-size: clamp(12px, 3.4vw, 15px); }
+.sin-foto .pie-dibujo i { font-size: clamp(15px, 4.4vw, 22px); }
+.sin-foto .pie-dibujo small { display: block; font-size: 10.5px; margin-top: 2px; }
+.sin-foto.grande .pie-dibujo small { font-size: 12px; margin-top: 4px; }

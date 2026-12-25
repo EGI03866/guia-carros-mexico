@@ -71,85 +71,153 @@
     credito: ic('<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h4"/>'),
   };
 
-  // ---------- Dibujos por tipo de carro ----------
-  // No son fotos: son ilustraciones genéricas por tipo de carrocería, con luz desde arriba.
-  // Cuando un carro tenga foto con licencia libre (campo "foto" en el JSON), se usa la foto con su crédito.
-  // Cada tipo: contorno de la carrocería, vidrios, postes (pilares), líneas de puertas, faros, llantas.
-  const FORMAS = {
-    Sedán: { cintura: 72, r: 23, cy: 105, ruedas: [96, 300], arco: 31,
-      cuerpo: "M24 110L21 92Q21 80 36 78L98 72C122 62 150 45 184 41L238 41C262 43 284 59 300 70Q352 74 372 80Q384 84 384 97L382 110L331 110A31 31 0 0 0 269 110L127 110A31 31 0 0 0 65 110Z",
-      vidrio: "M106 72C128 62 154 48 185 46L236 46C256 48 274 60 287 71Z", postes: [[196, 203]], puertas: [148, 200, 252], faro: "M362 80Q378 82 382 90L364 89Z", calavera: "M22 84L38 80L38 89L22 91Z", espejo: [276, 70] },
-    Hatchback: { cintura: 70, r: 22, cy: 106, ruedas: [100, 292], arco: 30,
-      cuerpo: "M30 110L27 90Q27 74 40 70C44 56 52 45 70 42L220 40C244 42 266 57 282 70Q332 74 352 81Q366 86 366 98L364 110L322 110A30 30 0 0 0 262 110L130 110A30 30 0 0 0 70 110Z",
-      vidrio: "M54 68C58 56 64 48 79 46L218 45C238 47 256 58 268 69Z", postes: [[72, 84], [162, 169]], puertas: [160, 222], faro: "M344 80Q360 83 364 91L346 90Z", calavera: "M28 76L40 72L40 86L28 88Z", espejo: [262, 69] },
-    Coupé: { cintura: 72, r: 23, cy: 105, ruedas: [98, 298], arco: 31,
-      cuerpo: "M24 110L21 93Q21 81 36 79L70 75C110 62 142 44 186 42L214 42C240 44 262 58 280 70Q342 74 368 82Q382 86 382 98L380 110L329 110A31 31 0 0 0 267 110L129 110A31 31 0 0 0 67 110Z",
-      vidrio: "M88 73C120 61 150 48 187 47L212 47C232 49 251 60 265 70Z", postes: [[150, 156]], puertas: [176, 246], faro: "M362 82Q378 85 380 92L364 91Z", calavera: "M22 85L38 81L38 90L22 92Z", espejo: [258, 70] },
-    Convertible: { cintura: 74, r: 23, cy: 105, ruedas: [98, 298], arco: 31,
-      cuerpo: "M24 110L21 93Q21 81 36 79L150 76Q160 66 176 66L190 66Q200 68 202 74L248 72L282 70Q342 74 368 82Q382 86 382 98L380 110L329 110A31 31 0 0 0 267 110L129 110A31 31 0 0 0 67 110Z",
-      vidrio: "M238 72L214 49L221 48L249 72Z", postes: [], puertas: [176, 246], faro: "M362 82Q378 85 380 92L364 91Z", calavera: "M22 85L38 81L38 90L22 92Z", espejo: [256, 70],
-      extra: '<path d="M112 77Q116 68 136 68L150 68Q156 70 156 76Z" fill="#1d2128"/><rect x="196" y="56" width="12" height="18" rx="5" fill="#1d2128"/>' },
-    SUV: { cintura: 61, r: 27, cy: 101, ruedas: [94, 304], arco: 35, plastico: true,
-      cuerpo: "M22 106L19 82Q19 64 34 60L42 40Q45 30 58 30L234 30Q252 30 266 45L290 64Q346 68 366 76Q380 81 380 95L378 106L339 106A35 35 0 0 0 269 106L129 106A35 35 0 0 0 59 106Z",
-      vidrio: "M47 58L53 39Q55 35 63 35L232 35Q247 35 257 47L273 60Z", postes: [[122, 129], [196, 203]], puertas: [126, 200, 262], faro: "M356 76Q374 79 378 88L358 87Z", calavera: "M20 70L34 66L34 82L20 84Z", espejo: [270, 60],
-      extra: '<path d="M70 28L224 28" stroke="#2a2f37" stroke-width="3" stroke-linecap="round"/>' },
-    Pickup: { cintura: 59, r: 27, cy: 101, ruedas: [92, 306], arco: 35, plastico: true,
-      cuerpo: "M20 106L20 64L154 64L160 35Q162 28 172 28L238 28Q252 28 262 42L280 62Q344 66 366 74Q380 79 380 93L378 106L341 106A35 35 0 0 0 271 106L127 106A35 35 0 0 0 57 106Z",
-      vidrio: "M166 58L171 36Q173 33 179 33L236 33Q248 33 256 44L270 58Z", postes: [[213, 220]], puertas: [154, 216, 274], faro: "M356 74Q374 77 378 86L358 85Z", calavera: "M20 68L28 68L28 84L20 84Z", espejo: [268, 58] },
-    Van: { cintura: 61, r: 24, cy: 104, ruedas: [86, 312], arco: 31,
-      cuerpo: "M18 108L16 34Q16 22 30 22L262 22Q284 22 300 40L328 64Q370 70 380 82Q384 88 384 98L382 108L343 108A31 31 0 0 0 281 108L117 108A31 31 0 0 0 55 108Z",
-      vidrio: "M26 60L26 30L300 30L314 46L326 60Z", postes: [[90, 98], [172, 180], [254, 260]], puertas: [176, 256], faro: "M366 78Q380 82 382 90L368 89Z", calavera: "M16 64L24 64L24 84L16 84Z", espejo: [318, 62] },
+  // ---------- Dibujos de cada carro ----------
+  // No son fotos: es un dibujo de perfil hecho con las medidas que publica la marca (largo, alto,
+  // distancia entre ejes y rin) y la forma de su carrocería (cabina sencilla o doble, van de carga o
+  // de pasajeros, SUV de 3 filas, todoterreno, deportivo de motor central...). Así un Grand i10 se ve
+  // chico, una Suburban larga y una Transit alta. Cuando hay foto con licencia libre, se usa la foto.
+  // Cada forma: [u, h, esquina] con u = de atrás (0) a adelante (1) y h = alto sobre el piso (1 = el techo).
+  const PERFILES = {
+    sedan: { cuerpo: [[0, .52], [.02, .63], [.16, .66], [.27, .7], [.4, .96], [.47, 1], [.6, 1], [.67, .95], [.77, .7], [.92, .63], [.99, .56], [1, .42]],
+      vidrio: [[.29, .69, 1], [.41, .93], [.47, .955], [.6, .955], [.66, .92], [.75, .69, 1]], postes: [.52], puertas: [.36, .53, .72] },
+    hatch: { cuerpo: [[0, .58], [.015, .8], [.05, .95], [.12, 1], [.54, 1], [.62, .95], [.74, .68], [.92, .62], [.99, .55], [1, .42]],
+      vidrio: [[.035, .66, 1], [.05, .82], [.1, .94], [.53, .955], [.6, .91], [.72, .67, 1]], postes: [.17, .45], puertas: [.3, .5, .7] },
+    wagon: { cuerpo: [[0, .6], [.01, .88], [.04, .99], [.08, 1], [.56, 1], [.63, .96], [.75, .7], [.92, .63], [.99, .56], [1, .42]],
+      vidrio: [[.02, .69, 1], [.03, .88], [.07, .95], [.55, .955], [.61, .92], [.73, .69, 1]], postes: [.14, .3, .5], puertas: [.32, .51, .71] },
+    coupe: { cuerpo: [[0, .55], [.03, .66], [.14, .69], [.24, .78], [.4, .98], [.48, 1], [.58, 1], [.66, .94], [.76, .7], [.93, .62], [.995, .52], [1, .4]],
+      vidrio: [[.27, .76, 1], [.41, .94], [.48, .955], [.58, .955], [.645, .91], [.74, .69, 1]], postes: [.37], puertas: [.38, .72] },
+    central: { cuerpo: [[0, .62], [.04, .7], [.22, .74], [.34, .86], [.44, .99], [.5, 1], [.56, 1], [.66, .86], [.8, .64], [.95, .52], [1, .42]],
+      vidrio: [[.37, .84, 1], [.45, .95], [.5, .96], [.56, .96], [.64, .86], [.76, .66, 1]], postes: [], puertas: [.36, .7], toma: true },
+    convertible: { cuerpo: [[0, .55], [.03, .68], [.4, .7], [.76, .7], [.93, .62], [.995, .52], [1, .4]],
+      vidrio: [[.7, .7, 1], [.645, .93, 1], [.675, .935, 1], [.785, .7, 1]], postes: [], puertas: [.38, .72], cabeceras: [.42, .56] },
+    suv: { cuerpo: [[0, .55], [.01, .85], [.04, .97], [.08, 1], [.62, 1], [.69, .94], [.79, .65], [.95, .61], [1, .53]],
+      vidrio: [[.03, .62, 1], [.05, .88], [.09, .955], [.61, .955], [.67, .9], [.76, .62, 1]], postes: [.21, .47], puertas: [.24, .48, .74], plastico: true, rieles: true },
+    suv3: { cuerpo: [[0, .55], [.005, .87], [.03, .98], [.07, 1], [.64, 1], [.71, .94], [.8, .65], [.95, .61], [1, .53]],
+      vidrio: [[.02, .62, 1], [.035, .9], [.075, .955], [.63, .955], [.69, .9], [.77, .62, 1]], postes: [.18, .38, .56], puertas: [.4, .58, .76], plastico: true, rieles: true },
+    todoterreno: { cuerpo: [[0, .93, 1], [.01, 1, 1], [.66, 1, 1], [.72, .96], [.76, .7], [.97, .66, 1], [1, .6]],
+      vidrio: [[.02, .68, 1], [.02, .94, 1], [.65, .955, 1], [.7, .92], [.74, .68, 1]], postes: [.23, .48], puertas: [.25, .5, .75], plastico: true, refaccion: true },
+    suvcoupe: { cuerpo: [[0, .55], [.03, .7], [.14, .82], [.28, .96], [.38, 1], [.6, 1], [.67, .95], [.78, .68], [.95, .62], [1, .54]],
+      vidrio: [[.1, .68, 1], [.18, .82], [.3, .94], [.38, .955], [.6, .955], [.66, .91], [.75, .67, 1]], postes: [.25, .48], puertas: [.26, .49, .74], plastico: true },
+    minivan: { cuerpo: [[0, .86], [.02, .97], [.06, 1], [.66, 1], [.76, .86], [.84, .68], [.96, .6], [1, .52]],
+      vidrio: [[.02, .64, 1], [.03, .9], [.07, .955], [.66, .955], [.74, .84], [.81, .66, 1]], postes: [.2, .42, .62], puertas: [.42, .62, .82], riel: true },
+    van: { cuerpo: [[0, .97, 1], [.01, 1, 1], [.8, 1], [.86, .94], [.9, .66], [.97, .56], [1, .48]],
+      vidrio: [[.02, .64, 1], [.02, .9, 1], [.8, .92], [.84, .86], [.88, .64, 1]], postes: [.2, .4, .6, .78], puertas: [.6, .79, .9] },
+    vancarga: { cuerpo: [[0, .97, 1], [.01, 1, 1], [.8, 1], [.86, .94], [.9, .66], [.97, .56], [1, .48]],
+      vidrio: [[.72, .64, 1], [.72, .9, 1], [.8, .92], [.84, .86], [.88, .64, 1]], postes: [], puertas: [.42, .7, .9] },
+    doble: { cuerpo: [[0, .66, 1], [.4, .66, 1], [.41, .97], [.44, 1], [.66, 1], [.72, .95], [.76, .7], [.96, .64, 1], [1, .58]],
+      vidrio: [[.425, .68, 1], [.43, .93], [.45, .955], [.655, .955], [.7, .92], [.745, .67, 1]], postes: [.56], puertas: [.42, .57, .75], plastico: true, caja: .4 },
+    sencilla: { cuerpo: [[0, .66, 1], [.52, .66, 1], [.53, .97], [.56, 1], [.66, 1], [.72, .95], [.76, .7], [.96, .64, 1], [1, .58]],
+      vidrio: [[.545, .68, 1], [.55, .93], [.57, .955], [.655, .955], [.7, .92], [.745, .67, 1]], postes: [], puertas: [.54, .75], plastico: true, caja: .52 },
   };
-  // Pinturas: [brillo, medio, sombra]. El color sale del modelo para que cada uno se distinga.
-  const PINTURAS = { plata: ["#f5f7fa", "#b6bfcb", "#5f6a78"], blanco: ["#ffffff", "#e4e7eb", "#98a0ab"], grafito: ["#99a1ac", "#4a525d", "#1f242b"],
-    azul: ["#7d97c4", "#24406f", "#0e1b33"], rojo: ["#ee7b82", "#a8141e", "#560910"], arena: ["#efe4d2", "#b9a586", "#6d5e48"] };
-  const ORDEN_PINTURA = ["plata", "grafito", "azul", "blanco", "rojo", "arena"];
-  const pinturaDe = id => ORDEN_PINTURA[[...String(id || "")].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7) % ORDEN_PINTURA.length];
-  function rueda(x, cy, r) {
-    const rayos = Array.from({ length: 10 }, (_, i) => `<path d="M${x} ${cy - r * 0.2}L${x} ${cy - r * 0.62}" transform="rotate(${i * 36} ${x} ${cy})"/>`).join("");
-    return `<circle cx="${x}" cy="${cy}" r="${r}" fill="#111317"/><circle cx="${x}" cy="${cy}" r="${r * 0.7}" fill="url(#rin)"/>
-      <circle cx="${x}" cy="${cy}" r="${r * 0.62}" fill="#2b3038"/><g stroke="#c3c9d1" stroke-width="${r * 0.11}" stroke-linecap="round">${rayos}</g>
-      <circle cx="${x}" cy="${cy}" r="${r * 0.2}" fill="url(#rin)"/><circle cx="${x}" cy="${cy}" r="${r * 0.07}" fill="#2b3038"/>`;
+  // Medidas de referencia cuando la marca no publica alguna: [largo, alto, entre ejes, rin, despeje] en mm y pulgadas.
+  const MEDIDAS = { Sedán: [4600, 1450, 2700, 16, 140], Hatchback: [4150, 1480, 2580, 15, 140], Coupé: [4500, 1350, 2650, 18, 115], Convertible: [4450, 1330, 2620, 18, 115],
+    SUV: [4600, 1700, 2720, 17, 190], Pickup: [5350, 1830, 3180, 17, 225], Van: [5300, 2050, 3300, 16, 170] };
+  function formaDe(v) {
+    const tipo = MEDIDAS[valor(v?.carroceria)] ? valor(v.carroceria) : "Sedán";
+    const txt = sinAcentos([v?.modelo, v?.version].join(" "));
+    const alto = num(v?.alto_mm), pas = num(v?.pasajeros);
+    if (tipo === "Sedán") return "sedan";
+    if (tipo === "Hatchback") return /avant|wagon|estate|touring|cross country|sportwagen|shooting/.test(txt) ? "wagon" : "hatch";
+    if (tipo === "Coupé") return /corvette/.test(txt) ? "central" : "coupe";
+    if (tipo === "Convertible") return "convertible";
+    if (tipo === "Pickup") return /sencilla|regular|chasis|simple|single|robust|saveiro|tornado/.test(txt) && !/doble|crew/.test(txt) ? "sencilla" : "doble";
+    if (tipo === "Van") return (alto && alto < 1900) || /sienna|odyssey|carnival|pacifica/.test(txt) ? "minivan" : /cargo|carga|panel|furgon|e-transit|brightdrop|express max/.test(txt) ? "vancarga" : "van";
+    if (/wrangler|bronco(?! sport)|4runner|defender|clase g|g 5|land cruiser|\bgx\b|jimny/.test(txt)) return "todoterreno";
+    if (/coupe|sportback|\bx2\b|\bx4\b|\bx6\b/.test(txt)) return "suvcoupe";
+    const largo = num(v?.largo_mm);
+    return pas >= 7 || (pas == null && (largo >= 4950 || /suburban|tahoe|yukon|escalade|expedition|sequoia|navigator|qx80|wagoneer|traverse|telluride|palisade|pilot|grand highlander/.test(txt))) ? "suv3" : "suv";
   }
+  const PINTURAS = { plata: ["#f5f7fa", "#b6bfcb", "#5f6a78"], blanco: ["#ffffff", "#e4e7eb", "#98a0ab"], grafito: ["#99a1ac", "#4a525d", "#1f242b"],
+    azul: ["#7d97c4", "#24406f", "#0e1b33"], rojo: ["#ee7b82", "#a8141e", "#560910"], arena: ["#efe4d2", "#b9a586", "#6d5e48"], verde: ["#9bb5a6", "#3c5c4c", "#1a2a22"] };
+  const ORDEN_PINTURA = ["plata", "grafito", "azul", "blanco", "rojo", "arena", "verde"];
+  const pinturaDe = id => ORDEN_PINTURA[[...String(id || "")].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 997, 7) % ORDEN_PINTURA.length];
+  function rueda(x, cy, r, todoterreno) {
+    const n = todoterreno ? 6 : 10;
+    const rayos = Array.from({ length: n }, (_, i) => `<path d="M${x} ${cy - r * 0.2}L${x} ${cy - r * 0.6}" transform="rotate(${i * 360 / n} ${x} ${cy})"/>`).join("");
+    return `<circle cx="${x}" cy="${cy}" r="${r}" fill="#121418"/><circle cx="${x}" cy="${cy}" r="${r * 0.94}" fill="none" stroke="#2a2e35" stroke-width="${r * 0.05}"/>
+      <circle cx="${x}" cy="${cy}" r="${r * 0.66}" fill="url(#rin)"/><circle cx="${x}" cy="${cy}" r="${r * 0.58}" fill="#2b3038"/>
+      <g stroke="#c3c9d1" stroke-width="${r * (todoterreno ? 0.16 : 0.1)}" stroke-linecap="round">${rayos}</g>
+      <circle cx="${x}" cy="${cy}" r="${r * 0.18}" fill="url(#rin)"/><circle cx="${x}" cy="${cy}" r="${r * 0.06}" fill="#2b3038"/>`;
+  }
+  // Une los puntos con curvas suaves; los marcados como esquina quedan en punta.
+  function trazo(pts) {
+    let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+    for (let i = 1; i < pts.length; i++) {
+      const [x, y, esq] = pts[i], sig = pts[i + 1];
+      if (esq || !sig) d += `L${x.toFixed(1)} ${y.toFixed(1)}`;
+      else d += `Q${x.toFixed(1)} ${y.toFixed(1)} ${((x + sig[0]) / 2).toFixed(1)} ${((y + sig[1]) / 2).toFixed(1)}`;
+    }
+    return d;
+  }
+  let idDibujo = 0;
   function dibujo(v, pintura, clase = "") {
-    const t = FORMAS[valor(v?.carroceria)] ? valor(v.carroceria) : "Sedán";
-    const f = FORMAS[t], p = pintura || "plata", [c1, c2, c3] = PINTURAS[p];
-    const fondoCarro = Number(f.cuerpo.match(/^M\d+ (\d+)/)[1]);
-    const r = f.arco - 5, cy = fondoCarro - 4, suelo = cy + r;
-    const g = `p-${p}`, clip = `c-${t}`, k = `k-${t}`;
-    const arcos = f.ruedas.map(x => `<path d="M${x - f.arco - 2} ${fondoCarro}A${f.arco + 2} ${f.arco + 2} 0 0 1 ${x + f.arco + 2} ${fondoCarro}Z" fill="#15181d"/>`).join("");
-    return `<svg class="${clase}" viewBox="0 0 400 ${suelo + 10}" role="img" aria-label="Dibujo de referencia, no es foto del carro">
+    const tipo = MEDIDAS[valor(v?.carroceria)] ? valor(v.carroceria) : "Sedán";
+    const forma = formaDe(v), P = PERFILES[forma], M = MEDIDAS[tipo];
+    const rinTxt = String(valor(v?.rines) || ""), rin = Number((rinTxt.match(/(\d{2})(?:\s*(?:"|”|pulg|''))/) || [])[1]) || M[3];
+    const REF = { suv3: [5050, 1790, 2950], van: [5600, 2400, 3500], minivan: [5150, 1760, 3050], todoterreno: [4800, 1850, 2900] }[forma] || M;
+    let largo = num(v?.largo_mm) || REF[0], alto = num(v?.alto_mm) || REF[1], ejes = num(v?.distancia_ejes_mm) || REF[2];
+    largo = Math.min(Math.max(largo, 3400), 6400); alto = Math.min(Math.max(alto, 1050, largo * 0.24), 3000, largo * 0.5);
+    ejes = Math.min(Math.max(ejes, largo * 0.5), largo * 0.68);
+    // Más largo el carro, más largo el dibujo: de 230 px (un subcompacto) a 370 px (una van grande).
+    const L = 230 + 140 * Math.min(Math.max((largo - 3500) / 2700, 0), 1), s = L / largo, H = alto * s;
+    const G = 150, x0 = 200 - L / 2, X = u => x0 + u * L, Y = h => G - h * H;
+    const grande = ["SUV", "Pickup", "Van"].includes(tipo);
+    const r = ((rin * 25.4) + (grande ? 300 : 230)) * s / 2;
+    const despeje = M[4] * s, yb = G - despeje;
+    const voladoDel = (L - ejes * s) * (forma === "doble" || forma === "sencilla" ? 0.42 : forma === "central" ? 0.46 : 0.56);
+    const xf = x0 + L - voladoDel, xr = xf - ejes * s, cy = G - r;
+    const ra = r * 1.13, dx = Math.sqrt(Math.max(ra * ra - (yb - cy) ** 2, 1));
+    const hb = despeje / H;
+    const arriba = P.cuerpo.map(([u, h, e]) => [X(u), Y(h), e]);
+    const cuerpo = trazo([[X(0), Y(hb + 0.04), 1], [X(0), Y(hb + 0.12)], ...arriba, [X(1), Y(hb + 0.12)], [X(1), Y(hb + 0.04), 1]])
+      + `L${(X(1) - 4).toFixed(1)} ${yb.toFixed(1)}L${(xf + dx).toFixed(1)} ${yb.toFixed(1)}A${ra.toFixed(1)} ${ra.toFixed(1)} 0 1 0 ${(xf - dx).toFixed(1)} ${yb.toFixed(1)}`
+      + `L${(xr + dx).toFixed(1)} ${yb.toFixed(1)}A${ra.toFixed(1)} ${ra.toFixed(1)} 0 1 0 ${(xr - dx).toFixed(1)} ${yb.toFixed(1)}L${(X(0) + 4).toFixed(1)} ${yb.toFixed(1)}Z`;
+    const vidrio = trazo(P.vidrio.map(([u, h, e]) => [X(u), Y(h), e])) + "Z";
+    const cintura = Y(P.vidrio[0][1]), p = pintura || pinturaDe(v?.modelo_id || tipo), [c1, c2, c3] = PINTURAS[p];
+    const n = ++idDibujo, g = `g${n}`, k = `k${n}`, kv = `v${n}`;
+    const altoFaro = Y(P.cuerpo.at(-1)[1] + 0.07), faroX = X(1);
+    const caja = P.caja ? `<path d="M${X(0.005)} ${Y(0.66) + 1.5}L${X(P.caja - 0.01)} ${Y(0.66) + 1.5}" stroke="${c3}" stroke-width="2.2" opacity=".7"/><path d="M${X(0.03)} ${Y(0.6)}L${X(P.caja - 0.03)} ${Y(0.6)}" stroke="${c3}" stroke-width=".8" opacity=".5"/>` : "";
+    const extras = [
+      P.rieles ? `<path d="M${X(0.08)} ${Y(1) - 1.5}L${X(0.58)} ${Y(1) - 1.5}" stroke="#23272e" stroke-width="2.4" stroke-linecap="round"/>` : "",
+      P.refaccion ? `<rect x="${X(0) - 7}" y="${Y(0.72)}" width="8" height="${Y(0.32) - Y(0.72)}" rx="3" fill="#15181d"/>` : "",
+      P.cabeceras ? P.cabeceras.map(u => `<rect x="${X(u) - 4}" y="${Y(0.82)}" width="8" height="${Y(0.7) - Y(0.82) + 2}" rx="3.5" fill="#1d2128"/>`).join("") : "",
+      P.toma ? `<path d="M${X(0.3)} ${Y(0.52)}L${X(0.38)} ${Y(0.6)}L${X(0.38)} ${Y(0.46)}Z" fill="#15181d"/>` : "",
+      P.riel ? `<path d="M${X(0.2)} ${Y(0.6)}L${X(0.6)} ${Y(0.6)}" stroke="${c3}" stroke-width="1" opacity=".6"/>` : "",
+    ].join("");
+    return `<svg class="${clase}" viewBox="0 ${Math.min(Y(1) - 8, 50).toFixed(0)} 400 ${(G + 10 - Math.min(Y(1) - 8, 50)).toFixed(0)}" role="img" aria-label="Dibujo con las medidas del carro, no es foto">
       <defs>
-        <linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset=".45" stop-color="${c2}"/><stop offset=".7" stop-color="${c2}"/><stop offset="1" stop-color="${c3}"/></linearGradient>
-        <linearGradient id="vid" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a90ae"/><stop offset=".45" stop-color="#2c3a4f"/><stop offset="1" stop-color="#101824"/></linearGradient>
+        <linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset=".42" stop-color="${c2}"/><stop offset=".72" stop-color="${c2}"/><stop offset="1" stop-color="${c3}"/></linearGradient>
+        <linearGradient id="vid${n}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a90ae"/><stop offset=".45" stop-color="#2c3a4f"/><stop offset="1" stop-color="#101824"/></linearGradient>
         <radialGradient id="rin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f2f4f7"/><stop offset="1" stop-color="#7f8893"/></radialGradient>
-        <clipPath id="${clip}"><path d="${f.vidrio}"/></clipPath><clipPath id="${k}"><path d="${f.cuerpo}"/></clipPath>
+        <clipPath id="${k}"><path d="${cuerpo}"/></clipPath><clipPath id="${kv}"><path d="${vidrio}"/></clipPath>
       </defs>
-      <ellipse cx="200" cy="${suelo}" rx="190" ry="6" fill="#000" opacity=".3"/>
-      ${arcos}
-      <path d="${f.cuerpo}" fill="url(#${g})"/>
+      <ellipse cx="200" cy="${G}" rx="${L / 2 + 14}" ry="5" fill="#000" opacity=".32"/>
+      ${[xr, xf].map(x => `<circle cx="${x}" cy="${cy}" r="${ra}" fill="#14171c"/>`).join("")}
+      <path d="${cuerpo}" fill="url(#${g})"/>
       <g clip-path="url(#${k})">
-        <rect x="0" y="${fondoCarro - (f.plastico ? 11 : 8)}" width="400" height="14" fill="${f.plastico ? "#252a31" : c3}" opacity="${f.plastico ? 1 : 0.5}"/>
-        <path d="M0 ${f.cintura + 9}L400 ${f.cintura + 7}" stroke="#fff" stroke-width="1.6" opacity=".6"/>
-        <path d="M0 ${f.cintura + 10}L400 ${f.cintura + 8}" stroke="${c3}" stroke-width="1" opacity=".35"/>
-        <g stroke="${c3}" stroke-width="1" opacity=".5">${f.puertas.map(x => `<path d="M${x} ${f.cintura}L${x + 1} ${fondoCarro - 9}"/>`).join("")}</g>
-        ${f.puertas.slice(0, -1).map(x => `<rect x="${x + 12}" y="${f.cintura + 14}" width="13" height="3" rx="1.5" fill="${c3}" opacity=".75"/>`).join("")}
+        ${P.plastico ? `<rect x="0" y="${yb - r * 0.42}" width="400" height="${r}" fill="#262b32"/>` : `<rect x="0" y="${yb - 4}" width="400" height="8" fill="${c3}" opacity=".45"/>`}
+        <path d="M0 ${cintura + 4}L400 ${cintura + 3}" stroke="#fff" stroke-width="1.4" opacity=".55"/>
+        <path d="M0 ${cintura + 5}L400 ${cintura + 4}" stroke="${c3}" stroke-width=".9" opacity=".35"/>
+        <g stroke="${c3}" stroke-width=".9" opacity=".55">${P.puertas.map(u => `<path d="M${X(u)} ${cintura}L${X(u) + 0.5} ${yb - 3}"/>`).join("")}</g>
+        ${P.puertas.slice(0, -1).map(u => `<rect x="${X(u) + 6}" y="${cintura + 8}" width="10" height="2.6" rx="1.3" fill="${c3}" opacity=".75"/>`).join("")}
+        ${caja}
+        ${P.plastico ? [xr, xf].map(x => `<circle cx="${x}" cy="${cy}" r="${ra + r * 0.1}" fill="none" stroke="#23272e" stroke-width="${r * 0.22}"/>`).join("") : ""}
       </g>
-      <path d="${f.cuerpo}" fill="none" stroke="${c3}" stroke-width=".8" opacity=".6"/>
-      <path d="${f.vidrio}" fill="url(#vid)"/>
-      <g clip-path="url(#${clip})">${f.postes.map(([a, b]) => `<rect x="${a}" y="0" width="${b - a}" height="140" fill="#161b23"/>`).join("")}
-        <path d="M70 90L180 10L215 10L105 90Z" fill="#fff" opacity=".12"/></g>
-      <rect x="${f.espejo[0] - 2}" y="${f.espejo[1] - 2}" width="15" height="8" rx="4" fill="url(#${g})" stroke="${c3}" stroke-width=".8"/>
-      <path d="${f.faro}" fill="#f4f7fb" stroke="#7d8692" stroke-width=".8"/>
-      <path d="${f.calavera}" fill="#a8121c" stroke="#5a0a10" stroke-width=".6"/>
-      ${f.extra || ""}
-      ${f.ruedas.map(x => rueda(x, cy, r)).join("")}
+      <path d="${cuerpo}" fill="none" stroke="${c3}" stroke-width=".7" opacity=".6"/>
+      <path d="${vidrio}" fill="url(#vid${n})"/>
+      <g clip-path="url(#${kv})">${P.postes.map(u => `<rect x="${X(u) - 3}" y="0" width="6" height="200" fill="#161b23"/>`).join("")}
+        <path d="M${X(0.3)} ${G}L${X(0.55)} 0L${X(0.62)} 0L${X(0.37)} ${G}Z" fill="#fff" opacity=".1"/></g>
+      <path d="M${faroX - 15} ${altoFaro - 3}Q${faroX - 1} ${altoFaro - 2} ${faroX} ${altoFaro + 3}L${faroX - 14} ${altoFaro + 3}Z" fill="#f4f7fb" stroke="#7d8692" stroke-width=".7"/>
+      <rect x="${X(0) - 0.5}" y="${Y(P.cuerpo[0][1] - 0.05)}" width="4" height="${Math.max(6, H * 0.1)}" rx="1" fill="#a8121c"/>
+      <rect x="${X(P.vidrio.at(-1)[0]) - 8}" y="${Y(P.vidrio.at(-1)[1]) - 6}" width="11" height="6" rx="3" fill="url(#${g})" stroke="${c3}" stroke-width=".7"/>
+      ${extras}
+      ${[xr, xf].map(x => rueda(x, cy, r, forma === "todoterreno")).join("")}
     </svg>`;
   }
 
-  // Mientras un carro no tiene foto: fondo oscuro con el nombre de la marca (no es su logo).
-  const sinFoto = (v, grande = false) => `<span class="sin-foto${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}, aún sin foto">
-    <b>${esc(v.marca)}</b>${grande ? `<i>${esc(v.modelo)}</i>` : ""}<small>Foto en camino</small></span>`;
+  // Mientras un carro no tiene foto: su dibujo con sus medidas, y el nombre (no es su logo).
+  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: dibujo con sus medidas, aún sin foto">
+    ${dibujo(v)}<span class="pie-dibujo"><b>${esc(v.marca)}</b>${grande ? ` <i>${esc(v.modelo)}</i>` : ""}<small>${grande ? "Dibujo hecho con sus medidas · foto en camino" : "Dibujo con sus medidas"}</small></span></span>`;
   const miniatura = v => (v.foto?.url ? `<img src="${esc(v.foto.url)}" alt="" loading="lazy">` : sinFoto(v));
   function imagen(v, extra = "") {
     if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
