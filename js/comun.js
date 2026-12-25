@@ -101,7 +101,7 @@ const esManual = v => /^manual/i.test(valor(v.transmision) || "");
 const familiaTransmision = v => (esND(v.transmision) ? null : esManual(v) ? "Manual" : "Automática");
 function familiaTraccion(v) {
   const t = valor(v.traccion) || "";
-  return /^integral|awd|4x4/i.test(t) ? "Integral" : /^trasera/i.test(t) ? "Trasera" : /^delantera/i.test(t) ? "Delantera" : null;
+  return /^integral|awd|4x4|4wd|e-?four|4orce/i.test(t) ? "Integral" : /^trasera/i.test(t) ? "Trasera" : /^delantera/i.test(t) ? "Delantera" : null;
 }
 function familiaCombustible(v) {
   const c = valor(v.combustible) || "";
@@ -184,40 +184,61 @@ const DESC_COMBUSTIBLE = {
   "Gasolina": "Lo normal: cargas en cualquier gasolinera.", "Híbrido": "Gasolina más un motor eléctrico que se carga solo. Gasta menos en ciudad.",
   "Híbrido conectable": "Lo conectas para andar unos km en eléctrico y luego sigue con gasolina.", "Eléctrico": "Solo se conecta: ocupas dónde cargarlo.", "Diésel": "Para mucha carga y carretera.",
 };
+// Cada pregunta sirve para algo: o quita carros que no te sirven, o decide el orden de tu top.
+// Las que dependen de otra respuesta (mostrarSi) solo salen cuando aplican.
+const ATRAS_ADULTOS = ["adultos", "silla"];
+const pideAtras = r => ["4", "5"].includes(r.pasajeros);
+const USOS_TEXTO = [["ciudad", "Ciudad y tráfico diario", "Ir al trabajo, la escuela, mandados."],
+  ["carretera", "Viajes por carretera", "Salir a otras ciudades seguido."],
+  ["familia", "Llevar a la familia", "Pareja, hijos, papás."],
+  ["trabajo", "Trabajo", "Visitar clientes, repartir, ir a la obra."],
+  ["plataformas", "Uber, DiDi o plataformas", "Que gaste poco y tenga 4 puertas y cajuela."],
+  ["primero", "Es mi primer carro", "Que no cueste mucho, gaste poco y sea seguro."],
+  ["pista", "Ir a pista o arrancones", "Potencia, aceleración y velocidad."]];
 const PREGUNTAS = [
-  { id: "uso", tipo: "varios", max: 5, titulo: "¿Cómo va a ser tu vida con este carro?", ayuda: "Marca hasta 5. No quita carros: solo decide qué pesa más en tu top.",
-    opciones: [["primero", "Es mi primer carro", "Que no cueste mucho, gaste poco y sea seguro."],
-      ["ciudad", "Ciudad y tráfico diario", "Que gaste poco en el tráfico y sea fácil de estacionar."],
-      ["carretera", "Viajes por carretera", "Que gaste poco en carretera y sea seguro."],
-      ["familia", "Llevar a la familia", "Espacio, cajuela y seguridad."],
-      ["trabajo", "Trabajo y carga", "Te preguntamos qué vas a mover."],
-      ["plataformas", "Uber, DiDi o plataformas", "Que gaste poco, no cueste mucho y quepan maletas."],
-      ["terraceria", "Terracería o caminos malos", "Que tenga tracción integral."],
-      ["diversion", "Disfrutar al manejar", "Ligero y que acelere fuerte."],
-      ["pista", "Ir a pista o arrancones", "Potencia, aceleración y velocidad."]] },
-  { id: "pasajeros", tipo: "uno", titulo: "¿A cuántas personas llevas seguido, contándote?",
+  { id: "uso", tipo: "varios", max: 4, titulo: "¿Para qué lo vas a usar?", ayuda: "Marca todo lo que aplique (hasta 4). Si marcas más de uno, después te preguntamos cuál es el más importante.",
+    opciones: USOS_TEXTO },
+  { id: "principal", tipo: "uno", titulo: "De esos, ¿cuál es el más importante?", ayuda: "Ese uso pesa el doble en tu top.",
+    mostrarSi: r => (r.uso || []).length > 1, opcionesDe: r => USOS_TEXTO.filter(([k]) => (r.uso || []).includes(k)) },
+  { id: "pasajeros", tipo: "uno", titulo: "¿A cuántas personas llevas seguido, contándote?", ayuda: "Lo normal en tu semana, no el viaje de una vez al año: eso te lo preguntamos después.",
     opciones: [["2", "1 o 2", "Hasta los deportivos de 2 asientos te sirven."], ["4", "3 o 4", "Quita los de 2 asientos."], ["5", "5", "Un carro de 5 lugares."], ["7", "6 o 7", "Ocupas tercera fila."], ["8", "8 o más", "Vans y SUVs muy grandes."]] },
-  { id: "carga", tipo: "varios", titulo: "¿Qué vas a mover para tu trabajo?", ayuda: "Te la preguntamos porque marcaste trabajo y carga. Puedes marcar varias. Si ya escoges la forma de carro en otra pregunta, manda esa.",
-    mostrarSi: r => (r.uso || []).includes("trabajo"),
-    opciones: [["chica", "Herramienta o mercancía chica", "Cabe en la cajuela de un sedán, hatchback o SUV."], ["pesada", "Material o carga pesada", "Pickup con batea."],
-      ["volumen", "Mucha mercancía o paquetería", "Van de carga."], ["personal", "Gente: personal o turismo", "Van de pasajeros o SUV grande."]] },
+  { id: "atras", tipo: "uno", titulo: "¿Quiénes van atrás normalmente?", ayuda: "Los coupés y convertibles de 4 lugares tienen asientos de atrás muy chicos y solo 2 puertas.",
+    mostrarSi: pideAtras,
+    opciones: [["adultos", "Adultos o adolescentes", "Quitamos coupés y convertibles: atrás no caben bien."], ["silla", "Niños con silla para auto", "Quitamos coupés y convertibles: con 2 puertas es muy difícil subirlos."],
+      ["ninos", "Niños sin silla", "Los coupés se quedan, pero bajan en tu top."], ["casi_nadie", "Casi nunca va alguien atrás", "Los coupés se quedan."]] },
+  { id: "ocasional", tipo: "uno", titulo: "¿Y de vez en cuando llevas a más gente?", ayuda: "Por ejemplo, los fines de semana con los abuelos o con amigos. No quita carros: sube a los que tienen esos lugares.",
+    mostrarSi: r => ["2", "4", "5"].includes(r.pasajeros),
+    opciones: [["no", "No", ""], ["5", "Sí, hasta 5", "Sube a los de 5 lugares."], ["7", "Sí, 6 o 7", "Sube a los de tercera fila."]] },
+  { id: "caminos", tipo: "varios", titulo: "¿Por dónde vas a manejar?", ayuda: "Marca todo lo que aplique. Las de terracería quitan carros que no aguantan esos caminos.",
+    opciones: [["pavimento", "Calles y carreteras pavimentadas", ""], ["baches", "Calles con baches, topes y vados", "Suben los carros más altos del piso."],
+      ["terraceria_ligera", "Terracería de vez en cuando", "Ir al rancho o a la playa unas veces al año. Suben las SUVs, pickups y la tracción integral."],
+      ["terraceria", "Terracería, arena o lodo seguido", "Solo SUVs y pickups."], ["4x4", "Brechas difíciles, dunas o cerros", "Solo SUVs y pickups con tracción integral o 4x4."]] },
+  { id: "carga", tipo: "varios", titulo: "¿Qué cargas seguido?", ayuda: "Marca todo lo que aplique. La carga pesada y la paquetería quitan carros; lo demás sube a los de cajuela grande.",
+    opciones: [["nada", "Nada fuera de lo normal", "Mochila, súper, una maleta."], ["maletas", "Maletas, carriola o cosas grandes", "Sube a los de cajuela grande."],
+      ["deportes", "Bicis, tablas o equipo de deporte", "Sube a los de cajuela grande."], ["chica", "Herramienta o mercancía chica", "Sube a los de cajuela grande."],
+      ["pesada", "Material de construcción o carga pesada", "Solo pickups."], ["volumen", "Mucha mercancía o paquetería", "Solo vans y pickups."]] },
+  { id: "estacionar", tipo: "uno", titulo: "¿Dónde lo vas a estacionar?", ayuda: "Una SUV grande o una pickup no caben en todas las cocheras.",
+    opciones: [["amplio", "Cochera o estacionamiento amplio", "El tamaño no importa."], ["apretado", "Cochera chica, en la calle o en lugares apretados", "Suben los carros más cortos."]] },
   { id: "km", tipo: "uno", titulo: "¿Cuánto manejas a la semana?", ayuda: "Más o menos. Con esto calculamos cuánta gasolina gastarías al mes y, si manejas mucho, pesa más que gaste poco.",
     opciones: [["50", "Menos de 100 km", "Unos cuantos mandados."], ["200", "100 a 300 km", "Ir y venir al trabajo o a la escuela."], ["450", "300 a 600 km", "Diario y lejos."], ["800", "Más de 600 km", "Te la vives manejando."]] },
-  { id: "tipo", tipo: "varios", flex: true, titulo: "¿Qué forma de carro te late?", ayuda: "Puedes marcar varias. Si no marcas ninguna, entran todas." },
+  { id: "manejo", tipo: "uno", titulo: "¿Cómo quieres que se sienta al manejar?",
+    opciones: [["economico", "Tranquilo, que gaste poco", "Sube a los que rinden más km por litro."], ["fuerza", "Con fuerza para rebasar o subir con carga", "Sube a los de más potencia."],
+      ["deportivo", "Deportivo: que acelere fuerte y se sienta pegado al piso", "Suben los coupés, sedanes y hatchbacks potentes."]] },
+  { id: "tipo", tipo: "varios", flex: true, titulo: "¿Qué forma de carro te late?", ayuda: "Si ya sabes cuál quieres, márcala. Si no marcas ninguna, entran todas las que te sirven." },
   { id: "transmision", tipo: "varios", flex: true, titulo: "¿Manual o automático?", ayuda: "Si te da igual, salta esta.",
     opciones: [["Automática", "Automático", "Sin clutch. Lo más cómodo en el tráfico."], ["Manual", "Manual", "Con clutch. Más control y casi siempre más barato."]] },
   { id: "combustible", tipo: "varios", flex: true, titulo: "¿Con qué quieres que se mueva?", ayuda: "Puedes marcar varios." },
   { id: "cargador", tipo: "uno", titulo: "¿Tienes dónde cargar un carro eléctrico?", ayuda: "En tu casa o en tu trabajo, con un contacto o un cargador. Depender solo de cargadores públicos es complicado.",
     mostrarSi: r => !(r.combustible || []).length || r.combustible.some(c => c === "Eléctrico" || c === "Híbrido conectable"),
     opciones: [["si", "Sí", "Los eléctricos entran en tus opciones."], ["no", "No", "Quitamos los eléctricos. Los híbridos conectables sí entran: también andan con gasolina."]] },
-  { id: "traccion", tipo: "varios", flex: true, titulo: "¿Qué tracción?", ayuda: "Te la preguntamos porque marcaste terracería, manejo deportivo, una SUV o una pickup.",
-    mostrarSi: r => (r.uso || []).some(u => ["terraceria", "diversion", "pista"].includes(u)) || (r.tipo || []).some(t => t === "SUV" || t === "Pickup"),
+  { id: "traccion", tipo: "varios", flex: true, titulo: "¿Qué tracción?", ayuda: "Te la preguntamos por los caminos o el manejo que marcaste.",
+    mostrarSi: r => (r.caminos || []).some(c => c.startsWith("terraceria")) || r.manejo === "deportivo" || (r.uso || []).includes("pista") || (r.tipo || []).some(t => t === "SUV" || t === "Pickup"),
     opciones: [["Delantera", "Delantera", "La de casi todos los carros de diario. Gasta menos."], ["Trasera", "Trasera", "La de los deportivos: se siente al acelerar y sirve para derrapar."], ["Integral", "Integral (AWD / 4x4)", "Las 4 ruedas empujan: lodo, arena, lluvia y terracería."]] },
   { id: "equipo", tipo: "varios", titulo: "¿Qué no le puede faltar?", ayuda: "Solo marca lo que de verdad no negocias: cada cosa quita carros. Si la marca no publica si lo trae, sale como \"por confirmar\".",
     opciones: [["carplay", "Apple CarPlay", "Tu iPhone en la pantalla."], ["android_auto", "Android Auto", "Tu Android en la pantalla."], ["camara", "Cámara de reversa", "Para estacionarte."],
       ["frenado_emergencia", "Frenado de emergencia", "Frena solo si detecta un choque."], ["punto_ciego", "Alerta de punto ciego", "Te avisa si alguien viene a tu lado."],
       ["crucero_adaptativo", "Crucero adaptativo", "Acelera y frena solo en carretera."], ["quemacocos", "Quemacocos o techo solar", ""], ["piel", "Asientos de piel", "O piel sintética."], ["pantalla10", 'Pantalla de 10" o más', ""]] },
-  { id: "prioridad", tipo: "varios", max: 3, ordenada: true, titulo: "Si tuvieras que escoger, ¿qué pesa más?", ayuda: "Elige hasta 3, en orden: la primera que toques pesa más.",
+  { id: "prioridad", tipo: "varios", max: 3, ordenada: true, titulo: "Si tuvieras que escoger, ¿qué pesa más?", ayuda: "Elige hasta 3, en orden: la primera que toques pesa más. Esto pesa más que todo lo demás en tu top.",
     opciones: [["precio", "Que sea barato", ""], ["consumo", "Que gaste poca gasolina", ""], ["seguridad", "Seguridad", "Frenado de emergencia, cámara, punto ciego y crucero."], ["espacio", "Cajuela grande", ""],
       ["potencia", "Potencia", ""], ["aceleracion", "Aceleración", "Solo cuenta en carros que publican su 0 a 100."], ["equipo", "Tecnología y equipo", "CarPlay, Android Auto y quemacocos."],
       ["pasajeros", "Que quepan muchos", "Más asientos."], ["compacto", "Fácil de estacionar", "Que sea corto."]] },
@@ -269,11 +290,10 @@ function cumple(v, r) {
   else if (r.pasajeros && Number(r.pasajeros) >= 6 && num(v.pasajeros) == null && !["SUV", "Van"].includes(valor(v.carroceria)))
     no.push(`Es ${valor(v.carroceria) || "un carro"} y no dice que lleve ${r.pasajeros === "8" ? "8 o más" : "6 o 7"} personas.`);
   else if (r.pasajeros && Number(r.pasajeros) > 2) revisa(num(v.pasajeros) >= Number(r.pasajeros), num(v.pasajeros) == null, `Es para ${num(v.pasajeros)} personas.`, "La marca no publica para cuántas personas es.");
-  // Lo que vas a mover para tu trabajo decide la forma, si no la escogiste tú.
-  if (r.carga?.length && !exige("tipo")) {
-    const ok = new Set(r.carga.flatMap(c => FORMAS_CARGA[c] || []));
-    revisa(ok.has(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}; para lo que vas a mover no sirve.`, "La marca no dice el tipo de carrocería.");
-  }
+  // Tu vida decide qué formas de carro te sirven, si no escogiste tú la forma.
+  if (!exige("tipo")) for (const [formas, motivo] of formasQueSirven(r))
+    revisa(formas.includes(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}: ${motivo}`, "La marca no dice el tipo de carrocería.");
+  if ((r.caminos || []).includes("4x4")) revisa(familiaTraccion(v) === "Integral", !familiaTraccion(v), "No tiene tracción integral ni 4x4, y para brechas difíciles la ocupas.", "La marca no dice la tracción.");
   if (exige("transmision")) revisa(r.transmision.includes(familiaTransmision(v)), esND(v.transmision), `Es ${familiaTransmision(v)?.toLowerCase()}.`, "La marca no dice la transmisión.");
   if (exige("traccion")) revisa(r.traccion.includes(familiaTraccion(v)), !familiaTraccion(v), `Tracción ${familiaTraccion(v)?.toLowerCase()}.`, "La marca no dice la tracción.");
   for (const d of r.deportivo || []) {
@@ -295,7 +315,17 @@ function cumple(v, r) {
   return { estado: "si", razones: [], avisos };
 }
 
-const FORMAS_CARGA = { chica: ["Sedán", "Hatchback", "SUV", "Pickup", "Van"], pesada: ["Pickup"], volumen: ["Van"], personal: ["Van", "SUV"] };
+// [formas que sirven, por qué]. Un carro tiene que cumplir con todas.
+function formasQueSirven(r) {
+  const out = [], caminos = r.caminos || [], carga = r.carga || [];
+  if (caminos.includes("terraceria") || caminos.includes("4x4")) out.push([["SUV", "Pickup"], "para terracería seguido o brechas solo sirven SUVs y pickups."]);
+  if (carga.includes("pesada") && carga.includes("volumen")) out.push([["Pickup", "Van"], "para carga pesada y paquetería sirven pickups y vans."]);
+  else if (carga.includes("pesada")) out.push([["Pickup"], "para carga pesada ocupas una pickup."]);
+  else if (carga.includes("volumen")) out.push([["Van", "Pickup"], "para mucha mercancía ocupas una van o una pickup."]);
+  if (pideAtras(r) && ATRAS_ADULTOS.includes(r.atras)) out.push([["Sedán", "Hatchback", "SUV", "Pickup", "Van"], r.atras === "silla" ? "con 2 puertas es muy difícil subir a niños con silla." : "atrás no caben bien los adultos."]);
+  if ((r.uso || []).includes("plataformas")) out.push([["Sedán", "Hatchback", "SUV", "Van"], "para plataformas lo normal es un carro de 4 puertas con cajuela cerrada."]);
+  return out;
+}
 
 // ---------- 8. Puntaje para ordenar el top ----------
 // Cada criterio compara al carro contra los demás que cumplen: 100 = el mejor, 0 = el peor.
@@ -331,28 +361,50 @@ const CRITERIOS = {
     mostrar: (n, v) => (n >= 1 ? "justo los lugares que ocupas" : n > 0 ? "más lugares de los que ocupas" : "le faltan lugares") },
   alto: { texto: "altura para caminos malos", sinLugar: true, mejor: "mayor", leer: v => ({ SUV: 1, Pickup: 1, Van: 0.4 })[valor(v.carroceria)] ?? (esND(v.carroceria) ? null : 0),
     mostrar: n => (n >= 1 ? "SUV o pickup, más alta del piso" : "va más pegado al piso") },
+  // 4x4 de verdad (la marca lo anuncia como 4x4 o 4WD) gana a la tracción integral de una SUV de ciudad.
+  todoterreno: { texto: "4x4", sinLugar: true, mejor: "mayor", leer: v => { const f = familiaTraccion(v); if (!f) return null; return f !== "Integral" ? 0 : /4x4|4wd/i.test(valor(v.traccion)) ? 1 : 0.4; },
+    mostrar: n => (n >= 1 ? "la marca lo anuncia como 4x4" : n > 0 ? "tracción integral, no 4x4" : "sin tracción integral") },
+  extra: { texto: "lugares para cuando llevas a más", sinLugar: true, mejor: "mayor", leer: (v, r) => (num(v.pasajeros) == null ? null : num(v.pasajeros) >= Number(r.ocasional) ? 1 : 0),
+    mostrar: n => (n ? "le caben los que llevas de vez en cuando" : "no le caben los que llevas de vez en cuando") },
+  puertas: { texto: "4 puertas", sinLugar: true, mejor: "mayor", leer: v => (esND(v.carroceria) ? null : ["Coupé", "Convertible"].includes(valor(v.carroceria)) ? 0 : 1),
+    mostrar: n => (n ? "fácil subir atrás" : "2 puertas: difícil subir atrás") },
   vmax: { texto: "velocidad máxima", mejor: "mayor", leer: v => num(v.velocidad_max_kmh), mostrar: n => n + " km/h de velocidad máxima" },
 };
 // Qué criterios suma cada uso (pesan menos que tus prioridades).
 const USOS = {
   ciudad: ["consumo_ciudad", "compacto"], carretera: ["consumo_carretera", "seguridad"], familia: ["pasajeros_justo", "espacio", "seguridad"],
-  primero: ["precio", "consumo", "seguridad"], trabajo: ["espacio"], plataformas: ["consumo", "precio", "espacio"], terraceria: ["integral", "alto"], diversion: ["peso_potencia", "potencia", "aceleracion"], pista: ["potencia", "peso_potencia", "aceleracion", "vmax"],
+  primero: ["precio", "consumo", "seguridad"], trabajo: ["espacio", "consumo"], plataformas: ["consumo", "precio", "espacio"], pista: ["potencia", "peso_potencia", "aceleracion", "vmax"],
 };
 function pesosCriterios(r) {
   r = soloVisibles(r);
-  const w = {};
-  (r.prioridad || []).forEach((c, i) => { w[c] = (w[c] || 0) + [3, 2, 1][i]; });
-  for (const u of r.uso || []) for (const c of USOS[u] || []) w[c] = (w[c] || 0) + 0.75;
+  const w = {}, suma = (c, n) => { w[c] = (w[c] || 0) + n; };
+  // Tus 3 prioridades pesan más que todo.
+  (r.prioridad || []).forEach((c, i) => suma(c, [3, 2, 1][i]));
+  // Cada uso suma; el más importante (o el único) suma el doble.
+  const usos = r.uso || [], principal = usos.length === 1 ? usos[0] : usos.includes(r.principal) ? r.principal : null;
+  for (const u of usos) for (const c of USOS[u] || []) suma(c, u === principal ? 1.5 : 0.75);
   // Si manejas mucho, pesa más que gaste poco.
   const extra = { 200: 0.5, 450: 1, 800: 1.5 }[r.km];
-  if (extra) w.consumo = (w.consumo || 0) + extra;
-  // Terracería: la tracción integral pesa más que cualquier otro uso.
-  if ((r.uso || []).includes("terraceria")) w.integral = (w.integral || 0) + 1.5;
-  // Si buscas manejo deportivo, pesa mucho que la forma sea de deportivo (que no gane una SUV solo por potente).
-  if ((r.uso || []).some(u => u === "diversion" || u === "pista")) w.forma = (w.forma || 0) + 3;
+  if (extra) suma("consumo", extra);
+  const caminos = r.caminos || [], carga = r.carga || [];
+  if (caminos.includes("baches")) suma("alto", 1);
+  if (caminos.includes("terraceria_ligera")) { suma("integral", 1.5); suma("alto", 1); }
+  if (caminos.includes("terraceria")) { suma("integral", 3); suma("todoterreno", 1); }
+  if (caminos.includes("4x4")) suma("todoterreno", 3);
+  if (carga.some(c => ["maletas", "deportes", "chica"].includes(c))) suma("espacio", 1.5);
+  if (r.estacionar === "apretado") suma("compacto", 1.5);
+  if (r.ocasional && r.ocasional !== "no" && Number(r.ocasional) > Number(r.pasajeros || 0)) suma("extra", r.ocasional === "7" ? 2.5 : 1.5);
+  // Si alguien va atrás seguido, mejor 4 puertas.
+  if (pideAtras(r) && r.atras !== "casi_nadie") suma("puertas", 2);
+  if (r.manejo === "economico") suma("consumo", 1.5);
+  if (r.manejo === "fuerza") suma("potencia", 1.5);
+  // Deportivo: pesa mucho que la forma sea de deportivo (que no gane una SUV solo por potente).
+  if (r.manejo === "deportivo") { suma("potencia", 1); suma("aceleracion", 1); suma("peso_potencia", 1); suma("forma", 3); }
+  if (usos.includes("pista")) suma("forma", 3);
   // Lo que marcaste como «lo prefiero, pero no descarto»: suma puntos al que lo cumple.
   for (const id of ["tipo", "transmision", "combustible", "traccion"]) if (r.flex?.[id] && r[id]?.length) w["pref_" + id] = 2.5;
-  if (!Object.keys(w).length) w.precio = 1;
+  // Sin límite de precio, el precio cuenta poquito: entre dos carros que te sirven igual, sube el que cuesta menos.
+  if (!r.presupuesto && !w.precio) suma("precio", Object.keys(w).length ? 0.75 : 1);
   return w;
 }
 // Devuelve [{ v, puntos (0-100), detalle: [{ criterio, peso, valor, lugar, de }], faltan: [...] }] ordenado.

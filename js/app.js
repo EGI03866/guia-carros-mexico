@@ -40,6 +40,11 @@
   if (R.deportivo?.includes("manual") && !R.transmision?.length) R.transmision = ["Manual"];
   if (R.deportivo?.includes("trasera") && !R.traccion?.length) R.traccion = ["Trasera"];
   delete R.deportivo; // esa pregunta ya no existe: potencia y aceleración van en «qué pesa más»
+  // «Terracería» y «Disfrutar al manejar» salieron de los usos: ahora van en «por dónde manejas» y «cómo se sienta».
+  if (R.uso?.includes("terraceria") && !R.caminos?.length) R.caminos = ["terraceria_ligera"];
+  if (R.uso?.includes("diversion") && !R.manejo) R.manejo = "deportivo";
+  if (R.uso) R.uso = R.uso.filter(u => USOS_TEXTO.some(([k]) => k === u));
+  if (R.carga) R.carga = R.carga.filter(c => c !== "personal");
   R.flex = R.flex || {};
   for (const q of PREGUNTAS) if (q.opciones && Array.isArray(R[q.id])) { const ok = new Set(q.opciones.map(o => o[0])); R[q.id] = R[q.id].filter(x => ok.has(x)); }
   R.pago = R.pago || { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 };
@@ -213,7 +218,7 @@
 
   // ---------- Cuestionario ----------
   const visibles = () => PREGUNTAS.filter(q => !q.mostrarSi || q.mostrarSi(R));
-  const opciones = q => opcionesDeDatos(q.id, VENTA) || q.opciones.map(([v, t, d]) => [v, t, null, d]);
+  const opciones = q => opcionesDeDatos(q.id, VENTA) || (q.opcionesDe ? q.opcionesDe(R) : q.opciones).map(([v, t, d]) => [v, t, null, d]);
   const TASA_PAGO = 13;
   const alcance = p => Math.floor((p.enganche + prestamoMaximo(p.mensual, TASA_PAGO, p.plazo, true)) / 1000) * 1000;
   function textoRespuesta(q) {
@@ -236,7 +241,7 @@
   // Cuántos modelos quedarían si eliges esa opción (con lo demás que ya contestaste).
   // En «qué no le puede faltar» y «deportivo» se suman requisitos; en las demás, la opción sola.
   const SE_SUMAN = new Set(["equipo"]);
-  const CON_CONTEO = new Set(["pasajeros", "carga", "cargador", "transmision", "traccion", "equipo"]);
+  const CON_CONTEO = new Set(["pasajeros", "atras", "caminos", "carga", "cargador", "transmision", "traccion", "equipo"]);
   function modelosSi(q, x) {
     // Se cuenta como si fuera obligatorio, para que se vea cuánto pesa cada opción.
     const r = { ...R, flex: { ...R.flex, [q.id]: false }, [q.id]: q.tipo === "uno" ? x : SE_SUMAN.has(q.id) ? [...new Set([...(R[q.id] || []), x])] : [x] };
