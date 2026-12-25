@@ -12394,8 +12394,8 @@
     "fuente": "chevrolet-aveo-hb-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12561,8 +12561,8 @@
     "fuente": "chevrolet-aveo-hb-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12728,8 +12728,8 @@
     "fuente": "chevrolet-aveo-hb-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12895,8 +12895,8 @@
     "fuente": "chevrolet-aveo-hb-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
