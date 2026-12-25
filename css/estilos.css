@@ -717,3 +717,8 @@ details.bloque .fuente-pie { padding: 4px 0 16px; }
 .sk-linea.corta { width: 58%; }
 .sk-boton { height: 48px; border-radius: 999px; margin-top: 8px; }
 @keyframes sk { to { background-position: -200% 0; } }
+
+/* El detalle que escribes con tus palabras. 16px o más: así el iPhone no hace zoom al escribir. */
+.caja-detalle { display: block; width: 100%; box-sizing: border-box; border: 1px solid var(--linea-fuerte); border-radius: var(--radio); padding: 12px; background: var(--fondo); color: inherit; font: inherit; font-size: 17px; line-height: 1.4; resize: vertical; min-height: 110px; }
+.caja-detalle:focus { outline: 2px solid currentColor; outline-offset: 1px; }
+#entendimos .nota { margin-top: 10px; }

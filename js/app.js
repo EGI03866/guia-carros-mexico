@@ -45,6 +45,10 @@
   if (R.uso?.includes("diversion") && !R.manejo) R.manejo = "deportivo";
   if (R.uso) R.uso = R.uso.filter(u => USOS_TEXTO.some(([k]) => k === u));
   if (R.carga) R.carga = R.carga.filter(c => c !== "personal");
+  // «Qué no le puede faltar» se quitó: lo que habías marcado pasa a «algún detalle que te importe».
+  const VIEJO_EQUIPO = { carplay: "CarPlay", android_auto: "Android Auto", camara: "cámara de reversa", frenado_emergencia: "frenado de emergencia", punto_ciego: "punto ciego", crucero_adaptativo: "crucero adaptativo", quemacocos: "quemacocos", piel: "asientos de piel", pantalla10: "pantalla grande" };
+  if (R.equipo?.length && !R.detalle) R.detalle = "Que tenga " + R.equipo.map(e => VIEJO_EQUIPO[e] || e).join(", ");
+  delete R.equipo;
   R.flex = R.flex || {};
   for (const q of PREGUNTAS) if (q.opciones && Array.isArray(R[q.id])) { const ok = new Set(q.opciones.map(o => o[0])); R[q.id] = R[q.id].filter(x => ok.has(x)); }
   R.pago = R.pago || { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 };
@@ -224,6 +228,7 @@
   function textoRespuesta(q) {
     const r = R[q.id];
     if (q.id === "presupuesto") return R.pago.modo === "credito" ? `A crédito: ${pesos(R.pago.enganche)} de enganche y ${pesos(R.pago.mensual)} al mes (hasta ${pesos(r)})` : r ? "De contado, hasta " + pesos(r) : "Sin límite";
+    if (q.tipo === "texto") return r?.trim() ? `«${r.trim()}»` : "Nada en especial";
     if (r == null || (Array.isArray(r) && !r.length) || r === "") return "Me da igual";
     const nombre = Object.fromEntries(opciones(q).map(([v, t]) => [v, t]));
     if (q.ordenada) return r.map((x, i) => `${i + 1}. ${nombre[x]}`).join(", ");
@@ -240,8 +245,8 @@
 
   // Cuántos modelos quedarían si eliges esa opción (con lo demás que ya contestaste).
   // En «qué no le puede faltar» y «deportivo» se suman requisitos; en las demás, la opción sola.
-  const SE_SUMAN = new Set(["equipo"]);
-  const CON_CONTEO = new Set(["pasajeros", "atras", "caminos", "carga", "cargador", "transmision", "traccion", "equipo"]);
+  const SE_SUMAN = new Set();
+  const CON_CONTEO = new Set(["pasajeros", "atras", "caminos", "carga", "cargador", "transmision", "traccion"]);
   function modelosSi(q, x) {
     // Se cuenta como si fuera obligatorio, para que se vea cuánto pesa cada opción.
     const r = { ...R, flex: { ...R.flex, [q.id]: false }, [q.id]: q.tipo === "uno" ? x : SE_SUMAN.has(q.id) ? [...new Set([...(R[q.id] || []), x])] : [x] };
@@ -252,6 +257,14 @@
   const textoModelos = n => (n === 0 ? "ninguno" : n + (n === 1 ? " modelo" : " modelos"));
   const masBarato = () => VENTA.filter(v => num(v.precio_lista_mxn) != null && cumple(v, { ...R, presupuesto: null }).estado === "si").sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn))[0];
   const notaBarato = b => b && num(b.precio_lista_mxn) > R.presupuesto ? `No te alcanza para ninguno: el más barato que cumple con todo (${nombreVersion(b)}) cuesta ${pesos(num(b.precio_lista_mxn))}. Sube el enganche, la mensualidad o el plazo.` : "";
+  // Lo que entendimos del detalle que escribiste.
+  function entendimos(texto) {
+    if (!String(texto || "").trim()) return "";
+    const ds = leerDetalle(texto);
+    return ds.length
+      ? `<p class="nota"><b>Entendimos:</b> ${ds.map(d => esc(d.quiere ? d.nombre : "sin " + d.nombre.toLowerCase())).join(", ")}. Eso sube en tu top a los carros que lo cumplen.</p>`
+      : `<p class="nota">No encontramos nada de esto en las fichas de las marcas. Te lo recordamos en tu top para que lo preguntes en la agencia.</p>`;
+  }
   function pantallaPregunta(n) {
     const qs = visibles();
     n = Math.min(Math.max(1, n), qs.length);
@@ -296,12 +309,15 @@
         <p class="nota">${porConfirmar ? "Ninguna versión cumple todo seguro; la barra usa las que están por confirmar. " : ""}El más barato que ${porConfirmar ? "podría cumplir" : "cumple con todo"} es el ${esc(nombreVersion(barato))}, de ${pesos(num(barato.precio_lista_mxn))}. Desde ${pesos(tope)} entran todos.</p>
         ${simular}`;
       }
+    } else if (q.tipo === "texto") {
+      cuerpo = `<textarea id="detalle" class="caja-detalle" rows="4" maxlength="300" placeholder="${esc(q.ejemplo || "")}">${esc(R[q.id] || "")}</textarea>
+        <div id="entendimos" aria-live="polite">${entendimos(R[q.id])}</div>`;
     } else {
       const ops = opciones(q);
       const marcado = x => (q.tipo === "uno" ? R[q.id] === x : (R[q.id] || []).includes(x));
       const input = q.tipo === "uno" ? "radio" : "checkbox";
       cuerpo = `<div class="opciones${ops.some(o => o[3]) ? " con-texto" : ""}">
-        ${q.tipo === "uno" ? `<label class="opcion" data-marca="✓"><input type="radio" name="${q.id}" value="" ${!R[q.id] ? "checked" : ""}> Me da igual</label>` : ""}
+        ${q.tipo === "uno" && !q.sinIgual ? `<label class="opcion" data-marca="✓"><input type="radio" name="${q.id}" value="" ${!R[q.id] ? "checked" : ""}> Me da igual</label>` : ""}
         ${ops.map(([v, t, c, d], i) => {
           const cm = CON_CONTEO.has(q.id) ? modelosSi(q, v) : null;
           const orden = q.ordenada ? (R[q.id] || []).indexOf(v) + 1 : 0;
@@ -317,7 +333,7 @@
       </div>` : ""}`;
     }
     const ultima = n === qs.length;
-    const contestada = q.tipo === "pago" ? true : Array.isArray(R[q.id]) ? R[q.id].length : !!R[q.id];
+    const contestada = q.tipo === "pago" ? true : q.tipo === "texto" ? !!R[q.id]?.trim() : Array.isArray(R[q.id]) ? R[q.id].length : !!R[q.id];
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="seccion">
         <div class="paso-info"><span>Pregunta ${n} de ${qs.length}</span><a href="#/resumen">Ver respuestas</a></div>
@@ -360,6 +376,9 @@
         const n = Number(t.value);
         R.presupuesto = n >= tope ? null : n;
         $("#cifra").textContent = R.presupuesto ? pesos(n) : "Sin límite";
+      } else if (q.tipo === "texto") {
+        R[q.id] = t.value;
+        $("#entendimos").innerHTML = entendimos(t.value);
       } else if (t.name === "flex") {
         R.flex[q.id] = !!t.value;
       } else if (q.tipo === "uno") {
@@ -376,7 +395,7 @@
       guardarR();
       $("#conteo").innerHTML = conteo();
       if (CON_CONTEO.has(q.id)) opciones(q).forEach(([v], i) => { const e = $("#cm-" + i); if (e) e.textContent = textoModelos(modelosSi(q, v)); });
-      const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!R[q.id];
+      const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!String(R[q.id] || "").trim();
       if (!ultima) $("#siguiente").textContent = ok ? "Siguiente" : "Saltar";
     }
   }
@@ -573,7 +592,7 @@
       <div class="encabezado">
         <h1>${top.length ? (contesto ? `Encontramos ${top.length} ${top.length === 1 ? "modelo" : "modelos"} para ti` : "Todos los carros") : "Ningún carro cumple todo"}</h1>
         ${contesto
-          ? `<p>Ordenados por lo que más te importa: ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p><p><a href="#/resumen">Ver o cambiar tus respuestas</a></p>`
+          ? `<p>Ordenados por lo que más te importa: ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p>${R.detalle?.trim() ? `<p class="nota">Lo que escribiste: «${esc(R.detalle.trim())}». ${leerDetalle(R.detalle).length ? "Lo que viene en las fichas ya cuenta en el orden; lo demás pregúntalo en la agencia." : "No viene en las fichas de las marcas: pregúntalo en la agencia."}</p>` : ""}<p><a href="#/resumen">Ver o cambiar tus respuestas</a></p>`
           : `<p>Aún no contestas las preguntas, así que están todos.</p><p><a class="boton principal" href="#/preguntas/1">Encontrar mi carro</a></p>`}
       </div>
       ${top.length || porConfirmar.length ? selectorOrden(["", contesto ? "Lo que más te importa" : "Recomendado"], orden ? orden[0] : "") : ""}

@@ -11893,8 +11893,8 @@
     "fuente": "chevrolet-aveo-sedan-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12060,8 +12060,8 @@
     "fuente": "chevrolet-aveo-sedan-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -12227,8 +12227,8 @@
     "fuente": "chevrolet-aveo-sedan-ficha-2026"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "chevrolet-aveo-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -68184,8 +68184,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-web"
    },
    "carroceria": {
     "valor": "Convertible",
@@ -68731,8 +68731,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-web"
    },
    "carroceria": {
     "valor": "Convertible",
@@ -68912,8 +68912,8 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4,
+    "fuente": "ford-mustang-2026-web"
    },
    "carroceria": {
     "valor": "Convertible",
@@ -76474,8 +76474,8 @@
     "fuente": "kia-k3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-sedan-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -76648,8 +76648,8 @@
     "fuente": "kia-k3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-sedan-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -76822,8 +76822,8 @@
     "fuente": "kia-k3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-sedan-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -76998,8 +76998,8 @@
     "fuente": "kia-k3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-sedan-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -77174,8 +77174,8 @@
     "fuente": "kia-k3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-sedan-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -77350,8 +77350,8 @@
     "fuente": "kia-k3-sedan-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-sedan-web"
    },
    "carroceria": {
     "valor": "Sedán",
@@ -77527,8 +77527,8 @@
     "fuente": "kia-k3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-hb-web"
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -77697,8 +77697,8 @@
     "fuente": "kia-k3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-hb-web"
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -77867,8 +77867,8 @@
     "fuente": "kia-k3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-hb-web"
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -78041,8 +78041,8 @@
     "fuente": "kia-k3-hb-ficha-2027"
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "kia-k3-hb-web"
    },
    "carroceria": {
     "valor": "Hatchback",
@@ -78199,8 +78199,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -78374,8 +78374,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -78549,8 +78549,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -78724,8 +78724,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -78899,8 +78899,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -79077,8 +79077,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -79256,8 +79256,8 @@
     "fuente": "kia-k4-sedan-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-sedan-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -79438,8 +79438,8 @@
     "fuente": "kia-k4-hb-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -79616,8 +79616,8 @@
     "fuente": "kia-k4-hb-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
@@ -79795,8 +79795,8 @@
     "fuente": "kia-k4-hb-ficha-2027"
    },
    "traccion": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": "Delantera",
+    "fuente": "kia-k4-hb-web"
    },
    "aceleracion_0_100_s": {
     "valor": "N/D",
