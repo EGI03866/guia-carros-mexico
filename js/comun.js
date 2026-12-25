@@ -239,55 +239,178 @@ const PREGUNTAS = [
     opciones: [["precio", "Que sea barato", ""], ["consumo", "Que gaste poca gasolina", ""], ["seguridad", "Seguridad", "Frenado de emergencia, cámara, punto ciego y crucero."], ["espacio", "Cajuela grande", ""],
       ["potencia", "Potencia", ""], ["aceleracion", "Aceleración", "Solo cuenta en carros que publican su 0 a 100."], ["equipo", "Tecnología y equipo", "CarPlay, Android Auto y quemacocos."],
       ["pasajeros", "Que quepan muchos", "Más asientos."], ["compacto", "Fácil de estacionar", "Que sea corto."]] },
-  { id: "detalle", tipo: "texto", titulo: "¿Hay algún detalle que te importe mucho?", ayuda: "Escríbelo como lo dirías. Lo que podamos revisar con los datos de las marcas sube en tu top a los carros que lo tienen. Lo demás te lo recordamos para que lo preguntes en la agencia.",
-    ejemplo: "Ej.: que tenga CarPlay y quemacocos, que no sea diésel, cajuela grande para la carriola" },
+  { id: "detalle", tipo: "texto", titulo: "¿Hay algún detalle que te importe mucho?", ayuda: "Escríbelo como lo dirías, con tus palabras. Entendemos más de 1,500 palabras y frases: «que haga drift», «cajuela enorme para la carriola», «una troca que no sea diésel», «que no sea tragona». Lo que viene en las fichas sube en tu top a los carros que lo tienen; lo demás te lo recordamos para la agencia.",
+    ejemplo: "Ej.: que sea rápida pero que no sea tragona, con CarPlay y cajuela grande" },
   { id: "marca", tipo: "varios", titulo: "¿Solo te interesan ciertas marcas?", ayuda: "Si no marcas ninguna, entran todas. Si marcas alguna, solo salen esas." },
   // El dinero va al final: así arranca en el carro más barato que cumple con todo lo demás.
   { id: "presupuesto", tipo: "pago", titulo: "¿Cómo lo vas a pagar?", ayuda: "De contado pones lo máximo que quieres gastar. A crédito pones tu enganche y la mensualidad que puedes pagar, y calculamos hasta cuánto te alcanza." },
 ];
 
 // ---------- El detalle que escribes con tus palabras ----------
-// Cada detalle: [clave, cómo se escribe, nombre, qué tiene el carro (1 sí, 0 no, null sin dato)].
+// Un vocabulario por ideas: cada idea junta sinónimos, palabras del norte, palabras en inglés que se usan
+// en México y faltas comunes. Cada idea hace una de estas cosas (o varias):
+//   r: busca carros que lo tienen (rasgo: 1 sí, 0 no, null la marca no lo publica). Con varios, basta uno.
+//   c: sube criterios del top (cajuela, rendimiento, potencia...), con su peso.
+//   inv: la palabra dice lo contrario («tragón» es lo opuesto a «que gaste poco»).
+//   nm: no viene en las fichas de las marcas (color, comodidad, confiabilidad): se recuerda para la agencia.
+const RASGOS = {
+  carplay: v => siNo(v.carplay), android_auto: v => siNo(v.android_auto), camara: v => siNo(v.camara),
+  frenado: v => siNo(v.frenado_emergencia), punto_ciego: v => siNo(v.punto_ciego), crucero: v => siNo(v.crucero_adaptativo),
+  quemacocos: v => siNo(v.quemacocos), piel: v => (esND(v.vestiduras) ? null : /piel/i.test(valor(v.vestiduras)) ? 1 : 0),
+  pantalla: v => (num(v.pantalla_pulg) == null ? null : num(v.pantalla_pulg) >= 10 ? 1 : 0),
+  manual: v => (esND(v.transmision) ? null : esManual(v) ? 1 : 0), automatico: v => (esND(v.transmision) ? null : esManual(v) ? 0 : 1),
+  integral: v => (familiaTraccion(v) ? (familiaTraccion(v) === "Integral" ? 1 : 0) : null),
+  trasera: v => (familiaTraccion(v) ? (familiaTraccion(v) === "Trasera" ? 1 : 0) : null),
+  delantera: v => (familiaTraccion(v) ? (familiaTraccion(v) === "Delantera" ? 1 : 0) : null),
+  tercera: v => (num(v.pasajeros) == null ? null : num(v.pasajeros) >= 7 ? 1 : 0),
+};
 const siNo = d => (esND(d) ? null : tiene(d) ? 1 : 0);
-const DETALLES = [
-  ["carplay", /car ?play|iphone/, "Apple CarPlay", v => siNo(v.carplay)],
-  ["android_auto", /android/, "Android Auto", v => siNo(v.android_auto)],
-  ["camara", /c[aá]mara|reversa/, "Cámara de reversa", v => siNo(v.camara)],
-  ["frenado_emergencia", /fren(e|a|ado)? (de emergencia|autom[aá]tic|sol[oa])/, "Frenado de emergencia", v => siNo(v.frenado_emergencia)],
-  ["punto_ciego", /punto ciego/, "Alerta de punto ciego", v => siNo(v.punto_ciego)],
-  ["crucero_adaptativo", /crucero|cruise/, "Crucero adaptativo", v => siNo(v.crucero_adaptativo)],
-  ["quemacocos", /quemacocos|techo (solar|panor[aá]mico|corredizo)|sunroof/, "Quemacocos o techo solar", v => siNo(v.quemacocos)],
-  ["piel", /piel|cuero/, "Asientos de piel", v => (esND(v.vestiduras) ? null : /piel/i.test(valor(v.vestiduras)) ? 1 : 0)],
-  ["pantalla", /pantalla (grande|de 1\d)/, 'Pantalla de 10" o más', v => (num(v.pantalla_pulg) == null ? null : num(v.pantalla_pulg) >= 10 ? 1 : 0)],
-  ["manual", /\bmanual|est[aá]ndar|clutch/, "Transmisión manual", v => (esND(v.transmision) ? null : esManual(v) ? 1 : 0)],
-  ["automatico", /autom[aá]tic/, "Transmisión automática", v => (esND(v.transmision) ? null : esManual(v) ? 0 : 1)],
-  ["hibrido", /h[ií]brid/, "Híbrido", v => (esND(v.combustible) ? null : /^H[ií]brido/.test(familiaCombustible(v)) ? 1 : 0)],
-  ["electrico", /el[eé]ctric/, "Eléctrico", v => (esND(v.combustible) ? null : familiaCombustible(v) === "Eléctrico" ? 1 : 0)],
-  ["diesel", /di[eé]sel/, "Diésel", v => (esND(v.combustible) ? null : familiaCombustible(v) === "Diésel" ? 1 : 0)],
-  ["integral", /4x4|awd|4wd|integral|doble tracci[oó]n/, "Tracción integral o 4x4", v => (familiaTraccion(v) ? (familiaTraccion(v) === "Integral" ? 1 : 0) : null)],
-  ["trasera", /tracci[oó]n trasera|rwd/, "Tracción trasera", v => (familiaTraccion(v) ? (familiaTraccion(v) === "Trasera" ? 1 : 0) : null)],
-  ["tercera", /tercera fila|(7|siete|8|ocho) (pasajeros|lugares|asientos|personas)/, "Tercera fila", v => (num(v.pasajeros) == null ? null : num(v.pasajeros) >= 7 ? 1 : 0)],
-  // Estos no son «lo tiene o no»: suben un criterio del top.
-  ["cajuela", /cajuela|maleter|carriola|espacio atr[aá]s/, "Cajuela grande", null, "espacio"],
-  ["consumo", /gast(e|a) poc|rend(imiento|ir)|econ[oó]mic|gasolina barat/, "Que gaste poco", null, "consumo"],
-  ["potencia", /potencia|potente|fuerza|r[aá]pid|acelere|caballos|hp\b/, "Potencia", null, "potencia"],
-  ["seguridad", /seguridad|bolsas de aire|airbag|muy seguro/, "Seguridad", null, "seguridad"],
-  ["compacto", /estacionar|compacto/, "Fácil de estacionar", null, "compacto"],
-  ["barato", /barat|econ[oó]mico de precio|no (muy )?caro|precio/, "Precio bajo", null, "precio"],
+const rasgo = k => RASGOS[k] || (k.startsWith("tipo:") ? v => (esND(v.carroceria) ? null : valor(v.carroceria) === k.slice(5) ? 1 : 0)
+  : k.startsWith("comb:") ? v => (esND(v.combustible) ? null : familiaCombustible(v) === k.slice(5) ? 1 : 0)
+  : k.startsWith("marca:") ? v => (v.marca === k.slice(6) ? 1 : 0) : () => null);
+const IDEAS = [
+  // --- Equipo que viene en las fichas ---
+  ["Apple CarPlay", { r: ["carplay"] }, "carplay|car play|apple carplay|carplei|iphone|ifon|ios|apple|mi iphone|espejear el iphone|duplicar iphone"],
+  ["Android Auto", { r: ["android_auto"] }, "android auto|android|androit|samsung|xiaomi|motorola|pixel|mi android|espejear el celular"],
+  ["Conectar el celular", { r: ["carplay", "android_auto"] }, "conectar el celular|conectar mi celular|conectar el telefono|celular en la pantalla|telefono en la pantalla|espejear|espejeo|duplicar pantalla|waze|google maps|maps|gps|navegador|navegacion|mapas|spotify|musica del celular|mirror link|mirrorlink"],
+  ["Cámara de reversa", { r: ["camara"] }, "camara|camaras|camara de reversa|camara trasera|camara 360|camara de 360|vista 360|vision 360|reversa|retroceso|camara para estacionar|sensor de reversa|sensores de reversa|sensores de estacionamiento|sensores traseros|sensor trasero|sensores|ver atras|ver para atras"],
+  ["Frenado de emergencia", { r: ["frenado"] }, "frenado de emergencia|frenado automatico|freno automatico|frenos automaticos|frena solo|frene solo|que frene solo|aeb|prevencion de choque|precolision|pre colision|alerta de colision|evita choques|evite choques|anticolision|freno de emergencia|pre-collision|pre crash"],
+  ["Alerta de punto ciego", { r: ["punto_ciego"] }, "punto ciego|puntos ciegos|monitor de punto ciego|alerta de punto ciego|alerta lateral|bsm|blis|blind spot|espejos con alerta|luz en el espejo|aviso en los espejos|trafico cruzado|alerta de trafico cruzado"],
+  ["Crucero adaptativo", { r: ["crucero"] }, "crucero|crucero adaptativo|control crucero|control de crucero|cruise|cruise control|acc|piloto automatico|autopiloto|auto piloto|maneje solo|se maneje solo|que se maneje solo|semi autonomo|semiautonomo|autonomo|asistente de manejo|asistencia de manejo|mantenimiento de carril|centrado de carril|mantener carril|stop and go|stop & go|carretera sin cansarme|manejo asistido"],
+  ["Quemacocos o techo solar", { r: ["quemacocos"] }, "quemacocos|quema cocos|quemacoco|kemacocos|techo solar|techo panoramico|panoramico|panoramica|sunroof|sun roof|moonroof|techo de cristal|techo de vidrio|toldo de vidrio|techo corredizo|techo abrible|ver las estrellas|ver el cielo"],
+  ["Asientos de piel", { r: ["piel"] }, "piel|cuero|asientos de piel|vestiduras de piel|interiores de piel|piel sintetica|leather|leatherette|alcantara|gamuza|ecopiel|vinipiel|asientos de cuero"],
+  ['Pantalla de 10" o más', { r: ["pantalla"] }, "pantalla grande|pantallota|pantallon|pantalla de 10|pantalla de 11|pantalla de 12|pantalla de 13|pantalla de 14|pantalla de 15|pantalla enorme|pantallas grandes|dos pantallas|doble pantalla|pantalla doble|tablero digital|cluster digital|pantalla tipo tablet|tablet|tableta|pantalla flotante|pantalla touch|pantalla tactil"],
+  // --- Transmisión ---
+  ["Transmisión manual", { r: ["manual"] }, "manual|estandar|standard|standar|clutch|cloch|clotch|cluch|cloutch|embrague|palanca de cambios|meter cambios|meter los cambios|meter velocidades|caja manual|transmision manual|stick|stick shift|tres pedales|3 pedales|pedal de clutch|de varilla|cambios a mano|punta tacon|punta-tacon|heel toe"],
+  ["Transmisión automática", { r: ["automatico"] }, "automatico|automatica|automaticos|automaticas|sin clutch|sin cloch|sin embrague|cvt|ivt|ecvt|dct|dsg|doble embrague|tiptronic|steptronic|caja automatica|transmision automatica|dos pedales|2 pedales|para el trafico|no meter cambios"],
+  ["Paletas de cambio", { r: ["automatico"], c: { forma: 0.5 } }, "paletas|paletas de cambio|levas|levas al volante|paddle shifters|paddles"],
+  // --- Combustible ---
+  ["Híbrido", { r: ["comb:Híbrido", "comb:Híbrido conectable"], c: { consumo: 1 } }, "hibrido|hibrida|hibridos|hibridas|hev|hybrid|hybrido|ibrido|e-power|epower|e power|mild hybrid|mhev|semi hibrido|semihibrido|microhibrido|e-boxer|eboxer"],
+  ["Híbrido conectable", { r: ["comb:Híbrido conectable"] }, "conectable|enchufable|plug in|plug-in|plugin|phev|hibrido conectable|hibrido enchufable|recargable|que se conecte|que se enchufe"],
+  ["Eléctrico", { r: ["comb:Eléctrico"] }, "electrico|electrica|electricos|electricas|elctrico|eletrico|ev|bev|100% electrico|cien por ciento electrico|cero emisiones|sin gasolina|nada de gasolina|bateria|baterias|enchufar|cargador|cargarlo en casa|cargar en casa|carga rapida|autonomia|kilometros de autonomia|wallbox"],
+  ["Diésel", { r: ["comb:Diésel"] }, "diesel|disel|disiel|diésel|dissel|gasoil|gasoleo|tdi|crdi|turbodiesel|turbo diesel|petrolero"],
+  ["Gasolina", { r: ["comb:Gasolina"] }, "motor de gasolina|a gasolina|de gasolina|gasolinero|naftero|nafta|solo gasolina|gasolina normal|magna|premium de gasolina"],
+  // --- Tracción y caminos ---
+  ["Tracción integral o 4x4", { r: ["integral"], c: { todoterreno: 1 } }, "4x4|4 x 4|4×4|awd|4wd|traccion integral|traccion total|doble traccion|traccion en las 4|traccion en las cuatro|cuatro ruedas|4 ruedas motrices|4matic|quattro|xdrive|4motion|all4|sh-awd|symmetrical awd|e-four|e-4orce|reductora|baja y alta|bloqueo de diferencial|diferencial bloqueable|lockers|4l|4h"],
+  ["Caminos malos", { r: ["integral"], c: { alto: 1.5, todoterreno: 1.5 } }, "todoterreno|todo terreno|off road|offroad|off-road|of road|terraceria|terraseria|teraceria|brecha|brechas|camino de tierra|caminos de tierra|tierra|lodo|lodazal|zoquete|arena|arenal|dunas|duna|desierto|samalayuca|el pinacate|pinacate|nieve|hielo|rancho|ranchos|ejido|ejidos|parcela|sierra|monte|cerro|cerros|montana|montanas|piedras|piedra|rocas|rocoso|rocosa|overland|overlanding|vadear|cruzar rios|rio|arroyo|arroyos|campo|rural|camino rural|camino de rancho|baja 1000|la rumorosa|rumorosa|san felipe|puerto penasco|playa|playas|camping en la playa"],
+  ["Tracción trasera", { r: ["trasera"] }, "traccion trasera|rwd|propulsion|propulsion trasera|traccion atras|empuje atras|empuja de atras|rear wheel drive|tracción trasera"],
+  ["Tracción delantera", { r: ["delantera"] }, "traccion delantera|fwd|front wheel drive|jale de adelante"],
+  ["Derrapar (drift)", { r: ["trasera", "manual"], c: { potencia: 1.5, forma: 1.5, peso_potencia: 1 } }, "drift|drifting|drifteo|driftear|driftar|driftero|derrape|derrapes|derrapar|derrapa|derrapando|derrapadas|trompos|trompo|tromposo|donas|donitas|dona|hacer donas|hacer trompos|burnout|burnouts|quemar llanta|quemar llantas|quemada de llanta|quemadas de llanta|humo de llanta|sobreviraje|sobrevirar|cruzarlo|cruzar el carro|de lado|ir de lado|tandem|touge|tokio drift|tokyo drift|freno de mano|jalar el freno de mano|jdm|initial d"],
+  ["Que sea alto del piso", { c: { alto: 2 } }, "alto|alta|altura|despeje|despeje al piso|altura al piso|levantado|levantada|elevado|elevada|topes|tope|reductores|baches|bache|vados|vado|banquetas|banqueta|ver el camino|ver bien el camino|posicion alta|manejo alto|manejar alto|ir alto|subir y bajar facil|facil de subir|personas mayores|adultos mayores|rodillas|espalda|ver por encima|ver por arriba|no rozar|que no raspe|raspar|rozar abajo"],
+  // --- Forma ---
+  ["Sedán", { r: ["tipo:Sedán"] }, "sedan|sedanes|sedan clasico|carro normal|carro clasico|cajuela separada|tres volumenes|4 puertas con cajuela"],
+  ["Hatchback", { r: ["tipo:Hatchback"] }, "hatchback|hatch|hatchbag|hachback|jachbac|hatchbak|5 puertas|cinco puertas|compacto de 5 puertas|liftback|wagon|guayin|guayín|station wagon|familiar tipo wagon|avant|touring|sportwagen|shooting brake"],
+  ["SUV", { r: ["tipo:SUV"] }, "suv|suvs|camioneta|camionetas|camionetita|camionetota|camioneton|crossover|cross over|crossovers|camioneta mediana|camioneta chica|camioneta grande|todoterreno tipo camioneta|jeepeta|yipeta|sport utility"],
+  ["Pickup", { r: ["tipo:Pickup"] }, "pickup|pick up|pick-up|picop|pikap|troca|trocas|troquita|trocona|troka|trokita|trokas|camioneta de batea|batea|caja de carga|redilas|doble cabina|cabina doble|cabina sencilla|cabina regular|chasis cabina|camioneta de trabajo|trokona|la troca"],
+  ["Van", { r: ["tipo:Van"] }, "van|vans|vanes|minivan|minivans|mini van|combi|kombi|furgoneta|furgon|panel|panelita|microbus|micro|transporte de personal|transporte escolar|vagoneta|camioneta de pasajeros|camioneta familiar grande|camioneta de 15|de 12 pasajeros|de 15 pasajeros"],
+  ["Coupé", { r: ["tipo:Coupé"] }, "coupe|cupe|cupé|coupé|dos puertas|2 puertas|de dos puertas|deportivo de dos puertas|fastback|gran coupe"],
+  ["Convertible", { r: ["tipo:Convertible"] }, "convertible|convertibles|descapotable|descapotado|cabrio|cabriolet|roadster|sin techo|techo de lona|techo suave|capota|spider|spyder|targa|al aire libre|aire en la cara|sentir el aire|sentir el viento|quitar el techo|techo que se quite|soft top|hard top"],
+  // --- Gente ---
+  ["Tercera fila", { r: ["tercera"], c: { pasajeros: 1.5 } }, "tercera fila|3 filas|tres filas|tercer fila|7 pasajeros|7 lugares|7 asientos|siete pasajeros|siete lugares|siete asientos|8 pasajeros|8 lugares|ocho pasajeros|ocho lugares|9 pasajeros|nueve pasajeros|familia grande|familia numerosa|muchos hijos|3 hijos|tres hijos|4 hijos|cuatro hijos|5 hijos|cinco hijos|suegros|abuelos|abuela|abuelo|nietos|sobrinos|primos|carpool|equipo de futbol|mucha gente|muchas personas|toda la familia|la familia completa|la bola|la palomilla|todos mis amigos|mis cuates|los compas|la raza"],
+  ["Niños chicos", { c: { seguridad: 1.5, espacio: 1, puertas: 1 } }, "hijos chicos|ninos chicos|ninas chicas|hijos pequenos|ninos pequenos|bebe|bebes|bebé|recien nacido|recien nacida|silla de bebe|sillas de bebe|silla para bebe|silla de auto|sillita|portabebe|porta bebe|autoasiento|isofix|latch|huevito|carriola y silla|mi hija|mi hijo|mis hijos|mis ninos|los ninos|los chamacos|chamacos|chamaquitos|plebes|plebitos|morros|morritos|chiquillos|escuela de los ninos|llevar a la escuela"],
+  ["Que quepan varios", { c: { pasajeros: 1.5 } }, "pasajeros|personas|lugares|asientos|plazas|familia|familiar|amigos|amigas|compas|cuates|companeros|companeros de trabajo|mi esposa|mi esposo|mi pareja|mi novia|mi novio|mis papas|mi mama|mi papa|espacio atras|asientos de atras|asiento trasero|piernas atras|espacio para las piernas"],
+  // --- Cajuela y carga ---
+  ["Cajuela grande", { c: { espacio: 2 } }, "cajuela|cajuelas|cajuelon|cajuelota|cajuelita|cajuela grande|cajuela amplia|cajuela enorme|cajuela gigante|maletero|maletera|baul|trunk|espacio de carga|espacio|espacioso|espaciosa|amplio|amplia|amplitud|mucho espacio|harto espacio|carriola|carreola|carriolas|carreolas|stroller|maletas|maleta|equipaje|valija|valijas|velices|veliz|mochilas|despensa|mandado|el mandado|super|supermercado|costco|sams|walmart|compras|bolsas del super|hielera|hieleras|cooler|palos de golf|bolsa de golf|golf|bicicleta|bicicletas|bici|bicis|tabla de surf|surf|kayak|equipo de pesca|pesca|cañas de pescar|campismo|acampar|camping|casa de campana|tienda de campana|mascota|mascotas|perro|perros|perrito|perrota|gato|gatos|jaula|transportadora|mudanza|cajas|herramienta|herramientas|caja de herramientas|mercancia|mercaderia|producto|productos|muestras|catalogos|instrumentos|instrumento|bateria musical|guitarra|bajo electrico|teclado|bocinas grandes|equipo de sonido|silla de ruedas|andadera|tanque de oxigeno|cuna|corral|juguetes|panalera|pañalera|cargar cosas|carga|muebles|plantas|garrafones|garrafon|tambos|cartones|paquetes|paqueteria|envios|tianguis|puesto|venta|vender"],
+  // --- Gasto ---
+  ["Que gaste poco", { c: { consumo: 2 } }, "gaste poco|que gaste poco|gasta poco|gastar poco|poco consumo|bajo consumo|consumo|rendimiento|buen rendimiento|rendidor|rendidora|rendidores|rinda|rinde|rindan|que rinda|que rinda la gasolina|ahorrador|ahorradora|ahorrar|ahorro|ahorrar gasolina|ahorre gasolina|economico|economica|economicos|eficiente|eficiencia|km por litro|kilometros por litro|kml|km/l|km x litro|millas por galon|mpg|no gaste|que no gaste|que no gaste mucho|tanque dure|aguante el tanque|que dure el tanque|pocas visitas a la gasolinera|no ir a cada rato a la gasolinera|gasolina cara|uber|didi|indriver|in driver|plataformas|plataforma|taxi|taxista|repartir|reparto|repartidor|rappi|uber eats|didi food|chamba diaria|ir lejos|trayectos largos|vivo lejos|manejo mucho|muchos kilometros|commute|ir y venir"],
+  ["Que no sea tragón", { c: { consumo: 2 }, inv: true }, "tragon|tragona|tragones|gaston|gastona|gastalon|gastador|gastadora|chupa gasolina|chupagasolina|bebe gasolina|bebe mucha gasolina|se toma la gasolina|consume mucho|gasta mucho|gaste mucho|gastelon"],
+  ["Precio bajo", { c: { precio: 2 } }, "barato|barata|baratos|baratas|baratito|baratita|economico de precio|accesible|accesibles|precio bajo|buen precio|bajo precio|no caro|no tan caro|poco dinero|poca lana|poca feria|sin mucha lana|presupuesto|presupuesto ajustado|ajustado|ganga|oferta|ofertas|promocion|mensualidades bajas|mensualidad baja|pagos bajos|pagable|alcanzable|que me alcance|primer carro|primer auto|primer coche|estudiante|universitario|joven|recien graduado|lo mas barato|el mas barato|bueno bonito y barato|bbb"],
+  ["Que no sea caro", { c: { precio: 2 }, inv: true }, "caro|cara|caros|caras|carisimo|carisima|costoso|costosa|muy caro|demasiado caro|salga caro"],
+  // --- Manejo ---
+  ["Potencia", { c: { potencia: 2 } }, "potencia|potente|potentes|poderoso|poderosa|poder|fuerza|fuerte|fuertes|caballos|caballaje|caballos de fuerza|hp|cv|bhp|torque|par motor|jalon|jale|jala|que jale|que jale bien|empuje|motorzote|motorsote|motor grande|motor potente|buen motor|v6|v8|v10|v12|6 cilindros|8 cilindros|seis cilindros|ocho cilindros|turbo|turbos|biturbo|twin turbo|turbocargado|supercargado|supercargador|supercharger|compresor|musculo|muscle|muscle car|bestia|brutal|bravo|bravisimo|nervioso|nerviosa|rugido|ruja|que ruja|ruido de motor|sonido de motor|escape|que suene|que suene bonito|tronido|tronidos|petardeo|rebasar|rebase|rebases|para rebasar|subir cuestas|subidas|cuesta|cuestas|pendientes|subir la rumorosa|remolque|remolcar|jalar remolque|jalar una lancha|arrastre|capacidad de arrastre|lancha|trailer|traila|cuatrimoto|razer|rzr|caballos de verdad"],
+  ["Que no le falte fuerza", { c: { potencia: 2 }, inv: true }, "debil|sin fuerza|sin potencia|le falte fuerza|que le falte|aguado de motor|motor chico|tortuga de motor|se ahogue|se ahoga"],
+  ["Que acelere rápido", { c: { aceleracion: 2, potencia: 1 } }, "rapido|rapida|rapidos|rapidas|rapidisimo|rapidisima|veloz|veloces|velocidad|acelere|acelera|aceleracion|arranque|arrancones|arrancon|arrancar rapido|cuarto de milla|1/4 de milla|0 a 100|cero a cien|0-100|0 a 60|cero a sesenta|pique|picudo|picuda|sale volando|salga rapido|salir rapido|salga disparado|adrenalina|emocion|emocionante|carreras|carrera|competencia|competir|pista|autodromo|track day|trackday|track|circuito|vueltas rapidas|launch control|launch|nitro|rapidez|que corra|que corra mucho|corredor|corrido"],
+  ["Que no sea lento", { c: { aceleracion: 2 }, inv: true }, "lento|lenta|lentos|lentas|lentisimo|tortuga|tortuguita|aguado|aguada|aguadito|tardado|se tarda en acelerar|pesado de arranque"],
+  ["Velocidad máxima", { c: { vmax: 2 } }, "velocidad maxima|velocidad final|velocidad tope|top speed|mas de 200|200 km|220 km|250 km|300 km|autobahn|a fondo|pisarle|pisarle a fondo|llegar a 200|que llegue a 200|vuele en carretera|que vuele"],
+  ["Deportivo", { c: { forma: 1.5, potencia: 1 } }, "deportivo|deportiva|deportivos|deportivas|deporte|sport|sporty|sportivo|bajito|bajita|chaparrito|agresivo|agresiva|aerodinamico|aerodinamica|curvas|curvear|tomar curvas|curvas de montana|manejo divertido|divertido|divertida|divertidos|disfrutar manejar|disfrutar al manejar|gozar manejar|que se sienta|sensaciones|pegado al piso|agarre|buen agarre|estable en curvas|carretera de montana|puerto de montana|tramo|rally|rallie|gt|gti|type r|tipo r|amg|m sport|m power|rs|st|n line|gr|nismo|srt|trd|jcw|john cooper works|cupra|s line|spoiler|aleron|alerones|difusor|rines grandes deportivos|kit deportivo|look deportivo|se vea deportivo|tuning|tunear|modificar|tunearlo"],
+  ["Ligero", { c: { ligereza: 1.5, peso_potencia: 1 } }, "ligero|ligera|ligeros|liviano|liviana|poco peso|que pese poco|ligerito|peso pluma"],
+  ["Fácil de estacionar", { c: { compacto: 2 } }, "estacionar|estacionarse|estacionarlo|estacionamiento|estacionamientos|estacionar facil|facil de estacionar|cochera chica|cochera pequena|cochera angosta|garage chico|garaje chico|calles angostas|calle angosta|callejones|centro de la ciudad|centro|trafico|trafico pesado|tráfico|maniobrar|maniobrable|maniobrabilidad|agil|agilidad|chico|chica|chicos|chiquito|chiquita|chiquitito|pequeno|pequena|pequenos|compacto|compacta|compactos|corto|corta|cortito|cabe en todos lados|que quepa|que quepa en mi cochera|cajon chico|cajones chicos|lugar chico|vueltas cerradas|radio de giro|da vuelta en u|vuelta en u|urbano|urbana|citadino|citadina|ciudad|para la ciudad|minicar|mini carro|carrito"],
+  ["Seguridad", { c: { seguridad: 2 } }, "seguro|segura|seguros|seguridad|muy seguro|bolsas de aire|bolsa de aire|airbag|airbags|bolsas|estrellas|5 estrellas|cinco estrellas|ncap|latin ncap|latinncap|iihs|euro ncap|crash test|prueba de choque|pruebas de choque|frenos|buenos frenos|abs|control de estabilidad|control de traccion|esp|esc|asistencias|asistentes|adas|alertas|sensores de seguridad|que me cuide|que me proteja|proteja|proteccion|resistente|solido|solida|robusto|robusta|fuerte en choques|accidente|accidentes|choque|choques|familia segura|carro seguro|lo mas seguro|anclajes"],
+  ["Tecnología y equipo", { c: { equipo: 2 } }, "tecnologia|tecnologico|tecnologica|equipado|equipada|equipadito|equipamiento|full equipo|full|todo incluido|bien equipado|que traiga de todo|lujo|lujoso|lujosa|lujos|premium|elegante|fino|fina|exclusivo|exclusiva|de lujo|bluetooth|usb|usb-c|cargador inalambrico|carga inalambrica|wifi|wi-fi|hotspot|bocinas|sonido|buen sonido|audio|estereo|bose|harman kardon|harman|jbl|bang olufsen|burmester|meridian|krell|clima|aire acondicionado|clima automatico|clima dual|clima bizona|bizona|tri zona|asientos calefactables|calefaccion|asientos con calefaccion|asientos ventilados|ventilados|asientos electricos|asientos con memoria|memoria|volante calefactable|llave inteligente|sin llave|keyless|push start|boton de encendido|encendido por boton|arranque remoto|encendido remoto|app|aplicacion|aplicacion del carro|cajuela electrica|puerta electrica|portón electrico|luces led|faros led|full led|matrix led|head up|head-up|hud|luz ambiental|iluminacion ambiental|luces de ambiente|polarizado|cristales polarizados|cargadores|enchufes|toma de corriente|refrigerador|hielera integrada|asientos masaje|masaje"],
+  // --- Lo que no viene en las fichas ---
+  ["Comodidad", { nm: true }, "comodo|comoda|comodos|comodidad|confort|confortable|suave|suspension suave|que no brinque|que no rebote|silencioso|silenciosa|silencio|que no se escuche|que no se oiga el motor|aislado|que no truene|que no rechine|viajes largos comodos|asientos comodos|no cansarse|descansado"],
+  ["Confiabilidad", { nm: true }, "confiable|confiables|confiabilidad|que no falle|que no se descomponga|no se descomponga|durable|duradero|duradera|dure mucho|que dure|aguantador|aguantadora|resistente al uso|indestructible|todo terreno de confianza|calidad|buena calidad|bien hecho|bien construido|fiabilidad|fiable"],
+  ["Mantenimiento y refacciones", { nm: true }, "mantenimiento|mantenimiento barato|servicio|servicios|servicio barato|refacciones|refaccion|piezas|partes|taller|talleres|agencia cerca|garantia|garantía|años de garantia|seguro barato|seguro de auto|tenencia|placas|verificacion"],
+  ["Reventa", { nm: true }, "reventa|valor de reventa|que no se devalue|devaluacion|se devalua|venderlo despues|precio de reventa|que conserve su valor"],
+  ["Color", { nm: true }, "color|colores|rojo|roja|blanco|blanca|negro|negra|gris|plata|plateado|azul|azul marino|verde|amarillo|amarilla|naranja|anaranjado|cafe|marron|dorado|dorada|morado|morada|vino|guinda|arena|beige|perla|mate|tornasol|metalico|bicolor|dos tonos|techo negro"],
+  ["Cómo se ve", { nm: true }, "bonito|bonita|bonitos|bonitas|guapo|guapa|bello|bella|hermoso|hermosa|feo|fea|diseno|diseño|estilo|elegancia|que se vea bien|que se vea moderno|moderno|moderna|clasico|retro|vintage|llamativo|llamativa|discreto|discreta|presencia|imponente|que impresione|facha|fachoso|fachosa|bien chulo|chulo|chula|padre|perron|perrona|chido|chida"],
 ];
-// Lee lo que escribiste. «no quiero diésel» o «sin quemacocos» cuentan como que NO lo quieres.
-// Devuelve [{ clave, nombre, quiere, leer, criterio }] y también las marcas que nombraste.
+// Marcas: el nombre y como se le dice.
+const APODOS_MARCA = { "Toyota": "toyota|toyo|yota|tollota", "Chevrolet": "chevrolet|chevy|chevi|chebrolet|chevrolé|chevro", "Ford": "ford|fordcito", "Nissan": "nissan|nisan|nissán|datsun",
+  "Kia": "kia|quia", "Mazda": "mazda|masda", "Lexus": "lexus|lexo", "Mini": "mini cooper|minicooper|mini", "Honda": "honda|jonda", "BMW": "bmw|beemer|bimmer|be eme|bm", "Audi": "audi|audis",
+  "Volkswagen": "volkswagen|volkswaguen|volks|vw|vocho|bocho|wolkswagen", "Jeep": "jeep|yip|jip|jeeps", "Cupra": "cupra|seat", "Infiniti": "infiniti|infinity", "Acura": "acura",
+  "Hyundai": "hyundai|hiundai|hyunday|jiundai|hundai", "Volvo": "volvo|bolvo", "GMC": "gmc|g m c|yukon|sierra gmc", "Lincoln": "lincoln|linkon|lincon", "Cadillac": "cadillac|cadilac|cadi|caddy",
+  "BYD": "byd|bi wai di|biwaidi", "Subaru": "subaru|suba", "Land Rover": "land rover|landrover|range rover|rangerover|range|defender|discovery" };
+for (const [m, w] of Object.entries(APODOS_MARCA)) IDEAS.push([m, { r: ["marca:" + m] }, w]);
+// Palabras que suben o bajan la fuerza de la idea que sigue: «muy rápido», «un poco grande».
+const MAS_FUERTE = /\b(muy|super|súper|bien|bastante|demasiado|mucho|mucha|harto|harta|mega|ultra|re|extremadamente|sumamente|lo mas|bien mucho|todo lo posible|lo mejor|lo maximo|enorme|enormes|gigante|gigantes|grandote|grandota|grandotes|gran|grande|grandes|amplisimo|amplisima|brutal|bestial|demasiada|bastantito)\b/;
+const MAS_SUAVE = /\b(algo de|algo mas|un poco|poquito|medio|mas o menos|ligeramente|no tanto|no muy|un tanto|regular|normalito|tantito)\b/;
+const NIEGA = /\b(no|sin|nada de|nunca|evitar|evita|odio|ni|tampoco|menos)\b/;
+const IGNORA = /\b(no me importa|me da igual|no importa|da igual|no es importante|no me interesa)\b/;
+const RUIDO = /\b(no estoy segur[oa]|no se|no se bien|ni idea|lo que sea)\b/g;
+// Índice: cada palabra o frase (sin acentos) → ideas. Las frases se buscan primero (la más larga gana).
+let INDICE_P = null;
+const indicePalabras = () => INDICE_P || (INDICE_P = (() => {
+  const frases = new Map(), palabras = new Map();
+  IDEAS.forEach((idea, k) => {
+    for (const w0 of idea[2].split("|")) {
+      const w = sinAcentos(w0).replace(/[^a-z0-9%/×+ -]/g, "").trim();
+      if (!w) continue;
+      const m = w.includes(" ") ? frases : palabras;
+      if (!m.has(w)) m.set(w, new Set());
+      m.get(w).add(k);
+    }
+  });
+  return { frases: [...frases.entries()].sort((a, b) => b[0].length - a[0].length), palabras, total: frases.size + palabras.size };
+})());
+function buscarPalabra(t) {
+  const P = indicePalabras().palabras;
+  if (P.has(t)) return P.get(t);
+  // Plurales, femenino y diminutivos: «cajuelas», «rapida», «troquita» ya están; aquí se quitan terminaciones.
+  for (const c of [t.replace(/es$/, ""), t.replace(/s$/, ""), t.replace(/a$/, "o"), t.replace(/(it|cit)[oa]s?$/, "o"), t.replace(/(ot|on)[ae]?s?$/, "a")])
+    if (c !== t && P.has(c)) return P.get(c);
+  // Faltas de ortografía: una letra de diferencia en palabras de 6 o más letras.
+  if (t.length >= 6) for (const [w, ks] of P) if (w.length >= 6 && Math.abs(w.length - t.length) <= 1 && distancia(t, w) <= 1) return ks;
+  return null;
+}
+const CACHE_DETALLE = new Map();
+// Lee lo que escribiste. Devuelve [{ clave, nombre, quiere, leer, crit, fuerza, nm }].
 function leerDetalle(texto) {
+  const llave = String(texto || "");
+  if (CACHE_DETALLE.has(llave)) return CACHE_DETALLE.get(llave);
   const out = [];
-  const t = sinAcentos(texto || "");
-  if (!t.trim()) return out;
-  for (const frase of t.split(/[,.;\n]|\by\b|\bpero\b|\bo\b/)) {
-    const no = /\b(no|sin|nada de|evitar|odio)\b/.test(frase);
-    for (const [clave, re, nombre, leer, criterio] of DETALLES) {
-      const reSin = new RegExp(sinAcentos(re.source), "i");
-      if (reSin.test(frase) && !out.some(x => x.clave === clave)) out.push({ clave, nombre, quiere: !no, leer, criterio });
+  let t = " " + sinAcentos(llave).replace(RUIDO, " ").replace(/[^a-z0-9%/×+\n,.;:!?¿¡ -]/g, " ") + " ";
+  for (const frase of t.split(/[,.;:!?¿¡\n]|\s(?:y|e|pero|aunque|ademas|tambien|o sea|osea|mas sin embargo|sin embargo|o)\s/)) {
+    let f = " " + frase.replace(/\s+/g, " ").trim() + " ";
+    if (f.trim().length < 2) continue;
+    if (IGNORA.test(f)) continue;
+    const fuerza = MAS_FUERTE.test(f) ? 1.5 : MAS_SUAVE.test(f) ? 0.6 : 1;
+    // Dónde está el «no»: solo niega lo que viene después («pickup que no sea diésel»).
+    const mNo = f.match(NIEGA), posNo = mNo ? mNo.index : Infinity;
+    const hallados = [];
+    for (const [w, set] of indicePalabras().frases) {
+      const at = f.indexOf(" " + w + " ");
+      if (at >= 0) { set.forEach(k => hallados.push([k, at])); f = f.slice(0, at) + " " + "·".repeat(w.length) + " " + f.slice(at + w.length + 2); }
+    }
+    let pos = 0;
+    for (const tok of f.split(" ")) {
+      if (tok.length >= 2 && !tok.startsWith("·")) { const s = buscarPalabra(tok); if (s) s.forEach(k => hallados.push([k, pos])); }
+      pos += tok.length + 1;
+    }
+    for (const [k, at] of hallados) {
+      const [nombre, ef] = IDEAS[k];
+      if (out.some(x => x.clave === k)) continue;
+      // El «no» alcanza a lo que le sigue de cerca: «que no sea diésel para ir al rancho» niega el diésel, no el rancho.
+      const niega = at > posNo && at - posNo <= 22;
+      // Lo que pides: «que no sea tragón» = que gaste poco; «sin quemacocos» = que no tenga.
+      const quiere = ef.inv ? niega : !niega;
+      if (ef.inv && !quiere) continue; // «quiero que sea tragón»: no tiene sentido, se ignora
+      out.push({ clave: k, nombre, quiere, fuerza, nm: !!ef.nm, crit: ef.c || null,
+        leer: ef.r ? (v => { const xs = ef.r.map(r => rasgo(r)(v)); return xs.includes(1) ? 1 : xs.every(x => x == null) ? null : 0; }) : null });
     }
   }
+  CACHE_DETALLE.set(llave, out);
+  if (CACHE_DETALLE.size > 50) CACHE_DETALLE.delete(CACHE_DETALLE.keys().next().value);
   return out;
 }
 
@@ -447,7 +570,7 @@ function pesosCriterios(r) {
   // Lo que escribiste con tus palabras pesa casi como una prioridad.
   const ds = leerDetalle(r.detalle);
   if (ds.some(d => d.leer)) suma("detalle", Math.min(6, 2.5 + ds.filter(d => d.leer).length));
-  for (const d of ds) if (d.criterio && d.quiere) suma(d.criterio, 2);
+  for (const d of ds) if (d.crit && d.quiere) for (const [c, n] of Object.entries(d.crit)) suma(c, n * d.fuerza);
   // Lo que marcaste como «lo prefiero, pero no descarto»: suma puntos al que lo cumple.
   for (const id of ["tipo", "transmision", "combustible", "traccion"]) if (r.flex?.[id] && r[id]?.length) w["pref_" + id] = 2.5;
   // Sin límite de precio, el precio cuenta poquito: entre dos carros que te sirven igual, sube el que cuesta menos.

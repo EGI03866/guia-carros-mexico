@@ -731,3 +731,100 @@ span.sin-foto.con-dibujo { display: flex; flex-direction: column; justify-conten
 .sin-foto .pie-dibujo i { font-size: clamp(15px, 4.4vw, 22px); }
 .sin-foto .pie-dibujo small { display: block; font-size: 10.5px; margin-top: 2px; }
 .sin-foto.grande .pie-dibujo small { font-size: 12px; margin-top: 4px; }
+
+/* ---------- Rediseño (dic 2026): menos «app genérica», más como las páginas de las marcas ----------
+   Botones con esquinas casi rectas y texto siempre visible, tarjetas blancas con la foto sobre gris claro,
+   pestañas por tipo, cuántos modelos hay y un solo botón «Filtrar». */
+:root { --radio-boton: 6px; }
+.boton, .opcion.pequena, .buscador input, .selector select, .pestana { border-radius: var(--radio-boton); }
+.boton { font-weight: 600; letter-spacing: 0; }
+.boton.principal svg { margin-right: -4px; }
+.boton.con-icono { gap: 6px; }
+.boton[aria-pressed="true"] { background: var(--texto); color: var(--fondo); border-color: var(--texto); }
+.boton[aria-pressed="true"] svg { fill: currentColor; }
+
+/* Sin foto: gris claro de estudio (como las fotos de las marcas), oscuro de noche */
+span.sin-foto { background: light-dark(linear-gradient(#f4f5f7, #e3e6ea), radial-gradient(120% 100% at 25% 0%, #343943, #121418 70%)); color: var(--texto); }
+span.sin-foto small { color: var(--suave); }
+.sin-foto.grande b { color: var(--acento); }
+.hero span.sin-foto, .ficha-hero span.sin-foto { background: radial-gradient(120% 100% at 25% 0%, #343943, #121418 70%); color: #fff; }
+
+/* Inicio */
+.nota-hero { font-size: 14px; color: #9aa0a8; margin-top: -6px; }
+.menu-tipos { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linea); }
+.menu-tipos li { border-bottom: 1px solid var(--linea); }
+.menu-tipos a { display: grid; grid-template-columns: 96px minmax(0, 1fr) 20px; gap: 14px; align-items: center; padding: 10px 0; min-height: 72px; color: var(--texto); text-decoration: none; }
+.menu-tipos a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.menu-tipos .mini { aspect-ratio: 16 / 10; border-radius: 4px; overflow: hidden; background: light-dark(#eef0f3, #1d2025); display: grid; place-items: center; }
+.menu-tipos .mini img { width: 100%; height: 100%; object-fit: cover; }
+.menu-tipos .mini svg { width: 88%; }
+.menu-tipos b { display: block; font-size: 18px; font-weight: 700; }
+.menu-tipos small { font-size: 14px; color: var(--suave); }
+.menu-tipos > li > a > svg { width: 20px; color: var(--suave); }
+.herramientas-lista a { grid-template-columns: 44px minmax(0, 1fr) 20px; }
+.herramientas-lista .ico { width: 44px; height: 44px; border-radius: 6px; background: var(--tarjeta-2); display: grid; place-items: center; }
+.herramientas-lista .ico svg { width: 22px; height: 22px; }
+.herramientas-lista b { font-size: 17px; }
+
+/* Catálogo: pestañas de tipo */
+.pestanas { display: flex; gap: 6px; overflow-x: auto; margin: 4px -16px 0; padding: 2px 16px 4px; scrollbar-width: none; border-bottom: 1px solid var(--linea); }
+.pestanas::-webkit-scrollbar { display: none; }
+.pestana { flex: none; display: grid; justify-items: start; gap: 0; min-height: 52px; padding: 6px 12px 8px; border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; color: var(--suave); font-weight: 600; font-size: 15px; cursor: pointer; }
+.pestana small { font-size: 12px; font-weight: 500; }
+.pestana[aria-pressed="true"] { color: var(--texto); border-bottom-color: var(--acento); }
+.pestana:hover { color: var(--texto); }
+.barra-filtros { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.barra-filtros #cuenta { margin-right: auto; font-size: 15px; color: var(--suave); }
+.barra-filtros #cuenta b { font-family: var(--titulos); font-stretch: 105%; font-size: 22px; color: var(--texto); margin-right: 4px; }
+.barra-filtros .globo { position: static; margin-left: 2px; }
+.barra-filtros .selector.orden { display: flex; align-items: center; gap: 0; font-size: 0; }
+.barra-filtros .selector.orden select { min-height: 44px; font-size: 14px; padding-block: 6px; width: auto; max-width: 52vw; }
+.activos { display: flex; flex-wrap: wrap; gap: 8px; }
+.activos:empty { display: none; }
+.activo { min-height: 36px; padding: 4px 12px; border-radius: 999px; border: 0; background: var(--texto); color: var(--fondo); font-size: 14px; font-weight: 600; cursor: pointer; }
+.activo span { opacity: .7; margin-left: 4px; }
+.panel-filtros { border: 1px solid var(--linea); border-radius: 8px; padding: 14px 16px; background: var(--tarjeta); }
+.panel-filtros[hidden] { display: none; }
+.panel-filtros .filtros { margin: 0; }
+.panel-filtros .versiones { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
+.pie-filtros { display: flex; gap: 10px; padding-top: 6px; }
+.pie-filtros .boton { flex: 1; }
+.opcion.filtro[aria-pressed="true"] { background: var(--texto); color: var(--fondo); border-color: var(--texto); }
+
+/* Catálogo: tarjeta de cada modelo */
+.grupo-marca { gap: 14px 10px; }
+.grupo-marca h3 { display: flex; align-items: baseline; gap: 10px; font-size: 24px; border-bottom-width: 1px; }
+.grupo-marca h3 small { font: 500 14px/1 Inter, system-ui, sans-serif; color: var(--suave); }
+article.modelo-fila { display: grid; grid-template-rows: auto 1fr; gap: 0; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 8px; overflow: hidden; }
+.modelo-fila .foto { position: relative; display: block; }
+.modelo-fila .mini { border-radius: 0; background: light-dark(#eef0f3, #1d2025); }
+.modelo-fila:hover .mini img { transform: scale(1.03); }
+.etiqueta-tipo { position: absolute; left: 8px; top: 8px; padding: 2px 8px; border-radius: 4px; background: light-dark(#fff, #0c0d10); color: var(--texto) !important; font-size: 12px !important; font-weight: 600; }
+.modelo-fila .info { display: flex; flex-direction: column; gap: 4px; padding: 10px 12px 12px; }
+.modelo-fila .info b { font-size: 16px; font-weight: 800; font-family: var(--titulos); font-stretch: 105%; line-height: 1.15; }
+.modelo-fila .info b a { color: var(--texto); text-decoration: none; }
+.modelo-fila .info b a:hover { text-decoration: underline; }
+.modelo-fila .marca-chica { display: block; font: 600 12px/1.4 Inter, system-ui, sans-serif; color: var(--suave); text-transform: uppercase; letter-spacing: .03em; }
+.pastillas { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
+.modelo-fila .pastilla { font-size: 12px; color: var(--texto); border: 1px solid var(--linea); border-radius: 999px; padding: 1px 8px; }
+.modelo-fila .desde { font-size: 13px; color: var(--suave); margin-top: 4px; }
+.modelo-fila .desde b { font-size: 15px; color: var(--texto); font-family: Inter, system-ui, sans-serif; font-weight: 700; display: inline; }
+.modelo-fila .n-versiones { font-size: 12px; }
+.modelo-fila .dato-orden { font-size: 13px; color: var(--acento); font-weight: 600; }
+.pie-modelo { display: grid; gap: 6px; margin-top: auto; padding-top: 8px; }
+.pie-modelo .ver-mas { width: 100%; min-height: 40px; padding-inline: 8px; }
+.casilla { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0; border: 0; background: none; color: var(--texto); font-size: 14px; cursor: pointer; justify-self: start; }
+.casilla .caja { width: 18px; height: 18px; border: 1.5px solid var(--suave); border-radius: 3px; display: grid; place-items: center; flex: none; }
+.casilla[aria-pressed="true"] .caja { background: var(--texto); border-color: var(--texto); }
+.casilla[aria-pressed="true"] .caja::after { content: ""; width: 9px; height: 5px; border: 2px solid var(--fondo); border-top: 0; border-right: 0; transform: translateY(-1px) rotate(-45deg); }
+@media (min-width: 700px) { .grupo-marca { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .grupo-marca { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Ficha: el botón principal arriba y los otros tres con su nombre */
+.acciones-ficha { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.acciones-ficha .boton.principal { grid-column: 1 / -1; }
+.acciones-ficha .boton.chico { padding-inline: 6px; font-size: 13px; }
+.acciones .boton.chico.con-icono { padding-inline: 12px; }
+.pantalla:has(> #tabsTipo) { gap: 14px; }
+.pantalla:has(> #tabsTipo) > .encabezado { margin-bottom: 6px; }
+.pantalla:has(> #tabsTipo) > #resultados { margin-top: 10px; }
