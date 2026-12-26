@@ -87165,7 +87165,13 @@
    },
    "notas": [
     "La ficha dice que el rendimiento está «por confirmar»."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-serie5-2027.jpg",
+    "autor": "Benespit",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:24_BMW_G60_1.jpg"
+   }
   },
   {
    "id": "bmw-530e-2027",
@@ -87338,7 +87344,13 @@
    },
    "notas": [
     "Híbrido conectable: batería de 19.4 kWh; BMW dice que recorre hasta 94 km solo en eléctrico (norma WLTP)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-serie5-2027.jpg",
+    "autor": "Benespit",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:24_BMW_G60_1.jpg"
+   }
   },
   {
    "id": "bmw-i5-edrive40-2027",
@@ -87508,6 +87520,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-i5-2027.jpg",
+    "autor": "MrWalkr",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_BMW_i5.jpg"
    }
   },
   {
@@ -87679,6 +87697,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-i5-2027.jpg",
+    "autor": "MrWalkr",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_BMW_i5.jpg"
    }
   },
   {
@@ -87852,7 +87876,13 @@
    "notas": [
     "BMW México sigue vendiendo este modelo como año 2026 en su lista de precios.",
     "Híbrido conectable: batería de 17.6 kWh; BMW dice que recorre hasta 71 km solo en eléctrico (norma WLTP)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-serie7-2026.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_7-Series_(G70)_750e_1X7A1895.jpg"
+   }
   },
   {
    "id": "bmw-760i-protection-xdrive-2026",
@@ -88024,7 +88054,13 @@
    "notas": [
     "BMW México sigue vendiendo este modelo como año 2026 en su lista de precios.",
     "Versión blindada."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-serie7-2026.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_7-Series_(G70)_750e_1X7A1895.jpg"
+   }
   },
   {
    "id": "bmw-i7-edrive50-2026",
@@ -88198,7 +88234,13 @@
    },
    "notas": [
     "BMW México sigue vendiendo este modelo como año 2026 en su lista de precios."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-i7-2026.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_BMW_i7_xDrive_60_M_Sport.jpg"
+   }
   },
   {
    "id": "bmw-i7-m70-xdrive-2026",
@@ -88373,7 +88415,13 @@
    },
    "notas": [
     "BMW México sigue vendiendo este modelo como año 2026 en su lista de precios."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-i7-2026.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_BMW_i7_xDrive_60_M_Sport.jpg"
+   }
   },
   {
    "id": "bmw-x1-sdrive18i-2027",
@@ -88539,6 +88587,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x1-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_U11_1X7A6187.jpg"
    }
   },
   {
@@ -88705,6 +88759,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x1-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_U11_1X7A6187.jpg"
    }
   },
   {
@@ -88875,7 +88935,13 @@
    },
    "notas": [
     "Híbrido conectable: batería de 14.2 kWh; BMW dice que recorre hasta 78 km solo en eléctrico (norma WLTP)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-x1-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_U11_1X7A6187.jpg"
+   }
   },
   {
    "id": "bmw-ix1-edrive20-2027",
@@ -89044,6 +89110,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-ix1-2027.jpg",
+    "autor": "Wikisympathisant",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023-04_BMW_iX1_U11_front_view.jpg"
    }
   },
   {
@@ -89210,6 +89282,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x2-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_U10_IMG_8953.jpg"
    }
   },
   {
@@ -89376,6 +89454,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x2-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_U10_IMG_8953.jpg"
    }
   },
   {
@@ -89542,6 +89626,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x2-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_U10_IMG_8953.jpg"
    }
   },
   {
@@ -89711,6 +89801,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-ix2-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_iX2_xDrive30_Auto_Zuerich_2023_1X7A1383.jpg"
    }
   },
   {
@@ -89878,6 +89974,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x3-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_IMG_2276.jpg"
    }
   },
   {
@@ -90045,6 +90147,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x3-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_IMG_2276.jpg"
    }
   },
   {
@@ -90216,7 +90324,13 @@
    },
    "notas": [
     "Híbrido conectable: batería de 19.7 kWh; BMW dice que recorre hasta 81 km solo en eléctrico (norma WLTP)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-x3-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_IMG_2276.jpg"
+   }
   },
   {
    "id": "bmw-x3-m50-xdrive-2027",
@@ -90383,6 +90497,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x3-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G45_20_IMG_2276.jpg"
    }
   },
   {
@@ -90552,6 +90672,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-ix3-2027.jpg",
+    "autor": "Aos.1905",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_iX3_(NA5)_(front_three-quarter_view)_in_Osaka,_Japan.jpg"
    }
   },
   {
@@ -90721,6 +90847,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-ix3-2027.jpg",
+    "autor": "Aos.1905",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_iX3_(NA5)_(front_three-quarter_view)_in_Osaka,_Japan.jpg"
    }
   },
   {
@@ -92569,6 +92701,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x7-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G07_IMG_4977.jpg"
    }
   },
   {
@@ -92736,6 +92874,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x7-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G07_IMG_4977.jpg"
    }
   },
   {
@@ -92902,6 +93046,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/bmw-x7-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G07_IMG_4977.jpg"
    }
   },
   {
