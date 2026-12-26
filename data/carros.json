@@ -18664,6 +18664,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/chevrolet-corvette-zr1-2027.jpg",
+    "autor": "OctaviaCombi",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Indy_500_Pace_Car_-_Chevrolet_Corvette_ZR1.jpg"
    }
   },
   {
@@ -19041,7 +19047,13 @@
    },
    "notas": [
     "La página de Chevrolet muestra «S10 Max 2027» en el menú; la ficha es del modelo 2027."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-s10-max-2027.jpg",
+    "autor": "Chevrolet México",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_S10_Max_Crew_Cab_2.4_4x2_(Mexico)_front_view.png"
+   }
   },
   {
    "id": "chevrolet-s10-max-2027-cabina-regular",
@@ -19215,7 +19227,13 @@
    },
    "notas": [
     "La página de Chevrolet muestra «S10 Max 2027» en el menú; la ficha es del modelo 2027."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-s10-max-2027.jpg",
+    "autor": "Chevrolet México",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_S10_Max_Crew_Cab_2.4_4x2_(Mexico)_front_view.png"
+   }
   },
   {
    "id": "chevrolet-s10-max-2027-crew-cab",
@@ -19388,7 +19406,13 @@
    },
    "notas": [
     "La página de Chevrolet muestra «S10 Max 2027» en el menú; la ficha es del modelo 2027."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-s10-max-2027.jpg",
+    "autor": "Chevrolet México",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_S10_Max_Crew_Cab_2.4_4x2_(Mexico)_front_view.png"
+   }
   },
   {
    "id": "chevrolet-montana-2026-lt",
@@ -21669,7 +21693,13 @@
    },
    "notas": [
     "Chevrolet no le pone nombre a la versión en su página."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/chevrolet-tornado-van-2026.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Chevrolet_Tornado_Van.jpg"
+   }
   },
   {
    "id": "chevrolet-express-max-2026-version-publicada",
@@ -25034,7 +25064,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2026-xlt-gasolina-4x2",
@@ -25203,7 +25239,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2026-xlt-diesel-4x4",
@@ -25372,7 +25414,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2026-wildtrak",
@@ -25541,7 +25589,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-maverick-2026-xlt-hibrida",
@@ -26764,7 +26818,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2027-xlt-gasolina-4x2",
@@ -26933,7 +26993,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2027-xlt-diesel-4x4",
@@ -27102,7 +27168,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2027-wildtrak",
@@ -27271,7 +27343,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-transit-custom-2026-van-corta",
@@ -27440,7 +27518,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-custom-2026.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Transit_Custom_Limited_TDCi_-_1996cc_2.0_(136PS)_Diesel_-_Grey_Matter_-_05-2024,_Front.jpg"
+   }
   },
   {
    "id": "ford-transit-custom-2026-van-larga",
@@ -27609,7 +27693,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-custom-2026.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Transit_Custom_Limited_TDCi_-_1996cc_2.0_(136PS)_Diesel_-_Grey_Matter_-_05-2024,_Front.jpg"
+   }
   },
   {
    "id": "ford-transit-custom-2026-tourneo",
@@ -27778,7 +27868,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-custom-2026.jpg",
+    "autor": "Harvey Bold",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Ford_Transit_Custom_Limited_TDCi_-_1996cc_2.0_(136PS)_Diesel_-_Grey_Matter_-_05-2024,_Front.jpg"
+   }
   },
   {
    "id": "ford-edge-2026-trend",
@@ -27947,7 +28043,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-edge-2026.jpg",
+    "autor": "User3204",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an-Ford_Edge_L.jpg"
+   }
   },
   {
    "id": "ford-edge-2026-titanium",
@@ -28116,7 +28218,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-edge-2026.jpg",
+    "autor": "User3204",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an-Ford_Edge_L.jpg"
+   }
   },
   {
    "id": "ford-edge-2027-trend",
@@ -28285,7 +28393,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-edge-2026.jpg",
+    "autor": "User3204",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an-Ford_Edge_L.jpg"
+   }
   },
   {
    "id": "ford-edge-2027-titanium",
@@ -28454,7 +28568,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-edge-2026.jpg",
+    "autor": "User3204",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Chang%27an-Ford_Edge_L.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-select",
@@ -28623,7 +28743,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e-2026.jpg",
+    "autor": "DestinationFearFan",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-premium",
@@ -28792,7 +28918,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e-2026.jpg",
+    "autor": "DestinationFearFan",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-gt",
@@ -28961,7 +29093,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e-2026.jpg",
+    "autor": "DestinationFearFan",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E.jpg"
+   }
   },
   {
    "id": "ford-mustang-mach-e-2026-rally",
@@ -29130,7 +29268,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-mustang-mach-e-2026.jpg",
+    "autor": "DestinationFearFan",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E.jpg"
+   }
   },
   {
    "id": "ford-bronco-2026-base-2-puertas-manual",
@@ -30698,7 +30842,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-van-gasolina-techo-bajo",
@@ -30867,7 +31017,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-van-gasolina-techo-mediano",
@@ -31036,7 +31192,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-van-diesel-jumbo",
@@ -31204,7 +31366,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-f-150-2026-xl-cabina-regular-v6-4x2-caja-8",
@@ -32947,7 +33115,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2026-pasajeros-diesel-15-pasajeros",
@@ -33115,7 +33289,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2026-pasajeros-diesel-18-pasajeros",
@@ -33283,7 +33463,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-pasajeros-diesel-15-pasajeros",
@@ -33451,7 +33637,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-pasajeros-diesel-18-pasajeros",
@@ -33619,7 +33811,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-transit-2027-pasajeros-gasolina-15-pasajeros",
@@ -33787,7 +33985,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-transit-2027.jpg",
+    "autor": "Thomas Bresson",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2014-07-13_15-50-53_tour-de-france.jpg"
+   }
   },
   {
    "id": "ford-explorer-2026-active",
@@ -35316,7 +35520,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-ranger-2027-raptor",
@@ -35485,7 +35695,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-ranger-2026.jpg",
+    "autor": "Maxi-Napo-99",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_XLS.jpg"
+   }
   },
   {
    "id": "ford-lobo-2026-lariat",
@@ -37754,7 +37970,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2026-larga-techo-medio",
@@ -37923,7 +38145,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2026-larga-techo-alto",
@@ -38092,7 +38320,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2026-extendida-techo-alto",
@@ -38261,7 +38495,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2027-larga-techo-bajo",
@@ -38429,7 +38669,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2027-larga-techo-medio",
@@ -38597,7 +38843,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2027-larga-techo-alto",
@@ -38765,7 +39017,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-e-transit-2027-extendida-techo-alto",
@@ -38933,7 +39191,13 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia.",
     "Es eléctrico: no gasta gasolina; la ficha da la autonomía en km, no el rendimiento en km/l."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-e-transit-2026.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_Ford_E-Transit_taxi.jpg"
+   }
   },
   {
    "id": "ford-expedition-2026-active",
@@ -42623,7 +42887,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-raptor-2026.jpg",
+    "autor": "Erik Drost",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Cleveland_Auto_Show_(53572804193).jpg"
+   }
   },
   {
    "id": "ford-bronco-raptor-2026-raptor-shadow-black",
@@ -42792,7 +43062,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-raptor-2026.jpg",
+    "autor": "Erik Drost",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Cleveland_Auto_Show_(53572804193).jpg"
+   }
   },
   {
    "id": "ford-bronco-raptor-2026-raptor-code-orange",
@@ -42961,7 +43237,13 @@
    },
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/ford-bronco-raptor-2026.jpg",
+    "autor": "Erik Drost",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Cleveland_Auto_Show_(53572804193).jpg"
+   }
   },
   {
    "id": "ford-lobo-2026-raptor-high",
@@ -43481,6 +43763,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-kait-2027.jpg",
+    "autor": "Just a Man",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Kait_Sense_2026.jpg"
    }
   },
   {
@@ -43651,6 +43939,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-kait-2027.jpg",
+    "autor": "Just a Man",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Kait_Sense_2026.jpg"
    }
   },
   {
@@ -43822,6 +44116,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-kait-2027.jpg",
+    "autor": "Just a Man",
+    "licencia": "CC BY 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nissan_Kait_Sense_2026.jpg"
    }
   },
   {
@@ -45049,6 +45349,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó un «Nissan Kicks» con 2 bolsas de aire en 2017, que es una generación anterior."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-kicks-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_au_SIAM_2025.jpg"
    }
   },
   {
@@ -45221,6 +45527,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó un «Nissan Kicks» con 2 bolsas de aire en 2017, que es una generación anterior."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-kicks-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_au_SIAM_2025.jpg"
    }
   },
   {
@@ -45393,6 +45705,12 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP probó un «Nissan Kicks» con 2 bolsas de aire en 2017, que es una generación anterior."
+   },
+   "foto": {
+    "url": "img/fotos/nissan-kicks-2027.jpg",
+    "autor": "Bull-Doser",
+    "licencia": "Public domain",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Kicks_au_SIAM_2025.jpg"
    }
   },
   {
