@@ -236,7 +236,7 @@ const PREGUNTAS = [
     mostrarSi: r => (r.caminos || []).some(c => c.startsWith("terraceria")) || r.manejo === "deportivo" || (r.uso || []).includes("pista") || (r.tipo || []).some(t => t === "SUV" || t === "Pickup"),
     opciones: [["Delantera", "Delantera", "La de casi todos los carros de diario. Gasta menos."], ["Trasera", "Trasera", "La de los deportivos: se siente al acelerar y sirve para derrapar."], ["Integral", "Integral (AWD / 4x4)", "Las 4 ruedas empujan: lodo, arena, lluvia y terracería."]] },
   { id: "prioridad", tipo: "varios", max: 3, ordenada: true, titulo: "Si tuvieras que escoger, ¿qué pesa más?", ayuda: "Elige hasta 3, en orden: la primera que toques pesa más. Esto pesa más que todo lo demás en tu top.",
-    opciones: [["precio", "Que sea barato", ""], ["consumo", "Que gaste poca gasolina", ""], ["seguridad", "Seguridad", "Frenado de emergencia, cámara, punto ciego y crucero."], ["espacio", "Cajuela grande", ""],
+    opciones: [["precio", "Que sea barato", ""], ["consumo", "Que gaste poca gasolina", ""], ["seguridad", "Seguridad", "Ayudas de manejo, bolsas de aire y prueba de choque de Latin NCAP."], ["espacio", "Cajuela grande", ""],
       ["potencia", "Potencia", ""], ["aceleracion", "Aceleración", "Solo cuenta en carros que publican su 0 a 100."], ["equipo", "Tecnología y equipo", "CarPlay, Android Auto y quemacocos."],
       ["pasajeros", "Que quepan muchos", "Más asientos."], ["compacto", "Fácil de estacionar", "Que sea corto."]] },
   { id: "detalle", tipo: "texto", titulo: "¿Hay algún detalle que te importe mucho?", ayuda: "Escríbelo como lo dirías, con tus palabras. Entendemos más de 1,500 palabras y frases: «que haga drift», «cajuela enorme para la carriola», «una troca que no sea diésel», «que no sea tragona». Lo que viene en las fichas sube en tu top a los carros que lo tienen; lo demás te lo recordamos para la agencia.",
@@ -494,6 +494,39 @@ const contar = (v, campos) => {
   const ds = campos.map(c => v[c]);
   return ds.every(esND) ? null : ds.filter(tiene).length;
 };
+// ---------- Seguridad: ayudas, bolsas de aire y Latin NCAP ----------
+// Bolsas de aire: lo que la marca publica. Si dice cuántas, se usa el número; si solo dice de qué tipo,
+// se cuentan los tipos (frontales, laterales, de cortina...). Va de 0 a 1.
+function puntosBolsas(v) {
+  if (esND(v.bolsas_aire)) return null;
+  const t = sinAcentos(valor(v.bolsas_aire)), n = Number((t.match(/^\s*(\d+)/) || [])[1]);
+  if (n) return Math.min(1, n / 9);
+  let p = 0;
+  if (/frontal/.test(t)) p += 1; else if (/conductor/.test(t)) p += 0.5;
+  if (/lateral/.test(t)) p += 1;
+  if (/cortina|cabeza/.test(t)) p += 1;
+  if (/rodilla/.test(t)) p += 0.5;
+  if (/central|cojin/.test(t)) p += 0.5;
+  if (/trasera|2a fila|segunda fila|tres filas/.test(t)) p += 0.5;
+  return p ? Math.min(1, p / 4.5) : null;
+}
+// Latin NCAP: estrellas de 0 a 5. «Sin evaluar» no es mala calificación: no cuenta ni a favor ni en contra.
+const estrellasNcap = v => { const m = String(valor(v.latin_ncap) ?? "").match(/(\d)\s*estrella/i); return m ? Number(m[1]) : null; };
+const ncapTexto = v => (estrellasNcap(v) != null ? `Latin NCAP: ${estrellasNcap(v)} de 5 estrellas` : /sin evaluar/i.test(valor(v.latin_ncap) ?? "") ? "Latin NCAP: sin evaluar" : "Latin NCAP: N/D");
+const AYUDAS = ["frenado_emergencia", "camara", "punto_ciego", "crucero_adaptativo"];
+// Ayudas 40%, bolsas 30%, Latin NCAP 30%. Si la marca no publica las bolsas, cuentan a la mitad
+// (para que no gane un carro por no publicarlas). Si Latin NCAP no lo ha probado, no cuenta ni a favor ni en contra.
+function puntosSeguridad(v) {
+  const a = contar(v, AYUDAS), b = puntosBolsas(v);
+  if (a == null && b == null && estrellasNcap(v) == null) return null;
+  const partes = [[a == null ? 0.5 : a / 4, 0.4], [b == null ? 0.5 : b, 0.3], [estrellasNcap(v) == null ? null : estrellasNcap(v) / 5, 0.3]].filter(([x]) => x != null);
+  return partes.reduce((s, [x, w]) => s + x * w, 0) / partes.reduce((s, [, w]) => s + w, 0);
+}
+function textoSeguridad(v) {
+  const a = contar(v, AYUDAS), n = Number((String(valor(v.bolsas_aire) ?? "").match(/^\s*(\d+)/) || [])[1]);
+  return [a == null ? "ayudas N/D" : `${a} de 4 ayudas de manejo`, esND(v.bolsas_aire) ? "bolsas de aire N/D" : n ? `${n} bolsas de aire` : `bolsas: ${minusc(valor(v.bolsas_aire))}`, ncapTexto(v)].join(" · ");
+}
+const minusc = s => { s = String(s); return s.charAt(0).toLowerCase() + s.slice(1); };
 const CRITERIOS = {
   // El precio se compara en escala logarítmica: de $300 mil a $600 mil pesa igual que de $1.5 a $3 millones.
   precio: { texto: "precio", mejor: "menor", leer: v => num(v.precio_lista_mxn), mostrar: pesos, escala: Math.log },
@@ -504,7 +537,7 @@ const CRITERIOS = {
   consumo_carretera: { texto: "rendimiento en carretera", mejor: "mayor", leer: v => num(v.rendimiento_carretera_kml), mostrar: n => n + " km/l en carretera" },
   espacio: { texto: "cajuela", mejor: "mayor", leer: v => num(v.cajuela_l), mostrar: n => n + " L de cajuela" },
   pasajeros: { texto: "pasajeros", mejor: "mayor", leer: v => num(v.pasajeros), mostrar: n => n + " pasajeros" },
-  seguridad: { texto: "seguridad", mejor: "mayor", leer: v => contar(v, ["frenado_emergencia", "camara", "punto_ciego", "crucero_adaptativo"]), mostrar: n => `trae ${n} de 4 ayudas (frenado de emergencia, cámara, punto ciego y crucero adaptativo)` },
+  seguridad: { texto: "seguridad", mejor: "mayor", leer: puntosSeguridad, mostrar: (n, v) => (v ? textoSeguridad(v) : `${Math.round(n * 100)} de 100`) },
   equipo: { texto: "tecnología y equipo", mejor: "mayor", leer: v => contar(v, ["carplay", "android_auto", "quemacocos"]), mostrar: n => `trae ${n} de 3 (CarPlay, Android Auto y quemacocos)` },
   ligereza: { texto: "peso", mejor: "menor", leer: v => num(v.peso_kg), mostrar: n => miles(n) + " kg" },
   peso_potencia: { texto: "peso por caballo", mejor: "menor", leer: v => (num(v.peso_kg) && num(v.potencia_hp) ? num(v.peso_kg) / num(v.potencia_hp) : null), mostrar: n => n.toFixed(1) + " kg por hp" },
@@ -581,7 +614,10 @@ function pesosCriterios(r) {
 function puntuar(vs, r) {
   const w = pesosCriterios(r);
   const total = Object.values(w).reduce((a, b) => a + b, 0);
-  const res = vs.map(v => ({ v, puntos: 0, detalle: [], faltan: [] }));
+  const res = vs.map(v => ({ v, puntos: 0, detalle: [], faltan: [], faltanImportantes: [] }));
+  // Tus 3 prioridades: si la marca no publica ese dato, cuenta un poco por debajo de la mitad,
+  // para que nadie gane por no publicar.
+  const importantes = new Set(soloVisibles(r).prioridad || []);
   for (const [c, peso] of Object.entries(w)) {
     const k = CRITERIOS[c];
     const vals = res.map(x => k.leer(x.v, r));
@@ -590,13 +626,33 @@ function puntuar(vs, r) {
     const fn = nums.map(f), fmin = Math.min(...fn), fmax = Math.max(...fn);
     const min = Math.min(...nums), max = Math.max(...nums);
     const orden = [...new Set(nums)].sort((a, b) => (k.mejor === "menor" ? a - b : b - a));
+    // Sin dato: cuenta como un carro típico de esta lista (la mediana); si es una de tus prioridades,
+    // como uno del cuarto de abajo. Así nadie gana por no publicar, aunque unos pocos tengan cifras enormes.
+    // Calificación de 0 a 1: mitad por posición (a cuántos de la lista les gana) y mitad por distancia
+    // entre el peor y el mejor. Así 3 vans con cajuela gigante no aplastan a todos los demás.
+    const asc = nums.slice().sort((a, b) => a - b), N = asc.length;
+    const menores = n => { let lo = 0, hi = N; while (lo < hi) { const m = (lo + hi) >> 1; asc[m] < n ? lo = m + 1 : hi = m; } return lo; };
+    const mayores = n => { let lo = 0, hi = N; while (lo < hi) { const m = (lo + hi) >> 1; asc[m] <= n ? lo = m + 1 : hi = m; } return N - lo; };
+    const relDe = n => {
+      if (N <= 1 || fmax === fmin) return 1;
+      const fv = f(n), dist = k.mejor === "menor" ? (fmax - fv) / (fmax - fmin) : (fv - fmin) / (fmax - fmin);
+      const pos = (k.mejor === "menor" ? mayores(n) : menores(n)) / (N - 1);
+      return k.sinLugar ? dist : 0.5 * pos + 0.5 * dist;
+    };
+    const rels = nums.map(relDe).sort((a, b) => a - b);
+    const cuantil = q => (rels.length ? rels[Math.floor((rels.length - 1) * q)] : 0.5);
+    const sinDato = importantes.has(c) ? Math.min(0.3, cuantil(0.25)) : Math.min(0.5, cuantil(0.5));
     res.forEach((x, i) => {
       const val = vals[i];
       // Sin dato no se castiga ni se premia: cuenta como término medio, y se avisa.
-      if (val == null) { x.faltan.push(k.texto); x.puntos += (0.5 * peso) / total; return; }
-      const fv = f(val), rel = fmax === fmin ? 1 : k.mejor === "menor" ? (fmax - fv) / (fmax - fmin) : (fv - fmin) / (fmax - fmin);
+      if (val == null) {
+        x.faltan.push(k.texto);
+        if (importantes.has(c)) x.faltanImportantes.push(k.texto);
+        x.puntos += (sinDato * peso) / total; return;
+      }
+      const rel = relDe(val);
       x.puntos += (rel * peso) / total;
-      x.detalle.push({ criterio: c, peso, valor: val, lugar: orden.indexOf(val) + 1, de: orden.length });
+      x.detalle.push({ criterio: c, peso, valor: val, lugar: orden.indexOf(val) + 1, de: orden.length, texto: k.mostrar(val, x.v) });
     });
   }
   res.forEach(x => { x.puntos = Math.round(x.puntos * 100); x.detalle.sort((a, b) => b.peso - a.peso); });

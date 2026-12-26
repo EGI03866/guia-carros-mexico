@@ -472,6 +472,33 @@
     }
   }
 
+  // ---------- Cómo calculamos el orden ----------
+  function pantallaComo() {
+    pintarBarra("Cómo calculamos el orden", "#/top");
+    const w = pesosCriterios(R), tuyos = Object.entries(w).sort((a, b) => b[1] - a[1]), total = tuyos.reduce((s, [, n]) => s + n, 0);
+    app.innerHTML = `<div class="contenedor pantalla como">
+      <div class="encabezado"><h1>Cómo calculamos el orden</h1>
+        <p>No hay un «mejor carro» en general. El top dice cuál cumple mejor con lo que tú pediste, comparando solo datos que publican las marcas.</p></div>
+      <section class="seccion"><h2>1. Quitamos los que no te sirven</h2>
+        <p>Si un carro no cumple algo que pediste como requisito (presupuesto, pasajeros, combustible, terracería, carga…), sale de la lista. Si la marca no publica un dato que hace falta para saberlo, el carro va en «Por confirmar».</p></section>
+      <section class="seccion"><h2>2. Comparamos en lo que te importa</h2>
+        <p>En cada cosa que te importa, el mejor de la lista saca 100 y el peor 0; los demás quedan en medio. El precio se compara en proporción: bajar de $600 mil a $300 mil pesa lo mismo que bajar de $3 a $1.5 millones.</p>
+        <p>Cada cosa pesa distinto. Tus 3 prioridades pesan 3, 2 y 1. Cada uso que elegiste suma un poco más (el principal, el doble). Lo que escribiste con tus palabras pesa casi como una prioridad.</p>
+        ${tuyos.length ? `<div class="pesos">${tuyos.map(([c, n]) => `<div><span>${esc(CRITERIOS[c].texto[0].toUpperCase() + CRITERIOS[c].texto.slice(1))}</span><i style="width:${Math.max(4, Math.round(n / tuyos[0][1] * 100))}%"></i><b>${Math.round(n / total * 100)}%</b></div>`).join("")}</div>
+          <p class="nota">Con tus respuestas de ahorita, así pesa cada cosa.</p>` : ""}</section>
+      <section class="seccion"><h2>3. Seguridad</h2>
+        <p>Junta tres cosas: las 4 ayudas de manejo (frenado de emergencia, cámara de reversa, punto ciego y crucero adaptativo) pesan 40%, las bolsas de aire 30% y la prueba de choque de Latin NCAP 30%.</p>
+        <p>Si Latin NCAP no ha probado el carro sale como <b>«Sin evaluar»</b>, y eso no cuenta como mala calificación: la seguridad se calcula con lo demás.</p></section>
+      <section class="seccion"><h2>4. Cuando falta un dato</h2>
+        <p>Si la marca no publica un dato, en ese punto el carro cuenta como uno típico de la lista (a la mitad), sin premiar ni castigar. Pero si es una de tus 3 prioridades, cuenta como uno de los de abajo y lleva el aviso <b>«Faltan datos importantes»</b>. Así ningún carro gana por no publicar información.</p>
+        <p>En seguridad pasa igual: si la marca no publica sus bolsas de aire o sus ayudas, esa parte cuenta a la mitad.</p></section>
+      <section class="seccion"><h2>5. Lo que no medimos</h2>
+        <p>Comodidad, confiabilidad, costo de mantenimiento, refacciones o cómo se siente al manejar no vienen en las fichas de las marcas, así que no entran en el orden. Pregúntalo en la agencia y haz una prueba de manejo.</p>
+        <p class="nota">Esta guía no vende carros ni cobra a las marcas.</p></section>
+      <a class="boton principal" href="#/top">Regresar a mi top</a>
+    </div>`;
+  }
+
   function pantallaResumen() {
     pintarBarra("Tus respuestas", `#/preguntas/${visibles().length}`);
     const qs = visibles();
@@ -595,7 +622,7 @@
   const razon = d => {
     const k = CRITERIOS[d.criterio];
     const lugar = !k.sinLugar && d.de > 1 ? (d.lugar === 1 ? ` · el mejor de ${d.de}` : ` · ${d.lugar}º de ${d.de}`) : "";
-    return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}:</b> ${esc(k.mostrar(d.valor))}<span>${lugar}</span></li>`;
+    return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}:</b> ${esc(d.texto ?? k.mostrar(d.valor))}<span>${lugar}</span></li>`;
   };
   function cuentas(v) {
     const p = num(v.precio_lista_mxn), out = [];
@@ -615,7 +642,8 @@
     return `<li class="tarjeta carro${grande ? " ganador" : ""}">
       ${imagen(v, `${lugar ? `<span class="lugar">${lugar}</span>` : ""}`)}
       <div class="cuerpo">
-        ${grande ? '<p class="sobretitulo">Tu mejor opción</p>' : ""}
+        ${grande ? '<p class="sobretitulo">El que mejor cumple con lo que pediste</p>' : ""}
+        ${x.faltanImportantes?.length ? `<p class="aviso faltan-datos"><b>Faltan datos importantes:</b> la marca no publica ${esc([...new Set(x.faltanImportantes)].join(", "))}, que pusiste entre tus prioridades. Por eso baja un poco en el orden. Pregúntalo en la agencia.</p>` : ""}
         <h3><a href="${ficha}">${esc(nombreVersion(v))}</a></h3>
         <div class="precio">${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</div>
         <div class="chips">${chips.map(c => `<span class="chip">${esc(c)}</span>`).join("")}</div>
@@ -624,7 +652,7 @@
         ${x.razones?.length ? `<p class="razones-titulo">Por confirmar en la agencia</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
         ${x.avisos?.length ? `<p class="razones-titulo">Confirma en la agencia</p><ul class="razones">${x.avisos.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
         ${x.mas ? `<p class="nota">Y ${x.mas} ${x.mas === 1 ? "versión más" : "versiones más"} de este modelo también te sirven. Las ves en la ficha.</p>` : ""}
-        ${x.faltan?.length ? `<p class="nota">La marca no publica: ${esc([...new Set(x.faltan)].join(", "))}.</p>` : ""}
+        ${x.faltan?.filter(f => !(x.faltanImportantes || []).includes(f)).length ? `<p class="nota">La marca no publica: ${esc([...new Set(x.faltan.filter(f => !(x.faltanImportantes || []).includes(f)))].join(", "))}.</p>` : ""}
         <div class="acciones"><a class="boton principal chico" href="${ficha}">Ver ficha completa</a>${botonComparar(v.id, true)}${botonGuardar(v.id, true)}</div>
       </div>
     </li>`;
@@ -655,13 +683,13 @@
       <div class="encabezado">
         <h1>${top.length ? (contesto ? `Encontramos ${top.length} ${top.length === 1 ? "modelo" : "modelos"} para ti` : "Todos los carros") : "Ningún carro cumple todo"}</h1>
         ${contesto
-          ? `<p>Ordenados por lo que más te importa: ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p>${R.detalle?.trim() ? `<p class="nota">Lo que escribiste: «${esc(R.detalle.trim())}». ${(() => { const ds = leerDetalle(R.detalle), nm = ds.filter(d => d.nm); return (ds.some(d => !d.nm) ? "Lo que viene en las fichas ya cuenta en el orden. " : "") + (nm.length || !ds.length ? `Pregunta en la agencia por: ${nm.length ? nm.map(d => d.nombre.toLowerCase()).join(", ") : "lo que escribiste"}.` : ""); })()}</p>` : ""}<p><a href="#/resumen">Ver o cambiar tus respuestas</a></p>`
+          ? `<p>Ordenados por lo que más te importa: ${esc(criterios.slice(0, 4).join(", "))}${criterios.length > 4 ? " y más" : ""}.</p>${R.detalle?.trim() ? `<p class="nota">Lo que escribiste: «${esc(R.detalle.trim())}». ${(() => { const ds = leerDetalle(R.detalle), nm = ds.filter(d => d.nm); return (ds.some(d => !d.nm) ? "Lo que viene en las fichas ya cuenta en el orden. " : "") + (nm.length || !ds.length ? `Pregunta en la agencia por: ${nm.length ? nm.map(d => d.nombre.toLowerCase()).join(", ") : "lo que escribiste"}.` : ""); })()}</p>` : ""}<p><a href="#/resumen">Ver o cambiar tus respuestas</a> · <a href="#/como-calculamos">Cómo calculamos el orden</a></p>`
           : `<p>Aún no contestas las preguntas, así que están todos.</p><p><a class="boton principal" href="#/preguntas/1">Encontrar mi carro</a></p>`}
       </div>
       ${top.length || porConfirmar.length ? selectorOrden(["", contesto ? "Lo que más te importa" : "Recomendado"], orden ? orden[0] : "") : ""}
       ${orden ? `${top.length ? `<p class="nota">Ordenados por: ${esc(minus(orden[1]))}. Los que no publican ese dato van al final.</p><ol class="lista dos">${top.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 1)).join("")}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.</p>`}` : primero ? `<ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
       ${!orden && resto.length ? `<section class="seccion"><h2>Otras buenas opciones</h2><ol class="lista dos" start="2">${resto.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 2)).join("")}</ol></section>` : ""}
-      ${!orden && top.length ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro.</p>` : ""}
+      ${!orden && top.length ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro. <a href="#/como-calculamos">Cómo calculamos el orden</a></p>` : ""}
       ${porConfirmar.length ? `<section class="seccion"><h2>Por confirmar (${porConfirmar.length})</h2>
         <p class="nota">No fallan en nada de lo que pediste, pero la marca no publica algo que preguntaste. Pregunta en la agencia.</p>
         <ol class="lista dos">${porConfirmar.map(x => tarjetaCarro(x, "?")).join("")}</ol></section>` : ""}
@@ -1287,6 +1315,7 @@
     else if (ruta === "simulador") pantallaSimulador(a, b);
     else if (ruta === "comparar") pantallaComparar();
     else if (ruta === "guardados") pantallaGuardados();
+    else if (ruta === "como-calculamos") pantallaComo();
     else pantallaInicio();
     document.title = (barra.querySelector(".titulo-barra")?.textContent || "Inicio") + " · Guía de carros MX";
     scrollTo(0, 0);
