@@ -1,6 +1,6 @@
 /* =========================================================
    estilos.css — diseño tipo revista de autos: blanco, negro asfalto y un rojo de acento.
-   Títulos en Archivo (ancha y pesada, como las letras de los autos), texto en Inter.
+   Títulos en Archivo (ancha y pesada, como las letras de los autos), texto en Archivo; etiquetas en IBM Plex Mono.
    Primero se diseña para celular; al final hay ajustes para pantallas grandes.
    ========================================================= */
 
@@ -45,7 +45,7 @@
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
 body {
   margin: 0; background: var(--fondo); color: var(--texto);
-  font: 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font: 16px/1.55 "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
   padding-bottom: calc(var(--menu-alto) + env(safe-area-inset-bottom) + 12px);
   overflow-x: clip; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
@@ -362,7 +362,7 @@ input[type="range"] { width: 100%; accent-color: var(--acento); height: 44px; }
 .ficha-cifras div { background: var(--tarjeta); padding: 14px 16px; display: grid; gap: 2px; }
 .ficha-cifras dt { font-size: 13px; color: var(--suave); order: 2; }
 .ficha-cifras dd { margin: 0; font-family: var(--titulos); font-stretch: 105%; font-weight: 800; font-size: 20px; line-height: 1.15; }
-.ficha-cifras dd .nd { font-family: Inter, system-ui, sans-serif; font-size: 16px; font-weight: 500; }
+.ficha-cifras dd .nd { font-family: "Archivo", system-ui, sans-serif; font-size: 16px; font-weight: 500; }
 .datos { margin: 0; display: grid; }
 .datos div { display: grid; grid-template-columns: minmax(0, 42%) 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--linea); }
 .datos div:first-child { border-top: 0; }
@@ -375,7 +375,7 @@ details.bloque > summary {
   display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 56px;
 }
 details.bloque > summary::-webkit-details-marker { display: none; }
-details.bloque > summary small { font-family: Inter, system-ui, sans-serif; font-stretch: 100%; font-weight: 500; color: var(--suave); font-size: 13px; margin-left: auto; }
+details.bloque > summary small { font-family: "Archivo", system-ui, sans-serif; font-stretch: 100%; font-weight: 500; color: var(--suave); font-size: 13px; margin-left: auto; }
 details.bloque > summary svg { width: 18px; color: var(--suave); transition: transform .2s; flex: none; }
 details.bloque[open] > summary svg { transform: rotate(180deg); }
 .ref { font-size: 11px; text-decoration: none; padding: 0 1px; font-weight: 700; }
@@ -400,7 +400,7 @@ details.bloque[open] > summary svg { transform: rotate(180deg); }
 .precio-hero b { font-family: var(--titulos); font-stretch: 105%; font-size: clamp(32px, 7vw, 42px); font-weight: 800; color: #fff; font-variant-numeric: lining-nums tabular-nums; }
 .version-hero { font-size: 14px; font-weight: 600; color: #9aa0a8; }
 .precio-hero .mes-hero { font-size: 14px; color: #9aa0a8; }
-.precio-hero .mes-hero b { font: 700 16px/1.4 Inter, system-ui, sans-serif; color: #fff; }
+.precio-hero .mes-hero b { font: 700 16px/1.4 "Archivo", system-ui, sans-serif; color: #fff; }
 .precio-hero .ref { color: #ff8475; }
 .mensual { display: grid; gap: 2px; padding: 12px 16px; border-radius: var(--radio); background: rgb(255 255 255 / 7%); color: #f1f2f4; text-decoration: none; }
 .mensual b { color: #fff; font-size: 18px; }
@@ -794,7 +794,7 @@ span.sin-foto small { color: var(--suave); }
 /* Catálogo: tarjeta de cada modelo */
 .grupo-marca { gap: 14px 10px; }
 .grupo-marca h3 { display: flex; align-items: baseline; gap: 10px; font-size: 24px; border-bottom-width: 1px; }
-.grupo-marca h3 small { font: 500 14px/1 Inter, system-ui, sans-serif; color: var(--suave); }
+.grupo-marca h3 small { font: 500 14px/1 "Archivo", system-ui, sans-serif; color: var(--suave); }
 article.modelo-fila { display: grid; grid-template-rows: auto 1fr; gap: 0; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 8px; overflow: hidden; }
 .modelo-fila .foto { position: relative; display: block; }
 .modelo-fila .mini { border-radius: 0; background: light-dark(#eef0f3, #1d2025); }
@@ -804,11 +804,11 @@ article.modelo-fila { display: grid; grid-template-rows: auto 1fr; gap: 0; backg
 .modelo-fila .info b { font-size: 16px; font-weight: 800; font-family: var(--titulos); font-stretch: 105%; line-height: 1.15; }
 .modelo-fila .info b a { color: var(--texto); text-decoration: none; }
 .modelo-fila .info b a:hover { text-decoration: underline; }
-.modelo-fila .marca-chica { display: block; font: 600 12px/1.4 Inter, system-ui, sans-serif; color: var(--suave); text-transform: uppercase; letter-spacing: .03em; }
+.modelo-fila .marca-chica { display: block; font: 600 12px/1.4 "Archivo", system-ui, sans-serif; color: var(--suave); text-transform: uppercase; letter-spacing: .03em; }
 .pastillas { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 2px; }
 .modelo-fila .pastilla { font-size: 12px; color: var(--texto); border: 1px solid var(--linea); border-radius: 999px; padding: 1px 8px; }
 .modelo-fila .desde { font-size: 13px; color: var(--suave); margin-top: 4px; }
-.modelo-fila .desde b { font-size: 15px; color: var(--texto); font-family: Inter, system-ui, sans-serif; font-weight: 700; display: inline; }
+.modelo-fila .desde b { font-size: 15px; color: var(--texto); font-family: "Archivo", system-ui, sans-serif; font-weight: 700; display: inline; }
 .modelo-fila .n-versiones { font-size: 12px; }
 .modelo-fila .dato-orden { font-size: 13px; color: var(--acento); font-weight: 600; }
 .pie-modelo { display: grid; gap: 6px; margin-top: auto; padding-top: 8px; }
@@ -853,7 +853,7 @@ article.modelo-fila { display: grid; grid-template-rows: auto 1fr; gap: 0; backg
   --acento: light-dark(#c8102e, #ff4d5e);
   --enlace: light-dark(#0b0b0c, #f4f4f2);
   --banda: #0b0b0c;
-  --titulos: "Inter Tight", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --titulos: "Inter Tight", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
   --radio: 4px;
   --radio-boton: 2px;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -990,3 +990,139 @@ details.bloque > summary svg, .filtro-grupo > summary svg { transition: transfor
 .pestanas-version a { transition: color 200ms ease, border-color 200ms ease; }
 h1, .hero h1, .ficha-hero h1 { letter-spacing: -0.025em; }
 h2 { letter-spacing: -0.02em; }
+
+/* =========================================================
+   Editorial (dic 2026): como una revista de autos impresa o una hoja de especificaciones.
+   - Una sola familia (Archivo) con anchos distintos: angosta y pesada en títulos, normal en texto.
+   - IBM Plex Mono para etiquetas y datos chicos, como en una ficha técnica.
+   - Papel cálido, tinta casi negra, líneas finas en lugar de cajas grises con esquinas redondas.
+   - Secciones numeradas (01, 02...) y cifras con números del mismo ancho.
+   ========================================================= */
+:root {
+  --fondo: light-dark(#f4f2ec, #0e0e0d);
+  --tarjeta: light-dark(#fbfaf7, #161615);
+  --tarjeta-2: light-dark(#e9e6de, #1d1d1b);
+  --texto: light-dark(#141413, #eeece6);
+  --suave: light-dark(#5f5c55, #a29f97);
+  --linea: light-dark(#d9d5cb, #2c2b28);
+  --acento: light-dark(#c4161c, #ff5a4f);
+  --enlace: light-dark(#141413, #eeece6);
+  --banda: #121211;
+  --titulos: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --radio: 0px;
+  --radio-boton: 0px;
+}
+body { font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif; font-stretch: 100%; font-feature-settings: normal; letter-spacing: 0; }
+h1, h2, h3 { font-family: var(--titulos); }
+h1, .hero h1, .ficha-hero h1 { font-stretch: 72%; font-weight: 700; text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.92; }
+.hero h1 { font-size: clamp(44px, 12.5vw, 88px); }
+h2 { font-stretch: 75%; font-weight: 700; text-transform: uppercase; letter-spacing: 0; line-height: 0.95; font-size: clamp(28px, 7vw, 44px); }
+h3 { font-stretch: 85%; font-weight: 700; letter-spacing: 0; }
+.precio, .precio-hero b, .cifras dd, .ficha-clave dd, .desde b, .menu-tipos small, .marca-fila span, #cuenta b { font-variant-numeric: tabular-nums lining-nums; }
+
+/* Etiquetas en letra de máquina */
+.sobretitulo, .marca-chica, .modelo-fila .marca-chica, .cifras dt, .ficha-clave dt, .etiqueta-tipo, .hero-pie, .nota-hero,
+.pestana small, .grupo-marca h3 small, .barra-filtros #cuenta, .lugar, .foto-credito, figcaption {
+  font-family: var(--mono); font-stretch: 100%; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 400;
+}
+.sobretitulo { color: var(--acento); font-size: 11px; font-weight: 500; }
+.marca-chica, .modelo-fila .marca-chica { font-size: 10.5px; color: var(--suave); font-weight: 400; letter-spacing: 0.06em; }
+.cifras dt, .ficha-clave dt { font-size: 10px; letter-spacing: 0.06em; }
+.hero-pie, .nota-hero { font-size: 10.5px; line-height: 1.6; letter-spacing: 0.03em; }
+
+/* Secciones numeradas: 01, 02, 03 */
+.pantalla { counter-reset: seccion; }
+.pantalla > .seccion > .seccion-titulo h2, .pantalla > .confianza > .seccion-titulo h2 { counter-increment: seccion; }
+.pantalla > .seccion > .seccion-titulo h2::before, .pantalla > .confianza > .seccion-titulo h2::before {
+  content: counter(seccion, decimal-leading-zero); display: block; margin-bottom: 10px;
+  font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.06em; line-height: 1; color: var(--acento); text-transform: none;
+}
+.seccion-titulo { border-top: 2px solid var(--texto); padding-top: 14px; }
+.seccion-titulo a { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 500; }
+
+/* Barra y menú */
+.barra-sup { background: color-mix(in srgb, var(--fondo) 90%, transparent); border-bottom: 1px solid var(--linea); }
+.logo b { font-stretch: 75%; font-weight: 800; text-transform: uppercase; letter-spacing: 0.01em; font-size: 19px; }
+.logo small, .logo span { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; }
+.barra-link { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+.menu { background: color-mix(in srgb, var(--fondo) 94%, transparent); border-top: 1px solid var(--texto); }
+.menu a { font-family: var(--mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 400; }
+.menu a[aria-current="page"] { font-weight: 500; }
+.menu a[aria-current="page"]::before { left: 0; right: 0; height: 3px; background: var(--acento); }
+
+/* Botones: rectos, tinta sobre papel */
+.boton { font-stretch: 90%; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; font-size: 14px; }
+.boton.chico, .boton.con-icono { font-size: 12.5px; }
+.boton:not(.principal) { border-color: var(--texto); }
+.hero .boton:not(.principal), .ficha-hero .boton:not(.principal) { border-color: rgb(238 236 230 / 55%); }
+.hero .boton.principal, .ficha-hero .boton.principal { background: #eeece6; border-color: #eeece6; color: #121211; }
+.opcion { background: var(--tarjeta); }
+
+/* Inicio */
+.hero, .ficha-hero { background: #121211; }
+.hero .entrada { color: #c9c6bd; }
+.hero-foto::after { background: linear-gradient(to bottom, rgb(18 18 17 / 0%) 50%, #121211); }
+.cifras { border-top: 1px solid rgb(238 236 230 / 22%); }
+.cifras dd { font-family: var(--titulos); font-stretch: 70%; font-weight: 700; font-size: 40px; letter-spacing: 0; line-height: 1; }
+.cifras div + div { border-left: 1px solid rgb(238 236 230 / 16%); padding-left: 14px; }
+.menu-tipos li { border-bottom: 1px solid var(--linea); }
+.menu-tipos b { font-stretch: 80%; font-weight: 700; font-size: 22px; text-transform: uppercase; letter-spacing: 0.005em; }
+.menu-tipos small { font-family: var(--mono); font-size: 11px; letter-spacing: 0.02em; }
+.menu-tipos .mini, .herramientas-lista .ico { background: var(--tarjeta-2); border-radius: 0; }
+.marca-fila { border-radius: 0; border-width: 0 0 1px; background: none; }
+.marca-fila b { font-stretch: 80%; font-weight: 700; text-transform: uppercase; font-size: 18px; letter-spacing: 0.01em; }
+.marca-fila span { font-family: var(--mono); font-size: 11px; }
+.confianza { background: var(--tarjeta-2); }
+.puntos-confianza { counter-reset: punto; gap: 0; }
+.puntos-confianza div { border-top: 1px solid var(--texto); padding: 14px 0 18px; }
+.puntos-confianza i { font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--acento); letter-spacing: 0.04em; }
+.puntos-confianza b { font-stretch: 85%; font-size: 19px; }
+
+/* Catálogo */
+.pestana { font-stretch: 85%; text-transform: uppercase; letter-spacing: 0.02em; font-weight: 600; }
+.pestana[aria-pressed="true"] { border-bottom-color: var(--acento); border-bottom-width: 3px; }
+.barra-filtros #cuenta b { font-family: var(--titulos); font-stretch: 70%; font-weight: 700; font-size: 34px; }
+.grupo-marca h3 { font-stretch: 72%; font-weight: 700; text-transform: uppercase; font-size: 34px; letter-spacing: 0; border-bottom: 2px solid var(--texto); }
+.grupo-marca h3 small { font-size: 11px; color: var(--suave); margin-left: 8px; }
+.modelo-fila .foto, .modelo-fila .mini { border-radius: 0; background: var(--tarjeta-2); }
+.modelo-fila .info b { font-stretch: 85%; font-weight: 700; font-size: 18px; letter-spacing: 0; }
+.etiqueta-tipo { border-radius: 0; font-size: 10px !important; background: light-dark(rgb(244 242 236 / 94%), rgb(14 14 13 / 88%)); }
+.modelo-fila .pastilla, .chip, .activo { border-radius: 0; font-family: var(--mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+.casilla .caja { border-radius: 0; border-color: var(--texto); }
+.panel-filtros { border-radius: 0; border: 1px solid var(--texto); box-shadow: 6px 6px 0 color-mix(in srgb, var(--texto) 12%, transparent); }
+
+/* Ficha */
+.ficha-hero h1 { font-size: clamp(40px, 11vw, 76px); }
+.ficha-hero h1 span { color: #77746c; }
+.precio-hero b { font-family: var(--titulos); font-stretch: 72%; font-weight: 700; font-size: clamp(40px, 10vw, 60px); letter-spacing: 0; }
+.ficha-clave dd { font-stretch: 75%; font-weight: 700; font-size: clamp(20px, 5.6vw, 28px); }
+.pestanas-version a[aria-current="true"] { border-bottom-color: var(--acento); border-bottom-width: 3px; }
+.destacados div { border-radius: 0; }
+
+/* Top */
+.tarjeta { border-radius: 0; }
+.carro.ganador { border: 2px solid var(--texto); }
+.carro .lugar { border-radius: 0; background: var(--acento); color: #fff; font-family: var(--mono); font-weight: 500; font-size: 14px; }
+.precio { font-family: var(--titulos); font-stretch: 75%; font-weight: 700; letter-spacing: 0; }
+.cuentas > div { border-radius: 0; }
+.toast { border-radius: 0; font-family: var(--mono); font-size: 12px; letter-spacing: 0.02em; }
+.progreso { height: 3px; }
+.progreso i { background: var(--acento); }
+:focus-visible { border-radius: 0; outline-color: var(--acento); }
+/* Editorial: detalles */
+.barra-sup .titulo-barra { font-family: var(--titulos); font-stretch: 80%; font-weight: 700; text-transform: uppercase; letter-spacing: 0.01em; font-size: 18px; }
+.pregunta legend { font-family: var(--titulos); font-stretch: 75%; font-weight: 700; text-transform: uppercase; letter-spacing: 0; line-height: 0.95; font-size: clamp(30px, 8.4vw, 46px); }
+.paso-info span { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+.marca-ficha { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; }
+span.sin-foto { background: #1b1b1a; }
+span.sin-foto.con-dibujo { background: var(--tarjeta-2); color: var(--texto); }
+.sin-foto b { font-stretch: 80%; letter-spacing: 0.02em; }
+.sin-foto i { font-stretch: 72%; font-weight: 700; }
+span.sin-foto small, span.sin-foto .pie-dibujo small { font-family: var(--mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--suave); text-decoration: none; border: 0; }
+.encabezado p { max-width: 58ch; }
+select { border-radius: 0; }
+.nav-sup a { font-family: var(--mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.05em; border-radius: 0; }
+.nav-sup a svg { display: none; }
+.nav-sup a.cta { background: var(--texto); color: var(--fondo); border-radius: 0; font-weight: 500; }
+.nav-sup a[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--acento); }
