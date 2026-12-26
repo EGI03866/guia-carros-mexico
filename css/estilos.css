@@ -1231,3 +1231,70 @@ span.sin-foto.con-dibujo svg.silueta, .modelo-fila .mini svg.silueta { width: 86
 .ficha-foto .imagen span.sin-foto.con-dibujo svg.silueta, .carro .imagen span.sin-foto.con-dibujo svg.silueta { width: 78%; max-height: 70%; }
 .modelo-fila .mini svg.silueta, span.sin-foto.con-dibujo svg.silueta { width: 80%; } .menu-tipos .mini svg.silueta { width: 88%; }
 .modelo-fila .mini svg.silueta { width: 94%; }
+
+/* ---------- Identidad (dic 2026): azul petróleo, usado poco ----------
+   Va en el logo, la línea de lo que está activo, la barra de avance, el número del top,
+   el anillo del teclado y las ligas al tocarlas. Los botones siguen negros, como en las marcas. */
+:root { --marca: light-dark(#0b5563, #6cc3d1); --marca-suave: light-dark(#e7f1f2, #10282c); }
+.logo svg { width: 30px; height: 30px; }
+.logo .logo-fondo { fill: var(--marca); }
+.logo .logo-trazo { stroke: light-dark(#fff, #0d0d0d); }
+.logo svg rect, .logo svg path, .logo svg circle { rx: 0; }
+.pie .logo .logo-fondo { fill: #6cc3d1; }
+.pie .logo .logo-trazo { stroke: #1a1a1a; }
+.menu a[aria-current="page"]::before, .nav-sup a[aria-current="page"] { background: var(--marca); }
+.menu a[aria-current="page"] svg { color: var(--marca); }
+.nav-sup a[aria-current="page"] { background: none; box-shadow: inset 0 -2px 0 var(--marca); }
+.pestana[aria-pressed="true"], .pestanas-version a[aria-current="true"] { border-bottom-color: var(--marca); }
+.progreso i { background: var(--marca); }
+.carro .lugar { background: var(--marca); color: #fff; }
+.sobretitulo { color: var(--marca); }
+:focus-visible { outline-color: var(--marca); }
+@media (hover: hover) and (pointer: fine) { a:hover { color: var(--marca); } .boton:hover { color: inherit; } }
+.opcion:has(input:checked) { border-color: var(--marca); }
+
+/* Barra de arriba: Buscar en lugar de repetir Catálogo */
+.barra-link { display: inline-flex; align-items: center; gap: 8px; }
+.barra-link svg { width: 20px; height: 20px; }
+
+/* Tipografía más fina */
+h2, .grupo-marca h3, .menu-tipos b, .marca-fila b, .barra-sup .titulo-barra, .ficha-hero h1 { font-weight: 400; }
+h1, .hero h1 { font-weight: 350; letter-spacing: -0.02em; }
+.hero h1 { font-size: clamp(30px, 7.6vw, 46px); }
+.logo b { font-weight: 500; }
+
+/* Íconos un poco más firmes y parejos */
+.menu svg, .nav-sup svg, .boton svg, .barra-link svg { stroke-width: 1.6; }
+
+/* Fotos: mismo encuadre, tono parejo y el crédito encima de la foto, discreto */
+.imagen { position: relative; }
+.imagen img, .mini img, .hero-foto img { object-fit: cover; object-position: 50% 58%; filter: saturate(0.94) contrast(1.03); }
+.imagen .credito, .ficha-foto .imagen .credito { position: absolute; right: 0; bottom: 0; margin: 0; padding: 3px 8px; max-width: 100%;
+  font-size: 11px; line-height: 1.4; color: #fff; background: rgb(0 0 0 / 42%); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Cuestionario: opciones sin círculo, con más aire */
+.opciones.con-texto { gap: 12px; }
+.opciones.con-texto .opcion { padding: 18px 48px 18px 20px; border: 1px solid var(--linea); }
+.opciones.con-texto .opcion::before { content: none; }
+.opciones.con-texto .opcion:has(input:checked) { background: var(--marca-suave); border-color: var(--marca); box-shadow: inset 0 0 0 1px var(--marca); }
+.opciones.con-texto .opcion:has(input:checked)::before { content: attr(data-marca); position: absolute; left: auto; right: 16px; top: 50%; transform: translateY(-50%);
+  width: 24px; height: 24px; border: 0; background: var(--marca); color: #fff; display: grid; place-items: center; font-size: 13px; font-weight: 600; border-radius: 0; }
+.opciones:not(.con-texto) .opcion { border-radius: 0; padding-inline: 18px; }
+
+/* Ficha: Comparar, Guardar y Compartir como acciones discretas con ícono */
+.acciones-ficha .boton:not(.principal) { background: none; border: 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); flex-direction: column; gap: 4px; min-height: 64px; font-size: 13px; }
+.acciones-ficha .boton:not(.principal) + .boton:not(.principal) { border-left: 1px solid var(--linea); }
+.acciones-ficha { gap: 0 !important; row-gap: 12px !important; }
+.acciones-ficha .boton.principal { grid-column: 1 / -1; }
+.acciones-ficha .boton[aria-pressed="true"] { background: var(--marca-suave); color: var(--marca); }
+.barra-filtros .selector, .barra-filtros .selector.orden { flex: 1 1 0; max-width: none; width: auto; }
+.barra-filtros .selector select { width: 100%; max-width: none; }
+.ficha-hero { padding-bottom: 0; }
+.pantalla > .ficha-hero + * { margin-top: -12px; }
+.barra-filtros .selector.orden select { width: 100%; max-width: none; }
+.barra-filtros .selector.orden { display: block; }
+@media (min-width: 900px) {
+  .barra-sup .barra-link { display: none; }
+  .hero-foto { aspect-ratio: auto; height: min(70vh, 640px); max-height: none; }
+  .hero-foto img { width: 100%; height: 100%; }
+}

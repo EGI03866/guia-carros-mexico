@@ -227,10 +227,12 @@
   // Mientras un carro no tiene foto: su silueta con sus medidas.
   const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
     ${dibujo(v)}<span class="pie-dibujo"><small>${grande ? "Aún sin foto · silueta hecha con sus medidas" : "Aún sin foto"}</small></span></span>`;
-  const miniatura = v => (v.foto?.url ? `<img src="${esc(v.foto.url)}" alt="" loading="lazy">` : sinFoto(v));
+  // En listas va la foto chica (img/fotos/m/); la grande solo en la ficha.
+  const chica = u => String(u).replace(/^img\/fotos\/(?!m\/)/, "img/fotos/m/");
+  const miniatura = v => (v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="" loading="lazy" decoding="async">` : sinFoto(v));
   function imagen(v, extra = "") {
-    if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
-      <p class="credito">Foto: ${esc(v.foto.autor)}, ${esc(v.foto.licencia)}, Wikimedia Commons${v.foto.nota ? `. ${esc(v.foto.nota)}` : ""}</p>`;
+    if (v.foto?.url) { const cr = `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}`;
+      return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}<p class="credito" title="${esc(cr)}">${esc(cr)}</p></div>`; }
     return `<div class="imagen">${sinFoto(v, true)}${extra}</div>`;
   }
 
@@ -282,11 +284,11 @@
   const barra = document.getElementById("barra");
   const menu = document.getElementById("menu");
   const navSup = document.getElementById("navSup");
-  const LOGO = `<a class="logo" href="#/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#e1301f"/><path d="M7.5 21a8.5 8.5 0 1 1 17 0" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M16 21l5-6.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="16" cy="21" r="2.2" fill="#fff"/></svg><b>Guía de carros</b><span>México</span></a>`;
+  const LOGO = `<a class="logo" href="#/" aria-label="Guía de carros México, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="logo-fondo" width="32" height="32"/><path class="logo-trazo" d="M6 10.5h20M10 26l4.6-15.5M22 26l-4.6-15.5" fill="none" stroke-width="1.8" stroke-linecap="square"/><path class="logo-trazo" d="M16 25.5v-3.2M16 19.6v-2.4M16 15v-1.6" fill="none" stroke-width="1.5"/></svg><b>Guía de carros</b><span>México</span></a>`;
   function pintarBarra(titulo, atras) {
     barra.innerHTML = titulo
       ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>`
-      : `${LOGO}<a class="barra-link" href="#/catalogo">Catálogo</a>`;
+      : `${LOGO}<a class="barra-link" href="#/catalogo" aria-label="Buscar en el catálogo">${ICONOS.buscar}<span>Buscar</span></a>`;
   }
   function pintarMenu(actual = menu.dataset.actual) {
     menu.dataset.actual = actual || "";
@@ -539,9 +541,9 @@
     const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
     app.innerHTML = `<div class="contenedor pantalla">
       <section class="hero franja">
-        <div class="hero-foto">${portada ? `<img src="${esc(portada.foto.url)}" alt="${esc(nombreVersion(portada))}">` : ""}</div>
+        <div class="hero-foto">${portada ? `<img src="${esc(portada.foto.url)}" alt="${esc(nombreVersion(portada))}" fetchpriority="high">` : ""}</div>
         <div class="hero-texto">
-          <h1>Encuentra el carro nuevo que te conviene</h1>
+          <h1>${MODELOS_VENTA} carros nuevos en México, ordenados por lo que tú necesitas</h1>
           <p class="entrada">Contesta qué buscas y te ordenamos las versiones que se venden en México. Cada precio y cada dato técnico sale de la página oficial de la marca.</p>
           <div class="fila-botones">
             <a class="boton principal" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir con las preguntas" : "Empezar las preguntas"}${ICONOS.sig}</a>
@@ -564,7 +566,7 @@
       <section class="seccion">
         <div class="seccion-titulo"><h2>Modelos por tipo</h2><a href="#/catalogo">Ver todos</a></div>
         <ul class="menu-tipos">${tipos.map(([t]) => { const f = fotoDe(t), n = new Set(VENTA.filter(v => valor(v.carroceria) === t).map(v => v.modelo_id)).size, d = precioDesde(VENTA.filter(v => valor(v.carroceria) === t));
-          return `<li><a href="#/tipo/${encodeURIComponent(t)}"><span class="mini">${f ? `<img src="${esc(f.foto.url)}" alt="" loading="lazy">` : dibujo({ carroceria: { valor: t } })}</span><span><b>${esc(t)}</b><small>${n} ${n === 1 ? "modelo" : "modelos"}${d ? " · desde " + pesos(d) : ""}</small></span>${ICONOS.sig}</a></li>`; }).join("")}</ul>
+          return `<li><a href="#/tipo/${encodeURIComponent(t)}"><span class="mini">${f ? `<img src="${esc(chica(f.foto.url))}" alt="" loading="lazy" decoding="async">` : dibujo({ carroceria: { valor: t } })}</span><span><b>${esc(t)}</b><small>${n} ${n === 1 ? "modelo" : "modelos"}${d ? " · desde " + pesos(d) : ""}</small></span>${ICONOS.sig}</a></li>`; }).join("")}</ul>
       </section>
 
       <section class="seccion">

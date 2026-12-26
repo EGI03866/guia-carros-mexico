@@ -21,8 +21,14 @@ async function cargarDatos() {
 // La app no baja todo: primero el índice ligero (data/indice.json, sin fuentes ni textos largos)
 // y la ficha completa de un modelo (data/fichas/<modelo>.json) solo cuando la abres.
 // Los dos salen de carros.json con herramientas/partir.py.
+// La vista previa trae los datos comprimidos (gzip en base64) para pesar menos; aquí se descomprimen.
+async function desgz(b64) {
+  const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  return JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text());
+}
+let FICHAS_TODAS = null;
 async function cargarIndice() {
-  let ix = window.INDICE_INCRUSTADO;
+  let ix = window.INDICE_INCRUSTADO || (window.INDICE_GZ ? await desgz(window.INDICE_GZ) : null);
   if (!ix) {
     const r = await fetch("data/indice.json");
     if (!r.ok) throw new Error("No se pudo leer data/indice.json (" + r.status + ")");
@@ -41,7 +47,8 @@ const fichaLista = mid => FICHAS_LISTAS.get(mid) || null;
 function cargarFicha(mid) {
   if (FICHAS_LISTAS.has(mid)) return Promise.resolve(FICHAS_LISTAS.get(mid));
   if (!FICHAS_PEDIDAS.has(mid)) {
-    const p = (window.FICHAS_INCRUSTADAS ? Promise.resolve(window.FICHAS_INCRUSTADAS[mid])
+    const p = (window.FICHAS_GZ ? (FICHAS_TODAS ||= desgz(window.FICHAS_GZ)).then(t => t[mid])
+      : window.FICHAS_INCRUSTADAS ? Promise.resolve(window.FICHAS_INCRUSTADAS[mid])
       : fetch("data/fichas/" + encodeURIComponent(mid) + ".json").then(r => { if (!r.ok) throw new Error("No se pudo leer la ficha (" + r.status + ")"); return r.json(); }))
       .then(f => { if (!f) throw new Error("No encontramos la ficha de este carro"); FICHAS_LISTAS.set(mid, f); return f; })
       .finally(() => FICHAS_PEDIDAS.delete(mid));
