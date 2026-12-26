@@ -95071,7 +95071,13 @@
    },
    "notas": [
     "BMW México sigue vendiendo este modelo como año 2026 en su lista de precios."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-z4-2026.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_sDrive20i_San_Francisco_Red_(1).jpg"
+   }
   },
   {
    "id": "bmw-z4-m40i-final-edition-2026",
@@ -95240,7 +95246,13 @@
    },
    "notas": [
     "BMW México sigue vendiendo este modelo como año 2026 en su lista de precios."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/bmw-z4-2026.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_sDrive20i_San_Francisco_Red_(1).jpg"
+   }
   },
   {
    "id": "audi-a3-sportback-tfsi-dynamic-2027",
@@ -99054,6 +99066,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/audi-a6-sportback-e-tron-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Audi_A6_e-tron_IMG_3300.jpg"
    }
   },
   {
@@ -119625,6 +119643,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/cupra-terramar-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Terramar_Auto_Zuerich_2024_DSC_6301.jpg"
    }
   },
   {
@@ -119796,6 +119820,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/cupra-terramar-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Terramar_Auto_Zuerich_2024_DSC_6301.jpg"
    }
   },
   {
@@ -119973,7 +120003,13 @@
    },
    "notas": [
     "El configurador de Cupra no muestra esta versión; el precio sale de la página del Terramar."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/cupra-terramar-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Terramar_Auto_Zuerich_2024_DSC_6301.jpg"
+   }
   },
   {
    "id": "infiniti-qx60-2026-luxe-awd",
@@ -120149,6 +120185,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/infiniti-qx60-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)_front.jpg"
    }
   },
   {
@@ -120325,6 +120367,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/infiniti-qx60-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)_front.jpg"
    }
   },
   {
@@ -120501,6 +120549,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/infiniti-qx60-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)_front.jpg"
    }
   },
   {
@@ -120695,6 +120749,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/infiniti-qx60-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)_front.jpg"
    }
   },
   {
@@ -120889,6 +120949,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/infiniti-qx60-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)_front.jpg"
    }
   },
   {
@@ -121083,6 +121149,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/infiniti-qx60-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Infiniti_QX60_(L51)_front.jpg"
    }
   },
   {
@@ -134043,7 +134115,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex40-2026.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg"
+   }
   },
   {
    "id": "volvo-ex40-plus-2026",
@@ -134221,7 +134299,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex40-2026.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg"
+   }
   },
   {
    "id": "volvo-ex40-ultra-2026",
@@ -134399,7 +134483,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex40-2026.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volvo_EX40_Auto_Zuerich_2024_DSC_6718.jpg"
+   }
   },
   {
    "id": "volvo-ec40-core-2026",
@@ -143801,6 +143891,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-crosstrek-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:SUBARU_CROSSTREK_(GU)_China_(3).jpg"
    }
   },
   {
@@ -143975,6 +144071,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-crosstrek-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:SUBARU_CROSSTREK_(GU)_China_(3).jpg"
    }
   },
   {
@@ -144149,6 +144251,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-crosstrek-2027.jpg",
+    "autor": "Dinkun Chen",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:SUBARU_CROSSTREK_(GU)_China_(3).jpg"
    }
   },
   {
@@ -151776,7 +151884,13 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-130.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_130_L663_Carpathian_Grey_(1).jpg"
+   }
   },
   {
    "id": "land-rover-defender-130-x-dynamic-se",
@@ -151960,7 +152074,13 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-130.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_130_L663_Carpathian_Grey_(1).jpg"
+   }
   },
   {
    "id": "land-rover-defender-130-x-dynamic-hse",
@@ -152144,7 +152264,13 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-130.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_130_L663_Carpathian_Grey_(1).jpg"
+   }
   },
   {
    "id": "land-rover-defender-130-x",
@@ -152328,7 +152454,13 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-130.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_130_L663_Carpathian_Grey_(1).jpg"
+   }
   },
   {
    "id": "land-rover-defender-130-vertex",
@@ -152512,7 +152644,13 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-130.jpg",
+    "autor": "Damian B Oh",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_130_L663_Carpathian_Grey_(1).jpg"
+   }
   },
   {
    "id": "land-rover-defender-octa-octa",
