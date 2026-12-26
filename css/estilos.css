@@ -1172,3 +1172,62 @@ span.sin-foto small, .sin-foto .pie-dibujo small { font-family: var(--titulos); 
 .sin-foto, .sin-foto * { text-decoration: none !important; }
 @media (min-width: 900px) { .hero h1 { font-size: clamp(36px, 3.6vw, 48px); } }
 a.foto, .carro a.imagen, .menu-tipos a, .marca-fila { text-decoration: none; }
+
+/* ---------- Detalles (dic 2026) ---------- */
+/* Mayúsculas solo en títulos cortos: los títulos largos van en letra normal */
+h1, .hero h1 { text-transform: none; font-stretch: 100%; font-weight: 400; letter-spacing: -0.015em; line-height: 1.12; }
+.ficha-hero h1 { text-transform: uppercase; font-stretch: 108%; font-weight: 500; letter-spacing: 0.035em; }
+.hero h1 { font-size: clamp(32px, 8.6vw, 50px); }
+
+/* Espacio parejo entre secciones */
+.seccion { padding-block: 0; }
+.pantalla { gap: 52px; }
+@media (min-width: 900px) { .pantalla { gap: 80px; } }
+
+/* Inicio: que el botón principal se vea sin bajar */
+.hero-foto { aspect-ratio: 16 / 9; }
+.hero-texto { padding-top: 22px; gap: 16px; }
+.hero .entrada { font-size: 16px; }
+
+/* Datos clave de la ficha sin cortar */
+.ficha-clave dt { text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 500; overflow: visible; white-space: normal; }
+.cifras dt { text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 500; }
+
+/* Pestañas que se deslizan: se desvanecen a la derecha para que se note que hay más */
+#tabsTipo, .pestanas-version { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); padding-right: 40px; }
+
+/* Sin datos repetidos en las tarjetas */
+.por-marca .marca-chica { display: none; }
+#resultados:not([data-tipo=""]) .etiqueta-tipo { display: none; }
+
+/* Barra del catálogo: cuenta a la izquierda; filtro y orden a la derecha, misma altura */
+.barra-filtros { flex-wrap: nowrap; }
+.barra-filtros #cuenta { margin-right: auto; white-space: nowrap; }
+.barra-filtros .selector { display: block; }
+.barra-filtros .selector select, .barra-filtros #abrirFiltros { height: 46px; min-height: 46px; }
+.barra-filtros .selector { font-size: 0; }
+.barra-filtros .selector select { font-size: 14px; border-radius: 0; border: 1px solid var(--texto); background-color: var(--fondo); padding-inline: 12px 30px; }
+
+/* Acciones de la ficha: Comparar, Guardar y Compartir más ligeros */
+.acciones-ficha .boton:not(.principal) { border: 0; background: var(--tarjeta-2); }
+.acciones-ficha .boton[aria-pressed="true"] { background: var(--texto); color: var(--fondo); }
+.credito, .ficha-hero .credito { font-size: 12px; color: color-mix(in srgb, var(--suave) 80%, transparent); }
+
+/* Siluetas lisas */
+.silueta { width: 100%; height: auto; }
+.silueta .s-cuerpo { fill: light-dark(#c9c9c9, #3a3a3a); }
+.silueta .s-vidrio { fill: light-dark(#e4e4e4, #4a4a4a); }
+.silueta .s-rueda { fill: light-dark(#9b9b9b, #262626); }
+.silueta .s-rin { fill: light-dark(#bdbdbd, #4c4c4c); }
+.silueta .s-piso { stroke: light-dark(#bdbdbd, #333); stroke-width: 1; }
+span.sin-foto.con-dibujo { gap: 10px; }
+span.sin-foto .pie-dibujo small { font-size: 12.5px; letter-spacing: 0.02em; color: var(--suave); margin: 0; }
+.barra-filtros { flex-wrap: wrap; row-gap: 12px; }
+.barra-filtros #cuenta { flex: 1 0 100%; }
+.barra-filtros .selector { flex: 1 1 auto; }
+.barra-filtros .selector select { width: 100%; }
+@media (min-width: 700px) { .barra-filtros { flex-wrap: nowrap; } .barra-filtros #cuenta { flex: 0 1 auto; margin-right: auto; } .barra-filtros .selector { flex: 0 0 220px; } }
+span.sin-foto.con-dibujo svg.silueta, .modelo-fila .mini svg.silueta { width: 86%; max-height: none; flex: 0 0 auto; }
+.ficha-foto .imagen span.sin-foto.con-dibujo svg.silueta, .carro .imagen span.sin-foto.con-dibujo svg.silueta { width: 78%; max-height: 70%; }
+.modelo-fila .mini svg.silueta, span.sin-foto.con-dibujo svg.silueta { width: 80%; } .menu-tipos .mini svg.silueta { width: 88%; }
+.modelo-fila .mini svg.silueta { width: 94%; }

@@ -174,6 +174,14 @@
       + `L${(X(1) - 4).toFixed(1)} ${yb.toFixed(1)}L${(xf + dx).toFixed(1)} ${yb.toFixed(1)}A${ra.toFixed(1)} ${ra.toFixed(1)} 0 1 0 ${(xf - dx).toFixed(1)} ${yb.toFixed(1)}`
       + `L${(xr + dx).toFixed(1)} ${yb.toFixed(1)}A${ra.toFixed(1)} ${ra.toFixed(1)} 0 1 0 ${(xr - dx).toFixed(1)} ${yb.toFixed(1)}L${(X(0) + 4).toFixed(1)} ${yb.toFixed(1)}Z`;
     const vidrio = trazo(P.vidrio.map(([u, h, e]) => [X(u), Y(h), e])) + "Z";
+    // Silueta lisa de un solo tono (como en las páginas de las marcas cuando falta la foto).
+    if (!clase.includes("color")) {
+      const top = Math.min(Y(1) - 8, 50);
+      return `<svg class="silueta ${clase}" viewBox="${(X(0) - 16).toFixed(0)} ${top.toFixed(0)} ${(L + 32).toFixed(0)} ${(G + 6 - top).toFixed(0)}" role="img" aria-label="Silueta con las medidas del carro, no es foto">
+        <path d="M${(X(0) - 10).toFixed(1)} ${G + 0.6}H${(X(1) + 10).toFixed(1)}" class="s-piso"/>
+        <path d="${cuerpo}" class="s-cuerpo"/>${[xr, xf].map(x => `<circle cx="${x.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(1)}" class="s-rueda"/><circle cx="${x.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(r * 0.55).toFixed(1)}" class="s-rin"/>`).join("")}
+        <path d="${vidrio}" class="s-vidrio"/></svg>`;
+    }
     const cintura = Y(P.vidrio[0][1]), p = pintura || pinturaDe(v?.modelo_id || tipo), [c1, c2, c3] = PINTURAS[p];
     const n = ++idDibujo, g = `g${n}`, k = `k${n}`, kv = `v${n}`;
     const altoFaro = Y(P.cuerpo.at(-1)[1] + 0.07), faroX = X(1);
@@ -216,9 +224,9 @@
     </svg>`;
   }
 
-  // Mientras un carro no tiene foto: su dibujo con sus medidas, y el nombre (no es su logo).
-  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: dibujo con sus medidas, aún sin foto">
-    ${dibujo(v)}<span class="pie-dibujo"><b>${esc(v.marca)}</b>${grande ? ` <i>${esc(v.modelo)}</i>` : ""}<small>${grande ? "Dibujo hecho con sus medidas · foto en camino" : "Dibujo con sus medidas"}</small></span></span>`;
+  // Mientras un carro no tiene foto: su silueta con sus medidas.
+  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
+    ${dibujo(v)}<span class="pie-dibujo"><small>${grande ? "Aún sin foto · silueta hecha con sus medidas" : "Aún sin foto"}</small></span></span>`;
   const miniatura = v => (v.foto?.url ? `<img src="${esc(v.foto.url)}" alt="" loading="lazy">` : sinFoto(v));
   function imagen(v, extra = "") {
     if (v.foto?.url) return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}</div>
@@ -533,7 +541,7 @@
       <section class="hero franja">
         <div class="hero-foto">${portada ? `<img src="${esc(portada.foto.url)}" alt="${esc(nombreVersion(portada))}">` : ""}</div>
         <div class="hero-texto">
-          <h1>¿Qué carro nuevo te conviene comprar?</h1>
+          <h1>Encuentra el carro nuevo que te conviene</h1>
           <p class="entrada">Contesta qué buscas y te ordenamos las versiones que se venden en México. Cada precio y cada dato técnico sale de la página oficial de la marca.</p>
           <div class="fila-botones">
             <a class="boton principal" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir con las preguntas" : "Empezar las preguntas"}${ICONOS.sig}</a>
@@ -824,9 +832,10 @@
         const marcas = [...new Set(VS.map(v => v.marca))].sort();
         html = marcas.map(m => {
           const filas = vale.filter(x => x.g[0].marca === m).map(x => fila(x.mid, x.g));
-          return filas.length ? `<div class="tarjeta grupo-marca"><h3>${esc(m)}<small>${filas.length} ${filas.length === 1 ? "modelo" : "modelos"}</small></h3>${filas.join("")}</div>` : "";
+          return filas.length ? `<div class="tarjeta grupo-marca por-marca"><h3>${esc(m)}<small>${filas.length} ${filas.length === 1 ? "modelo" : "modelos"}</small></h3>${filas.join("")}</div>` : "";
         }).join("");
       }
+      $("#resultados").dataset.tipo = Object.keys(F.tipo)[0] || "";
       $("#resultados").innerHTML = html || sinResultados();
     };
     $("#buscar").addEventListener("input", pintar);
