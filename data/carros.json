@@ -97832,6 +97832,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/audi-s5-sedan-2027.jpg",
+    "autor": "Ethan Llamas",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Audi_S5_B10_3.0_TFSI_quattro_MHEV_Glacier_White_Metallic.jpg"
    }
   },
   {
@@ -101467,6 +101473,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/audi-sq5-sportback-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Audi_SQ5_Sportback_GU_DSC_9369.jpg"
    }
   },
   {
@@ -105924,7 +105936,13 @@
    },
    "notas": [
     "La página dice 2027; la ficha técnica que enlaza es del modelo 2025."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/vw-tiguan-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_(North_America)_DSC_2674.jpg"
+   }
   },
   {
    "id": "vw-tiguan-2027-comfortline",
@@ -106099,7 +106117,13 @@
    },
    "notas": [
     "La página dice 2027; la ficha técnica que enlaza es del modelo 2025."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/vw-tiguan-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_(North_America)_DSC_2674.jpg"
+   }
   },
   {
    "id": "vw-tiguan-2027-r-line",
@@ -106275,7 +106299,13 @@
    },
    "notas": [
     "La página dice 2027; la ficha técnica que enlaza es del modelo 2025."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/vw-tiguan-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_(North_America)_DSC_2674.jpg"
+   }
   },
   {
    "id": "vw-teramont-2027-trendline",
@@ -115230,6 +115260,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/jeep-commander-2026.jpg",
+    "autor": "Autosdeprimera",
+    "licencia": "CC BY 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2023_Jeep_Commander_Overland_T270_(Colombia)_front_view.jpg"
    }
   },
   {
@@ -128963,6 +128999,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/hyundai-santa-fe-hev-2027.jpg",
+    "autor": "Mr.choppers",
+    "licencia": "CC BY-SA 3.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Calligraphy_AWD_in_Rockwood_Green_Pearl,_front_right.jpg"
    }
   },
   {
@@ -135246,7 +135288,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex90-2025.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_EX90_Ultra_Twin_Performance_7-Seats.jpg"
+   }
   },
   {
    "id": "volvo-ex90-ultra-6-seater-2025",
@@ -135424,7 +135472,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex90-2025.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_EX90_Ultra_Twin_Performance_7-Seats.jpg"
+   }
   },
   {
    "id": "volvo-ex90-ultra-7-seater-2025",
@@ -135602,7 +135656,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex90-2025.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_EX90_Ultra_Twin_Performance_7-Seats.jpg"
+   }
   },
   {
    "id": "volvo-ex90-ultra-performance-2025",
@@ -135780,7 +135840,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex90-2025.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_EX90_Ultra_Twin_Performance_7-Seats.jpg"
+   }
   },
   {
    "id": "gmc-sierra-2026-regular",
