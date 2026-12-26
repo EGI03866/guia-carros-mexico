@@ -702,11 +702,14 @@
   // ---------- Catálogo ----------
   function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
     pintarBarra("Catálogo", "#/");
-    // Filtros: cada opción tiene 3 estados al tocarla: sin marcar → "solo esto" (✓) → "descartar" (✕) → sin marcar.
     const marcaExacta = [...new Set(VS.map(v => v.marca))].find(m => m.toLowerCase() === (marcaFiltro || "").trim().toLowerCase());
     const F = { tipo: {}, combustible: {}, marca: {} };
     if (tipoInicial) F.tipo[tipoInicial] = "si";
     if (marcaExacta) F.marca[marcaExacta] = "si";
+    // Lo que elegiste se guarda en esta entrada del historial: al regresar de un carro sigue ahí; si entras de nuevo al catálogo, empieza limpio.
+    const previo = history.state?.catalogo;
+    if (previo) Object.assign(F, structuredClone(previo.F));
+    const recordar = () => { try { history.replaceState({ ...history.state, catalogo: { F, texto: $("#buscar").value, y: scrollY } }, ""); } catch (e) { } }; // Safari falla si se guarda muchas veces seguidas
     const GRUPOS_F = [
       ["tipo", "Tipo", opcionesDeDatos("tipo", VS).filter(([, , c]) => c), v => valor(v.carroceria)],
       ["combustible", "Combustible", opcionesDeDatos("combustible", VS).filter(([, , c]) => c), v => familiaCombustible(v)],
@@ -718,18 +721,24 @@
       return !si.length || si.includes(k);
     });
     // Cada opción se prende o se apaga al tocarla. El tipo va en pestañas (solo uno); combustible y marca, varios.
-    const chip = (id, k, n) => { const e = F[id][k] === "si";
-      return `<button type="button" class="opcion pequena filtro" data-f="${id}" data-k="${esc(k)}" data-estado="${e ? "si" : ""}" aria-pressed="${e}">${e ? "✓ " : ""}${esc(n)}</button>`; };
+    const chip = (id, k, n) => `<button type="button" class="opcion pequena filtro" data-f="${id}" data-k="${esc(k)}">${esc(n)}</button>`;
     const cuantos = id => Object.keys(F[id]).length;
     const modelosDe = fn => new Set(VS.filter(fn).map(v => v.modelo_id)).size;
-    const pintarFiltros = () => {
-      const tipoSel = Object.keys(F.tipo)[0] || "";
+    // Los botones se crean una sola vez; al tocarlos solo cambia su estado, para que no se corte su animación ni se pierda el foco.
+    const crearFiltros = () => {
       $("#tabsTipo").innerHTML = [["", "Todos", GRUPOS.size], ...GRUPOS_F[0][2].map(([k, n]) => [k, n, modelosDe(v => valor(v.carroceria) === k)])].map(([k, n, c]) =>
-        `<button type="button" class="pestana" ${k ? `data-f="tipo" data-k="${esc(k)}"` : 'data-f="tipo" data-k=""'} data-estado="${k && k === tipoSel ? "si" : ""}" aria-pressed="${k === tipoSel}">${esc(n)}<small>${c}</small></button>`).join("");
+        `<button type="button" class="pestana" data-f="tipo" data-k="${esc(k)}">${esc(n)}<small>${c}</small></button>`).join("");
       $("#filtros").innerHTML = GRUPOS_F.slice(1).map(([id, titulo, ops]) => id === "marca"
-        ? `<details class="filtro-grupo" ${cuantos("marca") ? "open" : ""}><summary>Marca${cuantos("marca") ? ` <small>(${cuantos("marca")} elegida${cuantos("marca") > 1 ? "s" : ""})</small>` : ""}${ICONOS.abajo}</summary><div class="chips-marca">${ops.map(([k, n]) => chip(id, k, n)).join("")}</div></details>`
+        ? `<details class="filtro-grupo" ${cuantos("marca") ? "open" : ""}><summary>Marca <small id="cuantasMarcas"></small>${ICONOS.abajo}</summary><div class="chips-marca">${ops.map(([k, n]) => chip(id, k, n)).join("")}</div></details>`
         : `<div class="filtro-grupo"><h3>${titulo}</h3><div class="versiones">${ops.map(([k, n]) => chip(id, k, n)).join("")}</div></div>`).join("") +
-        `<div class="pie-filtros"><button type="button" class="boton chico" id="limpiarFiltros" ${cuantos("combustible") + cuantos("marca") ? "" : "disabled"}>Quitar filtros</button><button type="button" class="boton principal chico" id="cerrarFiltros">Ver resultados</button></div>`;
+        `<div class="pie-filtros"><button type="button" class="boton chico" id="limpiarFiltros">Quitar filtros</button><button type="button" class="boton principal chico" id="cerrarFiltros">Ver resultados</button></div>`;
+    };
+    const pintarFiltros = () => {
+      const tipoSel = Object.keys(F.tipo)[0] || "", nMarcas = cuantos("marca");
+      app.querySelectorAll("[data-f]").forEach(b => { const { f, k } = b.dataset;
+        b.setAttribute("aria-pressed", f === "tipo" ? k === tipoSel : F[f][k] === "si"); });
+      $("#cuantasMarcas").textContent = nMarcas ? `(${nMarcas} elegida${nMarcas > 1 ? "s" : ""})` : "";
+      $("#limpiarFiltros").disabled = !(cuantos("combustible") + nMarcas);
       const activos = [...Object.keys(F.combustible).map(k => ["combustible", k]), ...Object.keys(F.marca).map(k => ["marca", k])];
       $("#activos").innerHTML = activos.map(([id, k]) => `<button type="button" class="activo" data-quitar="${id}" data-k="${esc(k)}" aria-label="Quitar ${esc(k)}">${esc(k)} <span aria-hidden="true">✕</span></button>`).join("");
       const n = activos.length;
@@ -737,7 +746,7 @@
     };
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Nuestros modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""}</p></div>
-      <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaExacta ? "" : marcaFiltro || "")}" autocomplete="off"></label>
+      <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(previo ? previo.texto : marcaExacta ? "" : marcaFiltro || "")}" autocomplete="off"></label>
       <div class="pestanas" id="tabsTipo" role="group" aria-label="Tipo de carro"></div>
       <div class="barra-filtros">
         <p id="cuenta" aria-live="polite"></p>
@@ -748,12 +757,16 @@
       <div id="panelFiltros" class="panel-filtros" hidden><div id="filtros" class="filtros"></div></div>
       <div id="resultados" class="lista"></div>
     </div>`;
-    pintarFiltros();
+    crearFiltros(); pintarFiltros();
+    // Deja a la vista la pestaña elegida (p. ej. al entrar desde el inicio a «Van»).
+    const tabs = $("#tabsTipo"), rTab = tabs.querySelector('[aria-pressed="true"]')?.getBoundingClientRect(), rTabs = tabs.getBoundingClientRect();
+    if (rTab) tabs.scrollLeft += rTab.left - rTabs.left - (rTabs.width - rTab.width) / 2;
     $("#orden").addEventListener("change", e => { guardar("orden-catalogo", e.target.value); pintar(); });
     const panel = $("#panelFiltros"), abrir = $("#abrirFiltros");
-    const mostrarPanel = si => { panel.hidden = !si; abrir.setAttribute("aria-expanded", si); };
+    const mostrarPanel = si => { panel.hidden = !si; $("#activos").hidden = si; abrir.setAttribute("aria-expanded", si); };
     abrir.addEventListener("click", () => mostrarPanel(panel.hidden));
     app.querySelector(".pantalla").addEventListener("click", e => {
+      if (e.target.closest("a[href]")) { recordar(); return; } // guarda la altura de la lista antes de entrar a un carro
       if (e.target.closest("#cerrarFiltros")) { mostrarPanel(false); $("#resultados").scrollIntoView({ block: "start" }); return; }
       if (e.target.closest("#limpiarFiltros")) { F.combustible = {}; F.marca = {}; pintarFiltros(); pintar(); return; }
       const q = e.target.closest("[data-quitar]");
@@ -762,10 +775,7 @@
       const id = b.dataset.f, k = b.dataset.k;
       if (id === "tipo") F.tipo = k && !F.tipo[k] ? { [k]: "si" } : {};
       else if (F[id][k]) delete F[id][k]; else F[id][k] = "si";
-      const abierto = $("#filtros details")?.open;
-      pintarFiltros(); if (abierto) $("#filtros details").open = true;
-      app.querySelector(`[data-f="${id}"][data-k="${CSS.escape(k)}"]`)?.focus();
-      pintar();
+      pintarFiltros(); pintar();
     });
     // Tarjeta de cada modelo: tipo, nombre, combustible, desde cuánto, casilla para comparar y un botón claro.
     const fila = (mid, g, extra = "") => {
@@ -784,7 +794,7 @@
       </article>`;
     };
     const contar = () => { const n = $("#resultados").querySelectorAll(".modelo-fila").length; $("#cuenta").innerHTML = `<b>${n}</b> ${n === 1 ? "modelo" : "modelos"}`; };
-    const pintar = () => { pintarLista(); contar(); };
+    const pintar = () => { pintarLista(); contar(); recordar(); };
     const pintarLista = () => {
       const t = $("#buscar").value.trim();
       const orden = ordenDe($("#orden").value);
@@ -832,7 +842,8 @@
     $("#buscar").addEventListener("input", pintar);
     pintar();
     // Si llegas ya con una búsqueda (desde el inicio o una marca), baja directo a los resultados.
-    if (marcaFiltro) requestAnimationFrame(() => { const r = $("#buscar").closest(".buscador"); window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 70 }); });
+    if (previo) requestAnimationFrame(() => scrollTo(0, previo.y));
+    else if (marcaFiltro) requestAnimationFrame(() => { const r = $("#buscar").closest(".buscador"); window.scrollTo({ top: r.getBoundingClientRect().top + scrollY - 70 }); });
   }
 
   // ---------- Ficha ----------
