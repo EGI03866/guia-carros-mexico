@@ -836,3 +836,157 @@ article.modelo-fila { display: grid; grid-template-rows: auto 1fr; gap: 0; backg
 .pesos i { display: block; height: 10px; border-radius: 2px; background: var(--acento); }
 .pesos b { text-align: right; }
 .aviso.faltan-datos { font-size: 13px; padding: 8px 12px; }
+
+/* =========================================================
+   Prestigio (dic 2026): sobrio, como las páginas de las marcas de lujo.
+   Negro, blanco y grises cálidos; el rojo solo en detalles. Títulos en Inter Tight de peso medio,
+   botones negros casi rectos, líneas finas y movimiento corto (ease-out fuerte, menos de 250 ms).
+   ========================================================= */
+:root {
+  --fondo: light-dark(#ffffff, #0a0a0b);
+  --tarjeta: light-dark(#ffffff, #121214);
+  --tarjeta-2: light-dark(#f4f4f2, #18181b);
+  --texto: light-dark(#0b0b0c, #f4f4f2);
+  --suave: light-dark(#66666b, #9d9da3);
+  --linea: light-dark(#e6e6e3, #26262a);
+  --linea-fuerte: light-dark(#0b0b0c, #f4f4f2);
+  --acento: light-dark(#c8102e, #ff4d5e);
+  --enlace: light-dark(#0b0b0c, #f4f4f2);
+  --banda: #0b0b0c;
+  --titulos: "Inter Tight", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radio: 4px;
+  --radio-boton: 2px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --sombra: 0 0 0 transparent;
+}
+h1, h2, h3 { font-stretch: 100%; letter-spacing: -0.03em; font-weight: 600; }
+h1 { font-weight: 600; font-size: clamp(34px, 8vw, 56px); line-height: 1.02; }
+h2 { font-weight: 600; font-size: clamp(24px, 4.6vw, 34px); }
+h3 { font-weight: 600; letter-spacing: -0.015em; }
+body { font-feature-settings: "cv11", "ss01"; }
+a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* Barra de arriba y logo: monocromo */
+.barra-sup { background: color-mix(in srgb, var(--fondo) 88%, transparent); backdrop-filter: saturate(1.4) blur(14px); }
+.logo b { font-stretch: 100%; font-weight: 700; letter-spacing: -0.02em; font-size: 17px; }
+.logo svg rect { fill: var(--texto); }
+.logo svg path, .logo svg circle { stroke: var(--fondo); }
+.logo svg circle { fill: var(--fondo); }
+.pie .logo svg rect { fill: #f4f4f2; }
+.pie .logo svg path, .pie .logo svg circle { stroke: #0b0b0c; }
+.pie .logo svg circle { fill: #0b0b0c; }
+.barra-link { font-weight: 500; }
+.menu { background: color-mix(in srgb, var(--fondo) 92%, transparent); backdrop-filter: saturate(1.4) blur(14px); }
+.menu a[aria-current="page"] { font-weight: 600; }
+.menu a[aria-current="page"] svg { color: var(--texto); }
+.menu a[aria-current="page"]::before { content: ""; position: absolute; top: 0; left: 30%; right: 30%; height: 2px; background: var(--texto); }
+
+/* Botones: negros, rectos, con respuesta al tocar */
+.boton { border-radius: var(--radio-boton); font-weight: 500; letter-spacing: 0.005em; min-height: 48px;
+  transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease; }
+.boton:active, .opcion:active, .icono-boton:active, .casilla:active, .pestana:active, .activo:active, .menu a:active { transform: scale(0.97); }
+.boton.principal { background: var(--texto); border-color: var(--texto); color: var(--fondo); }
+.boton.principal:hover { filter: none; }
+.boton:not(.principal) { border-width: 1px; border-color: color-mix(in srgb, var(--texto) 35%, transparent); }
+@media (hover: hover) and (pointer: fine) {
+  .boton.principal:hover { background: color-mix(in srgb, var(--texto) 82%, var(--fondo)); }
+  .boton:not(.principal):hover { border-color: var(--texto); }
+  .opcion:hover { border-color: var(--texto); }
+}
+.hero .boton.principal, .ficha-hero .boton.principal { background: #f4f4f2; border-color: #f4f4f2; color: #0b0b0c; }
+.hero .boton:not(.principal), .ficha-hero .boton:not(.principal) { color: #f4f4f2; border-color: rgb(244 244 242 / 35%); }
+@media (hover: hover) and (pointer: fine) {
+  .hero .boton.principal:hover, .ficha-hero .boton.principal:hover { background: #fff; }
+  .hero .boton:not(.principal):hover, .ficha-hero .boton:not(.principal):hover { border-color: #f4f4f2; }
+}
+.ficha-hero .boton[aria-pressed="true"] { background: #f4f4f2; color: #0b0b0c; }
+.icono-boton { border-width: 1px; transition: transform 160ms var(--ease-out), background-color 200ms ease, color 200ms ease; }
+.icono-boton[aria-pressed="true"] { background: var(--texto); border-color: var(--texto); color: var(--fondo); }
+
+/* Opciones del cuestionario: rectas y finas */
+.opcion { border-radius: var(--radio-boton); border-width: 1px; transition: transform 160ms var(--ease-out), border-color 200ms ease, background-color 200ms ease, color 200ms ease; }
+.opcion:has(input:checked), .opcion[aria-pressed="true"], .opcion[aria-current="true"] { background: var(--texto); color: var(--fondo); border-color: var(--texto); }
+.progreso { height: 2px; border-radius: 0; }
+.progreso i { background: var(--texto); transition: width 300ms var(--ease-in-out); }
+
+/* Inicio */
+.hero { background: #0b0b0c; }
+.hero h1 { font-weight: 600; letter-spacing: -0.035em; font-size: clamp(36px, 9vw, 64px); }
+.hero .entrada { color: #b9b9bd; font-size: 17px; }
+.hero-foto::after { background: linear-gradient(to bottom, rgb(11 11 12 / 0%) 45%, #0b0b0c); }
+.cifras dd { font-family: var(--titulos); font-weight: 500; letter-spacing: -0.03em; }
+.cifras dt { color: #8d8d93; }
+.menu-tipos b { font-family: var(--titulos); font-weight: 600; font-size: 19px; letter-spacing: -0.02em; }
+.menu-tipos a { transition: transform 160ms var(--ease-out); }
+.menu-tipos > li > a > svg { transition: transform 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .menu-tipos a:hover b { text-decoration: none; }
+  .menu-tipos a:hover > svg { transform: translateX(3px); color: var(--texto); }
+}
+.menu-tipos .mini, .herramientas-lista .ico { border-radius: 2px; background: var(--tarjeta-2); }
+.marca-fila { border-radius: var(--radio); transition: border-color 200ms ease; }
+.marca-fila b { font-stretch: 100%; font-weight: 600; letter-spacing: -0.02em; }
+.seccion-titulo a { font-weight: 500; text-underline-offset: 4px; }
+.confianza i { font-style: normal; }
+
+/* Catálogo */
+.pestana { font-weight: 500; transition: color 200ms ease, border-color 200ms ease; border-bottom-width: 2px; }
+.pestana[aria-pressed="true"] { border-bottom-color: var(--texto); font-weight: 600; }
+.barra-filtros #cuenta b { font-stretch: 100%; font-weight: 600; letter-spacing: -0.02em; }
+.activo { border-radius: 2px; }
+.opcion.filtro[aria-pressed="true"] { background: var(--texto); color: var(--fondo); }
+.panel-filtros { border-radius: var(--radio); transform-origin: top right; transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out); }
+@starting-style { .panel-filtros { opacity: 0; transform: translateY(-6px) scale(0.98); } }
+article.modelo-fila { border: 0; border-radius: 0; background: none; overflow: visible; }
+.modelo-fila .foto { border-radius: var(--radio); overflow: hidden; background: var(--tarjeta-2); }
+.modelo-fila .mini { background: var(--tarjeta-2); }
+.modelo-fila .mini img { transition: transform 400ms var(--ease-out); }
+.modelo-fila:hover .mini img { transform: none; }
+@media (hover: hover) and (pointer: fine) { .modelo-fila:hover .mini img { transform: scale(1.03); } }
+.modelo-fila .info { padding: 12px 2px 4px; gap: 3px; }
+.modelo-fila .info b { font-weight: 600; letter-spacing: -0.02em; font-size: 17px; font-stretch: 100%; }
+.modelo-fila .marca-chica { font-size: 11px; letter-spacing: 0.08em; font-weight: 600; }
+.etiqueta-tipo { border-radius: 2px; font-weight: 500 !important; letter-spacing: 0.01em; background: light-dark(rgb(255 255 255 / 92%), rgb(10 10 11 / 85%)); }
+.modelo-fila .pastilla { border-radius: 2px; color: var(--suave); }
+.pie-modelo .ver-mas { min-height: 42px; }
+.casilla .caja { border-radius: 2px; border-width: 1px; border-color: color-mix(in srgb, var(--texto) 45%, transparent); transition: background-color 150ms ease, border-color 150ms ease; }
+.casilla[aria-pressed="true"] .caja::after { transition: opacity 150ms ease; }
+@starting-style { .casilla[aria-pressed="true"] .caja::after { opacity: 0; } }
+.grupo-marca h3 { font-weight: 600; letter-spacing: -0.025em; font-size: 26px; border-bottom: 1px solid var(--linea); padding-bottom: 10px; }
+.grupo-marca { gap: 26px 14px; }
+
+/* Ficha */
+.ficha-hero { background: #0b0b0c; }
+.ficha-hero h1 { font-weight: 600; letter-spacing: -0.035em; }
+.ficha-hero h1 span { color: #6f6f75; font-weight: 500; }
+.precio-hero b { font-stretch: 100%; font-weight: 600; letter-spacing: -0.03em; }
+.ficha-clave dd { font-stretch: 100%; font-weight: 600; letter-spacing: -0.02em; }
+.destacados div { border-radius: var(--radio); }
+.destacados b, .destacados strong { font-weight: 600; letter-spacing: -0.02em; }
+
+/* Top */
+.tarjeta { border-radius: var(--radio); }
+.carro.ganador { border: 1px solid var(--texto); }
+.carro .lugar { border-radius: 2px; background: var(--texto); color: var(--fondo); font-stretch: 100%; font-weight: 600; font-size: 15px; min-width: 34px; height: 34px; }
+.sobretitulo { color: var(--acento); font-weight: 600; letter-spacing: 0.08em; font-size: 12px; }
+.precio { font-stretch: 100%; font-weight: 600; letter-spacing: -0.025em; }
+.chip { border-radius: 2px; }
+.cuentas > div { border-radius: var(--radio); }
+
+/* Avisos cortos: entran desde abajo y se pueden interrumpir */
+.toast { border-radius: 2px; transition: opacity 300ms ease, transform 300ms var(--ease-out); }
+@starting-style { .toast { opacity: 0; transform: translate(-50%, 8px); } }
+
+/* Detalles que se abren */
+details.bloque > summary svg, .filtro-grupo > summary svg { transition: transform 200ms var(--ease-out); }
+
+/* Menos movimiento: se quedan solo los cambios de color y opacidad */
+@media (prefers-reduced-motion: reduce) {
+  .boton:active, .opcion:active, .icono-boton:active, .casilla:active, .pestana:active, .activo:active, .menu a:active { transform: none; }
+  .panel-filtros { transition: opacity 150ms ease !important; }
+}
+.pestanas-version a[aria-current="true"] { border-bottom-color: var(--texto); }
+.pestanas-version a { transition: color 200ms ease, border-color 200ms ease; }
+h1, .hero h1, .ficha-hero h1 { letter-spacing: -0.025em; }
+h2 { letter-spacing: -0.02em; }
