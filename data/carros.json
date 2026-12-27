@@ -124682,6 +124682,13 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP solo probó un Grand i10 sin bolsas de aire en 2015; no es el carro que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/hyundai-grand-i10-sd-2027.jpg",
+    "autor": "Auto Zuto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "nota": "En India se vende como Hyundai Aura; es el mismo carro que el Grand i10 Sedán"
    }
   },
   {
@@ -124847,6 +124854,13 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP solo probó un Grand i10 sin bolsas de aire en 2015; no es el carro que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/hyundai-grand-i10-sd-2027.jpg",
+    "autor": "Auto Zuto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "nota": "En India se vende como Hyundai Aura; es el mismo carro que el Grand i10 Sedán"
    }
   },
   {
@@ -125012,6 +125026,13 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP solo probó un Grand i10 sin bolsas de aire en 2015; no es el carro que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/hyundai-grand-i10-sd-2027.jpg",
+    "autor": "Auto Zuto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "nota": "En India se vende como Hyundai Aura; es el mismo carro que el Grand i10 Sedán"
    }
   },
   {
@@ -125177,6 +125198,13 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP solo probó un Grand i10 sin bolsas de aire en 2015; no es el carro que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/hyundai-grand-i10-sd-2027.jpg",
+    "autor": "Auto Zuto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "nota": "En India se vende como Hyundai Aura; es el mismo carro que el Grand i10 Sedán"
    }
   },
   {
@@ -125342,6 +125370,13 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "Latin NCAP solo probó un Grand i10 sin bolsas de aire en 2015; no es el carro que se vende hoy."
+   },
+   "foto": {
+    "url": "img/fotos/hyundai-grand-i10-sd-2027.jpg",
+    "autor": "Auto Zuto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Aura_Front.png",
+    "nota": "En India se vende como Hyundai Aura; es el mismo carro que el Grand i10 Sedán"
    }
   },
   {
@@ -139325,6 +139360,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/gmc-hummer-ev-pickup-2025.jpg",
+    "autor": "UltraTech66",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2022_GMC_Hummer_EV_front.jpg"
    }
   },
   {
@@ -143212,7 +143253,13 @@
    },
    "notas": [
     "BYD no dice el año modelo en la ficha ni en el configurador."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/byd-atto-8.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:BYD_Atto_8_Auto_Zuerich_2026_IMG_9279.jpg"
+   }
   },
   {
    "id": "byd-ti7-2027-gs",
@@ -145649,6 +145696,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-brz-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg"
    }
   },
   {
@@ -145815,6 +145868,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-brz-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg"
    }
   },
   {
@@ -145981,6 +146040,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-brz-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg"
    }
   },
   {
@@ -146153,6 +146218,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/subaru-brz-2026.jpg",
+    "autor": "Tokumeigakarinoaoshima",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_S_(3BA-ZD8)_front.jpg"
    }
   },
   {
@@ -150454,7 +150525,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-90.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Land_Rover_Defender_90.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-90-x",
@@ -150638,7 +150716,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-90.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Land_Rover_Defender_90.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-90-vertex",
@@ -150822,7 +150907,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-90.jpg",
+    "autor": "Rutger van der Maar",
+    "licencia": "CC BY 2.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Land_Rover_Defender_90.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-110-s",
