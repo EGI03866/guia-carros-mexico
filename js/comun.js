@@ -87,6 +87,12 @@ function nombreVersion(v) {
   const anio = typeof v.anio_modelo === "number" ? " " + v.anio_modelo : "";
   const conVersion = v.version && v.version !== "N/D";
   if (conVersion && v.version.startsWith(v.modelo)) return `${v.marca} ${v.version}${anio}`;
+  // "RAV4 HEV" + "LE HEV" se lee "RAV4 HEV LE": no repite palabras que ya trae el modelo.
+  if (conVersion) {
+    const enModelo = new Set(v.modelo.toLowerCase().split(/\s+/));
+    const resto = v.version.split(/\s+/).filter(p => !enModelo.has(p.toLowerCase())).join(" ");
+    if (resto) return `${v.marca} ${v.modelo} ${resto}${anio}`;
+  }
   return `${v.marca} ${v.modelo}${conVersion ? " " + v.version : ""}${anio}`;
 }
 function agruparPorModelo(vs) {

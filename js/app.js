@@ -632,7 +632,7 @@
   const razon = d => {
     const k = CRITERIOS[d.criterio];
     const lugar = !k.sinLugar && d.de > 1 ? (d.lugar === 1 ? ` · el mejor de ${d.de}` : ` · ${d.lugar}º de ${d.de}`) : "";
-    return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}:</b> ${esc(d.texto ?? k.mostrar(d.valor))}<span>${lugar}</span></li>`;
+    return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}</b><span class="lugar-razon">${lugar.replace(/^ · /, "")}</span><span class="valor-razon">${esc(d.texto ?? k.mostrar(d.valor))}</span></li>`;
   };
   function cuentas(v) {
     const p = num(v.precio_lista_mxn), out = [];
@@ -656,7 +656,7 @@
         ${x.faltanImportantes?.length ? `<p class="aviso faltan-datos"><b>Faltan datos importantes:</b> la marca no publica ${esc([...new Set(x.faltanImportantes)].join(", "))}, que pusiste entre tus prioridades. Por eso baja un poco en el orden. Pregúntalo en la agencia.</p>` : ""}
         <h3><a href="${ficha}">${esc(nombreVersion(v))}</a></h3>
         <div class="precio">${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</div>
-        <div class="chips">${chips.map(c => `<span class="chip">${esc(c)}</span>`).join("")}</div>
+        <p class="specs">${chips.map(c => `<span>${esc(c)}</span>`).join(" ")}</p>
         ${razones.length ? `<p class="razones-titulo">Por qué es para ti</p><ul class="razones">${razones.join("")}</ul>` : ""}
         ${cuentas(v)}
         ${x.razones?.length ? `<p class="razones-titulo">Por confirmar en la agencia</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
@@ -1079,8 +1079,8 @@
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Simulador de crédito</h1><p>Calcula cuánto carro te alcanza o cuánto pagarías al mes por el que te gusta.</p></div>
       <nav class="pestanas" aria-label="Modo">
-        <a href="#/simulador/capacidad" ${modo === "capacidad" ? 'aria-current="page"' : ""}>¿Cuánto me alcanza?</a>
-        <a href="#/simulador/mensualidad" ${modo === "mensualidad" ? 'aria-current="page"' : ""}>¿Cuánto pagaría al mes?</a>
+        <a href="#/simulador/capacidad" ${modo === "capacidad" ? 'aria-current="page"' : ""}>Cuánto me alcanza</a>
+        <a href="#/simulador/mensualidad" ${modo === "mensualidad" ? 'aria-current="page"' : ""}>Cuánto pago al mes</a>
       </nav>
       <div class="sim">
         <a class="sim-mini" id="simMini" href="#simRes" aria-hidden="true" tabindex="-1"></a>
@@ -1224,7 +1224,7 @@
       if (v) return `<div class="lugar-comparar lleno"><span class="mini">${miniatura(v)}</span>
         <a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a><small>${num(v.precio_lista_mxn) ? pesos(num(v.precio_lista_mxn)) : "Precio N/D"}${enPausa(v) ? " · en pausa" : ""}</small>
         <button type="button" class="quitar" data-accion="quitar-comparar" data-id="${esc(v.id)}" aria-label="Quitar ${esc(nombreVersion(v))}">×</button></div>`;
-      return `<label class="lugar-comparar vacio"><span class="mas" aria-hidden="true">+</span><b>Agregar carro</b>
+      return `<label class="lugar-comparar vacio"><span class="mas" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span><b>Agregar carro</b>
         <select data-lugar="${i}" aria-label="Agregar carro ${i + 1}"><option value="">Elige un carro</option>${opcionesCarro}</select></label>`;
     };
     const tabla = vs.length < 2 ? "" : !completas ? `<div id="tablaComparar"><div class="sk" style="height:420px"></div></div>` : `<div class="tarjeta desliza"><table class="tabla">
@@ -1234,7 +1234,7 @@
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
       }).join("")).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila sale en verde con un punto.</p></div>
+      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto azul.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
       ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
