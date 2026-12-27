@@ -1200,6 +1200,158 @@
     if (nums.every(n => n === mejor)) return new Set();
     return new Set(cv.filter(x => x.d.valor === mejor).map(x => x.i));
   }
+  // ---------- Comparar: quién gana ----------
+  // Cada categoría compara solo con datos oficiales. Si la diferencia es chica (menos de 5%), es empate;
+  // si a algún carro le falta el dato, esa categoría no se decide.
+  const piel = v => /piel/i.test(String(valor(v.vestiduras) ?? ""));
+  const equipoDe = v => { const n = contar(v, ["carplay", "android_auto", "quemacocos"]); return n == null ? null : n + (piel(v) ? 1 : 0); };
+  const CATS = [
+    { id: "precio", nombre: "Precio", corto: "precio", leer: v => num(v.precio_lista_mxn), mejor: "menor", tol: 0.05, ver: n => pesos(n), frase: "quieres pagar menos", gana: "cuesta menos" },
+    { id: "seguridad", nombre: "Seguridad", corto: "seguridad", leer: puntosSeguridad, mejor: "mayor", abs: 0.05, ver: (n, v) => textoSeguridad(v), frase: "la seguridad es lo primero para ti", gana: "más seguridad" },
+    { id: "espacio", nombre: "Espacio", corto: "espacio", leer: v => (num(v.pasajeros) == null || num(v.cajuela_l) == null ? null : num(v.pasajeros) * 100000 + num(v.cajuela_l)), mejor: "mayor", espacio: true,
+      ver: (n, v) => `${num(v.pasajeros)} pasajeros · ${num(v.cajuela_l)} L de cajuela`, frase: "ocupas más espacio", gana: "más espacio" },
+    { id: "consumo", nombre: "Consumo", corto: "consumo", leer: v => num(v.rendimiento_combinado_kml), mejor: "mayor", tol: 0.05, ver: n => n + " km/l", frase: "quieres gastar menos gasolina", gana: "gasta menos gasolina" },
+    { id: "desempeno", nombre: "Desempeño", corto: "potencia", leer: v => num(v.potencia_hp), mejor: "mayor", tol: 0.05, ver: n => n + " hp", frase: "quieres más potencia", gana: "más potencia" },
+    { id: "equipo", nombre: "Equipo y comodidad", corto: "equipo", leer: equipoDe, mejor: "mayor", abs: 0.5,
+      ver: (n, v) => [["carplay", "CarPlay"], ["android_auto", "Android Auto"], ["quemacocos", "quemacocos"]].filter(([c]) => tiene(v[c])).map(([, t]) => t).concat(piel(v) ? ["piel"] : []).join(", ") || "nada de esta lista",
+      frase: "quieres más equipo y comodidades", gana: "más equipo" },
+  ];
+  // Desempeño: si todos publican el 0 a 100, decide ese; si no, la potencia.
+  function decidir(cat, vs) {
+    let c = cat;
+    if (cat.id === "desempeno" && vs.every(v => num(v.aceleracion_0_100_s) != null))
+      c = { ...cat, leer: v => num(v.aceleracion_0_100_s), mejor: "menor", ver: n => `${segundos(n)} s de 0 a 100` };
+    const vals = vs.map(v => c.leer(v));
+    const textos = vs.map((v, i) => (vals[i] == null ? "N/D" : c.ver(vals[i], v)));
+    if (vals.some(x => x == null)) return { cat, estado: "nd", textos, faltan: vs.filter((v, i) => vals[i] == null) };
+    let cerca;
+    if (c.espacio) {
+      // Primero cuántos caben; con los mismos lugares, la cajuela (5% de margen).
+      const pas = vals.map(x => Math.floor(x / 100000)), maxP = Math.max(...pas);
+      const caj = vals.map(x => x % 100000), conMax = caj.filter((_, i) => pas[i] === maxP), mejorC = Math.max(...conMax);
+      cerca = vals.map((_, i) => pas[i] === maxP && caj[i] >= mejorC * 0.95);
+    } else {
+      const mejor = c.mejor === "menor" ? Math.min(...vals) : Math.max(...vals);
+      cerca = vals.map(x => (c.abs != null ? Math.abs(x - mejor) <= c.abs : Math.abs(x - mejor) <= Math.abs(mejor) * c.tol));
+    }
+    const gan = vs.filter((_, i) => cerca[i]);
+    return gan.length === vs.length ? { cat, estado: "empate", textos } : { cat, estado: "gana", ganadores: gan, textos };
+  }
+  // Cuánto pesa cada categoría: con tus respuestas, lo que pediste; sin ellas, todo parejo y la seguridad un poco más.
+  const CAT_DE = { precio: "precio", seguridad: "seguridad", espacio: "espacio", pasajeros: "espacio", pasajeros_justo: "espacio", extra: "espacio",
+    consumo: "consumo", consumo_ciudad: "consumo", consumo_carretera: "consumo", potencia: "desempeno", aceleracion: "desempeno", peso_potencia: "desempeno", vmax: "desempeno", equipo: "equipo" };
+  const respondio = () => !!(R.prioridad?.length || R.uso?.length);
+  function pesosCats() {
+    const w = { precio: 1, seguridad: 1.5, espacio: 1, consumo: 1, desempeno: 1, equipo: 1 };
+    if (!respondio()) return w;
+    for (const k in w) w[k] = 0.25;
+    for (const [c, n] of Object.entries(pesosCriterios(R))) if (CAT_DE[c]) w[CAT_DE[c]] += n;
+    return w;
+  }
+  const lista = xs => (xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " y " + xs.at(-1));
+  // Nombre corto: «Kia K4», o la versión completa si comparas dos del mismo modelo.
+  const corto = (v, vs) => (vs.some(o => o !== v && o.marca === v.marca && o.modelo === v.modelo) ? nombreVersion(v) : `${v.marca} ${v.modelo}`);
+  const EXTRAS = [["frenado_emergencia", "frenado de emergencia"], ["punto_ciego", "alerta de punto ciego"], ["crucero_adaptativo", "crucero adaptativo"], ["camara", "cámara de reversa"],
+    ["carplay", "Apple CarPlay"], ["android_auto", "Android Auto"], ["quemacocos", "quemacocos"]];
+  // Lo que trae uno y los otros no. Si al otro le falta el dato, no se cuenta como diferencia.
+  function soloTrae(v, vs) {
+    const otros = vs.filter(o => o !== v), si = [], dudas = [];
+    for (const [c, t] of EXTRAS) {
+      if (!tiene(v[c])) continue;
+      if (otros.every(o => !esND(o[c]) && !tiene(o[c]))) si.push(t);
+      else if (otros.some(o => esND(o[c])) && !otros.some(o => tiene(o[c]))) dudas.push(t);
+    }
+    if (piel(v) && otros.every(o => !esND(o.vestiduras) && !piel(o))) si.push("asientos de piel");
+    const pv = num(v.pantalla_pulg), po = otros.map(o => num(o.pantalla_pulg));
+    if (pv != null && po.every(p => p != null && pv - p >= 1)) si.push(`pantalla más grande (${pv}" contra ${lista(po.map(p => p + '"'))})`);
+    return { si, dudas };
+  }
+  function analisis(vs) {
+    const res = CATS.map(c => decidir(c, vs)), w = pesosCats();
+    // Puntos por pares: cada carro contra cada uno de los otros, categoría por categoría.
+    const puntos = vs.map(v => vs.filter(o => o !== v).reduce((s, o) => s + CATS.reduce((t, c) => { const r = decidir(c, [v, o]); return t + (r.estado === "gana" && r.ganadores[0] === v ? w[c.id] : 0); }, 0), 0));
+    const total = CATS.reduce((s, c) => s + w[c.id], 0) * Math.max(1, vs.length - 1), decidido = res.reduce((s, r) => s + (r.estado === "nd" ? 0 : w[r.cat.id]), 0) * Math.max(1, vs.length - 1);
+    return { res, w, puntos, total, decidido, equipo: vs.map(v => soloTrae(v, vs)) };
+  }
+
+  function bloqueVeredicto(vs, A) {
+    const orden = vs.map((v, i) => ({ v, p: A.puntos[i] })).sort((a, b) => b.p - a.p);
+    const [g, s] = orden, margen = (g.p - s.p) / A.total;
+    const ganaEn = v => A.res.filter(r => r.estado === "gana" && r.ganadores.includes(v)).sort((a, b) => A.w[b.cat.id] - A.w[a.cat.id]);
+    const para = respondio() ? "Para lo que pediste" : "En general";
+    const avisos = respondio() ? vs.map(v => [v, cumple(v, R)]).filter(([, c]) => c.estado === "no").map(([v, c]) => `<p class="aviso">El ${esc(corto(v, vs))} no cumple con lo que pediste: ${esc(c.razones.join(" "))}</p>`).join("") : "";
+    const nd = A.res.filter(r => r.estado === "nd");
+    const faltan = nd.length ? `<p class="nota">No se pudo decidir en ${esc(lista(nd.map(r => r.cat.corto)))}, porque la marca no publica ese dato de ${esc(lista([...new Set(nd.flatMap(r => r.faltan.map(v => corto(v, vs))))]))}. Pregúntalo en la agencia.</p>` : "";
+    let titulo, texto;
+    if (A.decidido < A.total * 0.4) { titulo = "No hay datos suficientes"; texto = "Las marcas no publican lo necesario para decir cuál conviene más."; }
+    else if (margen < 0.1 || !ganaEn(g.v).length) { titulo = "Empate técnico"; texto = `Quedan muy parejos. ${vs.map(v => { const e = ganaEn(v); return e.length ? `El ${esc(corto(v, vs))} gana en ${esc(lista(e.map(r => r.cat.corto)))}.` : ""; }).join(" ")} Decide lo que más te importe, o la prueba de manejo.`; }
+    else { titulo = `Gana el ${esc(corto(g.v, vs))}`; texto = `Sobre todo por ${esc(lista(ganaEn(g.v).slice(0, 3).map(r => r.cat.corto)))}.${vs.filter(v => v !== g.v).map(v => { const e = ganaEn(v); return e.length ? ` El ${esc(corto(v, vs))} gana en ${esc(lista(e.map(r => r.cat.corto)))}.` : ""; }).join("")}`; }
+    return `<section class="tarjeta veredicto"><p class="sobretitulo">${para}</p><h2>${titulo}</h2><p>${texto}</p>
+      ${respondio() ? "" : `<p class="nota"><a href="#/preguntas/1">Contesta las preguntas</a> y el veredicto toma en cuenta lo que tú necesitas.</p>`}${avisos}${faltan}</section>`;
+  }
+  function bloqueMarcador(vs, A) {
+    return `<section class="seccion"><h2>Marcador por categoría</h2>
+      <p class="nota">Con menos de 5% de diferencia cuenta como empate. ${respondio() ? "Las categorías que pediste pesan más en el veredicto." : ""}</p>
+      <ol class="marcador">${A.res.map(r => `<li class="${r.estado}">
+        <div class="m-cab"><b>${esc(r.cat.nombre)}</b><span>${r.estado === "gana" ? esc(lista(r.ganadores.map(v => corto(v, vs)))) : r.estado === "empate" ? "Empate" : "Sin datos"}</span></div>
+        <ul>${vs.map((v, i) => `<li class="${r.estado === "gana" && r.ganadores.includes(v) ? "si" : ""}"><span>${esc(corto(v, vs))}</span><span>${esc(r.textos[i])}</span></li>`).join("")}</ul></li>`).join("")}</ol></section>`;
+  }
+  function bloqueEquipo(vs, A) {
+    const filas = vs.map((v, i) => [v, A.equipo[i]]).filter(([, e]) => e.si.length || e.dudas.length);
+    if (!filas.length) return `<section class="seccion"><h2>Lo que trae uno y el otro no</h2><p class="nota">En la lista de equipo de la guía traen lo mismo.</p></section>`;
+    return `<section class="seccion"><h2>Lo que trae uno y el otro no</h2><div class="solo-trae">${filas.map(([v, e]) => `<div>
+      <h3>Solo el ${esc(corto(v, vs))}</h3>${e.si.length ? `<ul class="lista-equipo">${e.si.map(t => `<li>${SI}${esc(t[0].toUpperCase() + t.slice(1))}</li>`).join("")}</ul>` : ""}
+      ${e.dudas.length ? `<p class="nota">También trae ${esc(lista(e.dudas))}, pero la otra marca no dice si el suyo lo trae.</p>` : ""}</div>`).join("")}</div></section>`;
+  }
+  // Qué te dan por la diferencia de precio, contra el más barato.
+  function bloquePrecio(vs, A) {
+    const ps = vs.map(v => num(v.precio_lista_mxn));
+    if (ps.some(p => p == null)) return "";
+    const b = vs[ps.indexOf(Math.min(...ps))];
+    const ventajas = (v, o) => {
+      const out = [], d = (c, t, mejor = "mayor", f = x => x) => { const x = num(v[c]), y = num(o[c]); if (x == null || y == null) return; const dif = mejor === "mayor" ? x - y : y - x; if (dif > Math.abs(y) * 0.05) out.push(t(f(Math.abs(x - y)))); };
+      d("potencia_hp", n => `${n} hp más`); d("rendimiento_combinado_kml", n => `${Math.round(n * 10) / 10} km/l mejor rendimiento`);
+      d("cajuela_l", n => `${n} L más de cajuela`); d("pasajeros", n => `${n} ${n === 1 ? "lugar" : "lugares"} más`);
+      d("aceleracion_0_100_s", n => `${segundos(Math.round(n * 10) / 10)} s menos de 0 a 100`, "menor");
+      const a = contar(v, AYUDAS), ao = contar(o, AYUDAS); if (a != null && ao != null && a > ao) out.push(`${a - ao} ${a - ao === 1 ? "ayuda" : "ayudas"} de manejo más`);
+      const sx = estrellasNcap(v), so = estrellasNcap(o); if (sx != null && so != null && sx > so) out.push(`${sx - so} ${sx - so === 1 ? "estrella" : "estrellas"} más en Latin NCAP`);
+      const eq = soloTrae(v, [v, o]).si.filter(t => !/^pantalla/.test(t)); if (eq.length) out.push(lista(eq));
+      return out;
+    };
+    const partes = vs.filter(v => v !== b).map(v => {
+      const dif = num(v.precio_lista_mxn) - num(b.precio_lista_mxn), pct = Math.round(dif / num(b.precio_lista_mxn) * 100);
+      if (dif < num(b.precio_lista_mxn) * 0.01) return `<p>El ${esc(corto(v, vs))} y el ${esc(corto(b, vs))} cuestan casi lo mismo.</p>`;
+      const mas = ventajas(v, b), menos = ventajas(b, v);
+      return `<div class="dif-precio"><p class="dif-cifra"><b>${pesos(dif)}</b> más cuesta el ${esc(corto(v, vs))} que el ${esc(corto(b, vs))} (${pct}%).</p>
+        <p>${mas.length ? `A cambio te da: ${esc(lista(mas))}.` : "Con los datos oficiales no te da nada medible a cambio: la diferencia puede estar en diseño, materiales o marca."}</p>
+        ${menos.length ? `<p class="nota">Y el ${esc(corto(b, vs))}, aunque es más barato, tiene: ${esc(lista(menos))}.</p>` : ""}</div>`;
+    }).join("");
+    return `<section class="seccion"><h2>Qué te dan por la diferencia de precio</h2>${partes}</section>`;
+  }
+  // «Elige el K4 si quieres gastar menos gasolina; elige el Civic si quieres más potencia.»
+  function bloqueElige(vs, A) {
+    const motivosDe = (v, cats, eq) => {
+      const m = cats.filter(r => r.cat.id !== "equipo").map(r => r.cat.frase);
+      if (cats.some(r => r.cat.id === "equipo")) m.push(eq.length ? `quieres más equipo, como ${lista(eq)}` : "quieres más equipo y comodidades");
+      else if (eq.length) m.push(`quieres ${lista(eq)}`);
+      return m;
+    };
+    const datos = vs.map((v, i) => {
+      const cats = A.res.filter(r => r.estado === "gana" && r.ganadores.includes(v)).sort((a, b) => A.w[b.cat.id] - A.w[a.cat.id]);
+      const eq = A.equipo[i].si.filter(t => !/^pantalla/.test(t)).slice(0, 2);
+      return { v, cats, motivos: motivosDe(v, cats, eq) };
+    });
+    const lineas = datos.map(d => {
+      // Si otro carro gana en lo mismo, se dice en qué le gana a ese otro.
+      const igual = datos.filter(o => o !== d && o.motivos.join() === d.motivos.join());
+      const frente = igual.map(o => { const r = CATS.map(c => decidir(c, [d.v, o.v])).filter(r => r.estado === "gana" && r.ganadores[0] === d.v);
+        return r.length ? ` Frente al ${esc(corto(o.v, vs))}, le gana en ${esc(lista(r.map(x => x.cat.corto)))}.` : ""; }).join("");
+      if (!d.motivos.length) return `<li><b>El ${esc(corto(d.v, vs))}</b> no gana en nada medible con los datos oficiales. Elígelo solo si te gusta más su diseño, cómo se siente al manejarlo o te dan mejor trato en la agencia.</li>`;
+      return `<li>Elige el <b>${esc(corto(d.v, vs))}</b> si ${esc(lista(d.motivos.slice(0, 3)))}.${frente}</li>`;
+    });
+    return `<section class="seccion"><h2>¿Cuál elegir?</h2><ul class="elige">${lineas.join("")}</ul>
+      <p class="nota">Esto sale solo de los datos oficiales de cada marca. Lo que no se mide en una ficha, como el confort de la suspensión o cómo se siente el manejo, lo sabes en la prueba de manejo.</p></section>`;
+  }
   function pantallaComparar() {
     pintarBarra();
     const marcas = [...new Set(VS.map(v => v.marca))].sort();
@@ -1227,21 +1379,27 @@
       return `<label class="lugar-comparar vacio"><span class="mas" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span><b>Agregar carro</b>
         <select data-lugar="${i}" aria-label="Agregar carro ${i + 1}"><option value="">Elige un carro</option>${opcionesCarro}</select></label>`;
     };
+    const soloDif = leer("comparar-diferencias", false);
+    const A = completas ? analisis(completas) : null;
     const tabla = vs.length < 2 ? "" : !completas ? `<div id="tablaComparar"><div class="sk" style="height:420px"></div></div>` : `<div class="tarjeta desliza"><table class="tabla">
       <thead><tr><th scope="col"><span class="sr-only">Dato</span></th>${completas.map(v => `<th scope="col"><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a>${enPausa(v) ? ' <span class="etiqueta-pausa">Pausa</span>' : ""}</th>`).join("")}</tr></thead>
-      <tbody>${SECCIONES.map(([nombre, filas]) => `<tr class="seccion-fila"><th colspan="${vs.length + 1}" scope="colgroup">${esc(nombre)}</th></tr>` + filas.map(([t, campo, op, gana]) => {
+      <tbody>${SECCIONES.map(([nombre, filas]) => { const vis = filas.filter(([, campo, op]) => !soloDif || new Set(completas.map(v => mostrarDato(v[campo], op))).size > 1);
+        return !vis.length ? "" : `<tr class="seccion-fila"><th colspan="${vs.length + 1}" scope="colgroup">${esc(nombre)}</th></tr>` + vis.map(([t, campo, op, gana]) => {
         const f = completas.map(v => v[campo]); const g = ganadores(f, gana);
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
-      }).join("")).join("")}</tbody></table></div>`;
+      }).join(""); }).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto azul.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
       ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
-      ${tabla}
+      ${A ? bloqueVeredicto(completas, A) + bloqueMarcador(completas, A) + bloqueEquipo(completas, A) + bloquePrecio(completas, A) : ""}
+      ${completas ? `<section class="seccion"><div class="tabla-cab"><h2>Ficha lado a lado</h2><label class="interruptor"><input type="checkbox" id="soloDif" ${soloDif ? "checked" : ""}><span>Solo diferencias</span></label></div>${tabla}</section>` : tabla}
+      ${A ? bloqueElige(completas, A) : ""}
       ${vs.length ? '<button type="button" class="boton texto" data-accion="limpiar">Quitar todos</button>' : ""}
       ${completas ? `<section class="seccion"><h2>De dónde salen los datos</h2>${refs.lista()}</section>` : ""}
     </div>`;
+    $("#soloDif")?.addEventListener("change", e => { guardar("comparar-diferencias", e.target.checked); const y = scrollY; pantallaComparar(); scrollTo(0, y); });
     app.querySelector(".lugares-comparar").addEventListener("change", e => {
       const id = e.target.value;
       if (id && !SEL.includes(id) && SEL.length < MAX_COMPARAR) SEL = [...SEL, id];
