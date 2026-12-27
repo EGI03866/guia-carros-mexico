@@ -114261,7 +114261,13 @@
    },
    "notas": [
     "La ficha técnica publicada es de julio de 2026; la lista de precios ofrece los modelos 2023 y 2024."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/vw-e-crafter-2023.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volkswagen_e-Crafter_IMG_3803.jpg"
+   }
   },
   {
    "id": "vw-e-crafter-2024-3-5t",
@@ -114438,7 +114444,13 @@
    },
    "notas": [
     "La ficha técnica publicada es de julio de 2026; la lista de precios ofrece los modelos 2023 y 2024."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/vw-e-crafter-2023.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Volkswagen_e-Crafter_IMG_3803.jpg"
+   }
   },
   {
    "id": "vw-saveiro-2026-extreme",
@@ -118798,6 +118810,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/cupra-formentor-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Formentor_Facelift_IMG_0429.jpg"
    }
   },
   {
@@ -118969,6 +118987,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/cupra-formentor-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Formentor_Facelift_IMG_0429.jpg"
    }
   },
   {
@@ -119141,6 +119165,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/cupra-formentor-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Formentor_Facelift_IMG_0429.jpg"
    }
   },
   {
@@ -119316,6 +119346,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/cupra-formentor-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Formentor_Facelift_IMG_0429.jpg"
    }
   },
   {
@@ -119491,7 +119527,13 @@
    },
    "notas": [
     "Versión preparada por ABT (alerón, difusor, splitter, faldones y emblemas ABT)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/cupra-formentor-2027.jpg",
+    "autor": "Alexander-93",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Cupra_Formentor_Facelift_IMG_0429.jpg"
+   }
   },
   {
    "id": "cupra-terramar-2027",
@@ -122615,6 +122657,13 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/acura-tlx-2025.jpg",
+    "autor": "Kevauto",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2021_Acura_TLX_SH-AWD,_front_4.1.21.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
    }
   },
   {
@@ -130484,7 +130533,13 @@
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
     "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-xc90-core-2027",
@@ -130654,7 +130709,13 @@
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
     "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-xc90-ultra-2027",
@@ -130824,7 +130885,13 @@
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
     "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-xc90-ultra-dark-2027",
@@ -130994,7 +131061,13 @@
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D.",
     "Los datos técnicos que publica el distribuidor son del XC90 2026; para el 2027 no publica ficha, por eso aquí siguen en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-ec40-core-2027",
@@ -131860,7 +131933,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex30-2026.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Volvo_EX30_Front.jpg"
+   }
   },
   {
    "id": "volvo-ex30-plus-2026",
@@ -132037,7 +132116,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex30-2026.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Volvo_EX30_Front.jpg"
+   }
   },
   {
    "id": "volvo-ex30-ultra-2026",
@@ -132216,7 +132301,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-ex30-2026.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_Volvo_EX30_Front.jpg"
+   }
   },
   {
    "id": "volvo-xc40-core-2026",
@@ -133630,7 +133721,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-xc90-ultra-bright-2026",
@@ -133808,7 +133905,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-xc90-ultra-dark-2026",
@@ -133986,7 +134089,13 @@
    },
    "notas": [
     "Datos del distribuidor oficial Volvo Suecia Car Tijuana. La página de Volvo México bloquea las consultas automáticas y las fichas técnicas del distribuidor no abren, así que lo que el distribuidor no publica está en N/D."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/volvo-xc90-2027.jpg",
+    "autor": "Alexander Migl",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_Volvo_XC90_II_DSC_7403.jpg"
+   }
   },
   {
    "id": "volvo-ex40-core-2026",
@@ -138679,6 +138788,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/gmc-yukon-2027.jpg",
+    "autor": "Wlb5V",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_GMC_Yukon_AT4_Facelift.jpg"
    }
   },
   {
@@ -138851,6 +138966,12 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "foto": {
+    "url": "img/fotos/gmc-yukon-2027.jpg",
+    "autor": "Wlb5V",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2025_GMC_Yukon_AT4_Facelift.jpg"
    }
   },
   {
@@ -142909,7 +143030,13 @@
    "notas": [
     "En el configurador: «SEALION 7 AWD 456km».",
     "BYD no dice el año modelo en la ficha ni en el configurador."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/byd-sealion-7.jpg",
+    "autor": "Chanokchon",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2024_BYD_Sealion_7_Performance_AWD.jpg"
+   }
   },
   {
    "id": "byd-atto-8-dm-p",
@@ -147041,7 +147168,14 @@
    "notas": [
     "Range Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P200 AWD AUTOMÁTICO MHEV (Mild Hybrid)."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/range-rover-evoque.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_S_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "range-rover-evoque-hoxton-edition",
@@ -147221,7 +147355,14 @@
     "Range Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P250 AWD AUTOMÁTICO MHEV (Mild Hybrid).",
     "Range Rover también la ofrece como híbrido conectable (PHEV); estos datos son de la versión de gasolina."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/range-rover-evoque.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_S_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "range-rover-velar-s",
@@ -150866,7 +151007,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-110.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-110-x-dynamic-se",
@@ -151051,7 +151199,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P300 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-110.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-110-x",
@@ -151235,7 +151390,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-110.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-110-vertex",
@@ -151417,7 +151579,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-110.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-110-trophy-edition-deep-sandglow-yellow",
@@ -151601,7 +151770,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-110.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-110-trophy-edition-santorini-black",
@@ -151785,7 +151961,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P400 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-defender-110.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_SE_D240_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-defender-130-s",
@@ -153285,7 +153468,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P250 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-discovery-sport.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Discovery_Sport_HSE_TD4_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-discovery-sport-landmark",
@@ -153465,7 +153655,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P250 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-discovery-sport.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Discovery_Sport_HSE_TD4_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   },
   {
    "id": "land-rover-discovery-sport-metropolitan",
@@ -153644,7 +153841,14 @@
    "notas": [
     "Land Rover México no dice el año modelo en su página.",
     "Datos técnicos del motor P250 Gasolina MHEV."
-   ]
+   ],
+   "foto": {
+    "url": "img/fotos/land-rover-discovery-sport.jpg",
+    "autor": "Vauxford",
+    "licencia": "CC BY-SA 4.0",
+    "pagina": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Discovery_Sport_HSE_TD4_Automatic_2.0_Front.jpg",
+    "nota": "Foto de antes de la actualización de diseño; es la misma generación"
+   }
   }
  ]
 }
