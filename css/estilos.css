@@ -2104,3 +2104,13 @@ details.plegable[open] > summary { margin-bottom: 14px; }
 /* ---------- Modo oscuro: etiquetas que se perdían ---------- */
 .modelo-fila .etiqueta-tipo { color: #111 !important; }
 #tabsTipo .pestana[aria-pressed="true"] small { color: light-dark(rgb(255 255 255 / 60%), rgb(17 17 17 / 72%)); }
+
+/* ---------- Ficha: portada con profundidad ----------
+   Al bajar, la foto se atrasa dentro de su marco y, en computadora, el marco baja por el espacio libre junto al texto.
+   Con la página arriba la foto se ve completa, igual que siempre. */
+.pantalla .ficha-hero .ficha-foto .imagen { box-shadow: 0 30px 50px -28px light-dark(rgb(0 0 0 / 50%), transparent), 0 0 80px -24px light-dark(transparent, rgb(255 255 255 / 22%)); }
+.galeria-foto { overflow: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .ficha-hero .ficha-foto { translate: 0 calc(var(--s, 0) * var(--hueco, 0px)); }
+  .ficha-hero .ficha-foto .imagen img, .ficha-hero .ficha-foto .imagen .silueta { transform-origin: 50% 0; scale: calc(1 + var(--s, 0) * 0.14); }
+}

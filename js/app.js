@@ -1038,6 +1038,31 @@
     app.innerHTML = ESQUELETO;
     cargarFicha(m).then(f => { if (location.hash === yo) pintarFicha(m, vid, f); }, e => { if (location.hash === yo) app.innerHTML = errorCarga(e); });
   }
+  // Profundidad al bajar: --s va de 0 a 1 mientras la portada de la ficha sale de la pantalla.
+  // --hueco es el espacio libre debajo de la foto (solo hay en computadora): la foto baja por ahí sin tapar nada.
+  let quitarFicha = null;
+  function activarFicha() {
+    quitarFicha?.();
+    const hero = app.querySelector(".ficha-hero"), foto = hero?.querySelector(".ficha-foto"), texto = hero?.querySelector(".ficha-texto");
+    if (!foto || !texto || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let pedido = 0;
+    const medir = () => {
+      const alLado = texto.offsetLeft >= foto.offsetLeft + foto.offsetWidth;
+      const hueco = alLado ? texto.offsetTop + texto.offsetHeight - foto.offsetTop - foto.offsetHeight : 0;
+      hero.style.setProperty("--hueco", Math.min(140, Math.max(0, hueco)) + "px");
+    };
+    const pintar = () => {
+      pedido = 0;
+      if (!document.contains(hero)) { quitarFicha?.(); return; }
+      hero.style.setProperty("--s", Math.min(1, Math.max(0, scrollY / hero.offsetHeight)).toFixed(3));
+    };
+    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(pintar); };
+    const alCambiar = new ResizeObserver(() => { medir(); alBajar(); });
+    alCambiar.observe(hero);
+    addEventListener("scroll", alBajar, { passive: true });
+    quitarFicha = () => { removeEventListener("scroll", alBajar); alCambiar.disconnect(); quitarFicha = null; };
+  }
+
   function pintarFicha(mid, vid, ficha) {
     const vs = ficha.versiones;
     const v = vs.find(x => x.id === vid) || vs.find(x => !enPausa(x)) || vs[0];
@@ -1148,6 +1173,7 @@
       <section class="seccion"><h2>Todas las fuentes de esta ficha</h2>${refs.lista()}</section>
     </div>`;
     activarGaleria(app);
+    activarFicha();
   }
 
   // ---------- Simulador de crédito ----------
@@ -1546,7 +1572,7 @@
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
       }).join(""); }).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla comparar-pantalla">
-      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto negro.</p></div>
+      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
       ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
