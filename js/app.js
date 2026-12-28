@@ -189,13 +189,31 @@
       + `L${(X(1) - 4).toFixed(1)} ${yb.toFixed(1)}L${(xf + dx).toFixed(1)} ${yb.toFixed(1)}A${ra.toFixed(1)} ${ra.toFixed(1)} 0 1 0 ${(xf - dx).toFixed(1)} ${yb.toFixed(1)}`
       + `L${(xr + dx).toFixed(1)} ${yb.toFixed(1)}A${ra.toFixed(1)} ${ra.toFixed(1)} 0 1 0 ${(xr - dx).toFixed(1)} ${yb.toFixed(1)}L${(X(0) + 4).toFixed(1)} ${yb.toFixed(1)}Z`;
     const vidrio = trazo(P.vidrio.map(([u, h, e]) => [X(u), Y(h), e])) + "Z";
-    // Silueta lisa de un solo tono (como en las páginas de las marcas cuando falta la foto).
+    // Cartel: carro claro, plano, con la luz de su escena. Se nota que es dibujo y usa las medidas publicadas.
     if (!clase.includes("color")) {
-      const top = Math.min(Y(1) - 8, 50);
-      return `<svg class="silueta ${clase}" viewBox="${(X(0) - 16).toFixed(0)} ${top.toFixed(0)} ${(L + 32).toFixed(0)} ${(G + 6 - top).toFixed(0)}" role="img" aria-label="Silueta con las medidas del carro, no es foto">
-        <path d="M${(X(0) - 10).toFixed(1)} ${G + 0.6}H${(X(1) + 10).toFixed(1)}" class="s-piso"/>
-        <path d="${cuerpo}" class="s-cuerpo"/>${[xr, xf].map(x => `<circle cx="${x.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(1)}" class="s-rueda"/><circle cx="${x.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(r * 0.55).toFixed(1)}" class="s-rin"/>`).join("")}
-        <path d="${vidrio}" class="s-vidrio"/></svg>`;
+      const top = Math.min(Y(1) - 8, 50), k = `s${++idDibujo}`, f = x => x.toFixed(1), cin = Y(P.vidrio[0][1]), hf = P.cuerpo.at(-1)[1], hc = P.cuerpo[0][1];
+      const rayos = forma === "todoterreno" || tipo === "Pickup" ? 6 : 5;
+      return `<svg class="silueta ${clase}" viewBox="${(X(0) - 16).toFixed(0)} ${top.toFixed(0)} ${(L + 32).toFixed(0)} ${(G + 6 - top).toFixed(0)}" role="img" aria-label="Dibujo con las medidas del carro, no es foto">
+        <defs><clipPath id="${k}"><path d="${cuerpo}"/></clipPath><clipPath id="${k}v"><path d="${vidrio}"/></clipPath></defs>
+        <ellipse cx="200" cy="${G + 1}" rx="${f(L / 2 + 4)}" ry="4" class="s-piso"/>
+        ${[xr, xf].map(x => `<circle cx="${f(x)}" cy="${f(cy)}" r="${f(ra)}" class="s-hueco"/>`).join("")}
+        ${P.refaccion ? `<rect x="${f(X(0) - 6)}" y="${f(Y(0.74))}" width="9" height="${f(Y(0.34) - Y(0.74))}" rx="3" class="s-hueco"/>` : ""}
+        <path d="${cuerpo}" class="s-cuerpo"/>
+        <g clip-path="url(#${k})">
+          <path d="M0 ${f(cin + (yb - cin) * .5)}Q200 ${f(cin + (yb - cin) * .4)} 400 ${f(cin + (yb - cin) * .56)}V200H0Z" class="s-sombra"/>
+          <rect x="0" y="${f(yb - (P.plastico ? r * .42 : 4))}" width="400" height="${f(r)}" class="s-faldon"/>
+          ${P.plastico ? [xr, xf].map(x => `<circle cx="${f(x)}" cy="${f(cy)}" r="${f(ra + r * .12)}" class="s-faldon"/>`).join("") : ""}
+          <g class="s-linea">${P.puertas.map(u => `<path d="M${f(X(u))} ${f(cin)}V${f(yb - 3)}"/>`).join("")}</g>
+          ${P.puertas.slice(0, -1).map(u => `<rect x="${f(X(u) + 6)}" y="${f(cin + 7)}" width="10" height="2.2" rx="1.1" class="s-manija"/>`).join("")}
+          ${P.caja ? `<path d="M${f(X(.005))} ${f(Y(.66) + 2.5)}H${f(X(P.caja - .01))}" class="s-linea"/>` : ""}
+          <path d="M${f(X(1) + 2)} ${f(Y(hf + .1))}L${f(X(1) - 17)} ${f(Y(hf + .1) + 1.5)}L${f(X(1) - 12)} ${f(Y(hf + .1) + 6)}H${f(X(1) + 2)}Z" class="s-faro"/>
+          <rect x="${f(X(0) - 2)}" y="${f(Y(hc - .04))}" width="9" height="${f(Math.max(4, H * .06))}" rx="1.5" class="s-calavera"/>
+        </g>
+        <path d="${vidrio}" class="s-vidrio"/>
+        <g clip-path="url(#${k}v)"><path d="M${f(X(.36))} ${G}L${f(X(.54))} 0H${f(X(.62))}L${f(X(.44))} ${G}Z" class="s-brillo"/>${P.postes.map(u => `<rect x="${f(X(u) - 2)}" y="0" width="4" height="200" class="s-poste"/>`).join("")}</g>
+        ${P.rieles ? `<path d="M${f(X(.1))} ${f(Y(1) - 1.4)}H${f(X(.56))}" class="s-riel"/>` : ""}
+        <rect x="${f(X(P.vidrio.at(-1)[0]) - 9)}" y="${f(Y(P.vidrio.at(-1)[1]) - 5.5)}" width="10" height="5.6" rx="2.6" class="s-espejo"/>
+        ${[xr, xf].map(x => `<circle cx="${f(x)}" cy="${f(cy)}" r="${f(r)}" class="s-rueda"/><circle cx="${f(x)}" cy="${f(cy)}" r="${f(r * .66)}" class="s-rin"/><g class="s-rayo" stroke-width="${f(r * .13)}">${Array.from({ length: rayos }, (_, i) => `<path d="M${f(x)} ${f(cy)}V${f(cy - r * .6)}" transform="rotate(${i * 360 / rayos} ${f(x)} ${f(cy)})"/>`).join("")}</g><circle cx="${f(x)}" cy="${f(cy)}" r="${f(r * .13)}" class="s-rueda"/>`).join("")}</svg>`;
     }
     const cintura = Y(P.vidrio[0][1]), p = pintura || pinturaDe(v?.modelo_id || tipo), [c1, c2, c3] = PINTURAS[p];
     const n = ++idDibujo, g = `g${n}`, k = `k${n}`, kv = `v${n}`;
@@ -239,10 +257,9 @@
     </svg>`;
   }
 
-  // Mientras un carro no tiene foto: su silueta con sus medidas.
-  // Tarjeta oscura con la silueta en línea fina y el nombre grande, como las marcas antes de un lanzamiento.
-  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" style="${pinta(v)}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
-    <span class="sf-etq"><i aria-hidden="true"></i>Foto pendiente${grande ? `<span class="sf-mas"> · silueta con sus medidas</span>` : ""}</span>
+  // Mientras un carro no tiene foto: su dibujo con sus medidas, sobre su color.
+  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" style="${pinta(v)}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: dibujo con sus medidas, aún sin foto">
+    <span class="sf-etq"><i aria-hidden="true"></i>Dibujo${grande ? `<span class="sf-mas"> hecho con sus medidas</span>` : ""}</span>
     ${dibujo(v)}<span class="sf-nombre" aria-hidden="true"><small>${esc(v.marca || "")}</small>${esc(v.modelo || "")}</span></span>`;
   // En listas va la foto chica (img/fotos/m/); la grande solo en la ficha.
   const chica = u => String(u).replace(/^img\/fotos\/(?!m\/)/, "img/fotos/m/");
@@ -266,11 +283,11 @@
   function teatro(v, palabra, { etq = "div", chico = "", carga = "" } = {}) {
     const c = recorteDe(v), ls = renglones(palabra), n = Math.max(...ls.map((x, i) => x.length + (chico && i === ls.length - 1 ? .9 : 0)));
     return `<div class="teatro${c ? "" : v.foto?.url ? " con-foto" : " con-dibujo"}" style="--n:${n};--l:${ls.length};--r:${c ? c.r : v.foto?.url ? 1.33 : 2.3}">
-      <${etq} class="t-palabra"${etq === "div" ? ' aria-hidden="true"' : ""}>${ls.map((x, i) => `<span class="t-ren"><span>${esc(x)}${i === ls.length - 1 && chico ? `<small> ${esc(chico)}</small>` : ""}</span></span>`).join(" ")}</${etq}>
-      <div class="t-pieza">${c ? imgRecorte(c, nombreVersion(v), carga) : v.foto?.url ? `<img class="t-carro" src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" ${carga}>` : `<span class="t-carro t-dibujo" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">${dibujo(v)}</span>`}</div>
+      <${etq} class="t-palabra"${etq === "div" ? ' aria-hidden="true"' : ""}>${ls.map((x, i) => `<span class="t-ren${i && /[ÁÉÍÓÚÑ]/i.test(x) ? " con-acento" : ""}"><span>${esc(x)}${i === ls.length - 1 && chico ? `<small> ${esc(chico)}</small>` : ""}</span></span>`).join(" ")}</${etq}>
+      <div class="t-pieza">${c ? imgRecorte(c, nombreVersion(v), carga) : v.foto?.url ? `<img class="t-carro" src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" ${carga}>` : `<span class="t-carro t-dibujo" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: dibujo con sus medidas, aún sin foto">${dibujo(v)}</span>`}</div>
     </div>`;
   }
-  const creditoCorto = v => { const c = recorteDe(v); return v.foto?.url ? `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}${c ? ". Fondo recortado" : ""}` : "Foto pendiente · silueta con sus medidas"; };
+  const creditoCorto = v => { const c = recorteDe(v); return v.foto?.url ? `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}${c ? ". Fondo recortado" : ""}` : "Dibujo hecho con sus medidas; aún no tenemos foto"; };
   // La barra de arriba toma el color de la escena mientras la escena se ve.
   let quitarEscena = null;
   function ponerEscena(tono, el) {
@@ -395,7 +412,18 @@
   }
   // Si no elegiste tema y cambias el modo del celular, la página lo sigue.
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => { let t = null; try { t = localStorage.getItem("tema"); } catch (_) { } if (!t) ponerTema(e.matches ? "dark" : "light"); try { if (!t) localStorage.removeItem("tema"); } catch (_) { } });
+  // Cada pantalla tiene su color: la cabecera lo pinta de lado a lado. En las preguntas cambia con cada una.
+  const COLOR_RUTA = { catalogo: "azul", tipo: "azul", top: "ambar", simulador: "verde", comparar: "violeta", guardados: "rosa", resumen: "naranja", "como-calculamos": "turquesa" };
+  const COLOR_PREG = ["ambar", "azul", "rosa", "verde", "naranja", "violeta", "turquesa", "rojo", "lima"];
+  function vestir() {
+    const [, ruta = "", n] = location.hash.split("/"), preg = ruta === "preguntas";
+    const el = app.querySelector(preg ? ".preg-pantalla" : ".encabezado"), tono = TONOS[preg ? COLOR_PREG[(Math.max(1, Number(n) || 1) - 1) % COLOR_PREG.length] : COLOR_RUTA[ruta]];
+    if (!el || !tono) return;
+    el.classList.add("banda"); el.style.setProperty("--e", tono[0]); el.style.setProperty("--ti", tono[1]);
+    ponerEscena(tono, el);
+  }
   function pintarBarra(titulo, atras) {
+    queueMicrotask(vestir);
     barra.innerHTML = titulo
       ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>${botonTema()}`
       : `${LOGO}<span class="barra-der"><a class="barra-link" href="#/catalogo" aria-label="Buscar en el catálogo">${ICONOS.buscar}<span>Buscar</span></a>${botonTema()}</span>`;
@@ -1008,6 +1036,19 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       </div>
     </li>`;
   }
+  // Del décimo en adelante va en renglón: se recorre rápido y la ficha está a un toque.
+  const TARJETAS_TOP = 9, TANDA = 20; let verTop = TANDA;
+  function filaTop(x, lugar) {
+    const v = x.v, d = [valor(v.carroceria), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && num(v.rendimiento_combinado_kml) + " km/l"].filter(Boolean).join(" · ");
+    return `<li class="fila-top"><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}"><span class="ft-n">${lugar}</span><span class="mini">${miniatura(v)}</span><span class="ft-txt"><b>${esc(nombreVersion(v))}</b><small>${esc(x.nota || d)}</small></span><span class="ft-precio">${num(v.precio_lista_mxn) ? pesos(num(v.precio_lista_mxn)) : "Precio N/D"}</span></a></li>`;
+  }
+  // Las primeras en tarjeta y las demás en renglones, de veinte en veinte.
+  function listaTop(l, desde) {
+    const n = Math.max(0, TARJETAS_TOP - desde + 1), cab = l.slice(0, n), cola = l.slice(n), ver = cola.slice(0, verTop), faltan = cola.length - ver.length;
+    return `<ol class="lista dos" start="${desde}">${cab.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + desde)).join("")}</ol>` +
+      (cola.length ? `<ol class="lista-top" start="${desde + n}">${ver.map((x, i) => filaTop(x, i + desde + n)).join("")}</ol>` : "") +
+      (faltan > 0 ? `<button type="button" class="boton ver-marca" id="masTop">Ver ${Math.min(TANDA, faltan)} más <small>faltan ${faltan}</small></button>` : "");
+  }
   // Un lugar por modelo: la mejor versión, y cuántas más del mismo modelo también cumplen.
   function unoPorModelo(lista) {
     const vistos = new Map(), out = [];
@@ -1038,16 +1079,17 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
           : `<p>Aún no contestas las preguntas, así que están todos.</p><p><a class="boton principal" href="#/preguntas/1">Encontrar mi carro</a></p>`}
       </div>
       ${top.length || porConfirmar.length ? selectorOrden(["", contesto ? "Lo que más te importa" : "Recomendado"], orden ? orden[0] : "") : ""}
-      ${orden ? `${top.length ? `<p class="nota">Ordenados por: ${esc(minus(orden[1]))}. Los que no publican ese dato van al final.</p><ol class="lista dos">${top.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 1)).join("")}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.</p>`}` : primero ? `<ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
-      ${!orden && resto.length ? `<section class="seccion"><h2>Otras buenas opciones</h2><ol class="lista dos" start="2">${resto.map((x, i) => tarjetaCarro({ ...x, razones: [] }, i + 2)).join("")}</ol></section>` : ""}
+      ${orden ? `${top.length ? `<p class="nota">Ordenados por: ${esc(minus(orden[1]))}. Los que no publican ese dato van al final.</p>${listaTop(top, 1)}` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.</p>`}` : primero ? `<ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : `<p class="aviso">Prueba a subir el presupuesto o a quitar algún requisito.${duda.length ? " Abajo hay carros por confirmar." : ""}</p>`}
+      ${!orden && resto.length ? `<section class="seccion"><h2>Otras buenas opciones</h2>${listaTop(resto, 2)}</section>` : ""}
       ${!orden && top.length ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro. <a href="#/como-calculamos">Cómo calculamos el orden</a></p>` : ""}
       ${porConfirmar.length ? `<section class="seccion"><h2>Por confirmar (${porConfirmar.length})</h2>
         <p class="nota">No fallan en nada de lo que pediste, pero la marca no publica algo que preguntaste. Pregunta en la agencia.</p>
-        <ol class="lista dos">${porConfirmar.map(x => tarjetaCarro(x, "?")).join("")}</ol></section>` : ""}
+        <ol class="lista dos">${porConfirmar.slice(0, 4).map(x => tarjetaCarro(x, "?")).join("")}</ol>${porConfirmar.length > 4 ? `<details class="mas-confirmar"><summary>Ver los otros ${porConfirmar.length - 4}${ICONOS.abajo}</summary><ol class="lista-top">${porConfirmar.slice(4).map(x => filaTop({ ...x, nota: (x.razones || []).join(" ") }, "?")).join("")}</ol></details>` : ""}</section>` : ""}
       ${no.length ? `<details class="tarjeta bloque"><summary>No cumplen (${no.length} versiones) <small>ver por qué</small>${ICONOS.abajo}</summary>
         <dl class="datos">${no.map(({ v, razones }) => `<div><dt><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a></dt><dd>${esc(razones.join(" "))}</dd></div>`).join("")}</dl></details>` : ""}
     </div>`;
-    $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); pantallaTop(); });
+    $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); verTop = TANDA; pantallaTop(); });
+    $("#masTop")?.addEventListener("click", () => { const y = scrollY, n = app.querySelectorAll(".lista-top:not(details *) .fila-top").length; verTop += TANDA; pantallaTop(); scrollTo(0, y); app.querySelectorAll(".lista-top:not(details *) .fila-top a")[n]?.focus({ preventScroll: true }); });
     // La entrada del ganador: la animación principal de la guía. Sale una vez por cada juego de respuestas
     // (si cambias lo que contestaste, vuelve a salir); al reordenar o regresar a la pantalla, no.
     const g = app.querySelector(".carro.ganador");
@@ -1091,7 +1133,8 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     };
     el.classList.add("espera"); Promise.race([img?.decode?.().catch(() => { }) || Promise.resolve(), new Promise(z => setTimeout(z, 900))]).then(() => { el.classList.remove("espera"); empieza(); });
   }
-    function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
+  const ABIERTAS = new Set(); // marcas que ya abriste en el catálogo
+  function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
     pintarBarra("Catálogo", "#/");
     // Filtros: cada opción tiene 3 estados al tocarla: sin marcar → "solo esto" (✓) → "descartar" (✕) → sin marcar.
     const marcaExacta = [...new Set(VS.map(v => v.marca))].find(m => m.toLowerCase() === (marcaFiltro || "").trim().toLowerCase());
@@ -1130,7 +1173,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       if (act && fila.scrollWidth > fila.clientWidth) fila.scrollLeft = act.offsetLeft - (fila.clientWidth - act.offsetWidth) / 2;
     };
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="encabezado"><h1>Todos los modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""}</p></div>
+      <div class="encabezado"><h1>Todos los modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""} Los que aún no tienen foto salen dibujados con sus medidas.</p></div>
       <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaExacta ? "" : marcaFiltro || "")}" autocomplete="off"></label>
       <div class="pestanas" id="tabsTipo" role="group" aria-label="Tipo de carro"></div>
       <div class="barra-filtros">
@@ -1140,6 +1183,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       </div>
       <div id="activos" class="activos"></div>
       <div id="panelFiltros" class="panel-filtros" hidden><div id="filtros" class="filtros"></div></div>
+      <div id="rielMarcas" class="riel-marcas" role="group" aria-label="Ir a una marca"></div>
       <div id="resultados" class="lista"></div>
     </div>`;
     pintarFiltros();
@@ -1150,6 +1194,11 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     app.querySelector(".pantalla").addEventListener("click", e => {
       if (e.target.closest("#cerrarFiltros")) { mostrarPanel(false); $("#resultados").scrollIntoView({ block: "start" }); return; }
       if (e.target.closest("#limpiarFiltros")) { F.combustible = {}; F.marca = {}; pintarFiltros(); pintar(); return; }
+      const grupo = m => $("#resultados").querySelector(`[data-marca="${CSS.escape(m)}"]`);
+      const ir = e.target.closest("[data-ir]");
+      if (ir) { const g = grupo(ir.dataset.ir); scrollTo(0, g.getBoundingClientRect().top + scrollY - 130); g.querySelector("h3").focus({ preventScroll: true }); return; }
+      const ab = e.target.closest("[data-abrir]");
+      if (ab) { const m = ab.dataset.abrir, n = grupo(m).querySelectorAll(".modelo-fila").length; ABIERTAS.add(m); pintar(); grupo(m).querySelectorAll(".modelo-fila .info a")[n]?.focus({ preventScroll: true }); return; }
       const q = e.target.closest("[data-quitar]");
       if (q) { delete F[q.dataset.quitar][q.dataset.k]; pintarFiltros(); pintar(); return; }
       const b = e.target.closest("[data-f]"); if (!b) return;
@@ -1170,19 +1219,22 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
         <a class="foto" href="${href}" tabindex="-1" aria-hidden="true"><span class="mini">${miniatura(v0)}</span>${esND(v0.carroceria) ? "" : `<span class="etiqueta-tipo">${esc(valor(v0.carroceria))}</span>`}</a>
         <div class="info">
           <b><a href="${href}"><span class="marca-chica">${esc(v0.marca)} </span>${esc(v0.modelo)}${typeof v0.anio_modelo === "number" ? " " + v0.anio_modelo : ""}</a></b>
-          ${combs.length ? `<span class="pastillas">${combs.map(c => `<span class="pastilla">${esc(c)}</span>`).join("")}</span>` : ""}
-          ${venta.length ? `<span class="desde">${desde ? `desde <b>${pesos(desde)}</b>` : "Precio N/D"}</span><span class="n-versiones">${venta.length} ${venta.length === 1 ? "versión" : "versiones"}</span>` : '<span class="etiqueta-pausa">En pausa</span>'}
+          <span class="n-versiones">${esc([...combs, venta.length && `${venta.length} ${venta.length === 1 ? "versión" : "versiones"}`].filter(Boolean).join(" · "))}</span>
+          ${venta.length ? "" : '<span class="etiqueta-pausa">En pausa</span>'}
           ${extra ? `<span class="dato-orden">${esc(extra)}</span>` : ""}
-          <span class="pie-modelo">${barata ? casillaComparar(barata.id) : ""}<a class="boton chico ver-mas" href="${href}">Ver versiones</a></span>
+          ${venta.length ? `<span class="pie-modelo"><span class="desde">${desde ? `desde <b>${pesos(desde)}</b>` : "Precio N/D"}</span>${barata ? casillaComparar(barata.id) : ""}</span>` : ""}
         </div>
       </article>`;
     };
-    const contar = () => { const t = $("#resultados").querySelectorAll(".modelo-fila").length, p = $("#resultados").querySelectorAll(".modelo-fila.pausa").length, n = t - p;
+    // Por marca se ven las primeras y un botón abre las demás; el total cuenta todas.
+    let total = null;
+    const contar = () => { const t = total?.t ?? $("#resultados").querySelectorAll(".modelo-fila").length, p = total?.p ?? $("#resultados").querySelectorAll(".modelo-fila.pausa").length, n = t - p;
       $("#cuenta").innerHTML = `<b>${n}</b> ${n === 1 ? "modelo" : "modelos"}${p ? ` <small>+${p} en pausa</small>` : ""}`; };
     const pintar = () => { pintarLista(); contar(); };
     const pintarLista = () => {
       const t = $("#buscar").value.trim();
       const orden = ordenDe($("#orden").value);
+      total = null; $("#rielMarcas").innerHTML = "";
       const coincide = v => !t || puntajeBusqueda(v, t) > 0;
       const sinResultados = () => {
         if (!t) return `<p class="aviso">Ningún carro cumple con esos filtros. Prueba a quitar alguno.</p>`;
@@ -1217,9 +1269,14 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
           (resto.length ? `<div class="tarjeta grupo-marca"><h3>También se parecen</h3>${resto.slice(0, 12).map(x => fila(x.mid, x.g)).join("")}</div>` : "") : "";
       } else {
         const marcas = [...new Set(VS.map(v => v.marca))].sort();
-        html = marcas.map(m => {
-          const filas = vale.filter(x => x.g[0].marca === m).map(x => fila(x.mid, x.g));
-          return filas.length ? `<div class="tarjeta grupo-marca por-marca"><h3>${esc(m)}<small>${filas.length} ${filas.length === 1 ? "modelo" : "modelos"}</small></h3>${filas.join("")}</div>` : "";
+        const una = Object.keys(F.marca).length > 0, tope = matchMedia("(min-width: 1000px)").matches ? 8 : 6;
+        total = { t: vale.length, p: vale.filter(x => x.g.every(enPausa)).length };
+        const con = marcas.map(m => [m, vale.filter(x => x.g[0].marca === m)]).filter(([, l]) => l.length);
+        if (con.length > 3) $("#rielMarcas").innerHTML = con.map(([m, l]) => `<button type="button" data-ir="${esc(m)}">${esc(m)}<small>${l.length}</small></button>`).join("");
+        html = con.map(([m, l]) => {
+          // Si solo sobran una o dos, se enseñan todas: un botón para eso estorba.
+          const todas = una || ABIERTAS.has(m) || l.length <= tope + 2, ver = todas ? l : l.slice(0, tope);
+          return `<div class="tarjeta grupo-marca por-marca" data-marca="${esc(m)}"><h3 tabindex="-1">${esc(m)}<small>${l.length} ${l.length === 1 ? "modelo" : "modelos"}</small></h3>${ver.map(x => fila(x.mid, x.g)).join("")}${todas ? "" : `<button type="button" class="boton ver-marca" data-abrir="${esc(m)}">Ver los ${l.length} de ${esc(m)}</button>`}</div>`;
         }).join("");
       }
       $("#resultados").dataset.tipo = Object.keys(F.tipo)[0] || "";
@@ -1806,7 +1863,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     app.innerHTML = `<div class="contenedor pantalla comparar-pantalla">
       <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto negro.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
-      ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
+      ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>${vs.length ? "" : ejemplosComparar()}` : ""}
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
       ${A ? bloqueVeredicto(completas, A) + bloqueMarcador(completas, A) + bloqueEquipo(completas, A) + bloquePrecio(completas, A) : ""}
       ${completas ? `<section class="seccion"><div class="tabla-cab"><h2>Ficha lado a lado</h2><label class="interruptor"><input type="checkbox" id="soloDif" ${soloDif ? "checked" : ""}><span>Solo diferencias</span></label></div>${tabla}</section>` : tabla}
@@ -1814,6 +1871,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       ${vs.length ? '<button type="button" class="boton texto" data-accion="limpiar">Quitar todos</button>' : ""}
       ${completas ? `<section class="seccion"><h2>De dónde salen los datos</h2>${refs.lista()}</section>` : ""}
     </div>`;
+    app.querySelectorAll("[data-par]").forEach(b => b.addEventListener("click", () => { SEL = b.dataset.par.split(","); guardar("comparar", SEL); pintarMenu(); pantallaComparar(); scrollTo(0, 0); }));
     $("#soloDif")?.addEventListener("change", e => { guardar("comparar-diferencias", e.target.checked); const y = scrollY; pantallaComparar(); scrollTo(0, y); });
     app.querySelector(".lugares-comparar").addEventListener("change", e => {
       const id = e.target.value;
@@ -1821,6 +1879,17 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       guardar("comparar", SEL); pintarMenu(); pantallaComparar();
     });
   }
+
+  // Por dónde empezar: el más barato de cada tipo, sacado de la misma guía.
+  const baratoDe = t => VENTA.filter(v => valor(v.carroceria) === t && num(v.precio_lista_mxn) != null).sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn))[0];
+  const paraEmpezar = () => `<section class="seccion empieza"><h2>Los más baratos de cada tipo</h2><ul>${[["Sedán", "El sedán más barato"], ["SUV", "La SUV más barata"], ["Pickup", "La pickup más barata"]].map(([t, x]) => [baratoDe(t), x]).filter(([v]) => v).map(([v, x]) =>
+    `<li><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}"><span class="mini">${miniatura(v)}</span><small>${x}</small><b>${esc(nombreVersion(v))}</b><span>${pesos(num(v.precio_lista_mxn))}</span></a></li>`).join("")}</ul></section>`;
+  // Pares de ejemplo: mismo tipo, distinta marca y el precio más parecido, entre los que ya tienen su carro recortado.
+  const paresDeEjemplo = () => ["SUV", "Sedán", "Pickup"].map(t => {
+    const l = [...GRUPOS.values()].map(g => g.filter(v => !enPausa(v) && num(v.precio_lista_mxn) != null).sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn))[0]).filter(v => v && valor(v.carroceria) === t && recorteDe(v)).sort((a, b) => num(a.precio_lista_mxn) - num(b.precio_lista_mxn));
+    let par = null, menor = Infinity; for (let i = 1; i < l.length; i++) { const d = num(l[i].precio_lista_mxn) / num(l[i - 1].precio_lista_mxn); if (l[i].marca !== l[i - 1].marca && d < menor) { menor = d; par = [l[i - 1], l[i]]; } } return par; }).filter(Boolean);
+  const ejemplosComparar = () => `<section class="seccion empieza pares"><h2>O empieza con uno de estos</h2><p class="nota">Mismo tipo y precio muy parecido.</p><ul>${paresDeEjemplo().map(par =>
+    `<li><button type="button" data-par="${esc(par.map(v => v.id).join(","))}"><span class="par">${par.map(v => `<span class="mini">${miniatura(v)}</span>`).join("")}</span><b>${par.map(v => esc(v.modelo.startsWith(v.marca) ? v.modelo : `${v.marca} ${v.modelo}`)).join("<i>contra</i>")}</b><span>${par.map(v => pesos(num(v.precio_lista_mxn))).join(" y ")}</span></button></li>`).join("")}</ul></section>`;
 
   // ---------- Guardados ----------
   function pantallaGuardados() {
@@ -1834,7 +1903,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
         <button type="button" class="quitar-guardado" data-accion="quitar-guardado" data-id="${esc(v.id)}" aria-label="Quitar ${esc(nombreVersion(v))} de guardados">×</button></div>`).join("")}</div>
         <p class="nota guardados-pista">En el celular también puedes deslizar un carro hacia la izquierda para quitarlo.</p>
         <div class="fila-botones">${vs.length >= 2 ? '<button type="button" class="boton principal" data-accion="comparar-guardados">Comparar los primeros 3</button>' : ""}<button type="button" class="boton mantener" data-accion="vaciar-guardados" data-mantener="Mantén presionado para quitar todos"><span class="mantener-relleno" aria-hidden="true"></span><span>Quitar todos</span></button></div>` : `<div class="vacio-estado"><span class="ico">${ICONOS.guardar}</span><h2>Aún no guardas ningún carro</h2><p>Toca el corazón en tu top o en la ficha de un carro y aquí lo vas a encontrar.</p>
-        <div class="fila-botones"><a class="boton principal" href="#/top">Ir a mi top</a><a class="boton" href="#/catalogo">Ver catálogo</a></div></div>`}
+        <div class="fila-botones"><a class="boton principal" href="#/top">Ir a mi top</a><a class="boton" href="#/catalogo">Ver catálogo</a></div></div>${paraEmpezar()}`}
     </div>`;
   }
 

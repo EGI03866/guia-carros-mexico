@@ -84,16 +84,17 @@ function mostrarDato(d, { formato, sufijo = "" } = {}) {
 // ---------- 4. Versiones y modelos ----------
 const enPausa = v => v.estado === "en_pausa";
 function nombreVersion(v) {
+  const inicio = v.modelo.startsWith(v.marca) ? "" : v.marca + " "; // "Mazda2", no "Mazda Mazda2"
   const anio = typeof v.anio_modelo === "number" ? " " + v.anio_modelo : "";
   const conVersion = v.version && v.version !== "N/D";
-  if (conVersion && v.version.startsWith(v.modelo)) return `${v.marca} ${v.version}${anio}`;
+  if (conVersion && v.version.startsWith(v.modelo)) return `${inicio}${v.version}${anio}`;
   // "RAV4 HEV" + "LE HEV" se lee "RAV4 HEV LE": no repite palabras que ya trae el modelo.
   if (conVersion) {
     const enModelo = new Set(v.modelo.toLowerCase().split(/\s+/));
     const resto = v.version.split(/\s+/).filter(p => !enModelo.has(p.toLowerCase())).join(" ");
-    if (resto) return `${v.marca} ${v.modelo} ${resto}${anio}`;
+    if (resto) return `${inicio}${v.modelo} ${resto}${anio}`;
   }
-  return `${v.marca} ${v.modelo}${conVersion ? " " + v.version : ""}${anio}`;
+  return `${inicio}${v.modelo}${conVersion ? " " + v.version : ""}${anio}`;
 }
 function agruparPorModelo(vs) {
   const g = new Map();
