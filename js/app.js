@@ -408,6 +408,18 @@
       { transform: `translate(${dx * .55}px, ${dy * .55 - 60}px) scale(.8)`, offset: .6 }, { transform: `translate(${dx}px, ${dy}px) scale(.42)`, opacity: .9 }],
       { duration: 620, easing: "cubic-bezier(.45, 0, .2, 1)" }).finished.then(() => { f.remove(); latido(PILA.hidden ? destino : PILA, "golpe"); });
   }
+  // Ficha: al bajar, la foto se adelanta un poco y se hace apenas más chica, como si se alejara;
+  // el texto con el precio va a su paso. Nunca se enciman: la foto se mueve hacia arriba, lejos del texto.
+  let fichaT = 0;
+  const profundidadFicha = () => { fichaT = 0;
+    const hero = app.querySelector(".ficha-pantalla .ficha-hero"); if (!hero || sinMov()) return;
+    const foto = hero.querySelector(".ficha-foto"), texto = hero.querySelector(".ficha-texto");
+    const alto = hero.offsetHeight || 1, y = Math.max(0, Math.min(alto, -hero.getBoundingClientRect().top + 64)), p = y / alto;
+    if (foto) { foto.style.translate = y ? `0 ${(-y * 0.12).toFixed(1)}px` : ""; foto.style.scale = y ? (1 - p * 0.04).toFixed(4) : ""; foto.style.setProperty("--sombra", p.toFixed(3)); }
+    if (texto) texto.style.translate = y && innerWidth >= 960 ? `0 ${(y * 0.06).toFixed(1)}px` : "";
+  };
+  addEventListener("scroll", () => { if (!fichaT) fichaT = requestAnimationFrame(profundidadFicha); }, { passive: true });
+
   // 08 · En el celular, el menú de abajo se esconde al bajar y regresa al subir (o al llegar al final).
   let yAntes = scrollY, menuT = 0;
   addEventListener("scroll", () => {
@@ -689,12 +701,15 @@
             ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto mantener" data-accion="borrar" data-mantener="Mantén presionado para empezar de nuevo"><span class="mantener-relleno" aria-hidden="true"></span>Empezar de nuevo</button></p>` : ""}
           </div>
         </div>
-        ${portada ? `<figure class="h-foto">
-          ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
-          <span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
-          <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p>
-          <a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}" aria-live="polite">${placa(portada)}</a>
-          ${portadas.length > 1 ? `<span class="h-puntos" aria-hidden="true">${portadas.map((_, i) => `<i${i ? "" : ' class="activa"'}></i>`).join("")}</span>` : ""}
+        ${portada ? `<figure class="h-foto h-escena">
+          <div class="h-escena-arriba"><span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
+          <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p></div>
+          <div class="h-marco">
+            ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
+            <span class="h-faro" aria-hidden="true"></span>
+          </div>
+          <div class="h-escena-abajo"><a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}" aria-live="polite">${placa(portada)}</a>
+          ${portadas.length > 1 ? `<span class="h-puntos" aria-hidden="true">${portadas.map((_, i) => `<i${i ? "" : ' class="activa"'}></i>`).join("")}</span>` : ""}</div>
           <figcaption class="h-credito">${creditoP(portada)}</figcaption>
         </figure>` : ""}
         <div class="h-datos">
@@ -760,7 +775,14 @@
       palabras.forEach((w, i) => w.style.setProperty("--f", Math.min(1, Math.max(0, (hasta - i) / 3)).toFixed(2)));
     };
     let pedido = 0;
-    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; pintar(); }); };
+    // Computadora: el texto (con el título) sube un poco más rápido que la foto, así se ven como dos capas.
+    // En el celular no, porque el texto quedaría encima de la foto.
+    const capaTexto = app.querySelector(".h-izq"), capaFoto = [app.querySelector(".h-foto"), app.querySelector(".h-datos")].filter(Boolean), ancho = matchMedia("(min-width: 1000px)");
+    const capas = () => { if (quieto || !capaTexto) return;
+      const y = ancho.matches ? Math.min(scrollY, innerHeight) : 0;
+      capaTexto.style.translate = y ? `0 ${(-y * 0.14).toFixed(1)}px` : "";
+      capaFoto.forEach(el => el.style.translate = y ? `0 ${(y * 0.04).toFixed(1)}px` : ""); };
+    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; pintar(); capas(); }); };
     addEventListener("scroll", alBajar, { passive: true }); addEventListener("resize", alBajar);
     // Portada: cambia de foto cada 6 s (no si la persona pidió menos movimiento o la pestaña no se ve).
     const fotos = [...app.querySelectorAll(".h-img")], puntos = [...app.querySelectorAll(".h-puntos i")];
@@ -891,6 +913,19 @@
         <dl class="datos">${no.map(({ v, razones }) => `<div><dt><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a></dt><dd>${esc(razones.join(" "))}</dd></div>`).join("")}</dl></details>` : ""}
     </div>`;
     $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); pantallaTop(); });
+    // La entrada del ganador: la animación principal de la guía. Sale una vez por cada juego de respuestas
+    // (si cambias lo que contestaste, vuelve a salir); al reordenar o regresar a la pantalla, no.
+    const g = app.querySelector(".carro.ganador");
+    if (g && !sinMov()) {
+      const firma = JSON.stringify(R) + "|" + (primero?.v.id || "");
+      let antes = ""; try { antes = sessionStorage.getItem("estreno-top") || ""; } catch (e) { }
+      if (antes !== firma) {
+        try { sessionStorage.setItem("estreno-top", firma); } catch (e) { }
+        app.querySelector(".top-pantalla").classList.add("estreno");
+        g.insertAdjacentHTML("beforeend", '<span class="estreno-faro" aria-hidden="true"></span>');
+        setTimeout(() => { app.querySelector(".top-pantalla")?.classList.remove("estreno"); g.querySelector(".estreno-faro")?.remove(); }, 2600);
+      }
+    }
   }
 
   // ---------- Catálogo ----------
