@@ -617,6 +617,7 @@
         </div>
         ${portada ? `<figure class="h-foto">
           ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
+          <span class="h-faro" aria-hidden="true"></span>
           <span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
           <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p>
           <a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}" aria-live="polite">${placa(portada)}</a>
@@ -678,8 +679,15 @@
     const frase = app.querySelector(".h-frase"); if (!frase) return;
     const palabras = [...frase.children];
     const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Portada por capas: --s va de 0 a 1 mientras la portada sale de la pantalla; el CSS mueve cada capa distinto.
+    const hero = app.querySelector(".h-hero");
     const pintar = () => {
       if (!document.contains(frase)) { quitarInicio?.(); return; }
+      if (!quieto) {
+        const s = Math.min(1, Math.max(0, scrollY / hero.offsetHeight));
+        hero.style.setProperty("--s", s.toFixed(3));
+        hero.classList.toggle("fuera", s === 1);
+      }
       const r = frase.getBoundingClientRect(), vh = innerHeight;
       const p = quieto ? 1 : Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
       const hasta = p * (palabras.length + 3);
