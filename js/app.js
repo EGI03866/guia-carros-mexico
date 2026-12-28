@@ -230,7 +230,7 @@
   // Mientras un carro no tiene foto: su silueta con sus medidas.
   // Tarjeta oscura con la silueta en línea fina y el nombre grande, como las marcas antes de un lanzamiento.
   const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
-    <span class="sf-etq"><i aria-hidden="true"></i>${grande ? "Foto pendiente · silueta con sus medidas" : "Foto pendiente"}</span>
+    <span class="sf-etq"><i aria-hidden="true"></i>Foto pendiente${grande ? `<span class="sf-mas"> · silueta con sus medidas</span>` : ""}</span>
     ${dibujo(v)}<span class="sf-nombre" aria-hidden="true"><small>${esc(v.marca || "")}</small>${esc(v.modelo || "")}</span></span>`;
   // En listas va la foto chica (img/fotos/m/); la grande solo en la ficha.
   const chica = u => String(u).replace(/^img\/fotos\/(?!m\/)/, "img/fotos/m/");
@@ -471,11 +471,12 @@
       <fieldset class="pregunta">
         <legend>${esc(q.titulo)}</legend>
         ${q.ayuda ? `<p class="nota">${esc(q.ayuda)}</p>` : ""}
-        ${n === 1 ? `<p class="nota">Son ${qs.length} preguntas cortas. Puedes saltar las que quieras y cambiar cualquier respuesta después.</p>` : ""}
+        ${n === 1 ? `<p class="nota">Son ${qs.length} preguntas cortas, unos 3 minutos. Puedes saltar las que quieras y cambiar cualquier respuesta después.</p>` : ""}
         ${cuerpo}
       </fieldset>
       <div class="pie-paso">
         <p class="conteo" id="conteo" aria-live="polite">${conteo()}</p>
+        ${!ultima && n >= 4 && Object.entries(R).filter(([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x)).length >= 3 ? `<a class="ya-top" href="#/top">Ver mi top con lo que llevo</a>` : ""}
         <div class="fila-botones">
           <a class="boton" href="${n > 1 ? `#/preguntas/${n - 1}` : "#/"}">Atrás</a>
           <a class="boton principal" id="siguiente" href="${ultima ? "#/resumen" : `#/preguntas/${n + 1}`}">${ultima ? "Ver resumen" : contestada ? "Siguiente" : "Saltar"}</a>
@@ -798,7 +799,7 @@
     const criterios = Object.entries(w).sort((a, b) => b[1] - a[1]).map(([c]) => CRITERIOS[c].texto);
     const contesto = Object.entries(R).some(([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x));
     const [primero, ...resto] = orden ? [] : top;
-    app.innerHTML = `<div class="contenedor pantalla">
+    app.innerHTML = `<div class="contenedor pantalla top-pantalla">
       <div class="encabezado">
         <h1>${top.length ? (contesto ? `Encontramos ${top.length} ${top.length === 1 ? "modelo" : "modelos"} para ti` : "Todos los carros") : "Ningún carro cumple todo"}</h1>
         ${contesto
@@ -853,6 +854,9 @@
       $("#activos").innerHTML = activos.map(([id, k]) => `<button type="button" class="activo" data-quitar="${id}" data-k="${esc(k)}" aria-label="Quitar ${esc(k)}">${esc(k)} <span aria-hidden="true">✕</span></button>`).join("");
       const n = activos.length;
       $("#abrirFiltros").innerHTML = `${ICONOS.ajustes}Filtrar${n ? ` <span class="globo">${n}</span>` : ""}`;
+      // En el celular la fila de tipos se sale de la pantalla: recórrela para que se vea el tipo elegido.
+      const fila = $("#tabsTipo"), act = fila.querySelector('[aria-pressed="true"]');
+      if (act && fila.scrollWidth > fila.clientWidth) fila.scrollLeft = act.offsetLeft - (fila.clientWidth - act.offsetWidth) / 2;
     };
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Todos los modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""}</p></div>
@@ -1091,8 +1095,11 @@
 
       <section class="seccion">
         <div class="seccion-titulo"><h2>Lo que trae</h2></div>
-        <ul class="equipo">${EQUIPO.map(([c, t, d]) => { const x = valor(v[c]); const si = tiene(v[c]), nd = esND(v[c]);
-          return `<li class="${si ? "si" : nd ? "nd-eq" : "no"}">${si ? SI : NO}<span><b>${t}</b><small>${si ? d : nd ? "La marca no lo dice" : esc(x === "No aparece" ? "No aparece en la ficha de la marca" : x)}</small></span></li>`; }).join("")}</ul>
+        ${(() => { // Primero lo que sí trae; lo que la marca no menciona va junto en una sola línea, para que no parezca una lista de fallas.
+          const filas = EQUIPO.map(([c, t, d]) => ({ c, t, d, x: valor(v[c]), si: tiene(v[c]), nd: esND(v[c]) }));
+          const si = filas.filter(f => f.si), otras = filas.filter(f => !f.si && !f.nd && f.x !== "No aparece"), noDice = filas.filter(f => !f.si && (f.nd || f.x === "No aparece"));
+          return `${si.length || otras.length ? `<ul class="equipo">${si.map(f => `<li class="si">${SI}<span><b>${f.t}</b><small>${f.d}</small></span></li>`).join("")}${otras.map(f => `<li class="no">${NO}<span><b>${f.t}</b><small>${esc(f.x)}</small></span></li>`).join("")}</ul>` : ""}
+          ${noDice.length ? `<p class="equipo-nodice"><b>La marca no menciona${si.length ? "" : " ninguno de estos"}:</b> ${esc(lista(noDice.map(f => /^(Apple|Android)/.test(f.t) ? f.t : minus(f.t))))}. Si te importa, pregúntalo en la agencia.</p>` : ""}`; })()}
         ${refs.pie(EQUIPO.map(([c]) => v[c]))}
       </section>
 
@@ -1167,6 +1174,9 @@
     <input type="range" data-k="${k}" min="${min}" max="${max}" step="${step}" value="${Math.min(SIM[k], max)}" aria-label="${texto}">
     ${ayuda ? `<p class="nota">${ayuda}</p>` : ""}</div>`;
 
+  // En el celular las secciones largas del simulador empiezan cerradas; si la persona abre una, se queda abierta al mover los controles.
+  const SIM_ABIERTO = {};
+  const abierto = k => SIM_ABIERTO[k] ?? matchMedia("(min-width: 960px)").matches;
   function pantallaSimulador(modo, vid) {
     modo = modo === "mensualidad" ? "mensualidad" : "capacidad";
     const elegido = vid && porId(vid);
@@ -1209,6 +1219,7 @@
       </div>
     </div>`;
     const form = $("#simForm");
+    $("#simRes").addEventListener("toggle", e => { const k = e.target.dataset?.plegable; if (k) SIM_ABIERTO[k] = e.target.open; }, true);
     const sincronizar = k => form.querySelectorAll(`[data-k="${k}"]`).forEach(e => { if (document.activeElement !== e) e.value = "pesos" in e.dataset ? conComas(SIM[k]) : SIM[k]; });
     const engancheD = () => { const d = $("#s-engancheD"); if (d && document.activeElement !== d) d.value = conComas(SIM.precio * SIM.engancheP / 100); };
     const repintar = () => {
@@ -1299,15 +1310,15 @@
         <div class="grafica-pastel"><div class="pastel" style="background: conic-gradient(${pastel || "var(--linea) 0deg 360deg"})" role="img" aria-label="Reparto del costo total"></div>
         <ul class="leyenda">${partes.map(([t, n, c]) => `<li><i style="background: var(--${c})"></i>${t}<b>${Math.round(n / r.total * 100)}%</b></li>`).join("")}</ul></div>
       </section>
-      ${anios.length ? `<section class="seccion"><h2>Año por año</h2>
+      ${anios.length ? `<details class="seccion plegable" data-plegable="anios" ${abierto("anios") ? "open" : ""}><summary><h2>Año por año</h2>${ICONOS.abajo}</summary>
         <p class="nota"><i class="punto" style="background: var(--c2)"></i>Capital <i class="punto" style="background: var(--c3)"></i>Intereses e IVA</p>
         <div class="anios">${anios.map(a => `<div class="anio"><span>Año ${a.n}</span>
           <div class="barra-anio"><i style="width:${a.capital / maxAnio * 100}%; background: var(--c2)"></i><i style="width:${a.costo / maxAnio * 100}%; background: var(--c3)"></i></div>
-          <small>${redondo(a.capital)} + ${redondo(a.costo)} · debes ${redondo(a.saldo)}</small></div>`).join("")}</div></section>` : ""}
-      <section class="seccion"><h2>Con otros plazos</h2>
+          <small>${redondo(a.capital)} + ${redondo(a.costo)} · debes ${redondo(a.saldo)}</small></div>`).join("")}</div></details>` : ""}
+      <details class="seccion plegable" data-plegable="plazos" ${abierto("plazos") ? "open" : ""}><summary><h2>Con otros plazos</h2>${ICONOS.abajo}</summary>
         <table class="tabla-plazos"><thead><tr><th>Plazo</th><th>${columna}</th><th>Intereses e IVA</th>${conEstado ? "<th></th>" : ""}</tr></thead>
         <tbody>${PLAZOS.map(p => { const [a, b, c] = filaPlazo(p); return `<tr ${p === SIM.plazo ? 'class="actual"' : ""}><td>${p} meses</td><td>${a}</td><td>${b}</td>${conEstado ? `<td>${c}</td>` : ""}</tr>`; }).join("")}</tbody></table>
-      </section>
+      </details>
       <p class="nota">Cálculo aproximado con mensualidad fija. El banco o la agencia te da la tasa, el CAT, las comisiones y el seguro reales.</p>`;
   }
 

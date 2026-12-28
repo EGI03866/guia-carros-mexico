@@ -58,6 +58,8 @@ for mid, vs in modelos.items():
     img = SITIO + (foto["url"] if foto else POR_DEFECTO)
     url = f"{SITIO}c/{mid}.html"
     credito = f'<p>Foto: {e(foto["autor"])}, {e(foto["licencia"])}.</p>' if foto else ""
+    # Texto real para quien abre la página sin JavaScript (buscadores, lectores): versiones con su precio.
+    versiones = "".join(f'<li>{e(v.get("version") or "")}: {f"${precio(v):,.0f}" if isinstance(precio(v), (int, float)) else "N/D"}{" (en pausa)" if v.get("estado") == "en_pausa" else ""}</li>' for v in vs)
     (c / f"{mid}.html").write_text(f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(nombre)} · Guía de carros MX</title>
@@ -67,6 +69,19 @@ for mid, vs in modelos.items():
 <meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(img)}"><meta property="og:image:alt" content="{e(nombre)}">
 <meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="{e(url)}">
 <script>var v=new URLSearchParams(location.search).get("v");location.replace("../index.html#/ficha/{e(mid)}"+(v?"/"+encodeURIComponent(v):""));</script>
-</head><body style="font-family:sans-serif;padding:24px"><p><a href="../index.html#/ficha/{e(mid)}">Ver {e(nombre)} en la Guía de carros</a></p>{credito}</body></html>
+</head><body style="font-family:sans-serif;padding:24px;max-width:720px;margin:auto;line-height:1.5">
+<h1>{e(nombre)}</h1><p>{e(desc)}</p>
+<h2>Versiones y precio de lista</h2><ul>{versiones}</ul>
+<p><a href="../index.html#/ficha/{e(mid)}">Ver la ficha completa de {e(nombre)}</a>: motor, consumo, medidas, seguridad y equipo, con la fuente oficial de cada dato.</p>{credito}</body></html>
 """)
 print(len(modelos), "páginas para compartir en c/")
+
+# ---------- Para buscadores ----------
+# sitemap.xml: la lista de páginas que Google debe conocer (portada + una por modelo).
+# No va robots.txt: en GitHub Pages de proyecto Google solo lo lee en la raíz del dominio, no en /guia-carros-mexico/.
+# El sitemap se da de alta a mano en Google Search Console.
+fecha = d["actualizado"]
+urls = [SITIO] + [f"{SITIO}c/{mid}.html" for mid in modelos]
+(raiz / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + "".join(f"<url><loc>{e(u)}</loc><lastmod>{fecha}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+print(len(urls), "direcciones en sitemap.xml")
