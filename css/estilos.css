@@ -1395,3 +1395,20 @@ input[type="range"]:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 3px 
 .elige { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .elige li { padding: 16px 18px; background: var(--gris-seccion); font-size: 16px; line-height: 1.5; }
 .elige b { font-weight: 600; }
+
+/* Galería de la ficha: se desliza con el dedo, una foto a la vez */
+.galeria { position: relative; }
+.galeria-pista { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.galeria-pista::-webkit-scrollbar { display: none; }
+.galeria-pista:focus-visible { outline: 2px solid var(--marca); outline-offset: -2px; }
+.galeria-foto { flex: 0 0 100%; margin: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.galeria-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.galeria-cuenta { position: absolute; right: 12px; top: 12px; padding: 4px 9px; background: rgb(0 0 0 / 55%); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+.galeria-flecha { position: absolute; top: calc(50% - 40px); width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: rgb(0 0 0 / 45%); color: #fff; cursor: pointer; transition: background-color 160ms ease, transform 160ms cubic-bezier(0.23, 1, 0.32, 1); }
+.galeria-flecha[hidden] { display: none; }
+.galeria-flecha.ant { left: 0; }
+.galeria-flecha.sig { right: 0; }
+.galeria-flecha svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.galeria-flecha:active { transform: scale(0.96); }
+@media (hover: hover) and (pointer: fine) { .galeria-flecha:hover { background: rgb(0 0 0 / 70%); } }
+@media (hover: none) { .galeria-flecha { display: none; } }

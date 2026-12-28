@@ -236,6 +236,39 @@
     return `<div class="imagen">${sinFoto(v, true)}${extra}</div>`;
   }
 
+  // Ficha con varias fotos: se desliza con el dedo; cada foto trae su propio crédito.
+  const creditoDe = f => `Foto: ${f.autor}, ${f.licencia}, Wikimedia Commons${f.nota ? `. ${f.nota}` : ""}`;
+  function galeria(v) {
+    const fotos = v.foto?.url ? [v.foto, ...(Array.isArray(v.galeria) ? v.galeria.filter(f => f?.url) : [])] : [];
+    if (fotos.length < 2) return imagen(v);
+    const n = fotos.length, nombre = nombreVersion(v);
+    return `<div class="galeria" data-n="${n}">
+      <div class="imagen galeria-pista" tabindex="0" aria-label="Fotos de ${esc(nombre)}, desliza para ver más">${fotos.map((f, i) =>
+        `<figure class="galeria-foto" data-credito="${esc(creditoDe(f))}"><img src="${esc(f.url)}" alt="${esc(nombre)}, foto ${i + 1} de ${n}" loading="${i ? "lazy" : "eager"}" decoding="async"></figure>`).join("")}</div>
+      <button class="galeria-flecha ant" type="button" aria-label="Foto anterior" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <button class="galeria-flecha sig" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      <span class="galeria-cuenta" aria-live="polite">1 / ${n}</span>
+      <p class="credito" title="${esc(creditoDe(fotos[0]))}">${esc(creditoDe(fotos[0]))}</p>
+    </div>`;
+  }
+  function activarGaleria(raiz) {
+    const g = raiz.querySelector(".galeria"); if (!g) return;
+    const pista = g.querySelector(".galeria-pista"), fotos = [...pista.children], n = fotos.length;
+    const cuenta = g.querySelector(".galeria-cuenta"), cr = g.querySelector(".credito"), ant = g.querySelector(".ant"), sig = g.querySelector(".sig");
+    let actual = 0;
+    const marcar = () => {
+      const i = Math.max(0, Math.min(n - 1, Math.round(pista.scrollLeft / pista.clientWidth)));
+      if (i === actual && cuenta.dataset.listo) return;
+      actual = i; cuenta.dataset.listo = 1; cuenta.textContent = `${i + 1} / ${n}`;
+      cr.textContent = cr.title = fotos[i].dataset.credito; ant.hidden = i === 0; sig.hidden = i === n - 1;
+    };
+    const ir = d => pista.scrollTo({ left: (actual + d) * pista.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    pista.addEventListener("scroll", () => requestAnimationFrame(marcar), { passive: true });
+    ant.addEventListener("click", () => ir(-1)); sig.addEventListener("click", () => ir(1));
+    pista.addEventListener("keydown", e => { if (e.key === "ArrowRight") { e.preventDefault(); ir(1); } if (e.key === "ArrowLeft") { e.preventDefault(); ir(-1); } });
+    marcar();
+  }
+
   // ---------- Avisos cortos ----------
   let tiempoToast;
   function toast(texto, deshacer) {
@@ -855,18 +888,27 @@
   function posicion(v, campo, mejor) {
     const t = valor(v.carroceria), x = num(v[campo]);
     if (x == null) return null;
-    const grupo = VENTA.filter(o => (esND(v.carroceria) || valor(o.carroceria) === t) && num(o[campo]) != null);
-    const gana = grupo.filter(o => (mejor === "mayor" ? num(o[campo]) < x : num(o[campo]) > x)).length;
-    const mejores = grupo.filter(o => (mejor === "mayor" ? num(o[campo]) > x : num(o[campo]) < x)).length;
-    return { n: grupo.length, gana, primero: mejores === 0, tipo: esND(v.carroceria) ? "carros" : tipoPlural(t) };
+    // Cuenta modelos, no versiones: de cada modelo se toma su mejor versión en ese dato.
+    const mejorDe = new Map();
+    for (const o of VENTA) {
+      if (!(esND(v.carroceria) || valor(o.carroceria) === t) || num(o[campo]) == null) continue;
+      const k = o.marca + "|" + o.modelo, y = num(o[campo]), a = mejorDe.get(k);
+      if (a == null || (mejor === "mayor" ? y > a : y < a)) mejorDe.set(k, y);
+    }
+    const propio = v.marca + "|" + v.modelo;
+    const otros = [...mejorDe].filter(([k]) => k !== propio).map(([, y]) => y);
+    const gana = otros.filter(y => (mejor === "mayor" ? y < x : y > x)).length;
+    const mejores = otros.filter(y => (mejor === "mayor" ? y >= x : y <= x)).length;
+    const uno = esND(v.carroceria) ? "" : (/^[A-Z0-9]+$/.test(t) ? t : minus(t));
+    return { n: mejorDe.size, gana, primero: mejores === 0, tipo: esND(v.carroceria) ? "carros" : tipoPlural(t), modelos: uno ? `modelos de ${uno}` : "modelos" };
   }
   const DESTACABLES = [
-    ["potencia_hp", "mayor", n => `${n} hp`, "potencia", (p) => p.primero ? `El más potente de los ${p.n} ${p.tipo} de la guía` : `Más potente que ${p.gana} de los ${p.n} ${p.tipo}`],
-    ["aceleracion_0_100_s", "menor", n => `${segundos(n)} s`, "de 0 a 100 km/h", p => p.primero ? `El más rápido de 0 a 100 de los ${p.n} ${p.tipo} con ese dato` : `Más rápido que ${p.gana} de ${p.n} ${p.tipo}`],
-    ["rendimiento_combinado_kml", "mayor", n => `${n} km/l`, "rendimiento combinado", p => p.primero ? `El que menos gasta de los ${p.n} ${p.tipo} con ese dato` : `Gasta menos que ${p.gana} de ${p.n} ${p.tipo}`],
-    ["precio_lista_mxn", "menor", n => pesos(n), "precio de lista", p => p.primero ? `El más barato de los ${p.n} ${p.tipo}` : `Más barato que ${p.gana} de los ${p.n} ${p.tipo}`],
-    ["cajuela_l", "mayor", n => `${n} L`, "de cajuela", p => p.primero ? `La cajuela más grande de los ${p.n} ${p.tipo} con ese dato` : `Más cajuela que ${p.gana} de ${p.n} ${p.tipo}`],
-    ["velocidad_max_kmh", "mayor", n => `${n} km/h`, "velocidad máxima", p => p.primero ? `La más alta de los ${p.n} ${p.tipo} con ese dato` : `Más que ${p.gana} de ${p.n} ${p.tipo}`],
+    ["potencia_hp", "mayor", n => `${n} hp`, "potencia", (p) => p.primero ? `El más potente de los ${p.n} ${p.modelos} de la guía` : `Más potente que ${p.gana} de los ${p.n} ${p.modelos}`],
+    ["aceleracion_0_100_s", "menor", n => `${segundos(n)} s`, "de 0 a 100 km/h", p => p.primero ? `El más rápido de 0 a 100 de los ${p.n} ${p.modelos} con ese dato` : `Más rápido que ${p.gana} de ${p.n} ${p.modelos}`],
+    ["rendimiento_combinado_kml", "mayor", n => `${n} km/l`, "rendimiento combinado", p => p.primero ? `El que menos gasta de los ${p.n} ${p.modelos} con ese dato` : `Gasta menos que ${p.gana} de ${p.n} ${p.modelos}`],
+    ["precio_lista_mxn", "menor", n => pesos(n), "precio de lista", p => p.primero ? `El más barato de los ${p.n} ${p.modelos}` : `Más barato que ${p.gana} de los ${p.n} ${p.modelos}`],
+    ["cajuela_l", "mayor", n => `${n} L`, "de cajuela", p => p.primero ? `La cajuela más grande de los ${p.n} ${p.modelos} con ese dato` : `Más cajuela que ${p.gana} de ${p.n} ${p.modelos}`],
+    ["velocidad_max_kmh", "mayor", n => `${n} km/h`, "velocidad máxima", p => p.primero ? `La más alta de los ${p.n} ${p.modelos} con ese dato` : `Más que ${p.gana} de ${p.n} ${p.modelos}`],
   ];
   const EQUIPO = [["crucero_adaptativo", "Crucero adaptativo", "Acelera y frena solo en carretera"], ["frenado_emergencia", "Frenado de emergencia", "Frena si detecta un choque"],
     ["punto_ciego", "Alerta de punto ciego", "Te avisa si alguien viene a tu lado"], ["camara", "Cámara de reversa", "Para estacionarte"],
@@ -933,7 +975,7 @@
 
     app.innerHTML = `<div class="contenedor pantalla">
       <section class="ficha-hero franja">
-        <div class="ficha-foto">${imagen(v)}</div>
+        <div class="ficha-foto">${galeria(v)}</div>
         <div class="ficha-texto">
           <p class="marca-ficha">${esc(base.marca)}</p>
           <h1>${esc(base.modelo)}${typeof base.anio_modelo === "number" ? ` <span>${base.anio_modelo}</span>` : ""}</h1>
@@ -995,6 +1037,7 @@
       ${otros.length ? `<section class="seccion"><h2>Otros años</h2><div class="chips">${otros.map(([m, g]) => `<a class="opcion pequena" href="#/ficha/${esc(m)}">${esc(g[0].anio_modelo)}</a>`).join("")}</div></section>` : ""}
       <section class="seccion"><h2>Todas las fuentes de esta ficha</h2>${refs.lista()}</section>
     </div>`;
+    activarGaleria(app);
   }
 
   // ---------- Simulador de crédito ----------
