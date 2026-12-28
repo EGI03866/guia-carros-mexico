@@ -615,6 +615,7 @@
             ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
           </div>
         </div>
+        <span class="h-haz" aria-hidden="true"></span>
         ${portada ? `<figure class="h-foto">
           ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
           <span class="h-faro" aria-hidden="true"></span>
@@ -827,22 +828,44 @@
     $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); pantallaTop(); });
   }
 
-  // Entrada del carro ganador: un faro barre la foto oscura y lo revela (los tiempos están en el CSS).
-  async function estrenarGanador() {
-    const carro = app.querySelector(".carro.ganador");
-    if (!carro || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const velo = document.createElement("span");
-    velo.className = "g-velo"; velo.setAttribute("aria-hidden", "true");
-    const dibujo = carro.querySelector(".imagen").firstElementChild;
-    dibujo.after(velo);
-    carro.classList.add("espera");
-    // Espera a que cargue la foto para no revelar un hueco, pero nunca más de 0.8 s.
-    if (dibujo.tagName === "IMG") {
-      dibujo.loading = "eager";
-      await Promise.race([dibujo.decode().catch(() => {}), new Promise(ok => setTimeout(ok, 800))]);
+  // Presentación del ganador: escena a pantalla completa (los tiempos están en el CSS) que termina en su tarjeta.
+  // Sale al llegar del cuestionario, o la primera vez que ves a ese ganador. Un toque o una tecla la salta.
+  async function estrenarGanador(delCuestionario) {
+    const carro = app.querySelector(".carro.ganador"), caja = carro?.querySelector(".imagen");
+    if (!caja) return;
+    const nombre = carro.querySelector("h3").textContent.trim();
+    const contesto = Object.entries(R).some(([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x));
+    if (!delCuestionario && (!contesto || leer("ganador-visto", "") === nombre)) return;
+    guardar("ganador-visto", nombre);
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const escena = document.createElement("div");
+    escena.className = "g-escena"; escena.setAttribute("aria-hidden", "true");
+    escena.innerHTML = '<div class="g-fondo"></div>';
+    document.body.append(escena);
+    let fin = false;
+    const quitar = () => { fin = true; escena.remove(); removeEventListener("keydown", quitar); removeEventListener("hashchange", quitar); };
+    escena.addEventListener("click", quitar); addEventListener("keydown", quitar); addEventListener("hashchange", quitar);
+    const pieza = caja.firstElementChild.cloneNode(true);
+    const marco = document.createElement("div"); marco.className = "g-marco";
+    marco.append(pieza); marco.insertAdjacentHTML("beforeend", '<i class="g-velo"></i>');
+    // Espera a que cargue la foto para no revelar un hueco, pero nunca más de 1.2 s.
+    if (pieza.tagName === "IMG") {
+      pieza.loading = "eager";
+      await Promise.race([pieza.decode().catch(() => {}), new Promise(ok => setTimeout(ok, 1200))]);
     }
-    carro.classList.replace("espera", "estrena");
-    setTimeout(() => { carro.classList.remove("estrena"); velo.remove(); }, 1500);
+    if (fin) return;
+    const texto = document.createElement("div"); texto.className = "g-texto";
+    texto.innerHTML = `<small>${esc(carro.querySelector(".sobretitulo").textContent)}</small><b>${esc(nombre)}</b><span>${esc(carro.querySelector(".precio").textContent.trim())}</span>`;
+    const pila = document.createElement("div"); pila.className = "g-pila";
+    pila.innerHTML = '<span class="g-uno">1</span>'; pila.append(marco);
+    escena.append(pila, texto);
+    setTimeout(() => {
+      if (fin) return;
+      const a = marco.getBoundingClientRect(), b = caja.getBoundingClientRect(), op = { duration: 650, easing: "cubic-bezier(0.65, 0, 0.2, 1)", fill: "forwards" };
+      for (const x of [escena.querySelector(".g-fondo"), escena.querySelector(".g-uno"), texto]) x.animate({ opacity: 0 }, { ...op, duration: x === texto ? 250 : 650 });
+      marco.animate({ transform: `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${b.width / a.width})` }, op)
+        .finished.then(() => escena.animate({ opacity: 0 }, { duration: 200, fill: "forwards" }).finished).then(quitar, quitar);
+    }, 2700);
   }
 
   // ---------- Catálogo ----------
@@ -1107,7 +1130,7 @@
 
     app.innerHTML = `<div class="contenedor pantalla ficha-pantalla">
       <section class="ficha-hero franja">
-        <div class="ficha-foto">${galeria(v)}</div>
+        <div class="ficha-foto"><span class="f-eco" data-nombre="${esc(base.modelo)}" aria-hidden="true"></span>${galeria(v)}</div>
         <div class="ficha-texto">
           <p class="marca-ficha">${esc(base.marca)}</p>
           <h1>${esc(base.modelo)}${typeof base.anio_modelo === "number" ? ` <span>${base.anio_modelo}</span>` : ""}</h1>
@@ -1674,8 +1697,7 @@
     else pantallaInicio();
     document.title = (barra.querySelector(".titulo-barra")?.textContent || "Inicio") + " · Guía de carros MX";
     scrollTo(0, 0);
-    // Solo al terminar el cuestionario; volver a "Mi top" desde otra pantalla no repite la animación.
-    if (ruta === "top" && /^#\/(preguntas|resumen)/.test(vieneDe)) estrenarGanador();
+    if (ruta === "top") estrenarGanador(/^#\/(preguntas|resumen)/.test(vieneDe));
   }
   addEventListener("hashchange", mostrar);
   mostrar();

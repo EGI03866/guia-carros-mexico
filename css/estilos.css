@@ -2039,78 +2039,118 @@ details.plegable[open] > summary { margin-bottom: 14px; }
 .sim-pantalla details.plegable { border-top: 1px solid var(--linea); padding-top: 12px; }
 .carro .sf-mas { display: none; } @media (max-width: 599px) { .ficha-foto .sf-mas { display: none; } }
 
-/* ---------- Portada por capas ----------
-   Un faro recorre la foto (debajo de la placa, los sellos y el crédito) y, al bajar,
-   el título, la foto y la placa se mueven a distinta velocidad. --s la pone app.js. */
-.h-foto { box-shadow: 0 34px 60px -26px light-dark(rgb(0 0 0 / 55%), transparent), 0 0 90px -24px light-dark(transparent, rgb(255 255 255 / 26%)); }
-.h-faro { display: none; }
-@media (prefers-reduced-motion: no-preference) {
-  /* La máscara apaga la luz sobre la fecha (esquina de arriba) y el crédito (abajo), para que se lean igual. */
-  .h-faro {
-    display: block; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-    -webkit-mask: linear-gradient(to top, transparent 44px, #000 110px); mask: linear-gradient(to top, transparent 44px, #000 110px);
-  }
-  .h-faro::before {
-    content: ""; position: absolute; left: 0; bottom: -30%; width: 100%; height: 190%;
-    background: conic-gradient(from -20deg at 50% 100%, transparent 0deg, rgb(225 48 31 / 26%) 5deg, rgb(255 236 230 / 30%) 10deg, rgb(255 255 255 / 58%) 20deg, rgb(255 236 230 / 30%) 30deg, rgb(225 48 31 / 26%) 35deg, transparent 40deg);
-    -webkit-mask-image: linear-gradient(to top, transparent 20%, #000 48%); mask-image: linear-gradient(to top, transparent 20%, #000 48%);
-    transform-origin: 50% 100%; transform: rotate(-100deg); animation: faro 12s cubic-bezier(0.45, 0.1, 0.55, 0.9) 1.2s infinite;
-  }
-  .h-hero.fuera .h-faro::before { animation-play-state: paused; }
-  .h-ojo, .h-titulo { translate: 0 calc(var(--s, 0) * var(--titulo-sube)); }
-  .h-foto, .h-datos { translate: 0 calc(var(--s, 0) * var(--foto-baja)); }
-  .h-placa { translate: 0 calc(var(--s, 0) * -44px); }
-  .h-hero { --titulo-sube: 0px; --foto-baja: 20px; }
-}
-@media (prefers-reduced-motion: no-preference) and (max-width: 999px) { .h-datos { translate: none; } }
-@media (prefers-reduced-motion: no-preference) and (min-width: 1000px) {
-  .h-faro {
-    -webkit-mask: radial-gradient(270px 150px at 100% 0, transparent 62%, #000), linear-gradient(to top, transparent 44px, #000 110px); -webkit-mask-composite: source-in;
-    mask: radial-gradient(270px 150px at 100% 0, transparent 62%, #000) intersect, linear-gradient(to top, transparent 44px, #000 110px);
-  }
-  .h-hero { --titulo-sube: -70px; --foto-baja: 38px; }
-}
-@keyframes faro { 0% { transform: rotate(-100deg); } 65%, 100% { transform: rotate(100deg); } }
-
-/* ---------- Carro ganador ----------
-   La línea roja se queda siempre. La entrada dura 1.4 s y solo sale al llegar del cuestionario (ver estrenarGanador). */
-.carro.ganador { position: relative; }
-/* En computadora la foto va pegada arriba, para que el carro se vea sin bajar. */
-@media (min-width: 900px) { .carro.ganador > .imagen img { object-position: 50% 0; } }
-.carro.ganador::before { content: ""; position: absolute; z-index: 2; inset: 0 0 auto; height: 4px; background: #e1301f; transform-origin: 0 50%; }
-@media (prefers-reduced-motion: no-preference) {
-  .g-velo {
-    position: absolute; top: 0; bottom: 0; left: -52%; width: 160%; pointer-events: none; transform: skewX(-12deg);
-    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 55%) 13%, rgb(255 236 230 / 60%) 18%, rgb(225 48 31 / 85%) 21%, #0b0b0b 26%);
-  }
-  .ganador.espera::before { transform: scaleX(0); }
-  .ganador.espera .lugar, .ganador.espera .cuerpo > * { opacity: 0; }
-  .ganador.estrena .g-velo { animation: g-barre 1000ms cubic-bezier(0.5, 0, 0.3, 1) both; }
-  .ganador.estrena::before { animation: g-linea 1000ms cubic-bezier(0.5, 0, 0.3, 1) both; }
-  .ganador.estrena .imagen > :first-child { animation: g-acerca 1400ms var(--ease) both; }
-  .ganador.estrena .lugar { animation: g-numero 450ms var(--ease) 500ms both; }
-  .ganador.estrena .cuerpo > * { animation: g-aparece 400ms ease-out 1000ms both; }
-  .ganador.estrena .cuerpo > .sobretitulo { animation: g-sube 550ms var(--ease) 600ms both; }
-  .ganador.estrena .cuerpo > h3 { animation: g-sube 600ms var(--ease) 680ms both; }
-  .ganador.estrena .cuerpo > .precio { animation: g-sube 600ms var(--ease) 780ms both; }
-}
-@keyframes g-barre { to { transform: translateX(100%) skewX(-12deg); } }
-@keyframes g-linea { from { transform: scaleX(0); } }
-@keyframes g-acerca { from { scale: 1.07; } }
-@keyframes g-numero { from { opacity: 0; transform: scale(0.6); } }
-@keyframes g-sube { from { opacity: 0; transform: translateY(22px); } }
-@keyframes g-aparece { from { opacity: 0; } }
-
 /* ---------- Modo oscuro: etiquetas que se perdían ---------- */
 .modelo-fila .etiqueta-tipo { color: #111 !important; }
 #tabsTipo .pestana[aria-pressed="true"] small { color: light-dark(rgb(255 255 255 / 60%), rgb(17 17 17 / 72%)); }
 
+/* ---------- Escenas en negro asfalto ----------
+   La portada, el ganador y la portada de la ficha usan siempre los colores oscuros de la paleta. */
+.h-hero, .pantalla .ficha-hero, .carro.ganador { color-scheme: dark; color: var(--texto); }
+
+/* ---------- Portada por capas ----------
+   De atrás hacia adelante: fondo, haz del faro, foto, haz sobre la foto, título. --s (0 a 1 al bajar) la pone app.js. */
+.h-hero { position: relative; overflow: clip; isolation: isolate; grid-template: "ojo" "titulo" "foto" "sobre" "datos" / minmax(0, 1fr); gap: 0; padding-block: 22px 28px; }
+.h-izq { display: contents; }
+.h-ojo { grid-area: ojo; }
+.h-titulo { grid-area: titulo; position: relative; z-index: 3; pointer-events: none; font-size: clamp(36px, 14.4vw, 124px); margin: 16px 0 0; text-shadow: 0 2px 22px rgb(0 0 0 / 55%); }
+.h-foto { grid-area: foto; order: 0; z-index: 1; margin-top: -26px; box-shadow: 0 0 90px -20px rgb(255 255 255 / 28%); }
+.h-haz { grid-area: foto; position: relative; z-index: 0; pointer-events: none; margin-top: -26px; }
+.h-sobre { grid-area: sobre; position: relative; z-index: 2; margin-top: 30px; }
+/* Fondo detrás del texto, para que el haz nunca le quite contraste. */
+.h-sobre::before { content: ""; position: absolute; z-index: -1; inset: -30px calc(-1 * var(--g)) 0; background: linear-gradient(transparent, var(--papel) 34px); }
+.h-datos { grid-area: datos; margin-top: 28px; }
+.h-sello { top: 38px; }
+.h-faro, .h-haz { display: none; }
+@media (min-width: 1000px) {
+  .h-hero { grid-template: "ojo ojo" auto "titulo titulo" auto "sobre foto" auto "sobre datos" auto / minmax(0, 0.85fr) minmax(0, 1.15fr); align-content: center; column-gap: clamp(32px, 4vw, 64px); min-height: 0; padding-block: 34px 40px; }
+  .h-titulo { font-size: min(9vw, 176px); margin-top: 14px; }
+  .h-titulo .h-linea { display: inline-block; vertical-align: top; }
+  .h-titulo .h-linea + .h-linea { margin-left: 0.2em; }
+  .h-foto { margin-top: -24px; aspect-ratio: 16 / 9; }
+  .h-haz { margin-top: -24px; }
+  .h-sobre { margin-top: 34px; align-self: start; }
+  .h-datos { margin-top: 8px; }
+  .h-sello { top: 52px; } .h-fecha { top: 50px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .h-faro {
+    display: block; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    /* Se apaga abajo, donde va el crédito. */
+    -webkit-mask: linear-gradient(to top, transparent 44px, #000 110px); mask: linear-gradient(to top, transparent 44px, #000 110px);
+  }
+  .h-haz { display: block; clip-path: inset(-400% -200% 12% -200%); }
+  .h-faro::before, .h-haz::before {
+    content: ""; position: absolute; left: 0; bottom: -30%; width: 100%; height: 190%;
+    -webkit-mask-image: linear-gradient(to top, transparent 20%, #000 48%); mask-image: linear-gradient(to top, transparent 20%, #000 48%);
+    transform-origin: 50% 100%; transform: rotate(-100deg); animation: faro 10s cubic-bezier(0.4, 0.15, 0.6, 0.85) 300ms infinite;
+  }
+  .h-faro::before { background: conic-gradient(from -20deg at 50% 100%, transparent 0deg, rgb(225 48 31 / 34%) 5deg, rgb(255 236 230 / 30%) 11deg, rgb(255 255 255 / 58%) 20deg, rgb(255 236 230 / 30%) 29deg, rgb(225 48 31 / 34%) 35deg, transparent 40deg); }
+  /* El mismo haz, más largo, detrás de la foto: es el que ilumina el fondo negro y el título. */
+  .h-haz::before {
+    left: -25%; width: 150%; height: 330%;
+    background: conic-gradient(from -20deg at 50% 100%, transparent 0deg, rgb(225 48 31 / 62%) 6deg, rgb(255 225 218 / 34%) 13deg, rgb(255 255 255 / 40%) 20deg, rgb(255 225 218 / 34%) 27deg, rgb(225 48 31 / 62%) 34deg, transparent 40deg);
+    -webkit-mask-image: linear-gradient(to top, transparent 20%, #000 46%, transparent 96%); mask-image: linear-gradient(to top, transparent 20%, #000 46%, transparent 96%);
+  }
+  .h-hero.fuera .h-faro::before, .h-hero.fuera .h-haz::before { animation-play-state: paused; }
+  .h-ojo, .h-titulo { translate: 0 calc(var(--s, 0) * -110px); }
+  .h-foto, .h-haz { translate: 0 calc(var(--s, 0) * 80px); }
+  .h-placa { translate: 0 calc(var(--s, 0) * -60px); }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 1000px) {
+  .h-faro {
+    -webkit-mask: radial-gradient(270px 190px at 100% 0, transparent 62%, #000), linear-gradient(to top, transparent 44px, #000 110px); -webkit-mask-composite: source-in;
+    mask: radial-gradient(270px 190px at 100% 0, transparent 62%, #000) intersect, linear-gradient(to top, transparent 44px, #000 110px);
+  }
+  .h-foto, .h-datos, .h-haz { translate: 0 calc(var(--s, 0) * 38px); }
+}
+@keyframes faro { 0% { transform: rotate(-100deg); } 72%, 100% { transform: rotate(100deg); } }
+
+/* ---------- Carro ganador ----------
+   La tarjeta va en negro con su línea roja. Al terminar el cuestionario sale antes una escena a pantalla completa
+   (ver estrenarGanador): el faro revela el carro, entra su nombre y la foto viaja a su tarjeta. Un toque la salta. */
+.carro.ganador { position: relative; }
+/* En computadora la foto va pegada arriba, para que el carro se vea sin bajar. */
+@media (min-width: 900px) { .carro.ganador > .imagen img { object-position: 50% 0; } }
+.carro.ganador::before { content: ""; position: absolute; z-index: 2; inset: 0 0 auto; height: 4px; background: #e1301f; }
+.g-escena { position: fixed; inset: 0; z-index: 100; overflow: hidden; color-scheme: dark; color: #f4f4f4; display: grid; place-content: center; justify-items: center; cursor: pointer; touch-action: none; }
+.g-fondo { position: absolute; inset: 0; background: #070707; }
+.g-pila { position: relative; --m: min(100vw, 1000px, 92vh); }
+.g-uno { position: absolute; left: 50%; bottom: 4%; translate: -50% 0; font: 700 calc(var(--m) * 1.05)/0.72 var(--titulos); color: #2c2c2c; animation: g-uno 2600ms var(--ease) both; }
+.g-marco { position: relative; width: var(--m); aspect-ratio: 16 / 9; overflow: hidden; background: #111; transform-origin: 0 0; }
+.g-marco > :first-child { width: 100%; height: 100%; object-fit: cover; animation: g-acerca 2300ms var(--ease) both; }
+.g-marco > .sin-foto { display: grid; place-items: center; }
+.g-marco > .sin-foto svg { width: 80%; height: auto; }
+.g-marco .sf-etq, .g-marco .sf-nombre, .g-marco .sf-mas { display: none; }
+.g-marco::after { content: ""; position: absolute; inset: auto 0 0; height: 4px; background: #e1301f; transform-origin: 0 50%; animation: g-linea 1200ms cubic-bezier(0.5, 0, 0.3, 1) 250ms both; }
+.g-velo {
+  position: absolute; top: 0; bottom: 0; left: -52%; width: 160%; transform: skewX(-12deg);
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 55%) 13%, rgb(255 236 230 / 60%) 18%, rgb(225 48 31 / 85%) 21%, #070707 26%);
+  animation: g-barre 1200ms cubic-bezier(0.5, 0, 0.3, 1) 250ms both;
+}
+.g-texto { position: relative; display: grid; gap: 10px; justify-items: center; text-align: center; padding: 26px 20px 0; max-width: 1000px; }
+.g-texto > * { animation: g-sube 650ms var(--ease) both; }
+.g-texto small { font: 500 12px/1.4 var(--cuerpo); letter-spacing: 0.15em; text-transform: uppercase; animation-delay: 950ms; }
+.g-texto b { font: 640 clamp(26px, min(8.8vw, 8.4vh), 76px)/0.95 var(--titulos); letter-spacing: -0.045em; text-transform: uppercase; text-wrap: balance; animation-delay: 1050ms; }
+.g-texto span { font: 300 clamp(22px, min(7vw, 5.5vh), 44px)/1 var(--titulos); letter-spacing: -0.04em; animation-delay: 1180ms; }
+@keyframes g-barre { to { transform: translateX(100%) skewX(-12deg); } }
+@keyframes g-linea { from { transform: scaleX(0); } }
+@keyframes g-acerca { from { scale: 1.14; } }
+@keyframes g-sube { from { opacity: 0; transform: translateY(34px); } }
+@keyframes g-uno { from { opacity: 0; transform: translateY(12%); } }
+
 /* ---------- Ficha: portada con profundidad ----------
-   Al bajar, la foto se atrasa dentro de su marco y, en computadora, el marco baja por el espacio libre junto al texto.
-   Con la página arriba la foto se ve completa, igual que siempre. */
-.pantalla .ficha-hero .ficha-foto .imagen { box-shadow: 0 30px 50px -28px light-dark(rgb(0 0 0 / 50%), transparent), 0 0 80px -24px light-dark(transparent, rgb(255 255 255 / 22%)); }
+   Atrás va el nombre del modelo en gigante, que se desliza al bajar; adelante, la foto. Nada tapa la foto ni el precio. */
+.pantalla .ficha-hero { overflow: clip; }
+.pantalla .ficha-hero .ficha-foto { position: relative; isolation: isolate; padding-top: clamp(48px, 13.5vw, 84px); }
+.pantalla .ficha-hero .ficha-foto .imagen { z-index: 1; box-shadow: 0 -18px 50px -10px rgb(0 0 0 / 80%), 0 0 90px -24px rgb(255 255 255 / 30%); }
+.f-eco { position: absolute; z-index: 0; inset: 0 0 auto; height: 200px; overflow: hidden; }
+.f-eco::before {
+  content: attr(data-nombre); display: block; width: max-content; padding-left: 12px; white-space: nowrap; text-transform: uppercase;
+  font: 700 clamp(88px, 25vw, 156px)/0.92 var(--titulos); letter-spacing: -0.05em; color: #4d4d4d;
+}
 .galeria-foto { overflow: hidden; }
 @media (prefers-reduced-motion: no-preference) {
+  .f-eco::before { transform: translateX(calc(var(--s, 0) * -45%)); }
   .ficha-hero .ficha-foto { translate: 0 calc(var(--s, 0) * var(--hueco, 0px)); }
-  .ficha-hero .ficha-foto .imagen img, .ficha-hero .ficha-foto .imagen .silueta { transform-origin: 50% 0; scale: calc(1 + var(--s, 0) * 0.14); }
+  .ficha-hero .ficha-foto .imagen img, .ficha-hero .ficha-foto .imagen .silueta { transform-origin: 50% 0; scale: calc(1 + var(--s, 0) * 0.2); }
 }
