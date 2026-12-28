@@ -16,6 +16,17 @@
 (async () => {
   const app = document.getElementById("app");
   const $ = s => app.querySelector(s);
+  // ---------- Movimiento: ayudantes ----------
+  // Si la persona pidió "reducir movimiento", todo funciona igual pero sin animar.
+  const MOV = matchMedia("(prefers-reduced-motion: reduce)");
+  const sinMov = () => MOV.matches;
+  // Vuelve a correr una animación CSS de un elemento (quita la clase, fuerza el cálculo, la pone).
+  const latido = (el, clase = "late") => { if (!el || sinMov()) return; el.classList.remove(clase); void el.offsetWidth; el.classList.add(clase); };
+  // Barra delgada arriba mientras se baja algo (02: progreso).
+  const BARRA = document.createElement("div"); BARRA.className = "barra-carga"; BARRA.setAttribute("aria-hidden", "true"); document.body.append(BARRA);
+  let barraT = 0;
+  const cargaEmpieza = () => { clearTimeout(barraT); BARRA.className = "barra-carga"; void BARRA.offsetWidth; BARRA.classList.add("anda"); };
+  const cargaTermina = () => { if (!BARRA.classList.contains("anda")) return; BARRA.classList.add("lista"); barraT = setTimeout(() => { BARRA.className = "barra-carga"; }, 500); };
 
   let DATOS;
   try { DATOS = await cargarIndice(); } catch (e) {
@@ -394,6 +405,8 @@
       + (nm.length ? `<p class="nota"><b>Para preguntar en la agencia:</b> ${nm.map(d => esc(d.nombre.toLowerCase())).join(", ")}. No viene en las fichas de las marcas.</p>` : "")
       + (!ds.length ? `<p class="nota">No reconocimos nada de esto. Prueba con otras palabras o te lo recordamos en tu top para que lo preguntes en la agencia.</p>` : "");
   }
+  // La barra del cuestionario crece desde donde estaba en la pregunta anterior (02).
+  let PROGRESO_ANTES = 0;
   function pantallaPregunta(n) {
     const qs = visibles();
     n = Math.min(Math.max(1, n), qs.length);
@@ -466,7 +479,7 @@
     app.innerHTML = `<div class="contenedor pantalla preg-pantalla">
       <div class="seccion">
         <div class="paso-info"><span>Pregunta ${n} de ${qs.length}</span><a href="#/resumen">Ver respuestas</a></div>
-        <div class="progreso" aria-hidden="true"><i style="width:${(n / qs.length) * 100}%"></i></div>
+        <div class="progreso" aria-hidden="true"><i style="--de:${PROGRESO_ANTES};--a:${n / qs.length}"></i></div>
       </div>
       <fieldset class="pregunta">
         <legend>${esc(q.titulo)}</legend>
@@ -489,6 +502,7 @@
     // barras y cajas de texto, con "input" para que se actualicen mientras escribes.
     const esMarca = t => t.type === "checkbox" || t.type === "radio";
     const caja = app.querySelector(".pregunta");
+    PROGRESO_ANTES = n / qs.length;
     caja.addEventListener("change", e => { if (esMarca(e.target)) alContestar(e); });
     caja.addEventListener("input", e => { if (!esMarca(e.target)) alContestar(e); });
     function alContestar(e) {
@@ -523,7 +537,7 @@
         if (q.ordenada) app.querySelectorAll(".opcion").forEach(l => { const i = lista.indexOf(l.querySelector("input").value); l.dataset.marca = i >= 0 ? i + 1 : "✓"; });
       }
       guardarR();
-      $("#conteo").innerHTML = conteo();
+      $("#conteo").innerHTML = conteo(); latido($("#conteo b"));
       if (CON_CONTEO.has(q.id)) opciones(q).forEach(([v], i) => { const e = $("#cm-" + i); if (e) e.textContent = textoModelos(modelosSi(q, v)); });
       const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!String(R[q.id] || "").trim();
       if (!ultima) $("#siguiente").textContent = ok ? "Siguiente" : "Saltar";
@@ -1009,8 +1023,13 @@
     pintarBarra(`${ix[0].marca} ${ix[0].modelo}${typeof ix[0].anio_modelo === "number" ? " " + ix[0].anio_modelo : ""}`, "#/catalogo");
     if (fichaLista(m)) return pintarFicha(m, vid, fichaLista(m));
     const yo = location.hash;
-    app.innerHTML = ESQUELETO;
-    cargarFicha(m).then(f => { if (location.hash === yo) pintarFicha(m, vid, f); }, e => { if (location.hash === yo) app.innerHTML = errorCarga(e); });
+    app.innerHTML = ESQUELETO; cargaEmpieza();
+    cargarFicha(m).then(f => { cargaTermina(); if (location.hash !== yo) return;
+      // El cuadro gris se desvanece y la ficha aparece en su lugar, sin salto.
+      const conVT = document.startViewTransition && !sinMov();
+      const cambia = () => { pintarFicha(m, vid, f); if (!conVT) app.firstElementChild?.classList.add("desde-esqueleto"); };
+      if (conVT) document.startViewTransition(cambia); else cambia();
+    }, e => { cargaTermina(); if (location.hash === yo) app.innerHTML = errorCarga(e); });
   }
   function pintarFicha(mid, vid, ficha) {
     const vs = ficha.versiones;
@@ -1225,7 +1244,12 @@
     const repintar = () => {
       guardarSim(); $("#simRes").innerHTML = resultadosSim(modo);
       const h = $("#simRes .sim-hero"); $("#simMini").innerHTML = `<span>${h.querySelector("span").textContent}</span><b>${h.querySelector("b").textContent}</b>`;
+      // El número cambia con un pequeño golpe para que se note que respondió a lo que moviste (04).
+      const cifra = h.querySelector("b").textContent;
+      if (simAntes && cifra !== simAntes) { latido(h.querySelector("b")); latido($("#simMini b")); }
+      simAntes = cifra;
     };
+    let simAntes = "";
     form.addEventListener("input", e => {
       const t = e.target, k = t.dataset.k;
       if ("pesos" in t.dataset) ponerComas(t);

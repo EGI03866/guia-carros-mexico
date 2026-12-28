@@ -2037,3 +2037,50 @@ details.plegable[open] > summary svg { transform: rotate(180deg); }
 details.plegable[open] > summary { margin-bottom: 14px; }
 .sim-pantalla details.plegable { border-top: 1px solid var(--linea); padding-top: 12px; }
 .carro .sf-mas { display: none; } @media (max-width: 599px) { .ficha-foto .sf-mas { display: none; } }
+
+/* =========================================================
+   Interacciones (parte 1): progreso, esqueleto, respuesta al tocar
+   Solo transform y opacity. Con "reducir movimiento" no se mueve nada.
+   ========================================================= */
+/* 02 · Barra de carga arriba */
+.barra-carga { position: fixed; inset: 0 0 auto; height: 2px; z-index: 100; pointer-events: none; transform-origin: 0 50%; transform: scaleX(0); opacity: 0; background: var(--rojo, #c4161c); }
+.barra-carga.anda { opacity: 1; animation: carga-anda 2.4s cubic-bezier(.16, 1, .3, 1) forwards; }
+.barra-carga.lista { animation: carga-lista 420ms cubic-bezier(.16, 1, .3, 1) forwards; }
+@keyframes carga-anda { from { transform: scaleX(0); } to { transform: scaleX(.82); } }
+@keyframes carga-lista { 0% { opacity: 1; } 60% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+/* 02 · Barra del cuestionario: crece desde la pregunta anterior */
+.preg-pantalla .progreso i { width: 100% !important; transform-origin: 0 50%; transform: scaleX(var(--a)); transition: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .preg-pantalla .progreso i { animation: progreso-crece 520ms cubic-bezier(.16, 1, .3, 1) both; }
+  @keyframes progreso-crece { from { transform: scaleX(var(--de)); } to { transform: scaleX(var(--a)); } }
+}
+/* 03 · Del cuadro gris a la ficha */
+.esqueleto .sk { background: linear-gradient(90deg, var(--tarjeta-2) 0 40%, color-mix(in srgb, var(--tarjeta-2) 55%, var(--fondo)) 50%, var(--tarjeta-2) 60% 100%) 0 0 / 200% 100%; border-radius: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .esqueleto .sk { animation: sk 1.4s linear infinite; }
+  .desde-esqueleto { animation: aparece 320ms cubic-bezier(.16, 1, .3, 1) both; }
+  @keyframes aparece { from { opacity: 0; transform: translateY(6px); } }
+  ::view-transition-old(root) { animation: 180ms ease both vt-sale; }
+  ::view-transition-new(root) { animation: 320ms cubic-bezier(.16, 1, .3, 1) both vt-entra; }
+  @keyframes vt-sale { to { opacity: 0; } }
+  @keyframes vt-entra { from { opacity: 0; transform: translateY(6px); } }
+}
+@media (prefers-reduced-motion: reduce) { .esqueleto .sk { animation: none; } }
+/* 04 · Respuesta al tocar */
+@media (prefers-reduced-motion: no-preference) {
+  .opcion, .boton, .pildora, .pestana, .h-tipos a, .marca-fila, .lugar-comparar.vacio { transition: transform 140ms cubic-bezier(.16, 1, .3, 1), background-color 180ms ease, border-color 180ms ease, color 180ms ease; }
+  .opcion:active, .boton:active, .pildora:active, .pestana:active, .lugar-comparar.vacio:active { transform: scale(.97); }
+  /* La marca de la opción elegida aparece con un pequeño golpe */
+  .opciones .opcion:has(input:checked)::before { animation: marca-entra 220ms cubic-bezier(.16, 1, .3, 1) both; }
+  @keyframes marca-entra { from { opacity: 0; scale: .5; } }
+  .opcion:has(input:checked) { animation: opcion-elegida 260ms cubic-bezier(.16, 1, .3, 1); }
+  @keyframes opcion-elegida { 40% { transform: scale(.985); } }
+  /* Un número que cambió late una vez */
+  .late { display: inline-block; animation: late 260ms cubic-bezier(.16, 1, .3, 1); }
+  @keyframes late { from { opacity: .35; transform: translateY(.18em); } }
+  /* Buscador: al enfocarlo, la lupa se mueve un poco y el borde se oscurece */
+  .buscador svg, .h-buscar svg { transition: transform 180ms cubic-bezier(.16, 1, .3, 1); }
+  .buscador:focus-within svg { transform: scale(1.12) rotate(-8deg); }
+}
+.buscador:focus-within { border-color: var(--texto) !important; box-shadow: 0 0 0 4px color-mix(in srgb, var(--texto) 10%, transparent); }
+.sim-mini b.late { display: inline-block; }
