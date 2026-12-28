@@ -685,7 +685,7 @@
     // La frase del manifiesto: cada palabra se llena de gris a blanco al bajar.
     const frase = "No vendemos carros ni cobramos a las marcas. Juntamos lo que cada una publica en México, el precio, el motor, la seguridad y el equipo, para que escojas con datos y no con opiniones.";
     app.innerHTML = `<div class="inicio">
-      <section class="h-hero">
+      <section class="h-hero h-noche"><canvas class="h-cielo" aria-hidden="true"></canvas>
         <div class="h-izq">
           <p class="h-ojo"><i aria-hidden="true"></i>Carros nuevos en México</p>
           <h1 class="h-titulo"><span class="h-linea"><span>Tu próximo</span></span><span class="h-linea"><span>carro<sup>(${MODELOS_VENTA})</sup></span></span></h1>
@@ -763,6 +763,85 @@
 
   // Inicio: el título sube al cargar y la frase se llena al bajar.
   let quitarInicio = null;
+  // ---------- Fondo de la portada: un horizonte de luz, como los faros de un carro de noche ----------
+  // WebGL sin librerías. La luz se acerca a donde pones el mouse o el dedo; al tocar, sale una onda por el arco;
+  // al bajar, el horizonte se hunde. Duerme si no se ve; con "reducir movimiento" queda un cuadro quieto.
+  // Si el celular no tiene WebGL, queda el degradado de CSS.
+  const CIELO_FS = `precision highp float;
+uniform vec2 r; uniform float t, e, s, R0, mi; uniform vec2 O0; uniform vec2 m; uniform vec3 P, a, b, c, d;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float f(vec2 p){float v=0.,k=.5;for(int i=0;i<5;i++){v+=k*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p;k*=.5;}return v;}
+vec3 rampa(float x){x=clamp(x,0.,1.);return x<.35?mix(a,b,x/.35):x<.7?mix(b,c,(x-.35)/.35):mix(c,d,(x-.7)/.3);}
+void main(){
+  vec2 u=(gl_FragCoord.xy-.5*r)/r.y; float an=min(1.,r.x/r.y);
+  vec2 O=O0-vec2(0.,s*.35); vec2 q=u-O;
+  float R=R0, g=atan(q.x,q.y), l=length(q)-R;
+  vec2 mq=m-O; float mg=atan(mq.x,mq.y);
+  float cerca=exp(-pow((g-mg)*2.4,2.))*mi;
+  vec2 pq=P.xy-O; float pg=atan(pq.x,pq.y), pt=max(0.,t-P.z);
+  float onda=exp(-pow(abs(g-pg)-pt*1.4,2.)*60.)*exp(-pt*1.6)*step(.0,P.z);
+  float w=(f(vec2(g*5.,t*.22))-.5)*.09*(1.+cerca*1.4)+(f(vec2(g*17.,t*.5))-.5)*.03-cerca*.035-onda*.05;
+  float ed=l-w; float fuera=ed>0.?1.:.42; float llama=f(vec2(g*7.,l*9.-t*.55));
+  float v=.0032/(abs(ed)+.0028)+exp(-abs(ed)*13.)*.42*fuera*(.55+llama*.9);
+  v*=1.+cerca*.9+onda*2.2;
+  v*=smoothstep(1.35,.15,abs(g));
+  float chispa=step(.9985,h(floor((u+vec2(0.,-t*.02))*190.)))*.35*smoothstep(.5,0.,l)+step(.9993,h(floor((u+vec2(sin(t*.3+u.y*4.)*.01,-t*.035))*140.)))*.22*smoothstep(1.1,.1,l);
+  float halo=exp(-length(u-m)*3.)*.06*mi;
+  gl_FragColor=vec4(rampa((v+chispa)*e+halo),1.);
+}`;
+  function cieloPortada(cv, quieto) {
+    if (!cv) return () => {};
+    const gl = cv.getContext("webgl", { alpha: false, antialias: false, powerPreference: "low-power" });
+    if (!gl) { cv.hidden = true; return () => {}; }
+    const sh = (tipo, src) => { const x = gl.createShader(tipo); gl.shaderSource(x, src); gl.compileShader(x); return x; };
+    const pr = gl.createProgram();
+    gl.attachShader(pr, sh(gl.VERTEX_SHADER, "attribute vec2 v;void main(){gl_Position=vec4(v,0.,1.);}"));
+    gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, CIELO_FS)); gl.linkProgram(pr);
+    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.hidden = true; return () => {}; }
+    gl.useProgram(pr);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    const lugar = gl.getAttribLocation(pr, "v"); gl.enableVertexAttribArray(lugar); gl.vertexAttribPointer(lugar, 2, gl.FLOAT, false, 0, 0);
+    const U = {}; ["r", "t", "e", "s", "R0", "O0", "mi", "m", "P", "a", "b", "c", "d"].forEach(k => U[k] = gl.getUniformLocation(pr, k));
+    // Paleta de la guía: negro asfalto, rojo profundo, el rojo de la marca y la luz cálida de un faro.
+    ["#0b0b0c", "#4a0a0e", "#c4161c", "#ffd6bd"].forEach((hx, i) => { const x = parseInt(hx.slice(1), 16); gl.uniform3f(U["abcd"[i]], (x >> 16) / 255, (x >> 8 & 255) / 255, (x & 255) / 255); });
+    gl.uniform3f(U.P, 0, 0, -1);
+    const sec = cv.parentElement;
+    let raf = 0, ve = true, t = 8, antes = 0, esc = Math.min(devicePixelRatio || 1, 1.25), lentos = 0, ini = performance.now();
+    let mx = 0, my = 0, tx = 0, ty = .2, mi = 0, tmi = 0;
+    const talla = () => { cv.width = Math.max(1, cv.clientWidth * esc); cv.height = Math.max(1, cv.clientHeight * esc); gl.viewport(0, 0, cv.width, cv.height); gl.uniform2f(U.r, cv.width, cv.height);
+      // La luz se acomoda según dónde está la foto, para no cruzar nunca el texto:
+      // computadora, un halo que sale por detrás de la foto; celular, un horizonte justo debajo de ella.
+      const foto = sec.querySelector(".h-foto"), q = cv.getBoundingClientRect(), H = q.height || 1;
+      if (foto) { const f = foto.getBoundingClientRect(), cx = (f.left + f.width / 2 - q.left - q.width / 2) / H, cy = (q.top + q.height / 2 - (f.top + f.height / 2)) / H;
+        if (innerWidth >= 1000) { gl.uniform2f(U.O0, cx, cy - .04); gl.uniform1f(U.R0, Math.max(f.width, f.height) / 2 / H * 1.02); }
+        else { const R = 1.6 * q.width / H, abajo = (q.top + q.height / 2 - f.bottom) / H; gl.uniform2f(U.O0, 0, abajo - R + .012); gl.uniform1f(U.R0, R); } }
+      else { gl.uniform2f(U.O0, 0, -.74); gl.uniform1f(U.R0, .84); } };
+    const aU = (x, y) => { const q = cv.getBoundingClientRect(); return [(x - q.left - q.width / 2) / q.height, (q.top + q.height / 2 - y) / q.height]; };
+    const pinta = () => {
+      const intro = quieto ? 1 : Math.min(1, (performance.now() - ini) / 1600), e = 1 - Math.pow(1 - intro, 3);
+      mx += (tx - mx) * .08; my += (ty - my) * .08; mi += (tmi - mi) * .06;
+      const alto = sec.offsetHeight || 1, s = quieto ? 0 : Math.min(1, Math.max(0, -sec.getBoundingClientRect().top / alto));
+      gl.uniform1f(U.t, t); gl.uniform1f(U.e, e); gl.uniform1f(U.s, s); gl.uniform1f(U.mi, mi); gl.uniform2f(U.m, mx, my);
+      gl.drawArrays(gl.TRIANGLES, 0, 3); };
+    const bucle = ya => { raf = 0; if (!ve || document.hidden || quieto) return;
+      const ms = antes ? ya - antes : 16; antes = ya; t += Math.min(ms, 50) / 1000;
+      if (ms > 24 && ms < 250 && ++lentos > 40 && esc > .5) { esc *= .75; lentos = 0; talla(); }
+      pinta(); raf = requestAnimationFrame(bucle); };
+    const anda = () => { if (!raf && !quieto) { antes = 0; raf = requestAnimationFrame(bucle); } };
+    const ro = new ResizeObserver(() => { talla(); pinta(); anda(); }); ro.observe(cv); ro.observe(sec);
+    const io = new IntersectionObserver(([x]) => { ve = x.isIntersecting; if (ve) anda(); }); io.observe(cv);
+    // La luz sigue al mouse o al dedo en toda la portada; al tocar, sale una onda.
+    const mueve = ev => { [tx, ty] = aU(ev.clientX, ev.clientY); tmi = 1; };
+    const sale = () => { tmi = 0; };
+    const toca = ev => { const [x, y] = aU(ev.clientX, ev.clientY); tx = x; ty = y; tmi = 1; gl.uniform3f(U.P, x, y, t); };
+    if (!quieto) { sec.addEventListener("pointermove", mueve, { passive: true }); sec.addEventListener("pointerleave", sale); sec.addEventListener("pointerdown", toca, { passive: true });
+      sec.addEventListener("pointerup", ev => { if (ev.pointerType !== "mouse") setTimeout(sale, 900); }); }
+    const vis = () => anda(); document.addEventListener("visibilitychange", vis);
+    cv.addEventListener("webglcontextlost", () => { ve = false; cv.hidden = true; });
+    talla(); pinta(); anda();
+    return () => { cancelAnimationFrame(raf); raf = 0; ve = false; ro.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); gl.getExtension("WEBGL_lose_context")?.loseContext(); };
+  }
   function activarInicio() {
     quitarInicio?.();
     const frase = app.querySelector(".h-frase"); if (!frase) return;
@@ -807,7 +886,8 @@
         escena.style.setProperty("--mx", ((e.clientX - q.left) / q.width * 2 - 1).toFixed(3)); escena.style.setProperty("--my", ((e.clientY - q.top) / q.height * 2 - 1).toFixed(3)); });
       escena.addEventListener("pointerleave", () => { escena.style.setProperty("--mx", 0); escena.style.setProperty("--my", 0); });
     }
-    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); quitarInicio = null; };
+    const apagarCielo = cieloPortada(app.querySelector(".h-cielo"), quieto);
+    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); apagarCielo(); quitarInicio = null; };
     pintar();
     app.querySelector("[data-ir]")?.addEventListener("click", e => { e.preventDefault(); $("#manifiesto").scrollIntoView({ behavior: quieto ? "auto" : "smooth" }); });
     requestAnimationFrame(() => app.querySelector(".inicio")?.classList.add("entra"));

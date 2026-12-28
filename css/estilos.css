@@ -2290,3 +2290,33 @@ details.plegable[open] > summary { margin-bottom: 14px; }
   .h-escena-arriba { transition-delay: 700ms; } .h-escena-abajo { transition-delay: 850ms; } .h-escena .h-credito { transition-delay: 950ms; }
 }
 @media (prefers-reduced-motion: reduce) { .h-escena .h-puntos i.activa { background: #fff; } }
+
+/* =========================================================
+   Portada de noche: horizonte de luz con WebGL detrás de todo.
+   El texto queda arriba, donde el fondo es oscuro; la luz sale abajo y detrás de la foto.
+   La sección usa los colores del modo oscuro aunque la página esté en claro.
+   ========================================================= */
+.h-noche { position: relative; isolation: isolate; overflow: clip; color-scheme: dark; color: var(--texto);
+  background: radial-gradient(90% 60% at 70% 115%, #c4161c 0%, #4a0a0e 35%, #0b0b0c 70%) #0b0b0c; }
+@media (max-width: 999px) { .h-noche { background: radial-gradient(130% 45% at 50% 108%, #c4161c 0%, #4a0a0e 40%, #0b0b0c 75%) #0b0b0c; } }
+.h-cielo { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; display: block; }
+.h-cielo[hidden] { display: none; }
+/* Grano, para que el negro no se vea plano */
+.h-noche::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .09; mix-blend-mode: overlay;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.h-noche .h-ojo i { background: #ff5a4f; box-shadow: 0 0 12px #ff5a4f; }
+.h-noche .h-titulo { text-shadow: 0 2px 40px rgb(0 0 0 / 40%); }
+.h-noche .h-texto, .h-noche .h-hecho { color: rgb(255 255 255 / 78%); }
+.h-noche .h-buscar { background: rgb(255 255 255 / 8%) !important; border-color: rgb(255 255 255 / 16%) !important; backdrop-filter: blur(10px); }
+.h-noche .pildora.clara { background: rgb(255 255 255 / 10%); color: #fff; border: 1px solid rgb(255 255 255 / 22%); backdrop-filter: blur(10px); }
+.h-noche .pildora.negra { background: #fff; color: #0b0b0c; }
+.h-noche .pildora.negra .disco { background: #c4161c; color: #fff; }
+.h-noche .h-foto { box-shadow: 0 30px 80px rgb(0 0 0 / 55%), 0 0 0 1px rgb(255 255 255 / 10%); }
+.h-noche .h-datos { background: rgb(255 255 255 / 6%); backdrop-filter: blur(16px) saturate(1.3); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 10%); }
+.h-noche .h-dato { background: rgb(18 18 18 / 72%); color: #f4f4f4; }
+.h-noche .h-dato span { color: rgb(255 255 255 / 62%); }
+.h-noche .h-dato.oscuro { background: #c4161c; }
+.h-noche .h-dato.oscuro span { color: rgb(255 255 255 / 82%); }
+.h-noche .h-dato-barra { background: #fff !important; color: #111 !important; }
+.h-noche .h-dato-barra .disco { background: #111; }
+@media (min-width: 1000px) { .h-noche { padding-top: 104px; } }
