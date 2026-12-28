@@ -2070,3 +2070,30 @@ details.plegable[open] > summary { margin-bottom: 14px; }
   .h-hero { --titulo-sube: -70px; --foto-baja: 38px; }
 }
 @keyframes faro { 0% { transform: rotate(-100deg); } 65%, 100% { transform: rotate(100deg); } }
+
+/* ---------- Carro ganador ----------
+   La línea roja se queda siempre. La entrada dura 1.4 s y solo sale al llegar del cuestionario (ver estrenarGanador). */
+.carro.ganador { position: relative; }
+.carro.ganador::before { content: ""; position: absolute; z-index: 2; inset: 0 0 auto; height: 4px; background: #e1301f; transform-origin: 0 50%; }
+@media (prefers-reduced-motion: no-preference) {
+  .g-velo {
+    position: absolute; top: 0; bottom: 0; left: -52%; width: 160%; pointer-events: none; transform: skewX(-12deg);
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 55%) 13%, rgb(255 236 230 / 60%) 18%, rgb(225 48 31 / 85%) 21%, #0b0b0b 26%);
+  }
+  .ganador.espera::before { transform: scaleX(0); }
+  .ganador.espera .lugar, .ganador.espera .cuerpo > * { opacity: 0; }
+  .ganador.estrena .g-velo { animation: g-barre 1000ms cubic-bezier(0.5, 0, 0.3, 1) both; }
+  .ganador.estrena::before { animation: g-linea 1000ms cubic-bezier(0.5, 0, 0.3, 1) both; }
+  .ganador.estrena .imagen > :first-child { animation: g-acerca 1400ms var(--ease) both; }
+  .ganador.estrena .lugar { animation: g-numero 450ms var(--ease) 500ms both; }
+  .ganador.estrena .cuerpo > * { animation: g-aparece 400ms ease-out 1000ms both; }
+  .ganador.estrena .cuerpo > .sobretitulo { animation: g-sube 550ms var(--ease) 600ms both; }
+  .ganador.estrena .cuerpo > h3 { animation: g-sube 600ms var(--ease) 680ms both; }
+  .ganador.estrena .cuerpo > .precio { animation: g-sube 600ms var(--ease) 780ms both; }
+}
+@keyframes g-barre { to { transform: translateX(100%) skewX(-12deg); } }
+@keyframes g-linea { from { transform: scaleX(0); } }
+@keyframes g-acerca { from { scale: 1.07; } }
+@keyframes g-numero { from { opacity: 0; transform: scale(0.6); } }
+@keyframes g-sube { from { opacity: 0; transform: translateY(22px); } }
+@keyframes g-aparece { from { opacity: 0; } }

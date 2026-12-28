@@ -827,6 +827,24 @@
     $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); pantallaTop(); });
   }
 
+  // Entrada del carro ganador: un faro barre la foto oscura y lo revela (los tiempos están en el CSS).
+  async function estrenarGanador() {
+    const carro = app.querySelector(".carro.ganador");
+    if (!carro || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const velo = document.createElement("span");
+    velo.className = "g-velo"; velo.setAttribute("aria-hidden", "true");
+    const dibujo = carro.querySelector(".imagen").firstElementChild;
+    dibujo.after(velo);
+    carro.classList.add("espera");
+    // Espera a que cargue la foto para no revelar un hueco, pero nunca más de 0.8 s.
+    if (dibujo.tagName === "IMG") {
+      dibujo.loading = "eager";
+      await Promise.race([dibujo.decode().catch(() => {}), new Promise(ok => setTimeout(ok, 800))]);
+    }
+    carro.classList.replace("espera", "estrena");
+    setTimeout(() => { carro.classList.remove("estrena"); velo.remove(); }, 1500);
+  }
+
   // ---------- Catálogo ----------
   function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
     pintarBarra("Catálogo", "#/");
@@ -1609,6 +1627,7 @@
   let pasos = -1, enPantalla = null;
   function mostrar() {
     if (location.hash === enPantalla) return; // ya está pintada (p. ej. Siguiente la pintó antes del aviso)
+    const vieneDe = enPantalla || "";
     enPantalla = location.hash;
     pasos++;
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
@@ -1629,6 +1648,8 @@
     else pantallaInicio();
     document.title = (barra.querySelector(".titulo-barra")?.textContent || "Inicio") + " · Guía de carros MX";
     scrollTo(0, 0);
+    // Solo al terminar el cuestionario; volver a "Mi top" desde otra pantalla no repite la animación.
+    if (ruta === "top" && /^#\/(preguntas|resumen)/.test(vieneDe)) estrenarGanador();
   }
   addEventListener("hashchange", mostrar);
   mostrar();
