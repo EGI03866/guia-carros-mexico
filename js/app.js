@@ -67,6 +67,7 @@
   // ---------- Íconos (dibujados con SVG, sin imágenes externas) ----------
   const ic = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const ICONOS = {
+    basura: ic('<path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13"/>'),
     reiniciar: ic('<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>'),
     buscar: ic('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
     top: ic('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'),
@@ -334,10 +335,30 @@
   const menu = document.getElementById("menu");
   const navSup = document.getElementById("navSup");
   const LOGO = `<a class="logo" href="#/" aria-label="Guía de carros México, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="logo-fondo" width="32" height="32"/><path class="logo-trazo" d="M6 10.5h20M10 26l4.6-15.5M22 26l-4.6-15.5" fill="none" stroke-width="1.8" stroke-linecap="square"/><path class="logo-trazo" d="M16 25.5v-3.2M16 19.6v-2.4M16 15v-1.6" fill="none" stroke-width="1.5"/></svg><b>Guía de carros</b><span>México</span></a>`;
+  // 01 · Botón sol/luna. Tu elección se guarda en este celular; si nunca lo tocas, sigue el modo de tu celular.
+  const SOL = `<svg viewBox="0 0 24 24" aria-hidden="true" class="ic-sol"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>`;
+  const LUNA = `<svg viewBox="0 0 24 24" aria-hidden="true" class="ic-luna"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>`;
+  const botonTema = () => { const os = document.documentElement.dataset.theme === "dark";
+    return `<button type="button" class="boton-tema" data-accion="tema" aria-label="${os ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}" aria-pressed="${os}"><span class="tema-iconos">${SOL}${LUNA}</span></button>`; };
+  function ponerTema(t, desde) {
+    const raiz = document.documentElement;
+    const aplica = () => { raiz.dataset.theme = t; document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.content = t === "dark" ? "#0a0a0a" : "#ececea");
+      document.querySelectorAll(".boton-tema").forEach(b => { b.setAttribute("aria-pressed", t === "dark"); b.setAttribute("aria-label", t === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"); }); };
+    try { localStorage.setItem("tema", t); } catch (e) { }
+    if (!document.startViewTransition || sinMov() || !desde) return aplica();
+    // El color nuevo se abre en círculo desde el botón que tocaste.
+    const r = desde.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    raiz.style.setProperty("--tx", x + "px"); raiz.style.setProperty("--ty", y + "px");
+    raiz.style.setProperty("--tr", Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + "px");
+    raiz.classList.add("cambia-tema");
+    document.startViewTransition(aplica).finished.finally(() => raiz.classList.remove("cambia-tema"));
+  }
+  // Si no elegiste tema y cambias el modo del celular, la página lo sigue.
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => { let t = null; try { t = localStorage.getItem("tema"); } catch (_) { } if (!t) ponerTema(e.matches ? "dark" : "light"); try { if (!t) localStorage.removeItem("tema"); } catch (_) { } });
   function pintarBarra(titulo, atras) {
     barra.innerHTML = titulo
-      ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>`
-      : `${LOGO}<a class="barra-link" href="#/catalogo" aria-label="Buscar en el catálogo">${ICONOS.buscar}<span>Buscar</span></a>`;
+      ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>${botonTema()}`
+      : `${LOGO}<span class="barra-der"><a class="barra-link" href="#/catalogo" aria-label="Buscar en el catálogo">${ICONOS.buscar}<span>Buscar</span></a>${botonTema()}</span>`;
   }
   function pintarMenu(actual = menu.dataset.actual) {
     menu.dataset.actual = actual || "";
@@ -356,8 +377,47 @@
       seg.addEventListener("pointerleave", base); seg.addEventListener("focusin", e => mover(e.target.closest("a"))); seg.addEventListener("focusout", base);
       requestAnimationFrame(base); document.fonts?.ready.then(base);
     }
+    pintarPila();
     menu.innerHTML = `<ul>${items.map(([k, href, t, i, n]) => `<li><a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a></li>`).join("")}</ul>`;
   }
+
+  // 10 · Pila de Comparar: las miniaturas de lo que llevas se apilan en una pastilla flotante, con atajo a Comparar.
+  const PILA = document.createElement("a"); PILA.className = "pila-comparar"; PILA.href = "#/comparar"; PILA.hidden = true; document.body.append(PILA);
+  const RUTAS_PILA = new Set(["catalogo", "tipo", "ficha", "top", "guardados"]);
+  function pintarPila() {
+    const ruta = document.body.dataset.ruta, vs = SEL.map(porId).filter(Boolean);
+    PILA.hidden = !vs.length || !RUTAS_PILA.has(ruta);
+    if (PILA.hidden) return;
+    PILA.setAttribute("aria-label", `Comparar ${vs.length} ${vs.length === 1 ? "carro" : "carros"}`);
+    PILA.innerHTML = `<span class="pila-fotos" aria-hidden="true">${vs.map((v, i) => `<span class="pila-foto" style="--i:${i}">${v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="">` : `<b>${esc(v.marca[0])}</b>`}</span>`).join("")}</span><span class="pila-texto">Comparar <b>${vs.length}</b></span>${ICONOS.sig}`;
+  }
+  // El carro "vuela" de su tarjeta al botón Comparar, y la pila crece.
+  function volarAComparar(boton, id) {
+    if (sinMov()) return;
+    const v = porId(id), caja = boton.closest(".modelo-fila, .carro, .ficha-hero, .rival, .lugar-comparar, article, li");
+    const img = caja?.querySelector("img"), o = (img || boton).getBoundingClientRect();
+    const destino = (!PILA.hidden && PILA.querySelector(".pila-fotos")) || [...document.querySelectorAll('#menu a[href="#/comparar"], #navSup a[href="#/comparar"]')].find(a => a.offsetParent);
+    if (!destino) return;
+    const d = destino.getBoundingClientRect(), t = 56;
+    const f = document.createElement("span"); f.className = "vuela"; f.setAttribute("aria-hidden", "true");
+    f.innerHTML = v?.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="">` : "";
+    f.style.cssText = `left:${o.left + o.width / 2 - t / 2}px;top:${o.top + o.height / 2 - t / 2}px`;
+    document.body.append(f);
+    const dx = d.left + d.width / 2 - (o.left + o.width / 2), dy = d.top + d.height / 2 - (o.top + o.height / 2);
+    f.animate([{ transform: "translate(0,0) scale(1.15)", opacity: 0 }, { transform: "translate(0,0) scale(1)", opacity: 1, offset: .18 },
+      { transform: `translate(${dx * .55}px, ${dy * .55 - 60}px) scale(.8)`, offset: .6 }, { transform: `translate(${dx}px, ${dy}px) scale(.42)`, opacity: .9 }],
+      { duration: 620, easing: "cubic-bezier(.45, 0, .2, 1)" }).finished.then(() => { f.remove(); latido(PILA.hidden ? destino : PILA, "golpe"); });
+  }
+  // 08 · En el celular, el menú de abajo se esconde al bajar y regresa al subir (o al llegar al final).
+  let yAntes = scrollY, menuT = 0;
+  addEventListener("scroll", () => {
+    if (menuT) return;
+    menuT = requestAnimationFrame(() => { menuT = 0;
+      const y = scrollY, dy = y - yAntes, abajo = innerHeight + y >= document.documentElement.scrollHeight - 40;
+      if (Math.abs(dy) < 8 && !abajo) return;
+      const esconde = dy > 0 && y > 160 && !abajo;
+      menu.classList.toggle("escondido", esconde); PILA.classList.toggle("baja", esconde); yAntes = y; });
+  }, { passive: true });
 
   // ---------- Cuestionario ----------
   const visibles = () => PREGUNTAS.filter(q => !q.mostrarSi || q.mostrarSi(R));
@@ -578,7 +638,7 @@
       <div class="encabezado"><h1>Tus respuestas</h1><p>Toca una para cambiarla.</p></div>
       <div class="tarjeta resumen-respuestas">${qs.map((q, i) => `<a href="#/preguntas/${i + 1}">${esc(q.titulo)}<span>${esc(textoRespuesta(q))}</span>${ICONOS.sig}</a>`).join("")}</div>
       <p class="conteo">${conteo()}</p>
-      <div class="fila-botones"><a class="boton principal" href="#/top">Ver mi top</a><button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Empezar de nuevo</button></div>
+      <div class="fila-botones"><a class="boton principal" href="#/top">Ver mi top</a><button type="button" class="boton reiniciar mantener" data-accion="borrar" data-mantener="Mantén presionado para borrar tus respuestas"><span class="mantener-relleno" aria-hidden="true"></span>${ICONOS.reiniciar}Empezar de nuevo</button></div>
     </div>`;
   }
 
@@ -626,7 +686,7 @@
             </div>
             <form class="buscador h-buscar" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="Busca una marca o un modelo" autocomplete="off"></form>
             <div class="marcas-inicio" id="marcasInicio" hidden aria-label="Todas las marcas">${marcas.map(({ m }) => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div>
-            ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
+            ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto mantener" data-accion="borrar" data-mantener="Mantén presionado para empezar de nuevo"><span class="mantener-relleno" aria-hidden="true"></span>Empezar de nuevo</button></p>` : ""}
           </div>
         </div>
         ${portada ? `<figure class="h-foto">
@@ -680,7 +740,7 @@
           <a class="h-herr-card" href="#/guardados"><span class="ico">${ICONOS.guardar}</span><b>Guardados${FAV.length ? ` <sup>${FAV.length}</sup>` : ""}</b><p>Los carros que marcaste con el corazón, para verlos después sin buscarlos otra vez.</p><span class="disco">${ICONOS.diag}</span></a>
         </div>
       </section>
-      ${hay ? `<div class="h-seccion"><button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button></div>` : ""}
+      ${hay ? `<div class="h-seccion"><button type="button" class="boton reiniciar mantener" data-accion="borrar" data-mantener="Mantén presionado para borrar tus respuestas"><span class="mantener-relleno" aria-hidden="true"></span>${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button></div>` : ""}
     </div>`;
     activarInicio();
   }
@@ -1565,15 +1625,78 @@
   // ---------- Guardados ----------
   function pantallaGuardados() {
     pintarBarra();
-    const vs = FAV.map(porId);
+    const vs = FAV.map(porId).filter(Boolean); // si un carro ya no existe en la guía, no rompe la pantalla
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Guardados</h1>${vs.length ? "<p>Los carros que marcaste con el corazón. Se guardan en este celular.</p>" : ""}</div>
-      ${vs.length ? `<div class="tarjeta grupo-marca">${vs.map(v => `<a class="modelo-fila" href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}"><span class="mini">${miniatura(v)}</span>
-        <span><b>${esc(nombreVersion(v))}</b><span>${num(v.precio_lista_mxn) ? pesos(v.precio_lista_mxn.valor) : "Precio N/D"}${enPausa(v) ? " · en pausa" : ""}</span></span>${ICONOS.sig}</a>`).join("")}</div>
-        <div class="fila-botones">${vs.length >= 2 ? '<button type="button" class="boton principal" data-accion="comparar-guardados">Comparar los primeros 3</button>' : ""}<button type="button" class="boton" data-accion="vaciar-guardados">Quitar todos</button></div>` : `<div class="vacio-estado"><span class="ico">${ICONOS.guardar}</span><h2>Aún no guardas ningún carro</h2><p>Toca el corazón en tu top o en la ficha de un carro y aquí lo vas a encontrar.</p>
+      ${vs.length ? `<div class="tarjeta grupo-marca lista-guardados">${vs.map((v, i) => `<div class="guardado" data-id="${esc(v.id)}" style="view-transition-name: g-${esc(v.id)}"><span class="guardado-fondo" aria-hidden="true">${ICONOS.basura}Quitar</span>
+        <a class="modelo-fila" href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}"><span class="mini">${miniatura(v)}</span>
+        <span><b>${esc(nombreVersion(v))}</b><span>${num(v.precio_lista_mxn) ? pesos(v.precio_lista_mxn.valor) : "Precio N/D"}${enPausa(v) ? " · en pausa" : ""}</span></span>${ICONOS.sig}</a>
+        <button type="button" class="quitar-guardado" data-accion="quitar-guardado" data-id="${esc(v.id)}" aria-label="Quitar ${esc(nombreVersion(v))} de guardados">×</button></div>`).join("")}</div>
+        <p class="nota guardados-pista">En el celular también puedes deslizar un carro hacia la izquierda para quitarlo.</p>
+        <div class="fila-botones">${vs.length >= 2 ? '<button type="button" class="boton principal" data-accion="comparar-guardados">Comparar los primeros 3</button>' : ""}<button type="button" class="boton mantener" data-accion="vaciar-guardados" data-mantener="Mantén presionado para quitar todos"><span class="mantener-relleno" aria-hidden="true"></span><span>Quitar todos</span></button></div>` : `<div class="vacio-estado"><span class="ico">${ICONOS.guardar}</span><h2>Aún no guardas ningún carro</h2><p>Toca el corazón en tu top o en la ficha de un carro y aquí lo vas a encontrar.</p>
         <div class="fila-botones"><a class="boton principal" href="#/top">Ir a mi top</a><a class="boton" href="#/catalogo">Ver catálogo</a></div></div>`}
     </div>`;
   }
+
+  // 11 · Cambios de lista (quitar uno, quedar vacío) con transición: lo que queda se acomoda y el mensaje de vacío aparece suave.
+  const conTransicion = pinta => {
+    const ponVacio = () => app.querySelectorAll(".vacio-estado, .lugar-comparar.vacio").forEach(el => el.classList.add("vacio-entra"));
+    if (document.startViewTransition && !sinMov()) document.startViewTransition(() => { pinta(); ponVacio(); });
+    else { pinta(); if (!sinMov()) ponVacio(); }
+  };
+  function quitarGuardado(id) {
+    const antes = FAV; FAV = FAV.filter(x => x !== id); guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados);
+    toast("Quitado de guardados.", () => { FAV = antes; guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados); });
+  }
+  // 09 · Al guardar, unas chispas rojas salen del corazón (una vez).
+  function chispas(boton) {
+    if (sinMov()) return;
+    const r = boton.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    for (let i = 0; i < 9; i++) {
+      const c = document.createElement("i"); c.className = "chispa"; c.setAttribute("aria-hidden", "true");
+      c.style.cssText = `left:${x}px;top:${y}px`; document.body.append(c);
+      const ang = (i / 9) * Math.PI * 2 + Math.random() * .5, dist = 22 + Math.random() * 16;
+      c.animate([{ transform: "translate(-50%,-50%) scale(1)", opacity: 1 }, { transform: `translate(calc(-50% + ${Math.cos(ang) * dist}px), calc(-50% + ${Math.sin(ang) * dist}px)) scale(.2)`, opacity: 0 }],
+        { duration: 520 + Math.random() * 160, easing: "cubic-bezier(.16, 1, .3, 1)" }).finished.then(() => c.remove());
+    }
+    latido(boton, "golpe");
+  }
+  // 07 · Mantener presionado: el botón se llena en 0.9 s; si sueltas antes, no pasa nada.
+  const MANT = { t: 0, b: null, fin: 0 };
+  const soltar = () => { clearTimeout(MANT.t); MANT.b?.classList.remove("llenando"); MANT.b = null; };
+  document.addEventListener("pointerdown", e => {
+    const b = e.target.closest?.(".mantener"); if (!b || e.button > 0) return;
+    soltar(); MANT.b = b; b.classList.add("llenando");
+    MANT.t = setTimeout(() => { b.classList.remove("llenando"); MANT.b = null; MANT.fin = Date.now(); b.dataset.listo = "1"; navigator.vibrate?.(15); b.click(); }, 900);
+  });
+  ["pointerup", "pointercancel", "pointerleave", "scroll"].forEach(ev => document.addEventListener(ev, e => { if (MANT.b && (ev !== "pointerleave" || e.target === MANT.b)) soltar(); }, true));
+  document.addEventListener("contextmenu", e => { if (e.target.closest?.(".mantener")) e.preventDefault(); });
+  // 06 · En Guardados, deslizar un carro hacia la izquierda lo quita. Lo vertical sigue siendo scroll normal.
+  let tira = null;
+  document.addEventListener("pointerdown", e => {
+    const fila = e.target.closest?.(".guardado .modelo-fila"); if (!fila || e.pointerType === "mouse") return;
+    tira = { fila, caja: fila.parentElement, x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, mueve: false, id: e.pointerId };
+  });
+  document.addEventListener("pointermove", e => {
+    if (!tira || e.pointerId !== tira.id) return;
+    const dx = e.clientX - tira.x, dy = e.clientY - tira.y;
+    if (!tira.mueve) { if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { tira = null; return; } if (Math.abs(dx) < 10) return; tira.mueve = true; tira.caja.classList.add("deslizando"); }
+    tira.dx = dx < 0 ? dx : dx / 6; // hacia la derecha casi no se mueve
+    tira.fila.style.transform = `translateX(${tira.dx}px)`;
+    tira.caja.style.setProperty("--avance", Math.min(1, -tira.dx / 110));
+  });
+  const acabaTira = e => {
+    if (!tira || (e.pointerId != null && e.pointerId !== tira.id)) return;
+    const { fila, caja, dx, t, mueve } = tira; tira = null; if (!mueve) return;
+    caja.classList.remove("deslizando");
+    const vel = -dx / (performance.now() - t);
+    fila.addEventListener("click", ev => ev.preventDefault(), { once: true, capture: true });
+    if (dx < -110 || (dx < -40 && vel > .6)) {
+      fila.animate([{ transform: `translateX(${dx}px)` }, { transform: "translateX(-105%)" }], { duration: 200, easing: "cubic-bezier(.16, 1, .3, 1)", fill: "forwards" })
+        .finished.then(() => quitarGuardado(caja.dataset.id));
+    } else { fila.animate([{ transform: `translateX(${dx}px)` }, { transform: "none" }], { duration: 220, easing: "cubic-bezier(.16, 1, .3, 1)" }); fila.style.transform = ""; caja.style.setProperty("--avance", 0); }
+  };
+  document.addEventListener("pointerup", acabaTira); document.addEventListener("pointercancel", acabaTira);
 
   // ---------- Clics que se repiten en varias pantallas ----------
   document.addEventListener("click", e => {
@@ -1586,24 +1709,30 @@
     if (atras) { if (pasos > 0) history.back(); else location.hash = atras.dataset.atras; return; }
     const b = e.target.closest("[data-accion]");
     if (!b) return;
+    // 07 · Los botones que borran todo se confirman dejando el dedo encima. Con teclado (Enter) funcionan directo.
+    if (b.classList.contains("mantener") && !b.dataset.listo && e.detail !== 0) { if (Date.now() - MANT.fin > 500) toast(b.dataset.mantener); return; }
+    delete b.dataset.listo;
     const a = b.dataset.accion;
-    if (a === "comparar") { alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); }
+    if (a === "comparar") { const ok = alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); if (ok && SEL.includes(b.dataset.id)) volarAComparar(b, b.dataset.id); }
     if (a === "compartir") compartir(b.dataset.mid, b.dataset.id);
-    if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); }
+    if (a === "tema") ponerTema(document.documentElement.dataset.theme === "dark" ? "light" : "dark", b);
+    if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); if (FAV.includes(b.dataset.id)) chispas(b); }
+    if (a === "quitar-guardado") quitarGuardado(b.dataset.id);
     if (a === "borrar") {
       const antes = JSON.parse(JSON.stringify(R)), dondeEstaba = location.hash;
       R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 }, flex: {} }; guardarR();
       toast("Borramos tus respuestas.", () => { R = antes; guardarR(); enPantalla = null; location.hash = dondeEstaba; mostrar(); toast("Listo, regresaron tus respuestas."); });
       enPantalla = null; location.hash = "#/preguntas/1"; mostrar();
     }
-    if (a === "quitar-comparar") { SEL = SEL.filter(x => x !== b.dataset.id); guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
+    if (a === "quitar-comparar") { SEL = SEL.filter(x => x !== b.dataset.id); guardar("comparar", SEL); pintarMenu(); conTransicion(pantallaComparar); }
     if (a === "reintentar") { enPantalla = null; mostrar(); }
-    if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
+    if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); conTransicion(pantallaComparar); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
     if (a === "comparar-rivales") { SEL = b.dataset.ids.split(",").filter(porId); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "comparar-guardados") { SEL = FAV.slice(0, MAX_COMPARAR); guardar("comparar", SEL); location.hash = "#/comparar"; }
-    if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }
+    if (a === "vaciar-guardados") { const antes = FAV; FAV = []; guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados);
+      toast("Quitamos todos tus guardados.", () => { FAV = antes; guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados); }); }
   });
 
   // Al tocar el buscador del inicio aparecen todas las marcas; se ocultan al escribir.
@@ -1628,7 +1757,7 @@
     enPantalla = location.hash;
     pasos++;
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
-    document.body.dataset.ruta = ruta || "inicio";
+    document.body.dataset.ruta = ruta || "inicio"; menu.classList.remove("escondido"); PILA.classList.remove("baja"); yAntes = 0;
     // En la ficha, las preguntas o el catálogo no se marca "Inicio": no es donde estás.
     const menuDe = { "": "inicio", top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados", catalogo: "catalogo", tipo: "catalogo" };
     pintarMenu(menuDe[ruta] || "");
