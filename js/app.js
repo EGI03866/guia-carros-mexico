@@ -704,6 +704,7 @@
         ${portada ? `<figure class="h-foto h-escena">
           <div class="h-escena-arriba"><span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
           <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p></div>
+          <div class="h-fondo" aria-hidden="true">${portadas.map((x, i) => `<span class="h-fondo-img${i ? "" : " activa"}" style="background-image:url('${esc(chica(x.foto.url))}')"></span>`).join("")}</div>
           <div class="h-marco">
             ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
             <span class="h-faro" aria-hidden="true"></span>
@@ -789,13 +790,23 @@
     let turno = 0, reloj = 0;
     if (fotos.length > 1 && !quieto) reloj = setInterval(() => {
       if (document.hidden || !document.contains(frase)) return;
-      fotos[turno].classList.remove("activa"); puntos[turno]?.classList.remove("activa");
+      const vieja = fotos[turno], fondos = [...app.querySelectorAll(".h-fondo-img")];
+      vieja.classList.remove("activa"); puntos[turno]?.classList.remove("activa"); fondos[turno]?.classList.remove("activa");
       turno = (turno + 1) % fotos.length; const f = fotos[turno];
-      f.classList.add("activa"); puntos[turno]?.classList.add("activa");
+      f.classList.add("activa"); puntos[turno]?.classList.add("activa"); fondos[turno]?.classList.add("activa");
+      // El carro que sale se va hacia la izquierda y el nuevo llega desde la derecha, como si se estacionara.
+      vieja.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateX(-6%) scale(.97)" }], { duration: 700, easing: "cubic-bezier(.55, 0, .45, 1)" });
+      f.animate([{ opacity: 0, transform: "translateX(8%) scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 1100, delay: 200, easing: "cubic-bezier(.16, 1, .3, 1)", fill: "backwards" });
       const pl = app.querySelector(".h-placa"); pl.innerHTML = f.dataset.placa; pl.href = f.dataset.href;
       pl.firstElementChild?.animate?.([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 500, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
       app.querySelector(".h-credito").textContent = f.dataset.credito;
     }, 6000);
+    const escena = app.querySelector(".h-escena");
+    if (escena && !quieto && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      escena.addEventListener("pointermove", e => { const q = escena.getBoundingClientRect();
+        escena.style.setProperty("--mx", ((e.clientX - q.left) / q.width * 2 - 1).toFixed(3)); escena.style.setProperty("--my", ((e.clientY - q.top) / q.height * 2 - 1).toFixed(3)); });
+      escena.addEventListener("pointerleave", () => { escena.style.setProperty("--mx", 0); escena.style.setProperty("--my", 0); });
+    }
     quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); quitarInicio = null; };
     pintar();
     app.querySelector("[data-ir]")?.addEventListener("click", e => { e.preventDefault(); $("#manifiesto").scrollIntoView({ behavior: quieto ? "auto" : "smooth" }); });
