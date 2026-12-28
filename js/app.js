@@ -685,8 +685,7 @@
     // La frase del manifiesto: cada palabra se llena de gris a blanco al bajar.
     const frase = "No vendemos carros ni cobramos a las marcas. Juntamos lo que cada una publica en México, el precio, el motor, la seguridad y el equipo, para que escojas con datos y no con opiniones.";
     app.innerHTML = `<div class="inicio">
-      <section class="h-hero${FONDOS[FONDO].oscuro ? " h-noche" : " h-claro"}" data-fondo="${FONDO}"><canvas class="h-cielo" aria-hidden="true"></canvas>
-        <div class="elige-fondo" role="group" aria-label="Fondo de prueba"><span>Fondo de prueba</span>${[["estelas", "Estelas"], ["viento", "Viento"], ["malla", "Malla"]].map(([k, t]) => `<button type="button" data-fondo-prueba="${k}" aria-pressed="${k === FONDO}">${t}</button>`).join("")}</div>
+      <section class="h-hero h-claro"><canvas class="h-cielo" aria-hidden="true"></canvas>
         <div class="h-izq">
           <p class="h-ojo"><i aria-hidden="true"></i>Carros nuevos en México</p>
           <h1 class="h-titulo"><span class="h-linea"><span>Tu próximo</span></span><span class="h-linea"><span>carro<sup>(${MODELOS_VENTA})</sup></span></span></h1>
@@ -774,56 +773,25 @@ float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
 float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p;k*=.5;}return v;}
 `;
-  // Tres fondos para escoger. Todos: a = fondo, b = tinta, c = rojo de la marca, d = luz.
+  // Fondo de la portada. a = fondo, b = tinta, c = rojo de la marca, d = luz.
   const FONDOS = {
-    // Estelas: carretera de noche vista de frente; las luces de los carros pasan por los carriles.
-    estelas: { oscuro: true, fs: `void main(){
-  vec2 u=(gl_FragCoord.xy-.5*r)/r.y; vec3 col=a;
-  vec2 vp=vec2((F.x+F.z)*.5,(F.y+F.w)*.5-s*.2); vec2 q=u-vp;
-  float mz=max(.06,vp.y-m.y), mang=(m.x-vp.x)/mz;
-  if(q.y<0.){ float z=-q.y, ang=q.x/z;
-    for(int i=0;i<10;i++){ float fi=float(i); float lane=(fi-4.5)*.42;
-      lane+=mi*.5*exp(-pow((lane-mang)*1.3,2.))*sign(lane-mang+.001)*.6;
-      float dd=abs(ang-lane)*z, th=.0022+z*.012;
-      float w=1./(z+.03), dir=lane<0.?1.:-1.;
-      float p=fract(w*.06+dir*t*(.22+.14*h(vec2(fi,1.)))+h(vec2(fi,2.)));
-      float seg=smoothstep(0.,.05,p)*smoothstep(.5,.08,p);
-      vec3 cl=lane<0.?c:d;
-      col+=cl*(exp(-pow(dd/th,2.))*1.6+exp(-pow(dd/(th*7.),2.))*.22)*seg*e;
-    }
-    col+=c*.10*exp(-z*5.)*e;
-  } else col+=c*.16*exp(-q.y*7.)*e+d*.03*exp(-q.y*20.)*e;
-  float pt=max(0.,t-P.z); col+=d*exp(-pow(length(u-P.xy)-pt*.8,2.)*500.)*exp(-pt*2.2)*step(0.,P.z)*.5;
-  col+=d*.04*exp(-length(u-m)*5.)*mi;
-  gl_FragColor=vec4(col,1.);}` },
     // Túnel de viento: líneas de aire que se abren alrededor de tu dedo, como en una prueba aerodinámica.
     viento: { oscuro: false, fs: `void main(){
   vec2 u=(gl_FragCoord.xy-.5*r)/r.y; vec2 q=u-m; float rr=dot(q,q);
-  float R2=.016*mi+.0;
+  float R2=.010*mi;
   float psi=u.y-R2*q.y/max(rr,R2*.9);
   vec2 qb=u-vec2((F.x+F.z)*.5,(F.y+F.w)*.5); vec2 hb=vec2((F.z-F.x)*.5,(F.w-F.y)*.5)+.02;
   vec2 k2=qb/hb; float cuerpo=1./(1.+pow(dot(k2,k2),2.)); psi-=qb.y*cuerpo*.55*step(.01,hb.x);
-  psi+=(f(vec2(u.x*1.1-t*.07,u.y*1.4+t*.02))-.5)*.10;
-  float pt=max(0.,t-P.z); psi+=.012*sin((length(u-P.xy)-pt*.7)*60.)*exp(-pow(length(u-P.xy)-pt*.7,2.)*60.)*exp(-pt*1.5)*step(0.,P.z);
-  float N=34., kk=floor(psi*N+.5), L=1.-smoothstep(.0,.075,abs(fract(psi*N+.5)-.5));
+  psi+=(f(vec2(u.x*1.1-t*.045,u.y*1.4+t*.012))-.5)*.10;
+  float pt=max(0.,t-P.z); psi+=.006*sin((length(u-P.xy)-pt*.7)*60.)*exp(-pow(length(u-P.xy)-pt*.7,2.)*60.)*exp(-pt*1.5)*step(0.,P.z);
+  float N=34., kk=floor(psi*N+.5), L=1.-smoothstep(.0,.055,abs(fract(psi*N+.5)-.5));
   L*=smoothstep(R2*.75,R2*1.15,rr)+(1.-mi);
-  float dash=.35+.65*smoothstep(.15,.6,fract(u.x*.7-t*(.10+.06*h(vec2(kk,1.)))+h(vec2(kk,2.))));
-  float acc=step(.88,h(vec2(kk,3.)));
-  vec3 col=mix(a,mix(b,c,acc),L*(.13+.45*acc)*dash*e);
-  gl_FragColor=vec4(col,1.);}` },
-    // Malla: una malla de puntos que se levanta como ola donde pasas el dedo; al tocar sale una onda.
-    malla: { oscuro: false, fs: `void main(){
-  vec2 u=(gl_FragCoord.xy-.5*r)/r.y; float g=.024; vec2 ce=floor(u/g); vec2 c0=(ce+.5)*g;
-  float lift=exp(-length(c0-m)*9.)*mi;
-  float pt=max(0.,t-P.z); lift+=exp(-pow(length(c0-P.xy)-pt*.6,2.)*300.)*exp(-pt*1.4)*step(0.,P.z);
-  float amb=f(c0*2.5+vec2(t*.08,-t*.05)); lift+=smoothstep(.55,.85,amb)*.35;
-  vec2 cen=c0+vec2(0.,lift*.006); float rad=.0016+lift*.0036;
-  float dt=1.-smoothstep(rad*.55,rad,length(u-cen));
-  vec3 tinta=mix(b,c,smoothstep(.35,.95,lift));
-  vec3 col=mix(a,tinta,dt*(.22+.78*min(1.,lift))*e);
+  float dash=.6+.4*smoothstep(.15,.6,fract(u.x*.7-t*(.05+.03*h(vec2(kk,1.)))+h(vec2(kk,2.))));
+  float acc=step(.94,h(vec2(kk,3.)));
+  vec3 col=mix(a,mix(b,c,acc),L*(.075+.17*acc)*dash*e);
   gl_FragColor=vec4(col,1.);}` },
   };
-  const FONDO = (() => { let x = ""; try { x = new URLSearchParams(location.search).get("fondo") || localStorage.getItem("guia-carros-fondo") || ""; } catch (e) { } return FONDOS[x] ? x : "viento"; })();
+  const FONDO = "viento";
   function cieloPortada(cv, quieto) {
     if (!cv) return () => {};
     const gl = cv.getContext("webgl", { alpha: false, antialias: false, powerPreference: "low-power" });
@@ -838,7 +806,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const lugar = gl.getAttribLocation(pr, "v"); gl.enableVertexAttribArray(lugar); gl.vertexAttribPointer(lugar, 2, gl.FLOAT, false, 0, 0);
     const U = {}; ["r", "t", "e", "s", "F", "mi", "m", "P", "a", "b", "c", "d"].forEach(k => U[k] = gl.getUniformLocation(pr, k));
     // Paleta de la guía: papel o asfalto de fondo, tinta, el rojo de la marca y una luz cálida.
-    const ponColores = () => { const os = FONDOS[FONDO].oscuro || document.documentElement.dataset.theme === "dark";
+    const ponColores = () => { const os = document.documentElement.dataset.theme === "dark";
       (os ? ["#0b0b0c", "#f2f2f0", "#e0262d", "#fff1e6"] : ["#ececea", "#111111", "#c4161c", "#ffffff"]).forEach((hx, i) => { const x = parseInt(hx.slice(1), 16); gl.uniform3f(U["abcd"[i]], (x >> 16) / 255, (x >> 8 & 255) / 255, (x & 255) / 255); }); };
     ponColores(); const mo = new MutationObserver(() => { ponColores(); pinta(); }); mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     gl.uniform3f(U.P, 0, 0, -1);
@@ -920,8 +888,6 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       escena.addEventListener("pointerleave", () => { escena.style.setProperty("--mx", 0); escena.style.setProperty("--my", 0); });
     }
     const apagarCielo = cieloPortada(app.querySelector(".h-cielo"), quieto);
-    // Temporal, mientras escoges: cambia el fondo y vuelve a pintar la portada.
-    app.querySelectorAll("[data-fondo-prueba]").forEach(bt => bt.addEventListener("click", () => { try { localStorage.setItem("guia-carros-fondo", bt.dataset.fondoPrueba); } catch (e) { } location.reload(); }));
     quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); apagarCielo(); quitarInicio = null; };
     pintar();
     app.querySelector("[data-ir]")?.addEventListener("click", e => { e.preventDefault(); $("#manifiesto").scrollIntoView({ behavior: quieto ? "auto" : "smooth" }); });
