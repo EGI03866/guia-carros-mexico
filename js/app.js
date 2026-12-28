@@ -16,6 +16,17 @@
 (async () => {
   const app = document.getElementById("app");
   const $ = s => app.querySelector(s);
+  // ---------- Movimiento: ayudantes ----------
+  // Si la persona pidió "reducir movimiento", todo funciona igual pero sin animar.
+  const MOV = matchMedia("(prefers-reduced-motion: reduce)");
+  const sinMov = () => MOV.matches;
+  // Vuelve a correr una animación CSS de un elemento (quita la clase, fuerza el cálculo, la pone).
+  const latido = (el, clase = "late") => { if (!el || sinMov()) return; el.classList.remove(clase); void el.offsetWidth; el.classList.add(clase); };
+  // Barra delgada arriba mientras se baja algo (02: progreso).
+  const BARRA = document.createElement("div"); BARRA.className = "barra-carga"; BARRA.setAttribute("aria-hidden", "true"); document.body.append(BARRA);
+  let barraT = 0;
+  const cargaEmpieza = () => { clearTimeout(barraT); BARRA.className = "barra-carga"; void BARRA.offsetWidth; BARRA.classList.add("anda"); };
+  const cargaTermina = () => { if (!BARRA.classList.contains("anda")) return; BARRA.classList.add("lista"); barraT = setTimeout(() => { BARRA.className = "barra-carga"; }, 500); };
 
   let DATOS;
   try { DATOS = await cargarIndice(); } catch (e) {
@@ -56,6 +67,7 @@
   // ---------- Íconos (dibujados con SVG, sin imágenes externas) ----------
   const ic = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const ICONOS = {
+    basura: ic('<path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13"/>'),
     reiniciar: ic('<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/>'),
     buscar: ic('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
     top: ic('<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'),
@@ -229,13 +241,53 @@
 
   // Mientras un carro no tiene foto: su silueta con sus medidas.
   // Tarjeta oscura con la silueta en línea fina y el nombre grande, como las marcas antes de un lanzamiento.
-  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
+  const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" style="${pinta(v)}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
     <span class="sf-etq"><i aria-hidden="true"></i>Foto pendiente${grande ? `<span class="sf-mas"> · silueta con sus medidas</span>` : ""}</span>
     ${dibujo(v)}<span class="sf-nombre" aria-hidden="true"><small>${esc(v.marca || "")}</small>${esc(v.modelo || "")}</span></span>`;
   // En listas va la foto chica (img/fotos/m/); la grande solo en la ficha.
   const chica = u => String(u).replace(/^img\/fotos\/(?!m\/)/, "img/fotos/m/");
-  const miniatura = v => (v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="" loading="lazy" decoding="async">` : sinFoto(v));
-  function imagen(v, extra = "") {
+  // ---------- Color: cada carro tiene el suyo ----------
+  // [color de la escena, tinta que se lee encima]. Medidos: la tinta pasa 4.5:1 en todos.
+  const TONOS = { rojo: ["#d42c1a", "#fff"], ambar: ["#f7bd1d", "#140d08"], azul: ["#1d52e0", "#fff"], rosa: ["#f48aa6", "#140d08"], verde: ["#0b7d52", "#fff"],
+    naranja: ["#f58a1f", "#140d08"], violeta: ["#6a3cda", "#fff"], turquesa: ["#1fb0a4", "#140d08"], lima: ["#b7d433", "#140d08"] };
+  // Los recortes (js/recortes.js): el carro sin fondo, sacado de su misma foto, y el color que mejor le queda.
+  const RECORTES = window.RECORTES || {};
+  const recorteDe = v => { const n = v?.foto?.url && v.foto.url.split("/").pop().replace(/\.\w+$/, ""), x = n && RECORTES[n];
+    return x ? { src: `img/recortes/${n}.webp`, mini: `img/recortes/m/${n}.webp`, r: x[0], tono: x[1] } : null; };
+  // Los que no tienen color propio (blancos, grises, sin foto) se turnan, sin repetir el del vecino.
+  const TONO_DE = (() => { const m = new Map(), ks = Object.keys(TONOS); let i = 0, antes = "";
+    for (const [mid, g] of GRUPOS) { let t = recorteDe(g[0])?.tono; if (!t) do t = ks[i++ % ks.length]; while (t === antes); m.set(mid, antes = t); } return m; })();
+  const tonoDe = v => TONOS[TONO_DE.get(v?.modelo_id)] || TONOS.rojo;
+  const pinta = v => { const [e, ti] = tonoDe(v); return `--e:${e};--ti:${ti}`; };
+  const imgRecorte = (c, alt = "", extra = "") => `<img class="t-carro" src="${esc(c.src)}" alt="${esc(alt)}" style="--r:${c.r}" ${extra}>`;
+  // El teatro: palabra gigante, sombra y carro parado enfrente. Los nombres largos se parten en dos renglones parejos.
+  const renglones = t => { const p = String(t).split(" "); if (t.length < 10 || p.length < 2) return [t];
+    let mejor = [t], largo = Infinity; for (let i = 1; i < p.length; i++) { const x = [p.slice(0, i).join(" "), p.slice(i).join(" ")], l = Math.max(x[0].length, x[1].length); if (l < largo) { largo = l; mejor = x; } } return mejor; };
+  function teatro(v, palabra, { etq = "div", chico = "", carga = "" } = {}) {
+    const c = recorteDe(v), ls = renglones(palabra), n = Math.max(...ls.map((x, i) => x.length + (chico && i === ls.length - 1 ? .9 : 0)));
+    return `<div class="teatro${c ? "" : v.foto?.url ? " con-foto" : " con-dibujo"}" style="--n:${n};--l:${ls.length};--r:${c ? c.r : v.foto?.url ? 1.33 : 2.3}">
+      <${etq} class="t-palabra"${etq === "div" ? ' aria-hidden="true"' : ""}>${ls.map((x, i) => `<span class="t-ren"><span>${esc(x)}${i === ls.length - 1 && chico ? `<small> ${esc(chico)}</small>` : ""}</span></span>`).join(" ")}</${etq}>
+      <div class="t-pieza">${c ? imgRecorte(c, nombreVersion(v), carga) : v.foto?.url ? `<img class="t-carro" src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" ${carga}>` : `<span class="t-carro t-dibujo" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">${dibujo(v)}</span>`}</div>
+    </div>`;
+  }
+  const creditoCorto = v => { const c = recorteDe(v); return v.foto?.url ? `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}${c ? ". Fondo recortado" : ""}` : "Foto pendiente · silueta con sus medidas"; };
+  // La barra de arriba toma el color de la escena mientras la escena se ve.
+  let quitarEscena = null;
+  function ponerEscena(tono, el) {
+    quitarEscena?.(); if (!tono) return;
+    const b = document.body, pon = ([e, ti]) => { b.style.setProperty("--e", e); b.style.setProperty("--ti", ti); }; pon(tono);
+    const ver = () => { if (!document.contains(el)) return quitarEscena?.(); b.classList.toggle("en-escena", el.getBoundingClientRect().bottom > 70); };
+    addEventListener("scroll", ver, { passive: true }); ver();
+    quitarEscena = () => { removeEventListener("scroll", ver); b.classList.remove("en-escena"); quitarEscena = null; };
+    return pon;
+  }
+  const miniatura = v => { const c = recorteDe(v); return c ? `<span class="mini-rec" style="${pinta(v)}"><img src="${esc(c.mini)}" alt="" loading="lazy" decoding="async"></span>` : v.foto?.url ? miniFoto(v) : sinFoto(v); };
+  const miniFoto = v => (v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="" loading="lazy" decoding="async">` : sinFoto(v));
+  function imagen(v, extra = "", palabra = "") {
+    if (palabra || recorteDe(v)) return `<div class="imagen im-escena${palabra ? " con-palabra" : ""}" style="${pinta(v)}">${teatro(v, palabra || " ")}${extra}<p class="credito" title="${esc(creditoCorto(v))}">${esc(creditoCorto(v))}</p></div>`;
+    return fotoReal(v, extra);
+  }
+  function fotoReal(v, extra = "") {
     if (v.foto?.url) { const cr = `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}`;
       return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}<p class="credito" title="${esc(cr)}">${esc(cr)}</p></div>`; }
     return `<div class="imagen">${sinFoto(v, true)}${extra}</div>`;
@@ -245,7 +297,7 @@
   const creditoDe = f => `Foto: ${f.autor}, ${f.licencia}, Wikimedia Commons${f.nota ? `. ${f.nota}` : ""}`;
   function galeria(v) {
     const fotos = v.foto?.url ? [v.foto, ...(Array.isArray(v.galeria) ? v.galeria.filter(f => f?.url) : [])] : [];
-    if (fotos.length < 2) return imagen(v);
+    if (fotos.length < 2) return fotoReal(v);
     const n = fotos.length, nombre = nombreVersion(v);
     return `<div class="galeria" data-n="${n}">
       <div class="imagen galeria-pista" tabindex="0" aria-label="Fotos de ${esc(nombre)}, desliza para ver más">${fotos.map((f, i) =>
@@ -323,10 +375,30 @@
   const menu = document.getElementById("menu");
   const navSup = document.getElementById("navSup");
   const LOGO = `<a class="logo" href="#/" aria-label="Guía de carros México, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><rect class="logo-fondo" width="32" height="32"/><path class="logo-trazo" d="M6 10.5h20M10 26l4.6-15.5M22 26l-4.6-15.5" fill="none" stroke-width="1.8" stroke-linecap="square"/><path class="logo-trazo" d="M16 25.5v-3.2M16 19.6v-2.4M16 15v-1.6" fill="none" stroke-width="1.5"/></svg><b>Guía de carros</b><span>México</span></a>`;
+  // 01 · Botón sol/luna. Tu elección se guarda en este celular; si nunca lo tocas, sigue el modo de tu celular.
+  const SOL = `<svg viewBox="0 0 24 24" aria-hidden="true" class="ic-sol"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>`;
+  const LUNA = `<svg viewBox="0 0 24 24" aria-hidden="true" class="ic-luna"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>`;
+  const botonTema = () => { const os = document.documentElement.dataset.theme === "dark";
+    return `<button type="button" class="boton-tema" data-accion="tema" aria-label="${os ? "Cambiar a modo claro" : "Cambiar a modo oscuro"}" aria-pressed="${os}"><span class="tema-iconos">${SOL}${LUNA}</span></button>`; };
+  function ponerTema(t, desde) {
+    const raiz = document.documentElement;
+    const aplica = () => { raiz.dataset.theme = t; document.querySelectorAll('meta[name="theme-color"]').forEach(m => m.content = t === "dark" ? "#0a0a0a" : "#ececea");
+      document.querySelectorAll(".boton-tema").forEach(b => { b.setAttribute("aria-pressed", t === "dark"); b.setAttribute("aria-label", t === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"); }); };
+    try { localStorage.setItem("tema", t); } catch (e) { }
+    if (!document.startViewTransition || sinMov() || !desde) return aplica();
+    // El color nuevo se abre en círculo desde el botón que tocaste.
+    const r = desde.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    raiz.style.setProperty("--tx", x + "px"); raiz.style.setProperty("--ty", y + "px");
+    raiz.style.setProperty("--tr", Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + "px");
+    raiz.classList.add("cambia-tema");
+    document.startViewTransition(aplica).finished.finally(() => raiz.classList.remove("cambia-tema"));
+  }
+  // Si no elegiste tema y cambias el modo del celular, la página lo sigue.
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => { let t = null; try { t = localStorage.getItem("tema"); } catch (_) { } if (!t) ponerTema(e.matches ? "dark" : "light"); try { if (!t) localStorage.removeItem("tema"); } catch (_) { } });
   function pintarBarra(titulo, atras) {
     barra.innerHTML = titulo
-      ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>`
-      : `${LOGO}<a class="barra-link" href="#/catalogo" aria-label="Buscar en el catálogo">${ICONOS.buscar}<span>Buscar</span></a>`;
+      ? `<button type="button" class="atras" data-atras="${esc(atras || "#/")}" aria-label="Regresar">${ICONOS.atras}</button><span class="titulo-barra">${esc(titulo)}</span>${botonTema()}`
+      : `${LOGO}<span class="barra-der"><a class="barra-link" href="#/catalogo" aria-label="Buscar en el catálogo">${ICONOS.buscar}<span>Buscar</span></a>${botonTema()}</span>`;
   }
   function pintarMenu(actual = menu.dataset.actual) {
     menu.dataset.actual = actual || "";
@@ -345,8 +417,54 @@
       seg.addEventListener("pointerleave", base); seg.addEventListener("focusin", e => mover(e.target.closest("a"))); seg.addEventListener("focusout", base);
       requestAnimationFrame(base); document.fonts?.ready.then(base);
     }
+    pintarPila();
     menu.innerHTML = `<ul>${items.map(([k, href, t, i, n]) => `<li><a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a></li>`).join("")}</ul>`;
   }
+
+  // 10 · Pila de Comparar: las miniaturas de lo que llevas se apilan en una pastilla flotante, con atajo a Comparar.
+  const PILA = document.createElement("a"); PILA.className = "pila-comparar"; PILA.href = "#/comparar"; PILA.hidden = true; document.body.append(PILA);
+  const RUTAS_PILA = new Set(["catalogo", "tipo", "ficha", "top", "guardados"]);
+  function pintarPila() {
+    const ruta = document.body.dataset.ruta, vs = SEL.map(porId).filter(Boolean);
+    PILA.hidden = !vs.length || !RUTAS_PILA.has(ruta);
+    if (PILA.hidden) return;
+    PILA.setAttribute("aria-label", `Comparar ${vs.length} ${vs.length === 1 ? "carro" : "carros"}`);
+    PILA.innerHTML = `<span class="pila-fotos" aria-hidden="true">${vs.map((v, i) => `<span class="pila-foto" style="--i:${i}">${v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="">` : `<b>${esc(v.marca[0])}</b>`}</span>`).join("")}</span><span class="pila-texto">Comparar <b>${vs.length}</b></span>${ICONOS.sig}`;
+  }
+  // El carro "vuela" de su tarjeta al botón Comparar, y la pila crece.
+  function volarAComparar(boton, id) {
+    if (sinMov()) return;
+    const v = porId(id), caja = boton.closest(".modelo-fila, .carro, .ficha-hero, .rival, .lugar-comparar, article, li");
+    const img = caja?.querySelector("img"), o = (img || boton).getBoundingClientRect();
+    const destino = (!PILA.hidden && PILA.querySelector(".pila-fotos")) || [...document.querySelectorAll('#menu a[href="#/comparar"], #navSup a[href="#/comparar"]')].find(a => a.offsetParent);
+    if (!destino) return;
+    const d = destino.getBoundingClientRect(), t = 56;
+    const f = document.createElement("span"); f.className = "vuela"; f.setAttribute("aria-hidden", "true");
+    f.innerHTML = v?.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="">` : "";
+    f.style.cssText = `left:${o.left + o.width / 2 - t / 2}px;top:${o.top + o.height / 2 - t / 2}px`;
+    document.body.append(f);
+    const dx = d.left + d.width / 2 - (o.left + o.width / 2), dy = d.top + d.height / 2 - (o.top + o.height / 2);
+    f.animate([{ transform: "translate(0,0) scale(1.15)", opacity: 0 }, { transform: "translate(0,0) scale(1)", opacity: 1, offset: .18 },
+      { transform: `translate(${dx * .55}px, ${dy * .55 - 60}px) scale(.8)`, offset: .6 }, { transform: `translate(${dx}px, ${dy}px) scale(.42)`, opacity: .9 }],
+      { duration: 620, easing: "cubic-bezier(.45, 0, .2, 1)" }).finished.then(() => { f.remove(); latido(PILA.hidden ? destino : PILA, "golpe"); });
+  }
+  // Ficha: al bajar, el nombre se queda atrás y el carro se adelanta. El precio va abajo, fuera de la escena: nada lo tapa.
+  let fichaT = 0;
+  const profundidadFicha = () => { fichaT = 0;
+    const f = app.querySelector(".f-escena"); if (!f || sinMov()) return;
+    f.style.setProperty("--s", Math.min(1, Math.max(0, scrollY / (f.offsetHeight || 1))).toFixed(3)); };
+  addEventListener("scroll", () => { if (!fichaT) fichaT = requestAnimationFrame(profundidadFicha); }, { passive: true });
+
+  // 08 · En el celular, el menú de abajo se esconde al bajar y regresa al subir (o al llegar al final).
+  let yAntes = scrollY, menuT = 0;
+  addEventListener("scroll", () => {
+    if (menuT) return;
+    menuT = requestAnimationFrame(() => { menuT = 0;
+      const y = scrollY, dy = y - yAntes, abajo = innerHeight + y >= document.documentElement.scrollHeight - 40;
+      if (Math.abs(dy) < 8 && !abajo) return;
+      const esconde = dy > 0 && y > 160 && !abajo;
+      menu.classList.toggle("escondido", esconde); PILA.classList.toggle("baja", esconde); yAntes = y; });
+  }, { passive: true });
 
   // ---------- Cuestionario ----------
   const visibles = () => PREGUNTAS.filter(q => !q.mostrarSi || q.mostrarSi(R));
@@ -394,6 +512,8 @@
       + (nm.length ? `<p class="nota"><b>Para preguntar en la agencia:</b> ${nm.map(d => esc(d.nombre.toLowerCase())).join(", ")}. No viene en las fichas de las marcas.</p>` : "")
       + (!ds.length ? `<p class="nota">No reconocimos nada de esto. Prueba con otras palabras o te lo recordamos en tu top para que lo preguntes en la agencia.</p>` : "");
   }
+  // La barra del cuestionario crece desde donde estaba en la pregunta anterior (02).
+  let PROGRESO_ANTES = 0;
   function pantallaPregunta(n) {
     const qs = visibles();
     n = Math.min(Math.max(1, n), qs.length);
@@ -466,7 +586,7 @@
     app.innerHTML = `<div class="contenedor pantalla preg-pantalla">
       <div class="seccion">
         <div class="paso-info"><span>Pregunta ${n} de ${qs.length}</span><a href="#/resumen">Ver respuestas</a></div>
-        <div class="progreso" aria-hidden="true"><i style="width:${(n / qs.length) * 100}%"></i></div>
+        <div class="progreso" aria-hidden="true"><i style="--de:${PROGRESO_ANTES};--a:${n / qs.length}"></i></div>
       </div>
       <fieldset class="pregunta">
         <legend>${esc(q.titulo)}</legend>
@@ -489,6 +609,7 @@
     // barras y cajas de texto, con "input" para que se actualicen mientras escribes.
     const esMarca = t => t.type === "checkbox" || t.type === "radio";
     const caja = app.querySelector(".pregunta");
+    PROGRESO_ANTES = n / qs.length;
     caja.addEventListener("change", e => { if (esMarca(e.target)) alContestar(e); });
     caja.addEventListener("input", e => { if (!esMarca(e.target)) alContestar(e); });
     function alContestar(e) {
@@ -523,7 +644,7 @@
         if (q.ordenada) app.querySelectorAll(".opcion").forEach(l => { const i = lista.indexOf(l.querySelector("input").value); l.dataset.marca = i >= 0 ? i + 1 : "✓"; });
       }
       guardarR();
-      $("#conteo").innerHTML = conteo();
+      $("#conteo").innerHTML = conteo(); latido($("#conteo b"));
       if (CON_CONTEO.has(q.id)) opciones(q).forEach(([v], i) => { const e = $("#cm-" + i); if (e) e.textContent = textoModelos(modelosSi(q, v)); });
       const ok = Array.isArray(R[q.id]) ? R[q.id].length : q.tipo === "pago" || !!String(R[q.id] || "").trim();
       if (!ultima) $("#siguiente").textContent = ok ? "Siguiente" : "Saltar";
@@ -564,7 +685,7 @@
       <div class="encabezado"><h1>Tus respuestas</h1><p>Toca una para cambiarla.</p></div>
       <div class="tarjeta resumen-respuestas">${qs.map((q, i) => `<a href="#/preguntas/${i + 1}">${esc(q.titulo)}<span>${esc(textoRespuesta(q))}</span>${ICONOS.sig}</a>`).join("")}</div>
       <p class="conteo">${conteo()}</p>
-      <div class="fila-botones"><a class="boton principal" href="#/top">Ver mi top</a><button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Empezar de nuevo</button></div>
+      <div class="fila-botones"><a class="boton principal" href="#/top">Ver mi top</a><button type="button" class="boton reiniciar mantener" data-accion="borrar" data-mantener="Mantén presionado para borrar tus respuestas"><span class="mantener-relleno" aria-hidden="true"></span>${ICONOS.reiniciar}Empezar de nuevo</button></div>
     </div>`;
   }
 
@@ -584,52 +705,51 @@
       const vs = VENTA.filter(v => v.marca === m);
       return { m, modelos: new Set(vs.map(v => v.modelo_id)).size, desde: precioDesde(vs) };
     });
-    // Foto de portada: la primera de esta lista que tenga foto.
-    // Fotos de portada: se turnan cada pocos segundos. Se escogieron por tener el fondo más limpio.
-    const PORTADAS = ["img/fotos/chevrolet-corvette-stingray.jpg", "img/fotos/volvo-ex30-2026.jpg", "img/fotos/byd-sealion-7.jpg", "img/fotos/audi-s5-sedan-2027.jpg", "img/fotos/bmw-m2-2027.jpg"];
-    const portadas = PORTADAS.map(u => VENTA.find(v => v.foto?.url === u)).filter(Boolean);
-    if (!portadas.length) { const x = VS.find(v => v.foto?.url); if (x) portadas.push(x); }
-    const portada = portadas[0];
-    const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
+    // Portada: cinco carros que se turnan, cada uno con su color. "der" = la trompa apunta a la derecha, para que entre manejando hacia allá.
+    const PORTADAS = [["mazda-mx5-2027", ""], ["bmw-m2-2027", ""], ["chevrolet-corvette-stingray", "der"], ["toyota-gr-corolla-2026", ""], ["chevrolet-spark-euv", ""]];
+    const portadas = PORTADAS.map(([n, lado]) => { const v = VENTA.find(x => x.foto?.url?.split("/").pop().startsWith(n + ".") && recorteDe(x)); return v && { v, lado, src: recorteDe(v).src }; }).filter(Boolean);
+    if (!portadas.length) { const x = VENTA.find(recorteDe) || VENTA[0]; portadas.push({ v: x, lado: "", src: recorteDe(x)?.src || x.foto?.url || "" }); }
+    const TIPOS_PORTADA = {};
+    const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url?.includes("/" + TIPOS_PORTADA[t] + ".")) || VENTA.find(v => valor(v.carroceria) === t && recorteDe(v)) || VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
     const mesCorto = new Date(DATOS.actualizado + "T12:00:00").toLocaleDateString("es-MX", { day: "numeric", month: "short", year: "numeric" }).replace(".", "");
     const desdeDe = x => precioDesde(VENTA.filter(v => v.modelo_id === x.modelo_id));
     const placa = x => `<span><small>${esc(x.marca)}</small><b>${esc(x.modelo)}${typeof x.anio_modelo === "number" ? " " + x.anio_modelo : ""}</b></span>${desdeDe(x) ? `<span class="h-placa-precio"><small>desde</small>${pesos(desdeDe(x))}</span>` : ""}<span class="disco">${ICONOS.diag}</span>`;
-    const creditoP = x => `Foto: ${esc(x.foto.autor)}, ${esc(x.foto.licencia)}, Wikimedia Commons`;
+    const escenaDe = (x, i) => teatro(x.v, x.v.modelo);
     const n2 = n => String(n).padStart(2, "0");
     // La frase del manifiesto: cada palabra se llena de gris a blanco al bajar.
     const frase = "No vendemos carros ni cobramos a las marcas. Juntamos lo que cada una publica en México, el precio, el motor, la seguridad y el equipo, para que escojas con datos y no con opiniones.";
     app.innerHTML = `<div class="inicio">
-      <section class="h-hero">
-        <div class="h-izq">
-          <p class="h-ojo"><i aria-hidden="true"></i>Carros nuevos en México</p>
-          <h1 class="h-titulo"><span class="h-linea"><span>Tu próximo</span></span><span class="h-linea"><span>carro<sup>(${MODELOS_VENTA})</sup></span></span></h1>
+      <section class="h-hero escena" aria-roledescription="carrusel">
+        <div class="e-tela" aria-hidden="true"></div>
+        <canvas class="h-cielo" aria-hidden="true"></canvas>
+        <div class="e-pista">${escenaDe(portadas[0], 0)}</div>
+        <div class="e-abajo">
+          <div class="h-izq">
+            <p class="h-ojo"><i aria-hidden="true"></i>Carros nuevos en México</p>
+            <h1 class="h-titulo"><span class="h-linea"><span>Tu próximo</span></span> <span class="h-linea"><span>carro<sup>(${MODELOS_VENTA})</sup></span></span></h1>
+          </div>
           <div class="h-sobre">
-            <p class="h-etq">(Cómo funciona)</p>
             <p class="h-texto">Contestas ${qs.length} preguntas y ordenamos los ${MODELOS_VENTA} modelos que se venden en México. El precio y la ficha técnica salen de la página oficial de cada marca.</p>
             <div class="h-botones">
               <a class="pildora negra" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir con las preguntas" : "Empezar las preguntas"}<span class="disco">${ICONOS.diag}</span></a>
               <a class="pildora clara" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver el catálogo"}</a>
             </div>
-            <form class="buscador h-buscar" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="Busca una marca o un modelo" autocomplete="off"></form>
-            <div class="marcas-inicio" id="marcasInicio" hidden aria-label="Todas las marcas">${marcas.map(({ m }) => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div>
-            ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
+            ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto mantener" data-accion="borrar" data-mantener="Mantén presionado para empezar de nuevo"><span class="mantener-relleno" aria-hidden="true"></span>Empezar de nuevo</button></p>` : ""}
+          </div>
+          <div class="e-carro">
+            <a class="h-placa" href="#/ficha/${esc(portadas[0].v.modelo_id)}" aria-live="polite">${placa(portadas[0].v)}</a>
+            ${portadas.length > 1 ? `<div class="e-llaves" role="group" aria-label="Cambiar de carro">${portadas.map((x, i) => `<button type="button" data-i="${i}" aria-pressed="${!i}" aria-label="${esc(x.v.marca + " " + x.v.modelo)}" style="${pinta(x.v)}"><img src="${esc(recorteDe(x.v)?.mini || "")}" alt=""><i aria-hidden="true"></i></button>`).join("")}</div>` : ""}
+            <p class="h-credito">${esc(creditoCorto(portadas[0].v))}</p>
           </div>
         </div>
-        <span class="h-haz" aria-hidden="true"></span>
-        ${portada ? `<figure class="h-foto">
-          ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
-          <span class="h-faro" aria-hidden="true"></span>
-          <span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
-          <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p>
-          <a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}" aria-live="polite">${placa(portada)}</a>
-          ${portadas.length > 1 ? `<span class="h-puntos" aria-hidden="true">${portadas.map((_, i) => `<i${i ? "" : ' class="activa"'}></i>`).join("")}</span>` : ""}
-          <figcaption class="h-credito">${creditoP(portada)}</figcaption>
-        </figure>` : ""}
-        <div class="h-datos">
-          <a class="h-dato oscuro" href="#/catalogo"><b>${MODELOS_VENTA}</b><span>modelos a la venta</span><span class="h-dato-barra">Ver catálogo<span class="disco chico">${ICONOS.diag}</span></span></a>
-          <div class="h-dato"><b>${VENTA.length}</b><span>versiones con precio y ficha</span></div>
-          <div class="h-dato"><b>${marcas.length}</b><span>marcas, de ${esc(marcas[0]?.m || "")} a ${esc(marcas[marcas.length - 1]?.m || "")}</span></div>
-        </div>
+      </section>
+      <section class="h-datos">
+        <a class="h-dato" href="#/catalogo"><b>${MODELOS_VENTA}</b><span>modelos a la venta</span><span class="h-dato-barra">Ver catálogo<span class="disco chico">${ICONOS.diag}</span></span></a>
+        <div class="h-dato"><b>${VENTA.length}</b><span>versiones con precio y ficha</span></div>
+        <div class="h-dato"><b>${marcas.length}</b><span>marcas, de ${esc(marcas[0]?.m || "")} a ${esc(marcas[marcas.length - 1]?.m || "")}</span></div>
+        <div class="h-dato h-dato-buscar"><b>${esc(mesCorto)}</b><span>Precios revisados</span>
+          <form class="buscador h-buscar" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="Busca una marca o un modelo" autocomplete="off"></form>
+          <div class="marcas-inicio" id="marcasInicio" hidden aria-label="Todas las marcas">${marcas.map(({ m }) => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div></div>
       </section>
 
       <div class="h-barra"><span>${DATOS.n_fuentes} <i>documentos oficiales</i></span><a href="#manifiesto" data-ir="manifiesto">Baja para ver<span class="disco chico">${ICONOS.abajo}</span></a><span><i>Cero</i> opiniones</span></div>
@@ -650,7 +770,7 @@
       <section class="h-seccion">
         <div class="h-cab"><p class="h-etq">[ 01 ] Por tipo</p><h2>Empieza por la carrocería</h2><a class="pildora clara chica" href="#/catalogo">Ver los ${MODELOS_VENTA}<span class="disco chico">${ICONOS.diag}</span></a></div>
         <ul class="h-tipos">${tipos.map(([t], i) => { const f = fotoDe(t), vs = VENTA.filter(v => valor(v.carroceria) === t), n = new Set(vs.map(v => v.modelo_id)).size, d = precioDesde(vs);
-          return `<li><a href="#/tipo/${encodeURIComponent(t)}"><span class="h-tipo-foto">${f ? `<img src="${esc(chica(f.foto.url))}" alt="" loading="lazy" decoding="async">` : dibujo({ carroceria: { valor: t } })}</span>
+          const [te, ti] = TONOS[["rosa", "azul", "rojo", "ambar", "verde", "naranja", "violeta"][i % 7]], piel = `--e:${te};--ti:${ti}`; return `<li><a style="${piel}" href="#/tipo/${encodeURIComponent(t)}"><span class="h-tipo-foto">${f ? miniatura(f).replace(pinta(f), piel) : dibujo({ carroceria: { valor: t } })}</span>
             <span class="h-tipo-n">${n2(i + 1)} / ${n2(tipos.length)}</span><b>${esc(t)}</b><small>${n} ${n === 1 ? "modelo" : "modelos"}${d ? " · desde " + pesos(d) : ""}</small><span class="disco">${ICONOS.diag}</span></a></li>`; }).join("")}</ul>
       </section>
 
@@ -668,48 +788,150 @@
           <a class="h-herr-card" href="#/guardados"><span class="ico">${ICONOS.guardar}</span><b>Guardados${FAV.length ? ` <sup>${FAV.length}</sup>` : ""}</b><p>Los carros que marcaste con el corazón, para verlos después sin buscarlos otra vez.</p><span class="disco">${ICONOS.diag}</span></a>
         </div>
       </section>
-      ${hay ? `<div class="h-seccion"><button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button></div>` : ""}
+      ${hay ? `<div class="h-seccion"><button type="button" class="boton reiniciar mantener" data-accion="borrar" data-mantener="Mantén presionado para borrar tus respuestas"><span class="mantener-relleno" aria-hidden="true"></span>${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button></div>` : ""}
     </div>`;
-    activarInicio();
+    activarInicio(portadas, placa, escenaDe);
   }
 
   // Inicio: el título sube al cargar y la frase se llena al bajar.
   let quitarInicio = null;
-  function activarInicio() {
+  // ---------- Fondo de la portada: un horizonte de luz, como los faros de un carro de noche ----------
+  // WebGL sin librerías. La luz se acerca a donde pones el mouse o el dedo; al tocar, sale una onda por el arco;
+  // al bajar, el horizonte se hunde. Duerme si no se ve; con "reducir movimiento" queda un cuadro quieto.
+  // Si el celular no tiene WebGL, queda el degradado de CSS.
+  const CIELO_BASE = `precision highp float;
+uniform vec2 r, m; uniform float t, e, s, mi; uniform vec3 P, a, b, c, d; uniform vec4 F;
+float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p;k*=.5;}return v;}
+`;
+  // Fondo de la portada. a = fondo, b = tinta, c = rojo de la marca, d = luz.
+  const FONDOS = {
+    // Túnel de viento: líneas de aire que se abren alrededor de tu dedo, como en una prueba aerodinámica.
+    viento: { oscuro: false, fs: `void main(){
+  vec2 u=(gl_FragCoord.xy-.5*r)/r.y; vec2 q=u-m; float rr=dot(q,q);
+  float R2=.010*mi;
+  float psi=u.y-R2*q.y/max(rr,R2*.9);
+  vec2 qb=u-vec2((F.x+F.z)*.5,(F.y+F.w)*.5); vec2 hb=vec2((F.z-F.x)*.5,(F.w-F.y)*.5)+.02;
+  vec2 k2=qb/hb; float cuerpo=1./(1.+pow(dot(k2,k2),2.)); psi-=qb.y*cuerpo*.55*step(.01,hb.x);
+  psi+=(f(vec2(u.x*1.1-t*.045,u.y*1.4+t*.012))-.5)*.10;
+  float pt=max(0.,t-P.z); psi+=.006*sin((length(u-P.xy)-pt*.7)*60.)*exp(-pow(length(u-P.xy)-pt*.7,2.)*60.)*exp(-pt*1.5)*step(0.,P.z);
+  float N=34., kk=floor(psi*N+.5), L=1.-smoothstep(.0,.055,abs(fract(psi*N+.5)-.5));
+  L*=smoothstep(R2*.75,R2*1.15,rr)+(1.-mi);
+  float dash=.6+.4*smoothstep(.15,.6,fract(u.x*.7-t*(.05+.03*h(vec2(kk,1.)))+h(vec2(kk,2.))));
+  float acc=step(.94,h(vec2(kk,3.)));
+  float A=L*(.13+.3*acc)*dash*e; gl_FragColor=vec4(b*A,A);}` },
+  };
+  const FONDO = "viento";
+  function cieloPortada(cv, quieto) {
+    if (!cv) return () => {};
+    const gl = cv.getContext("webgl", { alpha: true, antialias: false, powerPreference: "low-power" });
+    if (!gl) { cv.hidden = true; return () => {}; }
+    const sh = (tipo, src) => { const x = gl.createShader(tipo); gl.shaderSource(x, src); gl.compileShader(x); return x; };
+    const pr = gl.createProgram();
+    gl.attachShader(pr, sh(gl.VERTEX_SHADER, "attribute vec2 v;void main(){gl_Position=vec4(v,0.,1.);}"));
+    gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, CIELO_BASE + FONDOS[FONDO].fs)); gl.linkProgram(pr);
+    if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.hidden = true; return () => {}; }
+    gl.useProgram(pr);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    const lugar = gl.getAttribLocation(pr, "v"); gl.enableVertexAttribArray(lugar); gl.vertexAttribPointer(lugar, 2, gl.FLOAT, false, 0, 0);
+    const U = {}; ["r", "t", "e", "s", "F", "mi", "m", "P", "a", "b", "c", "d"].forEach(k => U[k] = gl.getUniformLocation(pr, k));
+    // Las líneas de aire van con la tinta de la escena (clara u oscura), encima del color del carro.
+    const sec = cv.parentElement;
+    const ponColores = () => { const o = getComputedStyle(sec).getPropertyValue("--ti").trim() !== "#fff"; gl.uniform3f(U.b, ...(o ? [.08, .05, .03] : [1, 1, 1])); };
+    ponColores(); const mo = new MutationObserver(() => { ponColores(); talla(); pinta(); }); mo.observe(sec, { attributes: true, attributeFilter: ["data-tono"] });
+    gl.uniform3f(U.P, 0, 0, -1);
+    let raf = 0, ve = true, t = 8, antes = 0, esc = Math.min(devicePixelRatio || 1, 1.25), lentos = 0, ini = performance.now();
+    let mx = 0, my = 0, tx = 0, ty = .2, mi = 0, tmi = 0;
+    const talla = () => { cv.width = Math.max(1, cv.clientWidth * esc); cv.height = Math.max(1, cv.clientHeight * esc); gl.viewport(0, 0, cv.width, cv.height); gl.uniform2f(U.r, cv.width, cv.height);
+      // Dónde está la foto (en las mismas unidades del dibujo), para que el fondo la rodee y no se meta con el texto.
+      const foto = sec.querySelector(".t-pieza"), q = cv.getBoundingClientRect(), H = q.height || 1;
+      if (foto) { const f = foto.getBoundingClientRect(), X = x => (x - q.left - q.width / 2) / H, Y = y => (q.top + q.height / 2 - y) / H;
+        gl.uniform4f(U.F, X(f.left), Y(f.bottom), X(f.right), Y(f.top)); } else gl.uniform4f(U.F, 0, 0, 0, 0); };
+    const aU = (x, y) => { const q = cv.getBoundingClientRect(); return [(x - q.left - q.width / 2) / q.height, (q.top + q.height / 2 - y) / q.height]; };
+    const pinta = () => {
+      const intro = quieto ? 1 : Math.min(1, (performance.now() - ini) / 1600), e = 1 - Math.pow(1 - intro, 3);
+      mx += (tx - mx) * .08; my += (ty - my) * .08; mi += (tmi - mi) * .06;
+      const alto = sec.offsetHeight || 1, s = quieto ? 0 : Math.min(1, Math.max(0, -sec.getBoundingClientRect().top / alto));
+      gl.clear(gl.COLOR_BUFFER_BIT); gl.uniform1f(U.t, t); gl.uniform1f(U.e, e); gl.uniform1f(U.s, s); gl.uniform1f(U.mi, mi); gl.uniform2f(U.m, mx, my);
+      gl.drawArrays(gl.TRIANGLES, 0, 3); };
+    const bucle = ya => { raf = 0; if (!ve || document.hidden || quieto) return;
+      const ms = antes ? ya - antes : 16; antes = ya; t += Math.min(ms, 50) / 1000;
+      if (ms > 24 && ms < 250 && ++lentos > 40 && esc > .5) { esc *= .75; lentos = 0; talla(); }
+      pinta(); raf = requestAnimationFrame(bucle); };
+    const anda = () => { if (!raf && !quieto) { antes = 0; raf = requestAnimationFrame(bucle); } };
+    const ro = new ResizeObserver(() => { talla(); pinta(); anda(); }); ro.observe(cv); ro.observe(sec);
+    const io = new IntersectionObserver(([x]) => { ve = x.isIntersecting; if (ve) anda(); }); io.observe(cv);
+    // La luz sigue al mouse o al dedo en toda la portada; al tocar, sale una onda.
+    const mueve = ev => { [tx, ty] = aU(ev.clientX, ev.clientY); tmi = 1; };
+    const sale = () => { tmi = 0; };
+    const toca = ev => { const [x, y] = aU(ev.clientX, ev.clientY); tx = x; ty = y; tmi = 1; gl.uniform3f(U.P, x, y, t); };
+    if (!quieto) { sec.addEventListener("pointermove", mueve, { passive: true }); sec.addEventListener("pointerleave", sale); sec.addEventListener("pointerdown", toca, { passive: true });
+      sec.addEventListener("pointerup", ev => { if (ev.pointerType !== "mouse") setTimeout(sale, 900); }); }
+    const vis = () => anda(); document.addEventListener("visibilitychange", vis);
+    cv.addEventListener("webglcontextlost", () => { ve = false; cv.hidden = true; });
+    talla(); pinta(); anda();
+    return () => { cancelAnimationFrame(raf); raf = 0; ve = false; ro.disconnect(); mo.disconnect(); io.disconnect(); document.removeEventListener("visibilitychange", vis); gl.getExtension("WEBGL_lose_context")?.loseContext(); };
+  }
+  function activarInicio(portadas, placa, escenaDe) {
     quitarInicio?.();
     const frase = app.querySelector(".h-frase"); if (!frase) return;
     const palabras = [...frase.children];
     const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    // Portada por capas: --s va de 0 a 1 mientras la portada sale de la pantalla; el CSS mueve cada capa distinto.
-    const hero = app.querySelector(".h-hero");
     const pintar = () => {
       if (!document.contains(frase)) { quitarInicio?.(); return; }
-      if (!quieto) {
-        const s = Math.min(1, Math.max(0, scrollY / hero.offsetHeight));
-        hero.style.setProperty("--s", s.toFixed(3));
-        hero.classList.toggle("fuera", s === 1);
-      }
       const r = frase.getBoundingClientRect(), vh = innerHeight;
       const p = quieto ? 1 : Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
       const hasta = p * (palabras.length + 3);
       palabras.forEach((w, i) => w.style.setProperty("--f", Math.min(1, Math.max(0, (hasta - i) / 3)).toFixed(2)));
     };
     let pedido = 0;
-    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; pintar(); }); };
+    // Al bajar, la palabra se queda atrás y el carro se adelanta: dos capas a distinta velocidad.
+    const sec = app.querySelector(".h-hero"), pista = sec.querySelector(".e-pista"), tela = sec.querySelector(".e-tela");
+    const capas = () => { if (!quieto) pista.style.setProperty("--s", Math.min(1, Math.max(0, scrollY / (sec.offsetHeight || 1))).toFixed(3)); };
+    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; pintar(); capas(); }); };
     addEventListener("scroll", alBajar, { passive: true }); addEventListener("resize", alBajar);
-    // Portada: cambia de foto cada 6 s (no si la persona pidió menos movimiento o la pestaña no se ve).
-    const fotos = [...app.querySelectorAll(".h-img")], puntos = [...app.querySelectorAll(".h-puntos i")];
-    let turno = 0, reloj = 0;
-    if (fotos.length > 1 && !quieto) reloj = setInterval(() => {
-      if (document.hidden || !document.contains(frase)) return;
-      fotos[turno].classList.remove("activa"); puntos[turno]?.classList.remove("activa");
-      turno = (turno + 1) % fotos.length; const f = fotos[turno];
-      f.classList.add("activa"); puntos[turno]?.classList.add("activa");
-      const pl = app.querySelector(".h-placa"); pl.innerHTML = f.dataset.placa; pl.href = f.dataset.href;
-      pl.firstElementChild?.animate?.([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 500, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
-      app.querySelector(".h-credito").textContent = f.dataset.credito;
-    }, 6000);
-    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); quitarInicio = null; };
+    // Portada: cambia de carro cada 7 s hasta que tú escoges uno. El color nuevo barre la pantalla,
+    // el carro que estaba se va manejando y el nuevo llega hacia donde apunta su trompa.
+    const llaves = [...sec.querySelectorAll(".e-llaves button")];
+    const tonoEscena = ponerEscena(tonoDe(portadas[0].v), sec);
+    const vestir = v => { const [e, ti] = tonoDe(v); sec.style.setProperty("--e", e); sec.style.setProperty("--ti", ti); sec.dataset.tono = e; };
+    vestir(portadas[0].v);
+    let turno = 0, reloj = 0, ocupado = false;
+    const parar = () => { clearInterval(reloj); reloj = 0; sec.classList.add("manual"); };
+    const listo = src => { const i = new Image(); i.src = src; return i.decode ? i.decode().catch(() => { }) : Promise.resolve(); };
+    async function ir(n) {
+      n = (n + portadas.length) % portadas.length; if (n === turno || ocupado) return; ocupado = true;
+      const x = portadas[n]; await listo(x.src); if (!document.contains(sec)) return;
+      const viejo = pista.firstElementChild, sale = portadas[turno].lado === "der" ? 1 : -1, entra = x.lado === "der" ? -1 : 1;
+      turno = n; llaves.forEach((b, i) => b.setAttribute("aria-pressed", i === n));
+      pista.insertAdjacentHTML("beforeend", escenaDe(x, n)); const nuevo = pista.lastElementChild;
+      const cambia = () => { vestir(x.v); tonoEscena?.(tonoDe(x.v)); const pl = sec.querySelector(".h-placa"); pl.innerHTML = placa(x.v); pl.href = `#/ficha/${x.v.modelo_id}`; sec.querySelector(".h-credito").textContent = creditoCorto(x.v); };
+      if (quieto) { viejo.remove(); cambia(); ocupado = false; return; }
+      const curva = "cubic-bezier(.77, 0, .175, 1)", llega = "cubic-bezier(.16, 1, .3, 1)";
+      tela.style.background = tonoDe(x.v)[0];
+      const barrido = tela.animate([{ clipPath: entra > 0 ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)" }, { clipPath: "inset(0 0 0 0)" }], { duration: 760, easing: curva, fill: "both" });
+      viejo.querySelector(".t-pieza").animate([{ transform: "none" }, { transform: `translateX(${sale * 90}vw)` }], { duration: 620, easing: "cubic-bezier(.6, 0, .8, .3)", fill: "both" });
+      viejo.querySelector(".t-palabra").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 320, fill: "both" });
+      nuevo.querySelector(".t-pieza").animate([{ transform: `translateX(${entra * 95}vw)` }, { transform: "none" }], { duration: 1150, delay: 300, easing: llega, fill: "backwards" });
+      nuevo.querySelectorAll(".t-ren > span").forEach((el, i) => el.animate([{ transform: "translateY(110%)" }, { transform: "none" }], { duration: 850, delay: 420 + i * 70, easing: llega, fill: "backwards" }));
+      setTimeout(cambia, 400);
+      await barrido.finished.catch(() => { }); barrido.cancel(); tela.style.background = "";
+      setTimeout(() => { viejo.remove(); ocupado = false; }, 350);
+    }
+    if (portadas.length > 1) {
+      if (!quieto) reloj = setInterval(() => { if (!document.hidden && document.contains(sec) && scrollY < sec.offsetHeight * .6) ir(turno + 1); }, 7000); else sec.classList.add("manual");
+      llaves.forEach((b, i) => b.addEventListener("click", () => { parar(); ir(i); }));
+      let x0 = null, y0 = 0;
+      pista.addEventListener("pointerdown", e => { x0 = e.clientX; y0 = e.clientY; });
+      addEventListener("pointerup", suelta); addEventListener("pointercancel", nada);
+      function suelta(e) { if (x0 == null) return; const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.4) { parar(); ir(turno + (dx < 0 ? 1 : -1)); } }
+      function nada() { x0 = null; }
+      sec.quitar = () => { removeEventListener("pointerup", suelta); removeEventListener("pointercancel", nada); };
+    }
+    if (!quieto && matchMedia("(hover: hover) and (pointer: fine)").matches) sec.addEventListener("pointermove", e => { pista.style.setProperty("--mx", (e.clientX / innerWidth * 2 - 1).toFixed(3)); }, { passive: true });
+    const apagarCielo = cieloPortada(app.querySelector(".h-cielo"), quieto);
+    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); sec.quitar?.(); apagarCielo(); quitarInicio = null; };
     pintar();
     app.querySelector("[data-ir]")?.addEventListener("click", e => { e.preventDefault(); $("#manifiesto").scrollIntoView({ behavior: quieto ? "auto" : "smooth" }); });
     requestAnimationFrame(() => app.querySelector(".inicio")?.classList.add("entra"));
@@ -769,7 +991,7 @@
     const chips = [valor(v.carroceria), valor(v.transmision), valor(v.traccion) && "Tracción " + minus(valor(v.traccion)), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && num(v.rendimiento_combinado_kml) + " km/l", num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
     const ficha = `#/ficha/${esc(v.modelo_id)}/${esc(v.id)}`;
     return `<li class="tarjeta carro${grande ? " ganador" : ""}">
-      ${imagen(v, `${lugar ? `<span class="lugar">${lugar}</span>` : ""}`)}
+      ${grande ? imagen(v, "", String(lugar)) : imagen(v, lugar ? `<span class="lugar">${lugar}</span>` : "")}
       <div class="cuerpo">
         ${grande ? '<p class="sobretitulo">El que mejor cumple con lo que pediste</p>' : ""}
         ${x.faltanImportantes?.length ? `<p class="aviso faltan-datos"><b>Faltan datos importantes:</b> la marca no publica ${esc([...new Set(x.faltanImportantes)].join(", "))}, que pusiste entre tus prioridades. Por eso baja un poco en el orden. Pregúntalo en la agencia.</p>` : ""}
@@ -826,51 +1048,50 @@
         <dl class="datos">${no.map(({ v, razones }) => `<div><dt><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a></dt><dd>${esc(razones.join(" "))}</dd></div>`).join("")}</dl></details>` : ""}
     </div>`;
     $("#orden")?.addEventListener("change", e => { guardar("orden-top", e.target.value); pantallaTop(); });
-  }
-
-  // Presentación del ganador: escena a pantalla completa (los tiempos están en el CSS) que termina en su tarjeta.
-  // Sale al llegar del cuestionario, o la primera vez que ves a ese ganador. Un toque o una tecla la salta.
-  async function estrenarGanador(delCuestionario) {
-    const carro = app.querySelector(".carro.ganador"), caja = carro?.querySelector(".imagen");
-    if (!caja) return;
-    const nombre = carro.querySelector("h3").textContent.trim();
-    const contesto = Object.entries(R).some(([k, x]) => k !== "pago" && (Array.isArray(x) ? x.length : x));
-    if (!delCuestionario && (!contesto || leer("ganador-visto", "") === nombre)) return;
-    guardar("ganador-visto", nombre);
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const escena = document.createElement("div");
-    escena.className = "g-escena"; escena.setAttribute("aria-hidden", "true");
-    escena.innerHTML = '<div class="g-fondo"></div>';
-    document.body.append(escena);
-    let fin = false;
-    const quitar = () => { fin = true; escena.remove(); removeEventListener("keydown", quitar); removeEventListener("hashchange", quitar); };
-    escena.addEventListener("click", quitar); addEventListener("keydown", quitar); addEventListener("hashchange", quitar);
-    const pieza = caja.firstElementChild.cloneNode(true);
-    const marco = document.createElement("div"); marco.className = "g-marco";
-    marco.append(pieza); marco.insertAdjacentHTML("beforeend", '<i class="g-velo"></i>');
-    const credito = caja.querySelector(".credito"); if (credito) marco.append(credito.cloneNode(true));
-    // Espera a que cargue la foto para no revelar un hueco, pero nunca más de 1.2 s.
-    if (pieza.tagName === "IMG") {
-      pieza.loading = "eager";
-      await Promise.race([pieza.decode().catch(() => {}), new Promise(ok => setTimeout(ok, 1200))]);
+    // La entrada del ganador: la animación principal de la guía. Sale una vez por cada juego de respuestas
+    // (si cambias lo que contestaste, vuelve a salir); al reordenar o regresar a la pantalla, no.
+    const g = app.querySelector(".carro.ganador");
+    if (g && !sinMov()) {
+      const firma = JSON.stringify(R) + "|" + (primero?.v.id || "");
+      let antes = ""; try { antes = sessionStorage.getItem("estreno-top") || ""; } catch (e) { }
+      if (antes !== firma) {
+        try { sessionStorage.setItem("estreno-top", firma); } catch (e) { }
+        estrenarGanador(g, primero.v);
+      }
     }
-    if (fin) return;
-    const texto = document.createElement("div"); texto.className = "g-texto";
-    texto.innerHTML = `<small>${esc(carro.querySelector(".sobretitulo").textContent)}</small><b>${esc(nombre)}</b><span>${esc(carro.querySelector(".precio").textContent.trim())}</span>`;
-    const pila = document.createElement("div"); pila.className = "g-pila";
-    pila.innerHTML = '<span class="g-uno">1</span>'; pila.append(marco);
-    escena.append(pila, texto);
-    setTimeout(() => {
-      if (fin) return;
-      const a = marco.getBoundingClientRect(), b = caja.getBoundingClientRect(), op = { duration: 650, easing: "cubic-bezier(0.65, 0, 0.2, 1)", fill: "forwards" };
-      for (const x of [escena.querySelector(".g-fondo"), escena.querySelector(".g-uno"), texto]) x.animate({ opacity: 0 }, { ...op, duration: x.className === "g-fondo" ? 650 : 200 });
-      marco.animate({ transform: `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${b.width / a.width})` }, op)
-        .finished.then(() => escena.animate({ opacity: 0 }, { duration: 200, fill: "forwards" }).finished).then(quitar, quitar);
-    }, 2700);
   }
 
   // ---------- Catálogo ----------
-  function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
+// La presentación: su color inunda la pantalla, el carro llega frente al 1 gigante y luego se acomoda en su tarjeta.
+  // Un toque, una tecla o cambiar de pantalla la salta.
+  function estrenarGanador(g, v) {
+    const caja = g.querySelector(".imagen"), llega = "cubic-bezier(.16, 1, .3, 1)", mete = "cubic-bezier(.77, 0, .175, 1)";
+    const el = document.createElement("div"); el.className = "g-escena"; el.style.cssText = pinta(v);
+    el.innerHTML = `<div class="g-fondo"></div><div class="g-cuerpo">${teatro(v, "1")}<div class="g-texto"><p>El que mejor cumple con lo que pediste</p><b>${esc(nombreVersion(v))}</b><span>${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</span></div></div><p class="g-credito">${esc(creditoCorto(v))}</p>`;
+    el.setAttribute("aria-hidden", "true"); document.body.append(el);
+    const q = x => el.querySelector(x), carro = q(".t-carro"), img = carro.tagName === "IMG" ? carro : null;
+    let fin = false, reloj = 0;
+    const quitar = () => { fin = true; clearTimeout(reloj); el.remove(); ["keydown", "hashchange"].forEach(t => removeEventListener(t, salir)); };
+    const salir = async () => {
+      if (fin) return; fin = true; clearTimeout(reloj); if (!document.contains(g)) return quitar();
+      const a = carro.getBoundingClientRect(), b = caja.querySelector(".t-carro").getBoundingClientRect(), c = caja.getBoundingClientRect(), op = { duration: 780, easing: mete, fill: "both" };
+      el.querySelectorAll(".t-palabra, .g-texto, .g-credito").forEach(x => x.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, fill: "both" }));
+      q(".g-fondo").animate([{ clipPath: "inset(0 0 0 0)" }, { clipPath: `inset(${Math.max(0, c.top)}px ${Math.max(0, innerWidth - c.right)}px ${Math.max(0, innerHeight - c.bottom)}px ${Math.max(0, c.left)}px round 14px)` }], op);
+      await q(".t-pieza").animate([{ transform: "none", transformOrigin: "0 0" }, { transform: `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${b.width / a.width})`, transformOrigin: "0 0" }], op).finished.catch(() => { });
+      await el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, fill: "both" }).finished.catch(() => { }); quitar();
+    };
+    el.addEventListener("click", salir); addEventListener("keydown", salir); addEventListener("hashchange", salir);
+    const empieza = () => {
+      if (!document.contains(el)) return;
+      q(".g-fondo").animate([{ clipPath: "circle(0% at 50% 100%)" }, { clipPath: "circle(150% at 50% 100%)" }], { duration: 800, easing: mete, fill: "backwards" });
+      q(".t-ren > span").animate([{ transform: "translateY(110%)" }, { transform: "none" }], { duration: 900, delay: 380, easing: llega, fill: "backwards" });
+      q(".t-pieza").animate([{ transform: "translateX(100vw)" }, { transform: "none" }], { duration: 1250, delay: 620, easing: llega, fill: "backwards" });
+      [...q(".g-texto").children, q(".g-credito")].forEach((x, i) => x.animate([{ opacity: 0, transform: "translateY(18px)" }, { opacity: 1, transform: "none" }], { duration: 650, delay: 1250 + i * 70, easing: llega, fill: "backwards" }));
+      reloj = setTimeout(salir, 3400);
+    };
+    el.classList.add("espera"); Promise.race([img?.decode?.().catch(() => { }) || Promise.resolve(), new Promise(z => setTimeout(z, 900))]).then(() => { el.classList.remove("espera"); empieza(); });
+  }
+    function pantallaCatalogo(marcaFiltro, tipoInicial = "") {
     pintarBarra("Catálogo", "#/");
     // Filtros: cada opción tiene 3 estados al tocarla: sin marcar → "solo esto" (✓) → "descartar" (✕) → sin marcar.
     const marcaExacta = [...new Set(VS.map(v => v.marca))].find(m => m.toLowerCase() === (marcaFiltro || "").trim().toLowerCase());
@@ -1059,34 +1280,14 @@
     pintarBarra(`${ix[0].marca} ${ix[0].modelo}${typeof ix[0].anio_modelo === "number" ? " " + ix[0].anio_modelo : ""}`, "#/catalogo");
     if (fichaLista(m)) return pintarFicha(m, vid, fichaLista(m));
     const yo = location.hash;
-    app.innerHTML = ESQUELETO;
-    cargarFicha(m).then(f => { if (location.hash === yo) pintarFicha(m, vid, f); }, e => { if (location.hash === yo) app.innerHTML = errorCarga(e); });
+    app.innerHTML = ESQUELETO; cargaEmpieza();
+    cargarFicha(m).then(f => { cargaTermina(); if (location.hash !== yo) return;
+      // El cuadro gris se desvanece y la ficha aparece en su lugar, sin salto.
+      const conVT = document.startViewTransition && !sinMov();
+      const cambia = () => { pintarFicha(m, vid, f); if (!conVT) app.firstElementChild?.classList.add("desde-esqueleto"); };
+      if (conVT) document.startViewTransition(cambia); else cambia();
+    }, e => { cargaTermina(); if (location.hash === yo) app.innerHTML = errorCarga(e); });
   }
-  // Profundidad al bajar: --s va de 0 a 1 mientras la portada de la ficha sale de la pantalla.
-  // --hueco es el espacio libre debajo de la foto (solo hay en computadora): la foto baja por ahí sin tapar nada.
-  let quitarFicha = null;
-  function activarFicha() {
-    quitarFicha?.();
-    const hero = app.querySelector(".ficha-hero"), foto = hero?.querySelector(".ficha-foto"), texto = hero?.querySelector(".ficha-texto");
-    if (!foto || !texto || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let pedido = 0;
-    const medir = () => {
-      const alLado = texto.offsetLeft >= foto.offsetLeft + foto.offsetWidth;
-      const hueco = alLado ? texto.offsetTop + texto.offsetHeight - foto.offsetTop - foto.offsetHeight : 0;
-      hero.style.setProperty("--hueco", Math.min(140, Math.max(0, hueco)) + "px");
-    };
-    const pintar = () => {
-      pedido = 0;
-      if (!document.contains(hero)) { quitarFicha?.(); return; }
-      hero.style.setProperty("--s", Math.min(1, Math.max(0, scrollY / hero.offsetHeight)).toFixed(3));
-    };
-    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(pintar); };
-    const alCambiar = new ResizeObserver(() => { medir(); alBajar(); });
-    alCambiar.observe(hero);
-    addEventListener("scroll", alBajar, { passive: true });
-    quitarFicha = () => { removeEventListener("scroll", alBajar); alCambiar.disconnect(); quitarFicha = null; };
-  }
-
   function pintarFicha(mid, vid, ficha) {
     const vs = ficha.versiones;
     const v = vs.find(x => x.id === vid) || vs.find(x => !enPausa(x)) || vs[0];
@@ -1130,11 +1331,14 @@
     const otros = [...GRUPOS.entries()].filter(([m, g]) => m !== base.modelo_id && g[0].marca === base.marca && g[0].modelo === base.modelo);
 
     app.innerHTML = `<div class="contenedor pantalla ficha-pantalla">
-      <section class="ficha-hero franja">
-        <div class="ficha-foto"><span class="f-eco" data-nombre="${esc(base.marca)}" style="--n:${base.marca.length}" aria-hidden="true"></span>${galeria(v)}</div>
+      <section class="f-escena escena" style="${pinta(v)}">
+        <p class="marca-ficha">${esc(base.marca)}</p>
+        ${teatro(v, base.modelo, { etq: "h1", chico: typeof base.anio_modelo === "number" ? String(base.anio_modelo) : "", carga: 'fetchpriority="high"' })}
+        <p class="h-credito">${esc(creditoCorto(v))}</p>
+      </section>
+      <section class="ficha-hero franja${v.foto?.url ? "" : " sin-real"}">
+        ${v.foto?.url ? `<div class="ficha-foto">${galeria(v)}</div>` : ""}
         <div class="ficha-texto">
-          <p class="marca-ficha">${esc(base.marca)}</p>
-          <h1>${esc(base.modelo)}${typeof base.anio_modelo === "number" ? ` <span>${base.anio_modelo}</span>` : ""}</h1>
           ${lema ? `<p class="lema">${esc(lema)}</p>` : ""}
           <div class="precio-hero"><span class="version-hero">${esc(etiqueta(v))}</span><b>${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</b>
             ${mes && !enPausa(v) ? `<span class="mes-hero">o unos <b>${pesos(mes)}</b> al mes, con 20% de enganche, 60 meses y 13% anual</span>` : ""}</div>
@@ -1196,8 +1400,7 @@
       ${otros.length ? `<section class="seccion"><h2>Otros años</h2><div class="chips">${otros.map(([m, g]) => `<a class="opcion pequena" href="#/ficha/${esc(m)}">${esc(g[0].anio_modelo)}</a>`).join("")}</div></section>` : ""}
       <section class="seccion"><h2>Todas las fuentes de esta ficha</h2>${refs.lista()}</section>
     </div>`;
-    activarGaleria(app);
-    activarFicha();
+    activarGaleria(app); ponerEscena(tonoDe(v), app.querySelector(".f-escena"));
   }
 
   // ---------- Simulador de crédito ----------
@@ -1301,7 +1504,12 @@
     const repintar = () => {
       guardarSim(); $("#simRes").innerHTML = resultadosSim(modo);
       const h = $("#simRes .sim-hero"); $("#simMini").innerHTML = `<span>${h.querySelector("span").textContent}</span><b>${h.querySelector("b").textContent}</b>`;
+      // El número cambia con un pequeño golpe para que se note que respondió a lo que moviste (04).
+      const cifra = h.querySelector("b").textContent;
+      if (simAntes && cifra !== simAntes) { latido(h.querySelector("b")); latido($("#simMini b")); }
+      simAntes = cifra;
     };
+    let simAntes = "";
     form.addEventListener("input", e => {
       const t = e.target, k = t.dataset.k;
       if ("pesos" in t.dataset) ponerComas(t);
@@ -1596,7 +1804,7 @@
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
       }).join(""); }).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla comparar-pantalla">
-      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto.</p></div>
+      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto negro.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
       ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
@@ -1617,15 +1825,78 @@
   // ---------- Guardados ----------
   function pantallaGuardados() {
     pintarBarra();
-    const vs = FAV.map(porId);
+    const vs = FAV.map(porId).filter(Boolean); // si un carro ya no existe en la guía, no rompe la pantalla
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Guardados</h1>${vs.length ? "<p>Los carros que marcaste con el corazón. Se guardan en este celular.</p>" : ""}</div>
-      ${vs.length ? `<div class="tarjeta grupo-marca">${vs.map(v => `<a class="modelo-fila" href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}"><span class="mini">${miniatura(v)}</span>
-        <span><b>${esc(nombreVersion(v))}</b><span>${num(v.precio_lista_mxn) ? pesos(v.precio_lista_mxn.valor) : "Precio N/D"}${enPausa(v) ? " · en pausa" : ""}</span></span>${ICONOS.sig}</a>`).join("")}</div>
-        <div class="fila-botones">${vs.length >= 2 ? '<button type="button" class="boton principal" data-accion="comparar-guardados">Comparar los primeros 3</button>' : ""}<button type="button" class="boton" data-accion="vaciar-guardados">Quitar todos</button></div>` : `<div class="vacio-estado"><span class="ico">${ICONOS.guardar}</span><h2>Aún no guardas ningún carro</h2><p>Toca el corazón en tu top o en la ficha de un carro y aquí lo vas a encontrar.</p>
+      ${vs.length ? `<div class="tarjeta grupo-marca lista-guardados">${vs.map((v, i) => `<div class="guardado" data-id="${esc(v.id)}" style="view-transition-name: g-${esc(v.id)}"><span class="guardado-fondo" aria-hidden="true">${ICONOS.basura}Quitar</span>
+        <a class="modelo-fila" href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}"><span class="mini">${miniatura(v)}</span>
+        <span><b>${esc(nombreVersion(v))}</b><span>${num(v.precio_lista_mxn) ? pesos(v.precio_lista_mxn.valor) : "Precio N/D"}${enPausa(v) ? " · en pausa" : ""}</span></span>${ICONOS.sig}</a>
+        <button type="button" class="quitar-guardado" data-accion="quitar-guardado" data-id="${esc(v.id)}" aria-label="Quitar ${esc(nombreVersion(v))} de guardados">×</button></div>`).join("")}</div>
+        <p class="nota guardados-pista">En el celular también puedes deslizar un carro hacia la izquierda para quitarlo.</p>
+        <div class="fila-botones">${vs.length >= 2 ? '<button type="button" class="boton principal" data-accion="comparar-guardados">Comparar los primeros 3</button>' : ""}<button type="button" class="boton mantener" data-accion="vaciar-guardados" data-mantener="Mantén presionado para quitar todos"><span class="mantener-relleno" aria-hidden="true"></span><span>Quitar todos</span></button></div>` : `<div class="vacio-estado"><span class="ico">${ICONOS.guardar}</span><h2>Aún no guardas ningún carro</h2><p>Toca el corazón en tu top o en la ficha de un carro y aquí lo vas a encontrar.</p>
         <div class="fila-botones"><a class="boton principal" href="#/top">Ir a mi top</a><a class="boton" href="#/catalogo">Ver catálogo</a></div></div>`}
     </div>`;
   }
+
+  // 11 · Cambios de lista (quitar uno, quedar vacío) con transición: lo que queda se acomoda y el mensaje de vacío aparece suave.
+  const conTransicion = pinta => {
+    const ponVacio = () => app.querySelectorAll(".vacio-estado, .lugar-comparar.vacio").forEach(el => el.classList.add("vacio-entra"));
+    if (document.startViewTransition && !sinMov()) document.startViewTransition(() => { pinta(); ponVacio(); });
+    else { pinta(); if (!sinMov()) ponVacio(); }
+  };
+  function quitarGuardado(id) {
+    const antes = FAV; FAV = FAV.filter(x => x !== id); guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados);
+    toast("Quitado de guardados.", () => { FAV = antes; guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados); });
+  }
+  // 09 · Al guardar, unas chispas rojas salen del corazón (una vez).
+  function chispas(boton) {
+    if (sinMov()) return;
+    const r = boton.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    for (let i = 0; i < 9; i++) {
+      const c = document.createElement("i"); c.className = "chispa"; c.setAttribute("aria-hidden", "true");
+      c.style.cssText = `left:${x}px;top:${y}px`; document.body.append(c);
+      const ang = (i / 9) * Math.PI * 2 + Math.random() * .5, dist = 22 + Math.random() * 16;
+      c.animate([{ transform: "translate(-50%,-50%) scale(1)", opacity: 1 }, { transform: `translate(calc(-50% + ${Math.cos(ang) * dist}px), calc(-50% + ${Math.sin(ang) * dist}px)) scale(.2)`, opacity: 0 }],
+        { duration: 520 + Math.random() * 160, easing: "cubic-bezier(.16, 1, .3, 1)" }).finished.then(() => c.remove());
+    }
+    latido(boton, "golpe");
+  }
+  // 07 · Mantener presionado: el botón se llena en 0.9 s; si sueltas antes, no pasa nada.
+  const MANT = { t: 0, b: null, fin: 0 };
+  const soltar = () => { clearTimeout(MANT.t); MANT.b?.classList.remove("llenando"); MANT.b = null; };
+  document.addEventListener("pointerdown", e => {
+    const b = e.target.closest?.(".mantener"); if (!b || e.button > 0) return;
+    soltar(); MANT.b = b; b.classList.add("llenando");
+    MANT.t = setTimeout(() => { b.classList.remove("llenando"); MANT.b = null; MANT.fin = Date.now(); b.dataset.listo = "1"; navigator.vibrate?.(15); b.click(); }, 900);
+  });
+  ["pointerup", "pointercancel", "pointerleave", "scroll"].forEach(ev => document.addEventListener(ev, e => { if (MANT.b && (ev !== "pointerleave" || e.target === MANT.b)) soltar(); }, true));
+  document.addEventListener("contextmenu", e => { if (e.target.closest?.(".mantener")) e.preventDefault(); });
+  // 06 · En Guardados, deslizar un carro hacia la izquierda lo quita. Lo vertical sigue siendo scroll normal.
+  let tira = null;
+  document.addEventListener("pointerdown", e => {
+    const fila = e.target.closest?.(".guardado .modelo-fila"); if (!fila || e.pointerType === "mouse") return;
+    tira = { fila, caja: fila.parentElement, x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, mueve: false, id: e.pointerId };
+  });
+  document.addEventListener("pointermove", e => {
+    if (!tira || e.pointerId !== tira.id) return;
+    const dx = e.clientX - tira.x, dy = e.clientY - tira.y;
+    if (!tira.mueve) { if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { tira = null; return; } if (Math.abs(dx) < 10) return; tira.mueve = true; tira.caja.classList.add("deslizando"); }
+    tira.dx = dx < 0 ? dx : dx / 6; // hacia la derecha casi no se mueve
+    tira.fila.style.transform = `translateX(${tira.dx}px)`;
+    tira.caja.style.setProperty("--avance", Math.min(1, -tira.dx / 110));
+  });
+  const acabaTira = e => {
+    if (!tira || (e.pointerId != null && e.pointerId !== tira.id)) return;
+    const { fila, caja, dx, t, mueve } = tira; tira = null; if (!mueve) return;
+    caja.classList.remove("deslizando");
+    const vel = -dx / (performance.now() - t);
+    fila.addEventListener("click", ev => ev.preventDefault(), { once: true, capture: true });
+    if (dx < -110 || (dx < -40 && vel > .6)) {
+      fila.animate([{ transform: `translateX(${dx}px)` }, { transform: "translateX(-105%)" }], { duration: 200, easing: "cubic-bezier(.16, 1, .3, 1)", fill: "forwards" })
+        .finished.then(() => quitarGuardado(caja.dataset.id));
+    } else { fila.animate([{ transform: `translateX(${dx}px)` }, { transform: "none" }], { duration: 220, easing: "cubic-bezier(.16, 1, .3, 1)" }); fila.style.transform = ""; caja.style.setProperty("--avance", 0); }
+  };
+  document.addEventListener("pointerup", acabaTira); document.addEventListener("pointercancel", acabaTira);
 
   // ---------- Clics que se repiten en varias pantallas ----------
   document.addEventListener("click", e => {
@@ -1638,24 +1909,30 @@
     if (atras) { if (pasos > 0) history.back(); else location.hash = atras.dataset.atras; return; }
     const b = e.target.closest("[data-accion]");
     if (!b) return;
+    // 07 · Los botones que borran todo se confirman dejando el dedo encima. Con teclado (Enter) funcionan directo.
+    if (b.classList.contains("mantener") && !b.dataset.listo && e.detail !== 0) { if (Date.now() - MANT.fin > 500) toast(b.dataset.mantener); return; }
+    delete b.dataset.listo;
     const a = b.dataset.accion;
-    if (a === "comparar") { alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); }
+    if (a === "comparar") { const ok = alternarComparar(b.dataset.id); b.setAttribute("aria-pressed", SEL.includes(b.dataset.id)); if (ok && SEL.includes(b.dataset.id)) volarAComparar(b, b.dataset.id); }
     if (a === "compartir") compartir(b.dataset.mid, b.dataset.id);
-    if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); }
+    if (a === "tema") ponerTema(document.documentElement.dataset.theme === "dark" ? "light" : "dark", b);
+    if (a === "guardar") { alternarGuardado(b.dataset.id); b.setAttribute("aria-pressed", FAV.includes(b.dataset.id)); if (FAV.includes(b.dataset.id)) chispas(b); }
+    if (a === "quitar-guardado") quitarGuardado(b.dataset.id);
     if (a === "borrar") {
       const antes = JSON.parse(JSON.stringify(R)), dondeEstaba = location.hash;
       R = { pago: { modo: "contado", enganche: 100000, mensual: 8000, plazo: 60 }, flex: {} }; guardarR();
       toast("Borramos tus respuestas.", () => { R = antes; guardarR(); enPantalla = null; location.hash = dondeEstaba; mostrar(); toast("Listo, regresaron tus respuestas."); });
       enPantalla = null; location.hash = "#/preguntas/1"; mostrar();
     }
-    if (a === "quitar-comparar") { SEL = SEL.filter(x => x !== b.dataset.id); guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
+    if (a === "quitar-comparar") { SEL = SEL.filter(x => x !== b.dataset.id); guardar("comparar", SEL); pintarMenu(); conTransicion(pantallaComparar); }
     if (a === "reintentar") { enPantalla = null; mostrar(); }
-    if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); pantallaComparar(); }
+    if (a === "limpiar") { SEL = []; guardar("comparar", SEL); pintarMenu(); conTransicion(pantallaComparar); }
     if (a === "comparar-versiones") { SEL = GRUPOS.get(b.dataset.mid).filter(v => !enPausa(v)).slice(0, MAX_COMPARAR).map(v => v.id); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "sim-presupuesto") { R.pago.modo = "contado"; R.presupuesto = Number(b.dataset.monto) || null; guardarR(); toast("Listo: tu presupuesto es " + pesos(R.presupuesto)); location.hash = `#/preguntas/${visibles().length}`; }
     if (a === "comparar-rivales") { SEL = b.dataset.ids.split(",").filter(porId); guardar("comparar", SEL); location.hash = "#/comparar"; }
     if (a === "comparar-guardados") { SEL = FAV.slice(0, MAX_COMPARAR); guardar("comparar", SEL); location.hash = "#/comparar"; }
-    if (a === "vaciar-guardados") { FAV = []; guardar("guardados", FAV); pintarMenu(); pantallaGuardados(); }
+    if (a === "vaciar-guardados") { const antes = FAV; FAV = []; guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados);
+      toast("Quitamos todos tus guardados.", () => { FAV = antes; guardar("guardados", FAV); pintarMenu(); conTransicion(pantallaGuardados); }); }
   });
 
   // Al tocar el buscador del inicio aparecen todas las marcas; se ocultan al escribir.
@@ -1677,11 +1954,10 @@
   let pasos = -1, enPantalla = null;
   function mostrar() {
     if (location.hash === enPantalla) return; // ya está pintada (p. ej. Siguiente la pintó antes del aviso)
-    const vieneDe = enPantalla || "";
     enPantalla = location.hash;
-    pasos++;
+    pasos++; quitarEscena?.();
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
-    document.body.dataset.ruta = ruta || "inicio";
+    document.body.dataset.ruta = ruta || "inicio"; menu.classList.remove("escondido"); PILA.classList.remove("baja"); yAntes = 0;
     // En la ficha, las preguntas o el catálogo no se marca "Inicio": no es donde estás.
     const menuDe = { "": "inicio", top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados", catalogo: "catalogo", tipo: "catalogo" };
     pintarMenu(menuDe[ruta] || "");
@@ -1698,7 +1974,6 @@
     else pantallaInicio();
     document.title = (barra.querySelector(".titulo-barra")?.textContent || "Inicio") + " · Guía de carros MX";
     scrollTo(0, 0);
-    if (ruta === "top") estrenarGanador(/^#\/(preguntas|resumen)/.test(vieneDe));
   }
   addEventListener("hashchange", mostrar);
   mostrar();
