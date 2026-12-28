@@ -2320,3 +2320,11 @@ details.plegable[open] > summary { margin-bottom: 14px; }
 .h-noche .h-dato-barra { background: #fff !important; color: #111 !important; }
 .h-noche .h-dato-barra .disco { background: #111; }
 @media (min-width: 1000px) { .h-noche { padding-top: 104px; } }
+/* Fondos claros (viento, malla): la portada sigue en papel, con el dibujo detrás */
+.h-claro { position: relative; isolation: isolate; overflow: clip; }
+/* Selector temporal de fondo, mientras se escoge */
+.elige-fondo { position: absolute; z-index: 5; right: var(--g); bottom: 10px; display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 999px; background: color-mix(in srgb, var(--tarjeta) 88%, transparent); backdrop-filter: blur(10px); border: 1px solid var(--linea); font: 500 12px var(--cuerpo); }
+.elige-fondo span { padding: 0 8px; color: var(--suave); }
+.elige-fondo button { border: 0; border-radius: 999px; padding: 6px 12px; background: none; color: var(--texto); font: inherit; cursor: pointer; }
+.elige-fondo button[aria-pressed="true"] { background: var(--texto); color: var(--fondo); }
+@media (max-width: 999px) { .elige-fondo { position: static; grid-row: auto; order: 10; justify-self: start; } }
