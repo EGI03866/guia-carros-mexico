@@ -994,12 +994,13 @@ h2 { letter-spacing: -0.02em; }
 
 /* =========================================================
    Lujo (dic 2026): como las páginas de BMW, Land Rover y Mercedes-Benz México.
-   - Siempre claro: fondo blanco, grises suaves y tinta negra. El modo oscuro solo si se elige a mano.
+   - Fondo blanco, grises suaves y tinta negra. El modo oscuro es automático: sigue al del celular o la compu.
    - Fotos grandes de lado a lado y mucho aire entre secciones.
    - Títulos en mayúsculas con letras separadas (como Land Rover); texto normal grande y con buen contraste.
    - Nada de letra diminuta: lo más chico mide 13 px y va en gris oscuro.
    ========================================================= */
-:root, :root[data-theme="light"] { color-scheme: light; }
+:root { color-scheme: light dark; }
+:root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 :root {
   --fondo: light-dark(#ffffff, #0d0d0d);
@@ -2097,3 +2098,7 @@ details.plegable[open] > summary { margin-bottom: 14px; }
 @keyframes g-numero { from { opacity: 0; transform: scale(0.6); } }
 @keyframes g-sube { from { opacity: 0; transform: translateY(22px); } }
 @keyframes g-aparece { from { opacity: 0; } }
+
+/* ---------- Modo oscuro: etiquetas que se perdían ---------- */
+.modelo-fila .etiqueta-tipo { color: #111 !important; }
+#tabsTipo .pestana[aria-pressed="true"] small { color: light-dark(rgb(255 255 255 / 60%), rgb(17 17 17 / 72%)); }
