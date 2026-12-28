@@ -63,6 +63,9 @@
     guardar: ic('<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>'),
     atras: ic('<path d="m15 18-6-6 6-6"/>'),
     sig: ic('<path d="m9 18 6-6-6-6"/>'),
+    diag: ic('<path d="M7 17 17 7M9 7h8v8"/>'),
+    abajo: ic('<path d="M12 5v14M6 13l6 6 6-6"/>'),
+    palomita: ic('<path d="m5 12 5 5 9-10"/>'),
     casa: ic('<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>'),
     abajo: ic('<path d="m6 9 6 6 6-6"/>'),
     lista: ic('<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>'),
@@ -328,9 +331,18 @@
     const items = [["inicio", "#/", "Inicio", ICONOS.casa, 0], ["top", "#/top", "Mi top", ICONOS.top, 0],
       ["simulador", "#/simulador", "Crédito", ICONOS.credito, 0], ["comparar", "#/comparar", "Comparar", ICONOS.comparar, SEL.length], ["guardados", "#/guardados", "Guardados", ICONOS.guardar, FAV.length]];
     // En computadora el mismo menú va arriba, con el botón principal al final.
-    if (navSup) navSup.innerHTML = [["catalogo", "#/catalogo", "Catálogo", ICONOS.catalogo, 0], ...items.slice(1)].map(([k, href, t, i, n]) =>
-      `<a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a>`).join("")
-      + `<a class="cta" href="#/preguntas/1">${ICONOS.ajustes}Encontrar mi carro</a>`;
+    if (navSup) {
+      navSup.innerHTML = `<span class="nav-seg"><span class="nav-luz" aria-hidden="true"></span>${[["catalogo", "#/catalogo", "Catálogo", ICONOS.catalogo, 0], ...items.slice(1)].map(([k, href, t, i, n]) =>
+        `<a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${t}${n ? `<sup class="globo">${n}</sup>` : ""}</a>`).join("")}</span>`
+        + `<a class="cta pildora negra chica" href="#/preguntas/1">Encontrar mi carro<span class="disco chico">${ICONOS.diag}</span></a>`;
+      // La pastilla negra se desliza al link que señalas y regresa al de la página actual.
+      const seg = navSup.querySelector(".nav-seg"), luz = seg.querySelector(".nav-luz");
+      const mover = a => { if (!a) { luz.style.opacity = 0; return; } luz.style.opacity = 1; luz.style.width = a.offsetWidth + "px"; luz.style.transform = `translateX(${a.offsetLeft}px)`; seg.querySelectorAll("a").forEach(x => x.classList.toggle("sobre", x === a)); };
+      const base = () => mover(seg.querySelector('[aria-current="page"]'));
+      seg.addEventListener("pointerover", e => { const a = e.target.closest("a"); if (a) mover(a); });
+      seg.addEventListener("pointerleave", base); seg.addEventListener("focusin", e => mover(e.target.closest("a"))); seg.addEventListener("focusout", base);
+      requestAnimationFrame(base); document.fonts?.ready.then(base);
+    }
     menu.innerHTML = `<ul>${items.map(([k, href, t, i, n]) => `<li><a href="${href}" ${k === actual ? 'aria-current="page"' : ""}>${i}${t}${n ? `<span class="globo">${n}</span>` : ""}</a></li>`).join("")}</ul>`;
   }
 
@@ -572,61 +584,104 @@
     // Foto de portada: la primera de esta lista que tenga foto.
     const portada = ["bmw-m2-2027", "toyota-supra-2026", "mazda-mx5-2027"].map(m => VS.find(v => v.modelo_id === m && v.foto?.url)).find(Boolean) || VS.find(v => v.foto?.url);
     const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
-    app.innerHTML = `<div class="contenedor pantalla">
-      <section class="hero franja">
-        <div class="hero-foto">${portada ? `<img src="${esc(portada.foto.url)}" alt="${esc(nombreVersion(portada))}" fetchpriority="high">` : ""}</div>
-        <div class="hero-texto">
-          <h1>${MODELOS_VENTA} carros nuevos en México, ordenados por lo que tú necesitas</h1>
-          <p class="entrada">Contesta qué buscas y te ordenamos las versiones que se venden en México. Cada precio y cada dato técnico sale de la página oficial de la marca.</p>
-          <div class="fila-botones">
-            <a class="boton principal" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir con las preguntas" : "Empezar las preguntas"}${ICONOS.sig}</a>
-            <a class="boton" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : `Ver los ${MODELOS_VENTA} modelos`}</a>
+    const mesCorto = new Date(DATOS.actualizado + "T12:00:00").toLocaleDateString("es-MX", { day: "numeric", month: "short", year: "numeric" }).replace(".", "");
+    const pv = portada && VENTA.filter(v => v.modelo_id === portada.modelo_id), pDesde = pv && precioDesde(pv);
+    const n2 = n => String(n).padStart(2, "0");
+    // La frase del manifiesto: cada palabra se llena de gris a blanco al bajar.
+    const frase = "No vendemos carros ni cobramos a las marcas. Juntamos lo que cada una publica en México, el precio, el motor, la seguridad y el equipo, para que escojas con datos y no con opiniones.";
+    app.innerHTML = `<div class="inicio">
+      <section class="h-hero">
+        <div class="h-izq">
+          <p class="h-ojo"><i aria-hidden="true"></i>Carros nuevos en México</p>
+          <h1 class="h-titulo"><span class="h-linea"><span>Tu próximo</span></span><span class="h-linea"><span>carro<sup>(${MODELOS_VENTA})</sup></span></span></h1>
+          <div class="h-sobre">
+            <p class="h-etq">(Cómo funciona)</p>
+            <p class="h-texto">Contestas ${qs.length} preguntas y ordenamos los ${MODELOS_VENTA} modelos que se venden en México. El precio y la ficha técnica salen de la página oficial de cada marca.</p>
+            <div class="h-botones">
+              <a class="pildora negra" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir con las preguntas" : "Empezar las preguntas"}<span class="disco">${ICONOS.diag}</span></a>
+              <a class="pildora clara" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver el catálogo"}</a>
+            </div>
+            <form class="buscador h-buscar" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="Busca una marca o un modelo" autocomplete="off"></form>
+            <div class="marcas-inicio" id="marcasInicio" hidden aria-label="Todas las marcas">${marcas.map(({ m }) => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div>
+            ${hay ? `<p class="h-hecho">Ya contestaste ${Object.entries(R).filter(contestada).length} de ${qs.length}. <button type="button" class="boton texto" data-accion="borrar">Empezar de nuevo</button></p>` : ""}
           </div>
-          <p class="nota-hero">${qs.length} preguntas cortas. Te puedes saltar las que no te importen con «Me da igual».</p>
-          <form class="buscador" id="buscarInicio" role="search"><span class="sr-only">Buscar un carro</span>${ICONOS.buscar}<input type="search" name="q" placeholder="¿Ya sabes cuál? Busca marca o modelo" autocomplete="off"></form>
-          <div class="marcas-inicio" id="marcasInicio" hidden aria-label="Todas las marcas">${marcas.map(({ m }) => `<a class="opcion pequena" href="#/catalogo/${encodeURIComponent(m)}">${esc(m)}</a>`).join("")}</div>
-          ${hay ? `<div class="reinicio"><p class="nota">Ya habías contestado ${Object.entries(R).filter(contestada).length} preguntas.</p>
-            <button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Empezar de nuevo</button></div>` : ""}
-          <dl class="cifras">
-            <div><dt>versiones</dt><dd>${VENTA.length}</dd></div>
-            <div><dt>modelos a la venta</dt><dd>${MODELOS_VENTA}</dd></div>
-            <div><dt>marcas</dt><dd>${marcas.length}</dd></div>
-          </dl>
-          <p class="hero-pie">Precios revisados el ${esc(fecha)}.${portada ? ` Foto: ${esc(portada.marca + " " + portada.modelo)}, de ${esc(portada.foto.autor)}, ${esc(portada.foto.licencia)}, Wikimedia Commons.` : ""}</p>
+        </div>
+        ${portada ? `<figure class="h-foto">
+          <img src="${esc(portada.foto.url)}" alt="${esc(portada.marca + " " + portada.modelo)}" fetchpriority="high">
+          <span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
+          <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p>
+          <a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}"><span><small>${esc(portada.marca)}</small><b>${esc(portada.modelo)}${typeof portada.anio_modelo === "number" ? " " + portada.anio_modelo : ""}</b></span>${pDesde ? `<span class="h-placa-precio"><small>desde</small>${pesos(pDesde)}</span>` : ""}<span class="disco">${ICONOS.diag}</span></a>
+          <figcaption class="h-credito">Foto: ${esc(portada.foto.autor)}, ${esc(portada.foto.licencia)}, Wikimedia Commons</figcaption>
+        </figure>` : ""}
+        <div class="h-datos">
+          <a class="h-dato oscuro" href="#/catalogo"><b>${MODELOS_VENTA}</b><span>modelos a la venta</span><span class="h-dato-barra">Ver catálogo<span class="disco chico">${ICONOS.diag}</span></span></a>
+          <div class="h-dato"><b>${VENTA.length}</b><span>versiones con precio y ficha</span></div>
+          <div class="h-dato"><b>${marcas.length}</b><span>marcas, de ${esc(marcas[0]?.m || "")} a ${esc(marcas[marcas.length - 1]?.m || "")}</span></div>
         </div>
       </section>
 
-      <section class="seccion">
-        <div class="seccion-titulo"><h2>Modelos por tipo</h2><a href="#/catalogo">Ver todos</a></div>
-        <ul class="menu-tipos">${tipos.map(([t]) => { const f = fotoDe(t), n = new Set(VENTA.filter(v => valor(v.carroceria) === t).map(v => v.modelo_id)).size, d = precioDesde(VENTA.filter(v => valor(v.carroceria) === t));
-          return `<li><a href="#/tipo/${encodeURIComponent(t)}"><span class="mini">${f ? `<img src="${esc(chica(f.foto.url))}" alt="" loading="lazy" decoding="async">` : dibujo({ carroceria: { valor: t } })}</span><span><b>${esc(t)}</b><small>${n} ${n === 1 ? "modelo" : "modelos"}${d ? " · desde " + pesos(d) : ""}</small></span>${ICONOS.sig}</a></li>`; }).join("")}</ul>
-      </section>
+      <div class="h-barra"><span>${DATOS.n_fuentes} <i>documentos oficiales</i></span><a href="#manifiesto" data-ir="manifiesto">Baja para ver<span class="disco chico">${ICONOS.abajo}</span></a><span><i>Cero</i> opiniones</span></div>
 
-      <section class="seccion">
-        <div class="seccion-titulo"><h2>Más herramientas</h2></div>
-        <ul class="menu-tipos herramientas-lista">
-          <li><a href="#/comparar"><span class="ico">${ICONOS.comparar}</span><span><b>Comparar</b><small>Hasta ${MAX_COMPARAR} versiones lado a lado</small></span>${ICONOS.sig}</a></li>
-          <li><a href="#/simulador"><span class="ico">${ICONOS.credito}</span><span><b>Simulador de crédito</b><small>Cuánto pagarías al mes o cuánto carro te alcanza</small></span>${ICONOS.sig}</a></li>
-          <li><a href="#/guardados"><span class="ico">${ICONOS.guardar}</span><span><b>Guardados</b><small>Los carros que marcaste con el corazón</small></span>${ICONOS.sig}</a></li>
-        </ul>
-      </section>
-
-      <section class="seccion">
-        <div class="seccion-titulo"><h2>Por marca</h2></div>
-        <div class="marcas">${marcas.map(x => `<a class="marca-fila" href="#/catalogo/${encodeURIComponent(x.m)}"><b>${esc(x.m)}</b>
-          <span>${x.modelos} ${x.modelos === 1 ? "modelo" : "modelos"}</span><span class="desde">${x.desde ? "desde <b>" + pesos(x.desde) + "</b>" : ""}</span></a>`).join("")}</div>
-      </section>
-
-      <section class="confianza franja">
-        <div class="seccion-titulo"><h2>Datos de las marcas, no opiniones</h2><p>Esta guía no vende carros ni cobra a las marcas. Solo junta lo que cada una publica.</p></div>
-        <div class="puntos-confianza">
-          <div><i>${DATOS.n_fuentes}</i><b>documentos oficiales</b><p>Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para las pruebas de choque.</p></div>
-          <div><i>✓</i><b>Cada dato con su fuente</b><p>Al final de cada sección de la ficha dice de qué documento salieron los datos, con la liga para que lo revises.</p></div>
-          <div><i>N/D</i><b>Sin inventar</b><p>Si la marca no publica un dato, sale como N/D en lugar de adivinarlo.</p></div>
+      <section class="h-negra" id="manifiesto">
+        <p class="h-frase" aria-label="${esc(frase)}">${frase.split(" ").map(w => `<span aria-hidden="true">${esc(w)}</span>`).join(" ")}</p>
+        <p class="h-sub">Cada dato lleva su fuente. <span>Si la marca no lo publica, dice N/D.</span></p>
+        <div class="h-panel">
+          <h2>Así se arma<br>cada ficha</h2>
+          <div class="h-panel-cards">
+            <div class="h-card claro"><b>${DATOS.n_fuentes}</b><span>documentos oficiales</span><p>Páginas, fichas técnicas y listas de precios de cada marca en México, y Latin NCAP para las pruebas de choque.</p></div>
+            <div class="h-card"><b>Fuente</b><span>al final de cada sección</span><p>Cada sección de la ficha dice de qué documento salieron sus datos, con la liga para que lo revises.</p></div>
+            <div class="h-card"><b>N/D</b><span>sin inventar</span><p>Si la marca no publica un dato, sale como N/D en lugar de adivinarlo.</p></div>
+          </div>
         </div>
       </section>
-      ${hay ? `<button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button>` : ""}
+
+      <section class="h-seccion">
+        <div class="h-cab"><p class="h-etq">[ 01 ] Por tipo</p><h2>Empieza por la carrocería</h2><a class="pildora clara chica" href="#/catalogo">Ver los ${MODELOS_VENTA}<span class="disco chico">${ICONOS.diag}</span></a></div>
+        <ul class="h-tipos">${tipos.map(([t], i) => { const f = fotoDe(t), vs = VENTA.filter(v => valor(v.carroceria) === t), n = new Set(vs.map(v => v.modelo_id)).size, d = precioDesde(vs);
+          return `<li><a href="#/tipo/${encodeURIComponent(t)}"><span class="h-tipo-foto">${f ? `<img src="${esc(chica(f.foto.url))}" alt="" loading="lazy" decoding="async">` : dibujo({ carroceria: { valor: t } })}</span>
+            <span class="h-tipo-n">${n2(i + 1)} / ${n2(tipos.length)}</span><b>${esc(t)}</b><small>${n} ${n === 1 ? "modelo" : "modelos"}${d ? " · desde " + pesos(d) : ""}</small><span class="disco">${ICONOS.diag}</span></a></li>`; }).join("")}</ul>
+      </section>
+
+      <section class="h-seccion">
+        <div class="h-cab"><p class="h-etq">[ 02 ] Por marca</p><h2>${marcas.length} marcas, un mismo formato</h2></div>
+        <div class="h-marcas">${marcas.map(x => `<a class="marca-fila" href="#/catalogo/${encodeURIComponent(x.m)}"><b>${esc(x.m)}</b>
+          <span>${x.modelos} ${x.modelos === 1 ? "modelo" : "modelos"}</span><span class="desde">${x.desde ? "desde " + pesos(x.desde) : ""}</span>${ICONOS.diag}</a>`).join("")}</div>
+      </section>
+
+      <section class="h-seccion">
+        <div class="h-cab"><p class="h-etq">[ 03 ] Herramientas</p><h2>Para decidir con calma</h2></div>
+        <div class="h-herr">
+          <a class="h-herr-card oscuro" href="#/comparar"><span class="ico">${ICONOS.comparar}</span><b>Comparar</b><p>Hasta ${MAX_COMPARAR} versiones lado a lado, con un veredicto por precio, seguridad, espacio, consumo, desempeño y equipo.</p><span class="disco">${ICONOS.diag}</span></a>
+          <a class="h-herr-card" href="#/simulador"><span class="ico">${ICONOS.credito}</span><b>Simulador de crédito</b><p>Cuánto pagarías al mes por un carro, o cuánto carro te alcanza con tu enganche y tu mensualidad.</p><span class="disco">${ICONOS.diag}</span></a>
+          <a class="h-herr-card" href="#/guardados"><span class="ico">${ICONOS.guardar}</span><b>Guardados${FAV.length ? ` <sup>${FAV.length}</sup>` : ""}</b><p>Los carros que marcaste con el corazón, para verlos después sin buscarlos otra vez.</p><span class="disco">${ICONOS.diag}</span></a>
+        </div>
+      </section>
+      ${hay ? `<div class="h-seccion"><button type="button" class="boton reiniciar" data-accion="borrar">${ICONOS.reiniciar}Borrar mis respuestas y empezar de cero</button></div>` : ""}
     </div>`;
+    activarInicio();
+  }
+
+  // Inicio: el título sube al cargar y la frase se llena al bajar.
+  let quitarInicio = null;
+  function activarInicio() {
+    quitarInicio?.();
+    const frase = app.querySelector(".h-frase"); if (!frase) return;
+    const palabras = [...frase.children];
+    const quieto = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const pintar = () => {
+      if (!document.contains(frase)) { quitarInicio?.(); return; }
+      const r = frase.getBoundingClientRect(), vh = innerHeight;
+      const p = quieto ? 1 : Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
+      const hasta = p * (palabras.length + 3);
+      palabras.forEach((w, i) => w.style.setProperty("--f", Math.min(1, Math.max(0, (hasta - i) / 3)).toFixed(2)));
+    };
+    let pedido = 0;
+    const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; pintar(); }); };
+    addEventListener("scroll", alBajar, { passive: true }); addEventListener("resize", alBajar);
+    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); quitarInicio = null; };
+    pintar();
+    app.querySelector("[data-ir]")?.addEventListener("click", e => { e.preventDefault(); $("#manifiesto").scrollIntoView({ behavior: quieto ? "auto" : "smooth" }); });
+    requestAnimationFrame(() => app.querySelector(".inicio")?.classList.add("entra"));
   }
 
   // ---------- Ordenar (top y catálogo) ----------
@@ -1432,7 +1487,7 @@
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
       }).join(""); }).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto azul.</p></div>
+      <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto negro.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
       ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
       ${vs.some(enPausa) ? '<p class="aviso">Ojo: una de las versiones ya no se vende en agencia.</p>' : ""}
