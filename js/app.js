@@ -228,8 +228,10 @@
   }
 
   // Mientras un carro no tiene foto: su silueta con sus medidas.
+  // Tarjeta oscura con la silueta en línea fina y el nombre grande, como las marcas antes de un lanzamiento.
   const sinFoto = (v, grande = false) => `<span class="sin-foto con-dibujo${grande ? " grande" : ""}" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: silueta con sus medidas, aún sin foto">
-    ${dibujo(v)}<span class="pie-dibujo"><small>${grande ? "Aún sin foto · silueta hecha con sus medidas" : "Aún sin foto"}</small></span></span>`;
+    <span class="sf-etq"><i aria-hidden="true"></i>${grande ? "Foto pendiente · silueta con sus medidas" : "Foto pendiente"}</span>
+    ${dibujo(v)}<span class="sf-nombre" aria-hidden="true"><small>${esc(v.marca || "")}</small>${esc(v.modelo || "")}</span></span>`;
   // En listas va la foto chica (img/fotos/m/); la grande solo en la ficha.
   const chica = u => String(u).replace(/^img\/fotos\/(?!m\/)/, "img/fotos/m/");
   const miniatura = v => (v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="" loading="lazy" decoding="async">` : sinFoto(v));
@@ -582,10 +584,16 @@
       return { m, modelos: new Set(vs.map(v => v.modelo_id)).size, desde: precioDesde(vs) };
     });
     // Foto de portada: la primera de esta lista que tenga foto.
-    const portada = ["bmw-m2-2027", "toyota-supra-2026", "mazda-mx5-2027"].map(m => VS.find(v => v.modelo_id === m && v.foto?.url)).find(Boolean) || VS.find(v => v.foto?.url);
+    // Fotos de portada: se turnan cada pocos segundos. Se escogieron por tener el fondo más limpio.
+    const PORTADAS = ["img/fotos/chevrolet-corvette-stingray.jpg", "img/fotos/volvo-ex30-2026.jpg", "img/fotos/byd-sealion-7.jpg", "img/fotos/audi-s5-sedan-2027.jpg", "img/fotos/bmw-m2-2027.jpg"];
+    const portadas = PORTADAS.map(u => VENTA.find(v => v.foto?.url === u)).filter(Boolean);
+    if (!portadas.length) { const x = VS.find(v => v.foto?.url); if (x) portadas.push(x); }
+    const portada = portadas[0];
     const fotoDe = t => VENTA.find(v => valor(v.carroceria) === t && v.foto?.url);
     const mesCorto = new Date(DATOS.actualizado + "T12:00:00").toLocaleDateString("es-MX", { day: "numeric", month: "short", year: "numeric" }).replace(".", "");
-    const pv = portada && VENTA.filter(v => v.modelo_id === portada.modelo_id), pDesde = pv && precioDesde(pv);
+    const desdeDe = x => precioDesde(VENTA.filter(v => v.modelo_id === x.modelo_id));
+    const placa = x => `<span><small>${esc(x.marca)}</small><b>${esc(x.modelo)}${typeof x.anio_modelo === "number" ? " " + x.anio_modelo : ""}</b></span>${desdeDe(x) ? `<span class="h-placa-precio"><small>desde</small>${pesos(desdeDe(x))}</span>` : ""}<span class="disco">${ICONOS.diag}</span>`;
+    const creditoP = x => `Foto: ${esc(x.foto.autor)}, ${esc(x.foto.licencia)}, Wikimedia Commons`;
     const n2 = n => String(n).padStart(2, "0");
     // La frase del manifiesto: cada palabra se llena de gris a blanco al bajar.
     const frase = "No vendemos carros ni cobramos a las marcas. Juntamos lo que cada una publica en México, el precio, el motor, la seguridad y el equipo, para que escojas con datos y no con opiniones.";
@@ -607,11 +615,12 @@
           </div>
         </div>
         ${portada ? `<figure class="h-foto">
-          <img src="${esc(portada.foto.url)}" alt="${esc(portada.marca + " " + portada.modelo)}" fetchpriority="high">
+          ${portadas.map((x, i) => `<img class="h-img${i ? "" : " activa"}" src="${esc(x.foto.url)}" alt="${esc(x.marca + " " + x.modelo)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} data-placa="${esc(placa(x))}" data-href="#/ficha/${esc(x.modelo_id)}" data-credito="${creditoP(x)}">`).join("")}
           <span class="h-sello"><span class="disco chico">${ICONOS.palomita}</span>Datos oficiales</span>
           <p class="h-fecha">Precios revisados<b><i aria-hidden="true"></i>${esc(mesCorto)}</b></p>
-          <a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}"><span><small>${esc(portada.marca)}</small><b>${esc(portada.modelo)}${typeof portada.anio_modelo === "number" ? " " + portada.anio_modelo : ""}</b></span>${pDesde ? `<span class="h-placa-precio"><small>desde</small>${pesos(pDesde)}</span>` : ""}<span class="disco">${ICONOS.diag}</span></a>
-          <figcaption class="h-credito">Foto: ${esc(portada.foto.autor)}, ${esc(portada.foto.licencia)}, Wikimedia Commons</figcaption>
+          <a class="h-placa" href="#/ficha/${esc(portada.modelo_id)}" aria-live="polite">${placa(portada)}</a>
+          ${portadas.length > 1 ? `<span class="h-puntos" aria-hidden="true">${portadas.map((_, i) => `<i${i ? "" : ' class="activa"'}></i>`).join("")}</span>` : ""}
+          <figcaption class="h-credito">${creditoP(portada)}</figcaption>
         </figure>` : ""}
         <div class="h-datos">
           <a class="h-dato oscuro" href="#/catalogo"><b>${MODELOS_VENTA}</b><span>modelos a la venta</span><span class="h-dato-barra">Ver catálogo<span class="disco chico">${ICONOS.diag}</span></span></a>
@@ -678,7 +687,19 @@
     let pedido = 0;
     const alBajar = () => { if (!pedido) pedido = requestAnimationFrame(() => { pedido = 0; pintar(); }); };
     addEventListener("scroll", alBajar, { passive: true }); addEventListener("resize", alBajar);
-    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); quitarInicio = null; };
+    // Portada: cambia de foto cada 6 s (no si la persona pidió menos movimiento o la pestaña no se ve).
+    const fotos = [...app.querySelectorAll(".h-img")], puntos = [...app.querySelectorAll(".h-puntos i")];
+    let turno = 0, reloj = 0;
+    if (fotos.length > 1 && !quieto) reloj = setInterval(() => {
+      if (document.hidden || !document.contains(frase)) return;
+      fotos[turno].classList.remove("activa"); puntos[turno]?.classList.remove("activa");
+      turno = (turno + 1) % fotos.length; const f = fotos[turno];
+      f.classList.add("activa"); puntos[turno]?.classList.add("activa");
+      const pl = app.querySelector(".h-placa"); pl.innerHTML = f.dataset.placa; pl.href = f.dataset.href;
+      pl.firstElementChild?.animate?.([{ opacity: 0, transform: "translateY(6px)" }, { opacity: 1, transform: "none" }], { duration: 500, easing: "cubic-bezier(0.22, 1, 0.36, 1)" });
+      app.querySelector(".h-credito").textContent = f.dataset.credito;
+    }, 6000);
+    quitarInicio = () => { removeEventListener("scroll", alBajar); removeEventListener("resize", alBajar); clearInterval(reloj); quitarInicio = null; };
     pintar();
     app.querySelector("[data-ir]")?.addEventListener("click", e => { e.preventDefault(); $("#manifiesto").scrollIntoView({ behavior: quieto ? "auto" : "smooth" }); });
     requestAnimationFrame(() => app.querySelector(".inicio")?.classList.add("entra"));
@@ -1028,7 +1049,7 @@
       .sort((a, b) => Math.abs(num(a.precio_lista_mxn) - precio) - Math.abs(num(b.precio_lista_mxn) - precio)).slice(0, 3);
     const otros = [...GRUPOS.entries()].filter(([m, g]) => m !== base.modelo_id && g[0].marca === base.marca && g[0].modelo === base.modelo);
 
-    app.innerHTML = `<div class="contenedor pantalla">
+    app.innerHTML = `<div class="contenedor pantalla ficha-pantalla">
       <section class="ficha-hero franja">
         <div class="ficha-foto">${galeria(v)}</div>
         <div class="ficha-texto">
@@ -1486,7 +1507,7 @@
         const f = completas.map(v => v[campo]); const g = ganadores(f, gana);
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}</td>`).join("")}</tr>`;
       }).join(""); }).join("")}</tbody></table></div>`;
-    app.innerHTML = `<div class="contenedor pantalla">
+    app.innerHTML = `<div class="contenedor pantalla comparar-pantalla">
       <div class="encabezado"><h1>Comparar</h1><p>Hasta 3 versiones lado a lado. Lo mejor de cada fila se marca con un punto negro.</p></div>
       <div class="lugares-comparar">${[0, 1, 2].map(lugar).join("")}</div>
       ${vs.length < 2 ? `<p class="nota centrada">${vs.length ? "Agrega otro carro para ver la comparación." : "Toca «Agregar carro», o el botón de comparar en tu top o en una ficha."}</p>` : ""}
@@ -1571,8 +1592,9 @@
     enPantalla = location.hash;
     pasos++;
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
-    const menuDe = { top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados" };
-    pintarMenu(menuDe[ruta] || "inicio");
+    // En la ficha, las preguntas o el catálogo no se marca "Inicio": no es donde estás.
+    const menuDe = { "": "inicio", top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados", catalogo: "catalogo", tipo: "catalogo" };
+    pintarMenu(menuDe[ruta] || "");
     if (ruta === "preguntas") pantallaPregunta(Number(a) || 1);
     else if (ruta === "resumen") pantallaResumen();
     else if (ruta === "top") pantallaTop();
