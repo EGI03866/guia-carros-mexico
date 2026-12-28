@@ -848,6 +848,7 @@
     const pieza = caja.firstElementChild.cloneNode(true);
     const marco = document.createElement("div"); marco.className = "g-marco";
     marco.append(pieza); marco.insertAdjacentHTML("beforeend", '<i class="g-velo"></i>');
+    const credito = caja.querySelector(".credito"); if (credito) marco.append(credito.cloneNode(true));
     // Espera a que cargue la foto para no revelar un hueco, pero nunca más de 1.2 s.
     if (pieza.tagName === "IMG") {
       pieza.loading = "eager";
@@ -862,7 +863,7 @@
     setTimeout(() => {
       if (fin) return;
       const a = marco.getBoundingClientRect(), b = caja.getBoundingClientRect(), op = { duration: 650, easing: "cubic-bezier(0.65, 0, 0.2, 1)", fill: "forwards" };
-      for (const x of [escena.querySelector(".g-fondo"), escena.querySelector(".g-uno"), texto]) x.animate({ opacity: 0 }, { ...op, duration: x === texto ? 250 : 650 });
+      for (const x of [escena.querySelector(".g-fondo"), escena.querySelector(".g-uno"), texto]) x.animate({ opacity: 0 }, { ...op, duration: x.className === "g-fondo" ? 650 : 200 });
       marco.animate({ transform: `translate(${b.left - a.left}px, ${b.top - a.top}px) scale(${b.width / a.width})` }, op)
         .finished.then(() => escena.animate({ opacity: 0 }, { duration: 200, fill: "forwards" }).finished).then(quitar, quitar);
     }, 2700);
@@ -1130,7 +1131,7 @@
 
     app.innerHTML = `<div class="contenedor pantalla ficha-pantalla">
       <section class="ficha-hero franja">
-        <div class="ficha-foto"><span class="f-eco" data-nombre="${esc(base.modelo)}" aria-hidden="true"></span>${galeria(v)}</div>
+        <div class="ficha-foto"><span class="f-eco" data-nombre="${esc(base.marca)}" style="--n:${base.marca.length}" aria-hidden="true"></span>${galeria(v)}</div>
         <div class="ficha-texto">
           <p class="marca-ficha">${esc(base.marca)}</p>
           <h1>${esc(base.modelo)}${typeof base.anio_modelo === "number" ? ` <span>${base.anio_modelo}</span>` : ""}</h1>
