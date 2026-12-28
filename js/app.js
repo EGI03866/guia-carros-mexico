@@ -706,7 +706,7 @@
       return { m, modelos: new Set(vs.map(v => v.modelo_id)).size, desde: precioDesde(vs) };
     });
     // Portada: cinco carros que se turnan, cada uno con su color. "der" = la trompa apunta a la derecha, para que entre manejando hacia allá.
-    const PORTADAS = [["mazda-mx5-2027", ""], ["bmw-m2-2027", ""], ["chevrolet-corvette-stingray", "der"], ["toyota-gr-corolla-2026", ""], ["chevrolet-spark-euv", ""]];
+    const PORTADAS = [["mini-cooper-convertible-2027", ""], ["bmw-m2-2027", ""], ["chevrolet-corvette-stingray", "der"], ["toyota-gr-corolla-2026", ""], ["chevrolet-spark-euv", ""]];
     const portadas = PORTADAS.map(([n, lado]) => { const v = VENTA.find(x => x.foto?.url?.split("/").pop().startsWith(n + ".") && recorteDe(x)); return v && { v, lado, src: recorteDe(v).src }; }).filter(Boolean);
     if (!portadas.length) { const x = VENTA.find(recorteDe) || VENTA[0]; portadas.push({ v: x, lado: "", src: recorteDe(x)?.src || x.foto?.url || "" }); }
     const TIPOS_PORTADA = {};

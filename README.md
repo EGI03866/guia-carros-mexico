@@ -58,7 +58,7 @@ Luego abre http://localhost:8000
    Sale de los resultados, pero su ficha sigue abierta con el aviso.
 9. Al actualizar un precio, cambia también la fecha `consultado` de su fuente.
    Si pasan más de 60 días, la página avisa que el precio no se ha revisado.
-10. Fotos: solo con licencia libre (por ejemplo Wikimedia Commons). Van en `"foto": { "url", "autor", "licencia", "pagina" }`.
+10. Fotos: solo con licencia libre (por ejemplo Wikimedia Commons). Van en `"foto": { "url", "autor", "licencia", "pagina" }`. La foto debe tener el mismo diseño que el catálogo oficial de ese año: si el carro ya cambió de frente, es otra versión o no se puede confirmar, va sin foto. Los carros sin fondo se hacen con `herramientas/recortes.py`.
 11. Compartir: `img/compartir.jpg` es la tarjeta que sale al mandar el link de la página (foto de Alexander Migl, CC BY-SA 4.0, en Wikimedia Commons). `herramientas/partir.py` también arma `c/<modelo>.html`, una página por modelo con su foto, nombre y precio para WhatsApp. Si la página cambia de dirección, cambia `SITIO` en `herramientas/partir.py` y en `js/app.js`.
     Sin foto, la página pone un dibujo según la carrocería y dice que es dibujo.
 11. Latin NCAP: si el modelo no está en sus resultados, va `"Sin evaluar"` con la fuente de Latin NCAP.
