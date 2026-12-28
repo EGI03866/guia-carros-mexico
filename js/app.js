@@ -463,7 +463,7 @@
     }
     const ultima = n === qs.length;
     const contestada = q.tipo === "pago" ? true : q.tipo === "texto" ? !!R[q.id]?.trim() : Array.isArray(R[q.id]) ? R[q.id].length : !!R[q.id];
-    app.innerHTML = `<div class="contenedor pantalla">
+    app.innerHTML = `<div class="contenedor pantalla preg-pantalla">
       <div class="seccion">
         <div class="paso-info"><span>Pregunta ${n} de ${qs.length}</span><a href="#/resumen">Ver respuestas</a></div>
         <div class="progreso" aria-hidden="true"><i style="width:${(n / qs.length) * 100}%"></i></div>
@@ -843,7 +843,7 @@
     const modelosDe = fn => new Set(VS.filter(fn).map(v => v.modelo_id)).size;
     const pintarFiltros = () => {
       const tipoSel = Object.keys(F.tipo)[0] || "";
-      $("#tabsTipo").innerHTML = [["", "Todos", GRUPOS.size], ...GRUPOS_F[0][2].map(([k, n]) => [k, n, modelosDe(v => valor(v.carroceria) === k)])].map(([k, n, c]) =>
+      $("#tabsTipo").innerHTML = [["", "Todos", modelosDe(v => !enPausa(v))], ...GRUPOS_F[0][2].map(([k, n]) => [k, n, modelosDe(v => !enPausa(v) && valor(v.carroceria) === k)])].map(([k, n, c]) =>
         `<button type="button" class="pestana" ${k ? `data-f="tipo" data-k="${esc(k)}"` : 'data-f="tipo" data-k=""'} data-estado="${k && k === tipoSel ? "si" : ""}" aria-pressed="${k === tipoSel}">${esc(n)}<small>${c}</small></button>`).join("");
       $("#filtros").innerHTML = GRUPOS_F.slice(1).map(([id, titulo, ops]) => id === "marca"
         ? `<details class="filtro-grupo" ${cuantos("marca") ? "open" : ""}><summary>Marca${cuantos("marca") ? ` <small>(${cuantos("marca")} elegida${cuantos("marca") > 1 ? "s" : ""})</small>` : ""}${ICONOS.abajo}</summary><div class="chips-marca">${ops.map(([k, n]) => chip(id, k, n)).join("")}</div></details>`
@@ -855,7 +855,7 @@
       $("#abrirFiltros").innerHTML = `${ICONOS.ajustes}Filtrar${n ? ` <span class="globo">${n}</span>` : ""}`;
     };
     app.innerHTML = `<div class="contenedor pantalla">
-      <div class="encabezado"><h1>Nuestros modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""}</p></div>
+      <div class="encabezado"><h1>Todos los modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""}</p></div>
       <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaExacta ? "" : marcaFiltro || "")}" autocomplete="off"></label>
       <div class="pestanas" id="tabsTipo" role="group" aria-label="Tipo de carro"></div>
       <div class="barra-filtros">
@@ -891,7 +891,7 @@
       const venta = g.filter(v => !enPausa(v)), desde = precioDesde(venta), v0 = g[0], href = `#/ficha/${esc(mid)}`;
       const combs = [...new Set((venta.length ? venta : g).map(familiaCombustible).filter(Boolean))];
       const barata = venta.slice().sort((a, b) => (num(a.precio_lista_mxn) ?? Infinity) - (num(b.precio_lista_mxn) ?? Infinity))[0];
-      return `<article class="modelo-fila">
+      return `<article class="modelo-fila${venta.length ? "" : " pausa"}">
         <a class="foto" href="${href}" tabindex="-1" aria-hidden="true"><span class="mini">${miniatura(v0)}</span>${esND(v0.carroceria) ? "" : `<span class="etiqueta-tipo">${esc(valor(v0.carroceria))}</span>`}</a>
         <div class="info">
           <b><a href="${href}"><span class="marca-chica">${esc(v0.marca)} </span>${esc(v0.modelo)}${typeof v0.anio_modelo === "number" ? " " + v0.anio_modelo : ""}</a></b>
@@ -902,7 +902,8 @@
         </div>
       </article>`;
     };
-    const contar = () => { const n = $("#resultados").querySelectorAll(".modelo-fila").length; $("#cuenta").innerHTML = `<b>${n}</b> ${n === 1 ? "modelo" : "modelos"}`; };
+    const contar = () => { const t = $("#resultados").querySelectorAll(".modelo-fila").length, p = $("#resultados").querySelectorAll(".modelo-fila.pausa").length, n = t - p;
+      $("#cuenta").innerHTML = `<b>${n}</b> ${n === 1 ? "modelo" : "modelos"}${p ? ` <small>+${p} en pausa</small>` : ""}`; };
     const pintar = () => { pintarLista(); contar(); };
     const pintarLista = () => {
       const t = $("#buscar").value.trim();
@@ -999,7 +1000,7 @@
   // La ficha completa (con fuentes y textos largos) se baja solo al abrir el carro; la segunda vez ya está guardada.
   function pantallaFicha(mid, vid) {
     const ix = GRUPOS.get(mid) || (porId(mid) && GRUPOS.get(porId(mid).modelo_id));
-    if (!ix) { pintarBarra("Ficha", "#/catalogo"); app.innerHTML = `<div class="contenedor pantalla"><p class="aviso error">No encontramos ese carro.</p><a class="boton" href="#/catalogo">Ver todos los carros</a></div>`; return; }
+    if (!ix) { pintarBarra("Ficha", "#/catalogo"); app.innerHTML = `<div class="contenedor pantalla"><div class="vacio no-hay"><span class="vacio-num">404</span><h1>No encontramos ese carro</h1><p>Puede que el enlace esté mal escrito o que el modelo ya no esté en la guía.</p><div class="vacio-botones"><a class="boton principal pildora negra" href="#/catalogo">Ver todos los modelos<span class="disco chico">${ICONOS.diag}</span></a><a class="boton" href="#/">Ir al inicio</a></div></div></div>`; return; }
     const m = ix[0].modelo_id;
     pintarBarra(`${ix[0].marca} ${ix[0].modelo}${typeof ix[0].anio_modelo === "number" ? " " + ix[0].anio_modelo : ""}`, "#/catalogo");
     if (fichaLista(m)) return pintarFicha(m, vid, fichaLista(m));
@@ -1195,7 +1196,7 @@
         <div class="opciones">${[10, 20, 30].map(p => `<button type="button" class="opcion pequena" data-enganche="${p}">${p}%</button>`).join("")}</div></div>
       ${campo("tasa", "Tasa de interés anual", { min: 0, max: 35, step: 0.1, pre: "", suf: "%", ayuda: "13% es solo un ejemplo. Pon la de tu banco o agencia." })}
       ${plazos}${extras}`;
-    app.innerHTML = `<div class="contenedor pantalla">
+    app.innerHTML = `<div class="contenedor pantalla sim-pantalla">
       <div class="encabezado"><h1>Simulador de crédito</h1><p>Calcula cuánto carro te alcanza o cuánto pagarías al mes por el que te gusta.</p></div>
       <nav class="pestanas" aria-label="Modo">
         <a href="#/simulador/capacidad" ${modo === "capacidad" ? 'aria-current="page"' : ""}>Cuánto me alcanza</a>
@@ -1592,6 +1593,7 @@
     enPantalla = location.hash;
     pasos++;
     const [, ruta = "", a, b] = (location.hash || "#/").split("/").map(decodeURIComponent);
+    document.body.dataset.ruta = ruta || "inicio";
     // En la ficha, las preguntas o el catálogo no se marca "Inicio": no es donde estás.
     const menuDe = { "": "inicio", top: "top", simulador: "simulador", comparar: "comparar", guardados: "guardados", catalogo: "catalogo", tipo: "catalogo" };
     pintarMenu(menuDe[ruta] || "");

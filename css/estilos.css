@@ -1938,3 +1938,86 @@ span.sin-foto.con-dibujo .silueta { position: absolute; left: 50%; bottom: 14%; 
 @media (min-width: 1000px) { .h-hero { min-height: 0; padding-block: 48px 56px; } }
 .pie::after { font-size: 12.4vw; letter-spacing: -0.06em; }
 .pie::after { font-size: 11vw; } .pie-cols { border-bottom: 0; padding-bottom: 0; }
+
+/* ---------- Simulador en el estilo nuevo ---------- */
+.sim-pantalla .pestanas { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--linea); border-radius: 999px; background: var(--tarjeta); margin-bottom: 22px; box-shadow: none; overflow: visible; width: auto; }
+.sim-pantalla .pestanas a { border: 0 !important; border-radius: 999px; padding: 10px 18px; min-height: 0; font: 500 14px/1.2 var(--cuerpo) !important; letter-spacing: -0.01em !important; text-transform: none !important; color: var(--texto); text-decoration: none; box-shadow: none !important; }
+.sim-pantalla .pestanas a::after { display: none !important; }
+.sim-pantalla .pestanas a[aria-current="page"] { background: var(--texto); color: var(--fondo); }
+.sim-pantalla .sim-controles { border-radius: 14px; border: 1px solid var(--linea); box-shadow: none; background: var(--tarjeta); }
+.sim-pantalla .campo > label, .sim-pantalla .campo .etiqueta { font: 600 15px/1.25 var(--cuerpo); letter-spacing: -0.01em; text-transform: none; color: var(--texto); }
+.sim-pantalla .entrada-num { border-radius: 12px !important; border: 1px solid var(--linea-fuerte) !important; background: var(--fondo) !important; min-height: 52px; padding-inline: 16px; }
+.sim-pantalla .entrada-num input { font: 300 22px/1 var(--titulos) !important; letter-spacing: -0.03em; background: transparent; }
+.sim-pantalla .entrada-num:focus-within { border-color: var(--texto) !important; box-shadow: 0 0 0 3px rgb(17 17 17 / 10%); }
+.sim-pantalla select { border-radius: 999px; min-height: 50px; padding-inline: 18px 40px; }
+.sim-pantalla input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 28px; background: transparent; margin: 8px 0 2px; cursor: pointer; }
+.sim-pantalla input[type="range"]::-webkit-slider-runnable-track { height: 4px; border-radius: 999px; background: rgb(17 17 17 / 14%); border: 0; }
+.sim-pantalla input[type="range"]::-moz-range-track { height: 4px; border-radius: 999px; background: rgb(17 17 17 / 14%); border: 0; }
+.sim-pantalla input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -10px; border-radius: 50%; background: var(--texto); border: 3px solid var(--tarjeta); box-shadow: 0 1px 4px rgb(0 0 0 / 25%); transition: transform 140ms var(--ease); }
+.sim-pantalla input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: var(--texto); border: 3px solid var(--tarjeta); box-shadow: 0 1px 4px rgb(0 0 0 / 25%); }
+.sim-pantalla input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.12); }
+.sim-pantalla .opcion.pequena { border-radius: 999px !important; text-transform: none !important; letter-spacing: -0.01em !important; }
+.sim-pantalla .opcion.pequena[aria-pressed="true"] { background: var(--texto) !important; color: var(--fondo) !important; border-color: var(--texto) !important; }
+.sim-pantalla details.mas { border-top: 1px solid var(--linea); padding-top: 12px; }
+.sim-pantalla details.mas summary { font: 500 14px var(--cuerpo); text-transform: none; letter-spacing: -0.01em; }
+/* El resultado es lo principal: tarjeta negra con el número enorme */
+.sim-pantalla .sim-hero { background: #000 !important; color: #f4f4f4 !important; border-radius: 14px !important; padding: clamp(22px, 3vw, 34px) !important; gap: 10px; box-shadow: none !important; }
+.sim-pantalla .sim-hero > span:first-child { display: flex; align-items: center; gap: 8px; font: 500 11px/1.2 var(--cuerpo) !important; letter-spacing: 0.2em; text-transform: uppercase; color: #8a8a8a !important; }
+.sim-pantalla .sim-hero > span:first-child::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #f4f4f4; }
+.sim-pantalla .sim-hero.pasa > span:first-child::before { background: #ff6a5a; }
+.sim-pantalla .sim-hero.entra > span:first-child::before { background: #7fd19b; }
+.sim-pantalla .sim-hero .precio { color: #fff !important; font: 300 clamp(48px, 7vw, 88px)/0.95 var(--titulos) !important; letter-spacing: -0.05em; }
+.sim-pantalla .sim-hero > span:last-child { color: #cfcfcf !important; font-size: 15px; }
+.sim-pantalla .sim-mini { background: #000 !important; color: #f4f4f4 !important; border-radius: 999px; margin-inline: 4px; }
+.sim-pantalla .sim-mini b { color: #fff !important; }
+.sim-pantalla .sim-resultados .tarjeta, .sim-pantalla .sim-resultados table { border-radius: 14px; box-shadow: none; }
+.sim-pantalla .boton { min-height: 48px; }
+
+/* ---------- Pantalla "no encontramos" ---------- */
+.vacio.no-hay { display: grid; justify-items: start; gap: 14px; padding: clamp(32px, 8vw, 96px) 0; max-width: 40rem; text-align: left; }
+.vacio.no-hay .vacio-num { font: 300 clamp(80px, 16vw, 180px)/0.8 var(--titulos); letter-spacing: -0.06em; color: var(--texto); }
+.vacio.no-hay h1 { font-size: clamp(32px, 5vw, 56px); margin: 0; }
+.vacio.no-hay p { color: var(--suave); margin: 0; }
+.vacio-botones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+/* ---------- Aire arriba del título en páginas internas ---------- */
+@media (min-width: 960px) { .pantalla > .encabezado:first-child, .pantalla > .vacio:first-child { margin-top: clamp(32px, 4vw, 56px); } }
+
+/* ---------- Catálogo ---------- */
+.modelo-fila .sin-foto .sf-etq { top: auto; bottom: 12px; left: 12px; }
+#cuenta small { color: var(--suave); font-size: 13px; margin-left: 6px; }
+.barra-filtros select, .barra-filtros .selector { width: auto; max-width: 220px; }
+.barra-filtros { justify-content: flex-start; }
+@media (min-width: 700px) { .barra-filtros #cuenta { margin-right: auto; } }
+
+/* ---------- Ficha: detalles ---------- */
+.rival .sin-foto .sf-nombre, .rival .sin-foto .sf-etq, .lugar-comparar .sin-foto .sf-etq, .mini .sin-foto .sf-nombre { display: none; }
+.destacados > div:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+@media (min-width: 900px) { .destacados > div:first-child:nth-last-child(3) { grid-column: auto; } }
+.pestanas-version { padding: 4px 2px; margin-inline: -2px; scroll-padding-inline: 2px; }
+.pestanas-version > * { flex-shrink: 0; }
+
+/* ---------- Cuestionario ---------- */
+body[data-ruta="preguntas"] .menu { display: none; }
+body[data-ruta="preguntas"] .pie-paso { bottom: 0; padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+@media (max-width: 959px) { body[data-ruta="preguntas"] { padding-bottom: 0; } }
+.preg-pantalla .pregunta legend { font: 640 clamp(30px, 4.6vw, 60px)/0.98 var(--titulos); font-stretch: 104%; letter-spacing: -0.045em; text-transform: uppercase; margin-bottom: 14px; }
+.preg-pantalla .pregunta .nota { font-size: 16px; max-width: 44rem; }
+.preg-pantalla .progreso { height: 4px; border-radius: 999px; background: rgb(17 17 17 / 10%); overflow: hidden; }
+.preg-pantalla .progreso i { border-radius: 999px; background: var(--texto); }
+.preg-pantalla .opcion { border-radius: 14px; padding: 18px 20px; text-align: left; }
+.preg-pantalla .opcion b { font: 600 17px/1.2 var(--cuerpo); letter-spacing: -0.015em; }
+.preg-pantalla .opcion small, .preg-pantalla .opcion span { font-size: 14px; }
+.preg-pantalla .opcion[aria-pressed="true"], .preg-pantalla .opcion[aria-checked="true"], .preg-pantalla .opcion[data-estado="si"] { background: var(--texto); color: var(--fondo); border-color: var(--texto); }
+.preg-pantalla .opcion[aria-pressed="true"] *, .preg-pantalla .opcion[aria-checked="true"] *, .preg-pantalla .opcion[data-estado="si"] * { color: inherit; }
+.preg-pantalla .pie-paso .boton { min-height: 52px; }
+@media (min-width: 960px) {
+  .preg-pantalla { max-width: 960px; }
+  .preg-pantalla .opciones { gap: 10px; }
+  .preg-pantalla .opcion { padding: 22px 24px; min-height: 96px; }
+  .preg-pantalla .pie-paso { background: color-mix(in srgb, var(--fondo) 92%, transparent); backdrop-filter: blur(10px); }
+}
+@media (min-width: 700px) { .barra-filtros .selector.orden { flex: 0 0 auto; } .barra-filtros .selector.orden select { width: 240px; } }
+@media (max-width: 699px) { .modelo-fila .sin-foto .sf-etq { display: none; } }
+.sim-pantalla .pestanas { width: fit-content !important; max-width: 100%; margin-inline: 0 !important; }
+.pestanas-version a:first-child { padding-left: 18px; }
