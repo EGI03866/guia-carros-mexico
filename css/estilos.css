@@ -2075,6 +2075,8 @@ details.plegable[open] > summary { margin-bottom: 14px; }
 /* ---------- Carro ganador ----------
    La línea roja se queda siempre. La entrada dura 1.4 s y solo sale al llegar del cuestionario (ver estrenarGanador). */
 .carro.ganador { position: relative; }
+/* En computadora la foto va pegada arriba, para que el carro se vea sin bajar. */
+@media (min-width: 900px) { .carro.ganador > .imagen img { object-position: 50% 0; } }
 .carro.ganador::before { content: ""; position: absolute; z-index: 2; inset: 0 0 auto; height: 4px; background: #e1301f; transform-origin: 0 50%; }
 @media (prefers-reduced-motion: no-preference) {
   .g-velo {
