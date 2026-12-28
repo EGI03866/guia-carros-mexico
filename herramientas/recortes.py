@@ -1,10 +1,10 @@
 # Arma los carros sin fondo (img/recortes) y js/recortes.js a partir de PNG ya recortados.
-# 1) Quita el fondo de img/fotos/*.jpg con @imgly/background-removal-node y guarda cada PNG, con el mismo nombre, en una carpeta.
+# 1) Quita el fondo de img/fotos/*.jpg con @imgly/background-removal-node o BiRefNet (sale más limpio) y guarda cada PNG, con el mismo nombre, en una carpeta.
 # 2) python3 herramientas/recortes.py <carpeta>     (ocupa pillow, numpy y scipy)
 # Revisa el resultado a ojo: si salió pegado otro carro o una persona, agrega su nombre a MAL y se usa la foto normal.
 # Los recortes salen de fotos CC BY / CC BY-SA: conservan su licencia y su crédito.
-MAL = set("land-rover-defender-90 chevrolet-corvette-zr1x ford-edge-2026 ford-ranger-2026 toyota-raize toyota-highlander-hev toyota-hiace-2026 ford-e-transit-2026 nissan-x-trail mazda-cx-3 nissan-z-2026 honda-pilot bmw-z4-2026 infiniti-qx80-2026 cadillac-escalade-iql-2026 acura-integra-type-s-2026 vw-tera-2026".split())
-FIJO = {'toyota-supra-2026': 'ambar', 'mazda-mx5-2027': 'ambar', 'bmw-m2-2027': 'azul', 'chevrolet-spark-euv': 'violeta', 'chevrolet-corvette-stingray': 'rojo', 'toyota-gr-corolla-2026': 'rosa'}  # colores escogidos a mano para la portada
+MAL = set("ford-ranger-2026 mazda-cx-50 nissan-z-2026 nissan-frontier-v6-pro-4x chevrolet-corvette-zr1-2027 subaru-crosstrek-2027 lexus-ux-hybrid toyota-gr-yaris-2027 ford-mustang-mach-e-2026 toyota-rav4-phev".split())
+FIJO = {'toyota-supra-2026': 'ambar', 'mini-cooper-convertible-2027': 'ambar', 'bmw-m2-2027': 'azul', 'chevrolet-spark-euv': 'violeta', 'chevrolet-corvette-stingray': 'rojo', 'toyota-gr-corolla-2026': 'rosa'}  # colores escogidos a mano para la portada
 import glob,os,sys,json,colorsys
 import numpy as np
 from PIL import Image
