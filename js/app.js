@@ -1044,7 +1044,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   function tarjetaCarro(x, lugar, grande = false) {
     const v = x.v;
     const razones = (x.detalle || []).slice(0, grande ? 4 : 3).map(razon);
-    const chips = [valor(v.carroceria) && valor(v.carroceria) + (valor(v.carroceria_detalle) ? " " + valor(v.carroceria_detalle) : ""), valor(v.transmision), valor(v.traccion) && "Tracción " + minusc(valor(v.traccion)), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && kmlServible(v) && num(v.rendimiento_combinado_kml) + " km/l" + (esConectable(v) ? " con la batería baja" : ""), num(v.autonomia_km) && `${num(v.autonomia_km)} km por carga${valor(v.autonomia_norma) ? " (" + valor(v.autonomia_norma) + ")" : ""}`, num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
+    const chips = [valor(v.carroceria) && valor(v.carroceria) + (valor(v.carroceria_detalle) ? " " + valor(v.carroceria_detalle) : ""), valor(v.transmision), valor(v.traccion) && "Tracción " + minusc(valor(v.traccion)), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && kmlServible(v) && num(v.rendimiento_combinado_kml) + " km/l" + (esConectable(v) ? " con la batería baja" : ""), num(v.autonomia_km) && `${num(v.autonomia_km)} km por carga${valor(v.autonomia_norma) ? " (" + valor(v.autonomia_norma) + ")" : ""}`, num(v.autonomia_km) == null && valor(v.autonomia_texto), num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
     const ficha = `#/ficha/${esc(v.modelo_id)}/${esc(v.id)}`;
     return `<li class="tarjeta carro${grande ? " ganador" : ""}">
       ${grande ? imagen(v, "", String(lugar)) : imagen(v, lugar ? `<span class="lugar">${lugar}</span>` : "")}
@@ -1461,7 +1461,8 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const pausadas = vs.filter(enPausa);
     const etiqueta = x => (x.modelo !== base.modelo ? x.modelo + " " : "") + (versionCorta(x) || (x.version && x.version !== "N/D" && x.version !== "Versión publicada" ? x.version : "Versión única"));
     const fila = ([nombre, campo, op]) => {
-      const d = v[campo];
+      // El fabricante da un rango según el motor y no dice cuál trae cada versión: se enseña el rango en vez de N/D.
+      const d = campo === "autonomia_km" && num(v[campo]) == null && !esND(v.autonomia_texto) ? { ...v.autonomia_texto, nota: v[campo]?.nota } : v[campo];
       return `<div><dt>${esc(nombre)}</dt><dd>${mostrarDato(d, op)}${refs.marca(d)}${campo === "latin_ncap" && ncapParecido(v) ? `<span class="dato-parecido">${esc(ncapParecido(v))}${refs.marca(v.latin_ncap_parecido)}.${/según su ficha/.test(valor(v.latin_ncap_parecido)) ? "" : " " + esc(v.latin_ncap_parecido.nota || "")}</span>` : ""}${d?.nota ? `<span class="dato-nota">${esc(d.nota)}</span>` : ""}</dd></div>`;
     };
     const precio = num(v.precio_lista_mxn);
@@ -1480,7 +1481,9 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     // Franja de 4 datos clave: los primeros de esta lista que la marca publique.
     const clave = [["potencia_hp", "Potencia", n => `${n} hp`], ["autonomia_km", "Autonomía", n => `${n} km${valor(v.autonomia_norma) ? " " + valor(v.autonomia_norma) : ""}`], ["autonomia_electrica_km", "Solo eléctrico", n => `${n} km`], ["rendimiento_combinado_kml", "Rendimiento", n => `${n} km/l`],
       ["aceleracion_0_100_s", "0 a 100 km/h", n => `${segundos(n)} s`], ["cajuela_l", "Cajuela", n => `${n} L`], ["pasajeros", "Pasajeros", n => `${n}`],
-      ["velocidad_max_kmh", "Vel. máxima", n => `${n} km/h`], ["pantalla_pulg", "Pantalla", n => `${n}"`]].filter(([c]) => num(v[c]) != null).slice(0, 4);
+      ["velocidad_max_kmh", "Vel. máxima", n => `${n} km/h`], ["pantalla_pulg", "Pantalla", n => `${n}"`]].filter(([c]) => num(v[c]) != null);
+    if (!esND(v.autonomia_texto)) clave.splice(1, 0, ["autonomia_texto", "Autonomía", null]);
+    clave.length = Math.min(clave.length, 4);
     const kgHp = num(v.peso_kg) && num(v.potencia_hp) ? (num(v.peso_kg) / num(v.potencia_hp)).toFixed(1) : null;
     const deportivo = pista.length || num(v.aceleracion_0_100_s) != null;
     const familia = FAM_DE.get(base.modelo_id);
@@ -1515,7 +1518,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
           ${lema ? `<p class="lema">${esc(lema)}</p>` : ""}
           <div class="precio-hero"><span class="version-hero">${esc(etiqueta(v))}</span><b>${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</b>${htmlPromo(v, true)}
             ${mes && !enPausa(v) ? `<span class="mes-hero">o de <b>${mes[0]}</b> a <b>${mes[1]}</b> al mes, sin seguro ni comisión. Con 20% de enganche, 60 meses y tasa de ${TASAS.baja}% a ${TASAS.media}% (${FUENTE_TASA})</span>` : ""}</div>
-          ${clave.length ? `<dl class="ficha-clave">${clave.map(([c, t, fmt]) => `<div><dt>${t}</dt><dd>${esc(fmt(num(v[c])))}</dd></div>`).join("")}</dl>` : ""}
+          ${clave.length ? `<dl class="ficha-clave">${clave.map(([c, t, fmt]) => `<div><dt>${t}</dt><dd>${esc(fmt ? fmt(num(v[c])) : valor(v[c]))}</dd></div>`).join("")}</dl>` : ""}
           ${selAnio}${ligaFotos}
           ${pausadas.length ? `<p class="aviso">${pausadas.length === vs.length ? "Ya no se vende en agencia." : `${pausadas.length} de ${vs.length} versiones ya no se venden en agencia.`}</p>` : ""}
           <div class="acciones-ficha">${mes && !enPausa(v) ? `<a class="boton principal" href="#/simulador/mensualidad/${esc(v.id)}">${ICONOS.credito}Calcular mensualidad</a>` : ""}${enPausa(v) ? "" : botonComparar(v.id, true)}${botonGuardar(v.id, true)}${botonCompartir(v.modelo_id, v.id, true)}</div>
@@ -1568,8 +1571,8 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       <section class="seccion">
         <div class="seccion-titulo"><h2>Ficha técnica completa</h2><p>${esc(etiqueta(v))}. Al final de cada sección, «Ver fuente» abre de dónde salió cada dato.</p></div>
         <div>${seccionesDe([v]).map(([nombre, filas], i) => {
-          const nd = filas.filter(([, c]) => esND(v[c])).length;
-          return `<details class="tarjeta bloque" ${i < 1 ? "open" : ""}><summary>${esc(nombre)}${nd ? `<small>${nd} N/D</small>` : ""}${ICONOS.abajo}</summary><dl class="datos">${filas.map(fila).join("")}</dl>${nombre === "Batería y carga" ? `<p class="nota nota-norma">${NORMAS_TXT}</p>` : ""}${refs.pie(filas.flatMap(([, c]) => (c === "latin_ncap" ? [v[c], v.latin_ncap_parecido] : [v[c]])))}</details>`;
+          const nd = filas.filter(([, c]) => esND(v[c]) && !(c === "autonomia_km" && !esND(v.autonomia_texto))).length;
+          return `<details class="tarjeta bloque" ${i < 1 ? "open" : ""}><summary>${esc(nombre)}${nd ? `<small>${nd} N/D</small>` : ""}${ICONOS.abajo}</summary><dl class="datos">${filas.map(fila).join("")}</dl>${nombre === "Batería y carga" ? `<p class="nota nota-norma">${NORMAS_TXT}${valor(v.autonomia_norma) === "Estimado de la marca" ? " La de este carro es un estimado de la propia marca." : ""}</p>` : ""}${refs.pie(filas.flatMap(([, c]) => (c === "latin_ncap" ? [v[c], v.latin_ncap_parecido] : [v[c]])))}</details>`;
         }).join("")}</div>
       </section>
       ${(v.notas || []).length ? `<section class="seccion"><h2>Notas</h2>${v.notas.map(n => `<p class="aviso">${esc(n)}</p>`).join("")}</section>` : ""}

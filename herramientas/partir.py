@@ -13,7 +13,7 @@ CAMPOS = ["precio_lista_mxn", "carroceria", "pasajeros", "combustible", "potenci
           "crucero_adaptativo", "carplay", "android_auto", "quemacocos", "vestiduras", "pantalla_pulg", "latin_ncap",
           "latin_ncap_parecido", "bolsas_aire", "cajuela_metodo", "autonomia_km", "autonomia_electrica_km", "autonomia_norma", "consumo_kwh_100km", "bateria_kwh",
           "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo", "precio_minimo_mxn",
-          "precio_promo", "promo_condicion", "promo_vence", "precio_contado", "servicio_anual_mxn", "carroceria_detalle"]
+          "precio_promo", "promo_condicion", "promo_vence", "precio_contado", "servicio_anual_mxn", "carroceria_detalle", "autonomia_texto"]
 BASE = ["id", "modelo_id", "marca", "modelo", "version", "anio_modelo", "estado", "foto"]
 
 # ---------- Validación ----------
