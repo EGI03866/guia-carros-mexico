@@ -10,15 +10,71 @@ d = json.loads((raiz / "data/carros.json").read_text())
 CAMPOS = ["precio_lista_mxn", "carroceria", "pasajeros", "combustible", "potencia_hp", "torque", "transmision", "traccion",
           "aceleracion_0_100_s", "velocidad_max_kmh", "peso_kg", "rendimiento_combinado_kml", "rendimiento_ciudad_kml",
           "rendimiento_carretera_kml", "largo_mm", "alto_mm", "distancia_ejes_mm", "rines", "cajuela_l", "frenado_emergencia", "camara", "punto_ciego",
-          "crucero_adaptativo", "carplay", "android_auto", "quemacocos", "vestiduras", "pantalla_pulg", "latin_ncap"]
+          "crucero_adaptativo", "carplay", "android_auto", "quemacocos", "vestiduras", "pantalla_pulg", "latin_ncap",
+          "latin_ncap_parecido", "bolsas_aire", "cajuela_metodo", "autonomia_km", "autonomia_electrica_km", "autonomia_norma", "consumo_kwh_100km", "bateria_kwh"]
 BASE = ["id", "modelo_id", "marca", "modelo", "version", "anio_modelo", "estado", "foto"]
+
+# ---------- Validación ----------
+# 1) Rangos: si una cifra es imposible para esa carrocería, el script se detiene y no genera nada.
+#    La corrección va en carros.json: el dato bueno con su fuente, o N/D con una nota si la fuente trae el error.
+# 2) Hermanas: avisa (sin detenerse) si una versión se aleja más de 15% de las demás del mismo modelo.
+#    Muchas diferencias son reales (caja larga, híbrido con tanque chico); las ya revisadas van en REVISADAS.
+RANGOS = {  # campo: {carrocería: (mínimo, máximo)}; "*" es para las demás
+    "largo_mm": {"*": (3300, 5900), "Pickup": (4400, 7000), "Van": (4100, 7500)},
+    "ancho_mm": {"*": (1550, 2500), "Van": (1650, 2800)},
+    "alto_mm": {"*": (1100, 1650), "SUV": (1400, 2150), "Pickup": (1550, 2400), "Van": (1650, 3000)},
+    "distancia_ejes_mm": {"*": (2200, 3600), "Pickup": (2700, 4500), "Van": (2600, 4600)},
+    "peso_kg": {"*": (750, 3300), "Pickup": (1200, 5000), "SUV": (950, 4700), "Van": (1100, 5500)},
+    "potencia_hp": {"*": (60, 1300)}, "aceleracion_0_100_s": {"*": (1.8, 20)}, "velocidad_max_kmh": {"*": (80, 420)},
+    "rendimiento_combinado_kml": {"*": (4, 40)}, "rendimiento_ciudad_kml": {"*": (3.5, 40)}, "rendimiento_carretera_kml": {"*": (5, 45)},
+    "tanque_l": {"*": (25, 140)}, "cajuela_l": {"*": (80, 3000), "Van": (150, 20000)}, "pasajeros": {"*": (2, 9), "Van": (2, 20)},
+    "pantalla_pulg": {"*": (4, 60)}, "precio_lista_mxn": {"*": (180000, 20000000)},
+    "autonomia_km": {"*": (100, 900)}, "autonomia_electrica_km": {"*": (20, 250)}, "bateria_kwh": {"*": (5, 230)},
+    "carga_ac_kw": {"*": (2, 23)}, "carga_dc_kw": {"*": (15, 500)}, "consumo_kwh_100km": {"*": (8, 45)},
+}
+HERMANAS = ["largo_mm", "ancho_mm", "alto_mm", "distancia_ejes_mm", "peso_kg", "tanque_l"]
+REVISADAS = {  # (modelo, campo): por qué la diferencia es real
+    ("chevrolet-silverado-2026", "distancia_ejes_mm"): "doble cabina y cabina regular",
+    ("ford-transit-2027", "alto_mm"): "techo bajo", ("ford-transit-2027", "tanque_l"): "gasolina y diésel",
+    ("ford-f-150-2026", "tanque_l"): "la híbrida lleva tanque chico", ("ford-lobo-2026", "tanque_l"): "la híbrida lleva tanque chico",
+    ("ford-e-transit-2026", "alto_mm"): "techo bajo", ("ford-e-transit-2027", "alto_mm"): "techo bajo",
+    ("vw-crafter-cargo-2025", "distancia_ejes_mm"): "chasis mediano", ("vw-crafter-cargo-2026", "distancia_ejes_mm"): "chasis mediano",
+    ("range-rover", "tanque_l"): "así lo publica la marca, según el motor",
+    ("bmw-serie3-2026", "tanque_l"): "híbrido conectable", ("bmw-x3-2027", "tanque_l"): "híbrido conectable", ("bmw-x5-2026", "tanque_l"): "híbrido conectable",
+    ("cupra-formentor-2027", "tanque_l"): "híbrido conectable", ("cupra-terramar-2027", "tanque_l"): "híbrido conectable",
+}
+def validar(versiones):
+    import statistics
+    n = lambda v, c: (v.get(c) or {}).get("valor") if isinstance((v.get(c) or {}).get("valor"), (int, float)) else None
+    malos, avisos, grupos = [], [], {}
+    for v in versiones:
+        grupos.setdefault(v["modelo_id"], []).append(v)
+        forma = v["carroceria"]["valor"]
+        for c, r in RANGOS.items():
+            x, (a, b) = n(v, c), r.get(forma, r["*"])
+            if x is not None and not a <= x <= b: malos.append(f'{v["id"]}: {c} = {x} (para {forma} debe ir de {a} a {b})')
+        if n(v, "largo_mm") and n(v, "distancia_ejes_mm") and not .5 <= n(v, "distancia_ejes_mm") / n(v, "largo_mm") <= .75:
+            malos.append(f'{v["id"]}: distancia entre ejes {n(v, "distancia_ejes_mm")} no cuadra con largo {n(v, "largo_mm")}')
+    for mid, vs in grupos.items():
+        for c in HERMANAS:
+            xs = [n(v, c) for v in vs if n(v, c)]
+            if len(xs) < 2 or (mid, c) in REVISADAS: continue
+            med = statistics.median(xs)
+            avisos += [f'{v["id"]}: {c} = {n(v, c)}, sus hermanas andan en {med:g}' for v in vs if n(v, c) and abs(n(v, c) / med - 1) > .15]
+    return malos, avisos
+malos, avisos = validar(d["versiones"])
+for a in avisos: print("REVISA", a)
+if malos:
+    print("\n".join("FUERA DE RANGO " + m for m in malos)); raise SystemExit("No se generó nada: corrige data/carros.json.")
+print("Validación: 0 fuera de rango,", len(avisos), "por revisar")
 
 def compacto(x):
     if not isinstance(x, dict) or x.get("valor") in (None, "N/D"): return None
     assert not isinstance(x["valor"], (list, dict)), x
     return [x["valor"], x["unidad"]] if x.get("unidad") else x["valor"]
 
-indice = {"actualizado": d["actualizado"], "nota": d.get("nota"), "n_fuentes": len(d["fuentes"]), "campos": CAMPOS,
+indice = {"actualizado": d["actualizado"], "nota": d.get("nota"), "n_fuentes": len(d["fuentes"]),
+          "tipos_fuente": {t: sum(f["tipo"] == t for f in d["fuentes"].values()) for t in ["Marca México", "Distribuidor", "EE. UU.", "Latin NCAP"]}, "campos": CAMPOS,
           "versiones": [[{k: v[k] for k in BASE if k in v}, [compacto(v.get(c)) for c in CAMPOS]] for v in d["versiones"]]}
 (raiz / "data/indice.json").write_text(json.dumps(indice, ensure_ascii=False, separators=(",", ":")))
 
@@ -53,7 +109,7 @@ for mid, vs in modelos.items():
     if not venta: partes.append("Ya no se vende en agencia")
     elif ps: partes.append(f"Desde ${min(ps):,.0f} de lista")
     partes.append(f'{len(vs)} versi{"ón" if len(vs) == 1 else "ones"}')
-    desc = " · ".join(partes) + ". Ficha técnica con la fuente oficial de cada dato."
+    desc = " · ".join(partes) + ". Ficha técnica con la fuente de cada dato."
     foto = next((v["foto"] for v in vs if v.get("foto")), None)
     img = SITIO + (foto["url"] if foto else POR_DEFECTO)
     url = f"{SITIO}c/{mid}.html"
@@ -72,7 +128,7 @@ for mid, vs in modelos.items():
 </head><body style="font-family:sans-serif;padding:24px;max-width:720px;margin:auto;line-height:1.5">
 <h1>{e(nombre)}</h1><p>{e(desc)}</p>
 <h2>Versiones y precio de lista</h2><ul>{versiones}</ul>
-<p><a href="../index.html#/ficha/{e(mid)}">Ver la ficha completa de {e(nombre)}</a>: motor, consumo, medidas, seguridad y equipo, con la fuente oficial de cada dato.</p>{credito}</body></html>
+<p><a href="../index.html#/ficha/{e(mid)}">Ver la ficha completa de {e(nombre)}</a>: motor, consumo, medidas, seguridad y equipo, con la fuente de cada dato.</p>{credito}</body></html>
 """)
 print(len(modelos), "páginas para compartir en c/")
 

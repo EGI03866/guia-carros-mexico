@@ -40,7 +40,7 @@ async function cargarIndice() {
     ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D", fuente: null } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; });
     return v;
   });
-  return { actualizado: ix.actualizado, nota: ix.nota, n_fuentes: ix.n_fuentes, versiones };
+  return { actualizado: ix.actualizado, nota: ix.nota, n_fuentes: ix.n_fuentes, tipos_fuente: ix.tipos_fuente, versiones };
 }
 const FICHAS_LISTAS = new Map(), FICHAS_PEDIDAS = new Map();
 const fichaLista = mid => FICHAS_LISTAS.get(mid) || null;
@@ -70,6 +70,9 @@ const noTiene = d => !esND(d) && !tiene(d);
 const pesos = n => "$" + Number(n).toLocaleString("es-MX");
 const miles = n => Number(n).toLocaleString("es-MX");
 const segundos = n => Number(n).toFixed(1);
+// «2026-12-22» → «22 dic 2026»
+const MESES_CORTOS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+const fechaCorta = f => { const [a, m, d] = String(f || "").split("-").map(Number); return a && m && d ? `${d} ${MESES_CORTOS[m - 1]} ${a}` : String(f || ""); };
 function esc(t) {
   return String(t ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
@@ -83,23 +86,33 @@ function mostrarDato(d, { formato, sufijo = "" } = {}) {
 
 // ---------- 4. Versiones y modelos ----------
 const enPausa = v => v.estado === "en_pausa";
+// "Mazda2", no "Mazda Mazda2".
+const marcaModelo = v => (v.modelo.startsWith(v.marca) ? v.modelo : `${v.marca} ${v.modelo}`);
+// La versión sin las palabras que ya trae el modelo: "RAV4 HEV" + "LE HEV" → "LE"; "Integra Type S" + "Type S" → "".
+function versionCorta(v) {
+  if (!v.version || v.version === "N/D" || v.version === "Versión publicada") return "";
+  const enModelo = new Set(v.modelo.toLowerCase().split(/\s+/));
+  return v.version.split(/\s+/).filter(p => !enModelo.has(p.toLowerCase())).join(" ");
+}
 function nombreVersion(v) {
-  const inicio = v.modelo.startsWith(v.marca) ? "" : v.marca + " "; // "Mazda2", no "Mazda Mazda2"
-  const anio = typeof v.anio_modelo === "number" ? " " + v.anio_modelo : "";
-  const conVersion = v.version && v.version !== "N/D";
-  if (conVersion && v.version.startsWith(v.modelo)) return `${inicio}${v.version}${anio}`;
-  // "RAV4 HEV" + "LE HEV" se lee "RAV4 HEV LE": no repite palabras que ya trae el modelo.
-  if (conVersion) {
-    const enModelo = new Set(v.modelo.toLowerCase().split(/\s+/));
-    const resto = v.version.split(/\s+/).filter(p => !enModelo.has(p.toLowerCase())).join(" ");
-    if (resto) return `${inicio}${v.modelo} ${resto}${anio}`;
-  }
-  return `${inicio}${v.modelo}${conVersion ? " " + v.version : ""}${anio}`;
+  const anio = typeof v.anio_modelo === "number" ? " " + v.anio_modelo : "", ver = versionCorta(v);
+  return `${marcaModelo(v)}${ver ? " " + ver : ""}${anio}`;
 }
 function agruparPorModelo(vs) {
   const g = new Map();
   for (const v of vs) { if (!g.has(v.modelo_id)) g.set(v.modelo_id, []); g.get(v.modelo_id).push(v); }
   return g;
+}
+// El mismo carro en 2025, 2026 y 2027 es un solo modelo: aquí se juntan sus años.
+// Devuelve [{ mid, anios: [mid, ...], g: versiones }]; "mid" es el año más nuevo que sí se vende.
+function agruparFamilias(vs) {
+  const f = new Map();
+  for (const [mid, g] of agruparPorModelo(vs)) { const k = g[0].marca + "|" + g[0].modelo; if (!f.has(k)) f.set(k, []); f.get(k).push([mid, g]); }
+  return [...f.values()].map(l => {
+    const anio = g => (typeof g[0].anio_modelo === "number" ? g[0].anio_modelo : 0);
+    l.sort((a, b) => a[1].every(enPausa) - b[1].every(enPausa) || anio(b[1]) - anio(a[1]));
+    return { mid: l[0][0], anios: l.map(([m]) => m), g: l.flatMap(([, g]) => g) };
+  });
 }
 function precioDesde(vs) {
   const p = vs.map(v => num(v.precio_lista_mxn)).filter(x => x != null);
@@ -128,7 +141,7 @@ function familiaCombustible(v) {
 }
 
 // ---------- 5. Secciones de la ficha (y del comparador) ----------
-// [título, campo, formato, quién gana al comparar]
+// [título, campo, formato, quién gana al comparar, campo que debe ser igual para poder compararlos]
 const SECCIONES = [
   ["Precio y tipo", [
     ["Precio de lista", "precio_lista_mxn", { formato: pesos }, "menor"],
@@ -159,12 +172,25 @@ const SECCIONES = [
     ["En carretera", "rendimiento_carretera_kml", { sufijo: " km/l" }, "mayor"],
     ["Tanque", "tanque_l", { sufijo: " L" }, "mayor"],
   ]],
+  ["Batería y carga", [
+    ["Autonomía", "autonomia_km", { sufijo: " km" }, "mayor", "autonomia_norma"],
+    ["Km en modo eléctrico", "autonomia_electrica_km", { sufijo: " km" }, "mayor", "autonomia_norma"],
+    ["Norma con que se midió", "autonomia_norma"],
+    ["Batería", "bateria_kwh", { sufijo: " kWh" }],
+    ["Carga en casa (AC)", "carga_ac_kw", { sufijo: " kW" }, "mayor"],
+    ["Carga rápida (DC)", "carga_dc_kw", { sufijo: " kW" }, "mayor"],
+    ["Tiempo de carga rápida", "carga_rapida"],
+    ["Consumo", "consumo_kwh_100km", { sufijo: " kWh cada 100 km" }, "menor", "autonomia_norma"],
+    ["Garantía de la batería", "garantia_bateria"],
+  ]],
   ["Medidas y espacio", [
     ["Largo", "largo_mm", { formato: miles, sufijo: " mm" }],
     ["Ancho", "ancho_mm", { formato: miles, sufijo: " mm" }],
+    ["Cómo se midió el ancho", "ancho_metodo"],
     ["Alto", "alto_mm", { formato: miles, sufijo: " mm" }],
     ["Distancia entre ejes", "distancia_ejes_mm", { formato: miles, sufijo: " mm" }],
-    ["Cajuela", "cajuela_l", { sufijo: " L" }, "mayor"],
+    ["Cajuela", "cajuela_l", { sufijo: " L" }, "mayor", "cajuela_metodo"],
+    ["Cómo se midió la cajuela", "cajuela_metodo"],
   ]],
   ["Seguridad", [
     ["Bolsas de aire", "bolsas_aire"],
@@ -183,6 +209,13 @@ const SECCIONES = [
   ]],
 ];
 const FILAS = SECCIONES.flatMap(([, filas]) => filas);
+// Las secciones que le tocan a estos carros: un eléctrico no tiene «Consumo» en km/l ni tanque, y uno de gasolina no tiene batería que cargar.
+function seccionesDe(vs) {
+  const f = vs.map(familiaCombustible), soloLuz = f.every(x => x === "Eléctrico"), enchufa = f.some(x => x === "Eléctrico" || x === "Híbrido conectable");
+  return SECCIONES.filter(([n]) => (n === "Consumo" ? !soloLuz : n === "Batería y carga" ? enchufa : true))
+    // Las filas que ninguno de estos carros usa (por ejemplo, km en modo eléctrico en un eléctrico puro) no salen.
+    .map(([n, filas]) => [n, filas.filter(([, c]) => !["autonomia_km", "autonomia_electrica_km", "consumo_kwh_100km", "cajuela_metodo", "ancho_metodo"].includes(c) || vs.some(v => v[c]))]);
+}
 
 // ---------- 6. El cuestionario ----------
 // tipo: "rango" (barra), "uno" (una opción) o "varios" (puedes marcar varias).
@@ -472,8 +505,11 @@ function cumple(v, r) {
     no.push(`Es ${valor(v.carroceria) || "un carro"} y no dice que lleve ${r.pasajeros === "8" ? "8 o más" : "6 o 7"} personas.`);
   else if (r.pasajeros && Number(r.pasajeros) > 2) revisa(num(v.pasajeros) >= Number(r.pasajeros), num(v.pasajeros) == null, `Es para ${num(v.pasajeros)} personas.`, "La marca no publica para cuántas personas es.");
   // Tu vida decide qué formas de carro te sirven, si no escogiste tú la forma.
-  if (!exige("tipo")) for (const [formas, motivo] of formasQueSirven(r))
+  if (!exige("tipo")) for (const [formas, motivo] of formasQueSirven(r)) if (!(motivo.includes("deportivo") && (r.tipo || []).includes(valor(v.carroceria))))
     revisa(formas.includes(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}: ${motivo}`, "La marca no dice el tipo de carrocería.");
+  // Para pista se pide un mínimo de fuerza, más alto si es SUV. Si marcaste SUV (aunque sea como preferencia), cuenta como los demás.
+  if (enPista(r)) { const suv = valor(v.carroceria) === "SUV" && !(r.tipo || []).includes("SUV"), min = suv ? HP_SUV_PISTA : HP_PISTA;
+    revisa(num(v.potencia_hp) >= min, num(v.potencia_hp) == null, `Tiene ${num(v.potencia_hp)} hp: para pista pedimos al menos ${min}${suv ? " si es SUV" : ""}.`, "La marca no publica la potencia."); }
   if ((r.caminos || []).includes("4x4")) revisa(familiaTraccion(v) === "Integral", !familiaTraccion(v), "No tiene tracción integral ni 4x4, y para brechas difíciles la ocupas.", "La marca no dice la tracción.");
   if (exige("transmision")) revisa(r.transmision.includes(familiaTransmision(v)), esND(v.transmision), `Es ${familiaTransmision(v)?.toLowerCase()}.`, "La marca no dice la transmisión.");
   if (exige("traccion")) revisa(r.traccion.includes(familiaTraccion(v)), !familiaTraccion(v), `Tracción ${familiaTraccion(v)?.toLowerCase()}.`, "La marca no dice la tracción.");
@@ -489,6 +525,8 @@ function cumple(v, r) {
   return { estado: "si", razones: [], avisos };
 }
 
+const enPista = r => (r.uso || []).includes("pista"), esDeportivo = r => enPista(r) || r.manejo === "deportivo";
+const HP_PISTA = 150, HP_SUV_PISTA = 300;
 // [formas que sirven, por qué]. Un carro tiene que cumplir con todas.
 function formasQueSirven(r) {
   const out = [], caminos = r.caminos || [], carga = r.carga || [];
@@ -497,6 +535,8 @@ function formasQueSirven(r) {
   else if (carga.includes("pesada")) out.push([["Pickup"], "para carga pesada ocupas una pickup."]);
   else if (carga.includes("volumen")) out.push([["Van", "Pickup"], "para mucha mercancía ocupas una van o una pickup."]);
   if (pideAtras(r) && ATRAS_ADULTOS.includes(r.atras)) out.push([["Sedán", "Hatchback", "SUV", "Pickup", "Van"], r.atras === "silla" ? "con 2 puertas es muy difícil subir a niños con silla." : "atrás no caben bien los adultos."]);
+  // Para pista o manejo deportivo no sirven vans ni pickups; una SUV solo entra a pista si tiene fuerza de verdad (ver cumple).
+  if (esDeportivo(r) && !carga.includes("pesada") && !carga.includes("volumen")) out.push([["Sedán", "Hatchback", "Coupé", "Convertible", "SUV"], "no es para manejo deportivo."]);
   if ((r.uso || []).includes("plataformas")) out.push([["Sedán", "Hatchback", "SUV", "Van"], "para plataformas lo normal es un carro de 4 puertas con cajuela cerrada."]);
   return out;
 }
@@ -526,7 +566,9 @@ function puntosBolsas(v) {
 }
 // Latin NCAP: estrellas de 0 a 5. «Sin evaluar» no es mala calificación: no cuenta ni a favor ni en contra.
 const estrellasNcap = v => { const m = String(valor(v.latin_ncap) ?? "").match(/(\d)\s*estrella/i); return m ? Number(m[1]) : null; };
-const ncapTexto = v => (estrellasNcap(v) != null ? `Latin NCAP: ${estrellasNcap(v)} de 5 estrellas` : /sin evaluar/i.test(valor(v.latin_ncap) ?? "") ? "Latin NCAP: sin evaluar" : "Latin NCAP: N/D");
+// «2 estrellas, 2025, hecho en Tailandia y Brasil…»: resultado de un carro parecido, que no se confirma que sea el de México. Se enseña, no puntúa.
+const ncapParecido = v => (esND(v.latin_ncap_parecido) ? "" : `Se probó una versión parecida: ${valor(v.latin_ncap_parecido)}`);
+const ncapTexto = v => (estrellasNcap(v) == null && ncapParecido(v) ? `Latin NCAP: ${minusc(ncapParecido(v))}` : estrellasNcap(v) != null ? `Latin NCAP: ${estrellasNcap(v)} de 5 estrellas` : /sin evaluar/i.test(valor(v.latin_ncap) ?? "") ? "Latin NCAP: sin evaluar" : "Latin NCAP: N/D");
 const AYUDAS = ["frenado_emergencia", "camara", "punto_ciego", "crucero_adaptativo"];
 // Ayudas 40%, bolsas 30%, Latin NCAP 30%. Si la marca no publica las bolsas, cuentan a la mitad
 // (para que no gane un carro por no publicarlas). Si Latin NCAP no lo ha probado, no cuenta ni a favor ni en contra.
@@ -540,16 +582,38 @@ function textoSeguridad(v) {
   const a = contar(v, AYUDAS), n = Number((String(valor(v.bolsas_aire) ?? "").match(/^\s*(\d+)/) || [])[1]);
   return [a == null ? "ayudas N/D" : `${a} de 4 ayudas de manejo`, esND(v.bolsas_aire) ? "bolsas de aire N/D" : n ? `${n} bolsas de aire` : `bolsas: ${minusc(valor(v.bolsas_aire))}`, ncapTexto(v)].join(" · ");
 }
-const minusc = s => { s = String(s); return s.charAt(0).toLowerCase() + s.slice(1); };
+// No baja la primera letra de una sigla: «CVT» se queda «CVT».
+const minusc = s => { s = String(s); return s.length > 1 && /[A-ZÁÉÍÓÚÑ]/.test(s[1]) ? s : s.charAt(0).toLowerCase() + s.slice(1); };
+// ---------- Cajuela: solo se compara lo que se midió igual ----------
+// «Volumen máximo» trae los asientos abatidos o cuenta hasta el techo: no sirve para comparar con las demás.
+const cajuelaUtil = v => (valor(v.cajuela_metodo) === "Volumen máximo" ? null : num(v.cajuela_l));
+const mismaCajuela = vs => { const m = vs.map(v => valor(v.cajuela_metodo)); return m.every(Boolean) && new Set(m).size === 1; };
+// ---------- Cuánto cuesta moverlo (pesos por km) ----------
+// Sirve para poner en la misma lista a uno de gasolina y a uno eléctrico. Precios promedio nacionales; se cambian aquí.
+const ENERGIA = { fecha: "2026-12-18", gasolina: 23.7, diesel: 26.98, kwh: 6.5,
+  nota: "gasolina regular a $23.70 y diésel a $26.98 el litro (promedios de Profeco, dic 2026) y luz a $6.50 el kWh, lo que cuesta en casa con la tarifa cara de CFE (DAC, de 6 a 7 pesos)" };
+// kWh cada 100 km: el que publica la marca o, si no lo da, su batería entre su autonomía.
+const kwh100 = v => num(v.consumo_kwh_100km) ?? (num(v.bateria_kwh) && num(v.autonomia_km) ? Math.round(num(v.bateria_kwh) / num(v.autonomia_km) * 1000) / 10 : null);
+function costoKm(v, campo = "rendimiento_combinado_kml") {
+  const f = familiaCombustible(v);
+  if (f === "Eléctrico") return kwh100(v) == null ? null : kwh100(v) / 100 * ENERGIA.kwh;
+  const r = num(v[campo]);
+  return r ? (f === "Diésel" ? ENERGIA.diesel : ENERGIA.gasolina) / r : null;
+}
+const pesosKm = n => "$" + n.toFixed(2);
+const verConsumo = (v, n, campo = "rendimiento_combinado_kml", donde = "") => (familiaCombustible(v) === "Eléctrico"
+  ? `${kwh100(v)} kWh cada 100 km, unos ${pesosKm(n)} por km${num(v.consumo_kwh_100km) == null ? ` (calculado con su batería y autonomía${valor(v.autonomia_norma) ? " " + valor(v.autonomia_norma) : ""})` : ""}`
+  : `${num(v[campo])} km/l${donde}`);
 const CRITERIOS = {
   // El precio se compara en escala logarítmica: de $300 mil a $600 mil pesa igual que de $1.5 a $3 millones.
   precio: { texto: "precio", mejor: "menor", leer: v => num(v.precio_lista_mxn), mostrar: pesos, escala: Math.log },
   potencia: { texto: "potencia", mejor: "mayor", leer: v => num(v.potencia_hp), mostrar: n => n + " hp" },
   aceleracion: { texto: "aceleración", mejor: "menor", leer: v => num(v.aceleracion_0_100_s), mostrar: n => segundos(n) + " s de 0 a 100" },
-  consumo: { texto: "rendimiento", mejor: "mayor", leer: v => num(v.rendimiento_combinado_kml), mostrar: n => n + " km/l" },
-  consumo_ciudad: { texto: "rendimiento en ciudad", mejor: "mayor", leer: v => num(v.rendimiento_ciudad_kml), mostrar: n => n + " km/l en ciudad" },
-  consumo_carretera: { texto: "rendimiento en carretera", mejor: "mayor", leer: v => num(v.rendimiento_carretera_kml), mostrar: n => n + " km/l en carretera" },
-  espacio: { texto: "cajuela", mejor: "mayor", leer: v => num(v.cajuela_l), mostrar: n => n + " L de cajuela" },
+  // Gastar poco se compara en pesos por km, para que los eléctricos entren parejo con los de gasolina.
+  consumo: { texto: "gasto por km", mejor: "menor", leer: v => costoKm(v), mostrar: (n, v) => verConsumo(v, n) },
+  consumo_ciudad: { texto: "gasto en ciudad", mejor: "menor", leer: v => costoKm(v, "rendimiento_ciudad_kml"), mostrar: (n, v) => verConsumo(v, n, "rendimiento_ciudad_kml", " en ciudad") },
+  consumo_carretera: { texto: "gasto en carretera", mejor: "menor", leer: v => costoKm(v, "rendimiento_carretera_kml"), mostrar: (n, v) => verConsumo(v, n, "rendimiento_carretera_kml", " en carretera") },
+  espacio: { texto: "cajuela", mejor: "mayor", leer: cajuelaUtil, mostrar: (n, v) => n + " L de cajuela" + (valor(v.cajuela_metodo) ? ` (${minusc(valor(v.cajuela_metodo))})` : "") },
   pasajeros: { texto: "pasajeros", mejor: "mayor", leer: v => num(v.pasajeros), mostrar: n => n + " pasajeros" },
   seguridad: { texto: "seguridad", mejor: "mayor", leer: puntosSeguridad, mostrar: (n, v) => (v ? textoSeguridad(v) : `${Math.round(n * 100)} de 100`) },
   equipo: { texto: "tecnología y equipo", mejor: "mayor", leer: v => contar(v, ["carplay", "android_auto", "quemacocos"]), mostrar: n => `trae ${n} de 3 (CarPlay, Android Auto y quemacocos)` },
@@ -561,7 +625,7 @@ const CRITERIOS = {
     mostrar: n => (n >= 1 ? "coupé o convertible, de deportivo" : n >= 0.5 ? "sedán o hatchback, bajito" : "no es de forma deportiva") },
   pref_tipo: { texto: "forma de carro", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.carroceria) ? null : r.tipo.includes(valor(v.carroceria)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
   pref_transmision: { texto: "transmisión", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.transmision) ? null : r.transmision.includes(familiaTransmision(v)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
-  pref_combustible: { texto: "combustible", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.combustible) ? null : r.combustible.includes(familiaCombustible(v)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
+  pref_combustible: { texto: "combustible", sinLugar: true, mejor: "mayor", leer: (v, r) => (esND(v.combustible) ? null : r.combustible.includes(familiaCombustible(v)) ? 1 : 0), mostrar: n => (n ? "el que prefieres" : "no es el que prefieres") },
   pref_traccion: { texto: "tracción", sinLugar: true, mejor: "mayor", leer: (v, r) => (!familiaTraccion(v) ? null : r.traccion.includes(familiaTraccion(v)) ? 1 : 0), mostrar: n => (n ? "la que prefieres" : "no es la que prefieres") },
   // Que quepan los que ocupas, sin pasarse: para 7, una SUV de 7 gana a una van de 14.
   pasajeros_justo: { texto: "lugares que ocupas", sinLugar: true, mejor: "mayor", leer: (v, r) => { const n = num(v.pasajeros), need = Number(r.pasajeros) || 5; return n == null ? null : n < need ? 0 : Math.max(0, 1 - (n - need) * 0.15); },
@@ -624,14 +688,42 @@ function pesosCriterios(r) {
   if (!r.presupuesto && !w.precio) suma("precio", Object.keys(w).length ? 0.75 : 1);
   return w;
 }
-// Devuelve [{ v, puntos (0-100), detalle: [{ criterio, peso, valor, lugar, de }], faltan: [...] }] ordenado.
+// Si menos de 40% de los candidatos publica un dato, ese criterio no sirve para ordenarlos: casi todos quedarían a la mitad.
+// Se cambia por el más parecido que sí tengan (0 a 100 → peso por caballo → potencia) y se avisa una sola vez arriba de la lista.
+const COBERTURA_MINIMA = 0.4;
+const SUSTITUTOS = { aceleracion: ["peso_potencia", "potencia"], peso_potencia: ["potencia"], vmax: ["potencia"], consumo_ciudad: ["consumo"], consumo_carretera: ["consumo"] };
+const SIEMPRE_CUENTA = new Set(["detalle"]);
+function pesosUsables(vs, r) {
+  const w = pesosCriterios(r), cambios = [], total = Object.values(w).reduce((a, b) => a + b, 0) || 1;
+  if (vs.length < 3) return { w, cambios, total, prioridad: [...(soloVisibles(r).prioridad || [])] };
+  const cob = c => vs.filter(v => CRITERIOS[c].leer(v, r) != null).length / vs.length;
+  const out = {}, por = {};
+  for (const [c, n] of Object.entries(w)) {
+    if (SIEMPRE_CUENTA.has(c) || cob(c) >= COBERTURA_MINIMA) { out[c] = (out[c] || 0) + n; por[c] = c; continue; }
+    const s = (SUSTITUTOS[c] || []).find(x => cob(x) >= COBERTURA_MINIMA);
+    if (s) { out[s] = (out[s] || 0) + n; por[c] = s; }
+    cambios.push({ de: c, a: s || null, con: Math.round(cob(c) * 100) });
+  }
+  if (!Object.keys(out).length) return { w, cambios: [], total, prioridad: [...(soloVisibles(r).prioridad || [])] };
+  return { w: out, cambios, total, prioridad: (soloVisibles(r).prioridad || []).map(c => por[c]).filter(Boolean) };
+}
+// Qué tan confiable es el resultado: de lo que te importa, cuánto sí publican los primeros 5 (pesado por importancia).
+// Lo que se cambió por un dato parecido cuenta a la mitad; lo que se quitó, como faltante.
+function confianzaTop(top, u) {
+  const l = top.slice(0, 5); if (!l.length) return null;
+  const quitado = u.cambios.filter(c => !c.a).reduce((s, c) => s + (u.original?.[c.de] || 0), 0), cambiado = u.cambios.filter(c => c.a).reduce((s, c) => s + (u.original?.[c.de] || 0), 0);
+  const con = l.reduce((s, x) => s + x.detalle.reduce((a, d) => a + d.peso, 0), 0) / l.length;
+  const pct = Math.max(0, Math.min(1, (con - cambiado / 2) / (Object.values(u.w).reduce((a, b) => a + b, 0) + quitado || 1)));
+  return { nivel: pct >= 0.85 ? "alta" : pct >= 0.65 ? "media" : "baja", pct: Math.round(pct * 100) };
+}
+// Devuelve [{ v, puntos (0-100), detalle: [{ criterio, peso, valor, lugar, de }], faltan: [...] }] ordenado, con .usado = qué criterios se usaron.
 function puntuar(vs, r) {
-  const w = pesosCriterios(r);
+  const u = pesosUsables(vs, r), w = u.w; u.original = pesosCriterios(r);
   const total = Object.values(w).reduce((a, b) => a + b, 0);
   const res = vs.map(v => ({ v, puntos: 0, detalle: [], faltan: [], faltanImportantes: [] }));
   // Tus 3 prioridades: si la marca no publica ese dato, cuenta un poco por debajo de la mitad,
   // para que nadie gane por no publicar.
-  const importantes = new Set(soloVisibles(r).prioridad || []);
+  const importantes = new Set(u.prioridad);
   for (const [c, peso] of Object.entries(w)) {
     const k = CRITERIOS[c];
     const vals = res.map(x => k.leer(x.v, r));
@@ -670,7 +762,8 @@ function puntuar(vs, r) {
     });
   }
   res.forEach(x => { x.puntos = Math.round(x.puntos * 100); x.detalle.sort((a, b) => b.peso - a.peso); });
-  return res.sort((a, b) => b.puntos - a.puntos || (num(a.v.precio_lista_mxn) ?? 1e12) - (num(b.v.precio_lista_mxn) ?? 1e12));
+  res.sort((a, b) => b.puntos - a.puntos || (num(a.v.precio_lista_mxn) ?? 1e12) - (num(b.v.precio_lista_mxn) ?? 1e12));
+  res.usado = u; return res;
 }
 
 // Litros de gasolina al mes con tus km a la semana y el rendimiento combinado de la marca.
@@ -682,6 +775,8 @@ function litrosMes(v, kmSemana) {
 // ---------- 9. Referencias [1], [2]... a las fuentes ----------
 // Con { discreto: true } no se pone el [n] junto a cada dato: la fuente va en una línea
 // al final de cada sección (pie) y en la lista completa de abajo.
+// De quién es cada fuente: la marca en México, un distribuidor o el sitio de Estados Unidos.
+const etqFuente = f => (f.tipo ? `<span class="tipo-fuente">${esc(f.tipo)}</span> ` : "");
 function crearReferencias(datos, { discreto = false } = {}) {
   const orden = [];
   const fuenteDe = d => (!esND(d) && d.fuente && datos.fuentes[d.fuente] ? d.fuente : null);
@@ -695,17 +790,17 @@ function crearReferencias(datos, { discreto = false } = {}) {
       return `<sup><a class="ref" href="#fuente-${n}" data-ref="fuente-${n}" title="${esc(datos.fuentes[d.fuente].titulo)}">[${n}]</a></sup>`;
     },
     marcaClave(clave) { return this.marca({ valor: 1, fuente: clave }); },
-    // Una línea con las fuentes de un grupo de datos: «Fuente: Toyota México: RAV4 HEV 2026».
+    // Una sola línea por sección, «Ver fuente», que al tocarla abre las ligas.
     pie(ds) {
       const cs = [...new Set(ds.map(fuenteDe).filter(Boolean))];
       cs.forEach(c => { if (!orden.includes(c)) orden.push(c); });
-      return cs.length ? `<p class="fuente-pie">${cs.length > 1 ? "Fuentes" : "Fuente"}: ${cs.map(c =>
-        `<a href="${esc(datos.fuentes[c].url)}" target="_blank" rel="noopener">${esc(datos.fuentes[c].titulo)}</a>`).join(" · ")}</p>` : "";
+      return cs.length ? `<details class="fuente-pie"><summary>Ver ${cs.length > 1 ? `las ${cs.length} fuentes` : "fuente"}</summary><ul>${cs.map(c =>
+        `<li>${etqFuente(datos.fuentes[c])}<a href="${esc(datos.fuentes[c].url)}" target="_blank" rel="noopener">${esc(datos.fuentes[c].titulo)}</a></li>`).join("")}</ul></details>` : "";
     },
     lista() {
       return orden.length ? `<ol class="fuentes">${orden.map((c, i) => {
         const f = datos.fuentes[c];
-        return `<li id="fuente-${i + 1}"><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a> <span class="nota">consultado ${esc(f.consultado)}</span></li>`;
+        return `<li id="fuente-${i + 1}">${etqFuente(f)}<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo)}</a> <span class="nota">consultado ${esc(fechaCorta(f.consultado))}</span></li>`;
       }).join("")}</ol>` : "";
     },
   };
@@ -725,6 +820,10 @@ function guardar(clave, dato) {
 // Amortización francesa: misma mensualidad todos los meses.
 // En México el banco cobra IVA (16%) sobre los intereses; con iva = true se suma a la mensualidad.
 const IVA_INTERESES = 0.16;
+// Rango de tasas de un crédito de auto. Fuente: simulador de la Condusef, 24 cotizaciones a 36 meses con 20% de enganche,
+// publicado por Expansión el 15 dic 2026: la más baja 13.99%, el promedio 19.74%. Aquí van redondeadas.
+const TASAS = { baja: 14, media: 20, fecha: "2026-12-15", fuente: "Condusef, vía Expansión", url: "https://expansion.mx/finanzas-personales/2026/12/15/credito-automotriz-mexico-tasas-de-interes-condusef",
+  texto: "La más baja fue 13.99% y el promedio 19.74%, en 24 cotizaciones a 36 meses con 20% de enganche" };
 function tasaMes(tasaAnual, iva) { return (tasaAnual / 100 / 12) * (iva ? 1 + IVA_INTERESES : 1); }
 function mensualidad(prestamo, tasaAnual, meses, iva) {
   if (prestamo <= 0) return 0;
@@ -772,8 +871,9 @@ function distancia(a, b) {
 function parecido(t, w) {
   if (w === t) return 5;
   if (w.startsWith(t)) return 4;
-  if (t.length >= 3 && w.includes(t)) return 3;
-  if (t.length < 3 || /^\d+$/.test(t)) return 0;
+  // Dentro de otra palabra solo con 4 letras o más: «ram» no es Teramont.
+  if (t.length >= 4 && w.includes(t)) return 3;
+  if (t.length < 4 || /^\d+$/.test(t)) return 0;
   const st = sonido(t), sw = sonido(w);
   if (st.length < 3) return 0;
   if (sw === st) return 4;
@@ -782,6 +882,15 @@ function parecido(t, w) {
   if (distancia(st, sw) <= k || distancia(t, w) <= k) return 2;
   if (t.length >= 4 && (distancia(st, sw.slice(0, st.length)) <= 1)) return 1;
   return 0;
+}
+// Marcas que se venden en México y todavía no están en la guía. Al agregar una, quítala de aquí.
+const MARCAS_FALTAN = ["Suzuki", "MG", "Renault", "Ram", "Mitsubishi", "Peugeot", "SEAT", "GWM", "Chirey", "Omoda", "Jaecoo", "Geely", "JAC", "Fiat", "Dodge", "Mercedes-Benz", "Tesla", "Porsche", "Changan", "GAC", "Jetour", "Zeekr", "Foton", "Isuzu", "Lincoln", "Alfa Romeo"];
+const ALIAS_FALTAN = { mercedes: "Mercedes-Benz", benz: "Mercedes-Benz", chery: "Chirey", haval: "GWM", "great wall": "GWM", seat: "SEAT", alfa: "Alfa Romeo" };
+function marcaQueFalta(q) {
+  const t = palabras(q).join(" "); if (!t) return null;
+  const es = m => { const x = palabras(m).join(" "); return t === x || t.startsWith(x + " "); };
+  const alias = Object.keys(ALIAS_FALTAN).find(es);
+  return MARCAS_FALTAN.find(es) || (alias && ALIAS_FALTAN[alias]) || (t.length >= 5 && MARCAS_FALTAN.find(m => m.length >= 5 && distancia(t.split(" ")[0], sinAcentos(m)) <= 1)) || null;
 }
 const textoBusqueda = v => [v.marca, v.modelo, v.version, typeof v.anio_modelo === "number" ? v.anio_modelo : "", valor(v.carroceria), valor(v.combustible)].join(" ");
 // Puntaje de una versión para lo que escribiste: 0 = no sale. Cada palabra que escribas tiene que coincidir con algo.
