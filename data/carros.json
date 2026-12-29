@@ -5209,6 +5209,174 @@
    "url": "https://www.carwow.es/byd/sealion-7/caracteristicas-tecnicas",
    "consultado": "2026-12-28",
    "tipo": "Prensa"
+  },
+  "garantia-mg": {
+   "titulo": "MG México: Lucky Seven (7 años de garantía)",
+   "url": "https://www.mgmotor.com.mx/servicios/lucky-seven",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-legales-dic-2026": {
+   "titulo": "MG México: legales de promociones, diciembre 2026",
+   "url": "https://cdn.mgmotor.com.mx/storage/legales/promociones/legales-website-12-2026.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg5-prensa-2027": {
+   "titulo": "MG México: noticia de lanzamiento del MG5 2027",
+   "url": "https://www.mgmotor.com.mx/noticia/62",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "my-car-mg5": {
+   "titulo": "my-car: MG5 2027",
+   "url": "https://my-car.mx/auto/MG-MG5",
+   "consultado": "2026-12-28",
+   "tipo": "Distribuidor"
+  },
+  "carwow-mg-zs": {
+   "titulo": "Carwow España: MG ZS, características técnicas",
+   "url": "https://www.carwow.es/mg/zs/caracteristicas-tecnicas",
+   "consultado": "2026-12-28",
+   "tipo": "Prensa"
+  },
+  "carwow-mg-mg3": {
+   "titulo": "Carwow España: MG3, características técnicas",
+   "url": "https://www.carwow.es/mg/mg3/caracteristicas-tecnicas",
+   "consultado": "2026-12-28",
+   "tipo": "Prensa"
+  },
+  "mg-mg3-web": {
+   "titulo": "MG México: MG3",
+   "url": "https://www.mgmotor.com.mx/vehiculos/mg3",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg3-2027-ficha-tecnica-01": {
+   "titulo": "MG México: ficha técnica MG3",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg3-2027-ficha-tecnica-01.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg5nuevo-web": {
+   "titulo": "MG México: MG5",
+   "url": "https://www.mgmotor.com.mx/vehiculos/mg5nuevo",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg5nuevo-2027-ficha-tecnica-01": {
+   "titulo": "MG México: ficha técnica MG5",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg5nuevo-2027-ficha-tecnica-01.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg7-web": {
+   "titulo": "MG México: MG7",
+   "url": "https://www.mgmotor.com.mx/vehiculos/mg7",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg7-ficha-tecnica-06": {
+   "titulo": "MG México: ficha técnica MG7",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg7-ficha-tecnica-06.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-nuevazs-web": {
+   "titulo": "MG México: ZS",
+   "url": "https://www.mgmotor.com.mx/vehiculos/nuevazs",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-zs-2027-ficha-tecnica-02": {
+   "titulo": "MG México: ficha técnica ZS Hybrid+",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-zs-2027-ficha-tecnica-02.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-zshev-web": {
+   "titulo": "MG México: ZS Hybrid+",
+   "url": "https://www.mgmotor.com.mx/vehiculos/zshev",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-hsnueva-web": {
+   "titulo": "MG México: HS",
+   "url": "https://www.mgmotor.com.mx/vehiculos/hsnueva",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-hs-2027-ficha-tecnica-01": {
+   "titulo": "MG México: ficha técnica HS PHEV",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-hs-2027-ficha-tecnica-01.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-hshev-web": {
+   "titulo": "MG México: HS Hybrid+",
+   "url": "https://www.mgmotor.com.mx/vehiculos/hshev",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-hsphev-web": {
+   "titulo": "MG México: HS PHEV",
+   "url": "https://www.mgmotor.com.mx/vehiculos/hsphev",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-rx9-web": {
+   "titulo": "MG México: RX9",
+   "url": "https://www.mgmotor.com.mx/vehiculos/rx9",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-rx9-ficha-tecnica-04": {
+   "titulo": "MG México: ficha técnica RX9",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-rx9-ficha-tecnica-04.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg4-web": {
+   "titulo": "MG México: MG4",
+   "url": "https://www.mgmotor.com.mx/vehiculos/mg4",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mg4-ficha-tecnica-01": {
+   "titulo": "MG México: ficha técnica MG4",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-mg4-ficha-tecnica-01.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-mgimls7-web": {
+   "titulo": "MG México: IM LS7",
+   "url": "https://www.mgmotor.com.mx/vehiculos/mgimls7",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-im-ls7-ficha-tecnica-08": {
+   "titulo": "MG México: ficha técnica IM LS7",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-im-ls7-ficha-tecnica-08.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-cyberster-web": {
+   "titulo": "MG México: Cyberster",
+   "url": "https://www.mgmotor.com.mx/vehiculos/cyberster",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "mg-cyberster-ficha-tecnica-02": {
+   "titulo": "MG México: ficha técnica Cyberster",
+   "url": "https://cdn.mgmotor.com.mx/storage/fichas-tecnicas/mg-cyberster-ficha-tecnica-02.pdf",
+   "consultado": "2026-12-28",
+   "tipo": "Marca México"
+  },
+  "elcomercio-mg-rx9": {
+   "titulo": "El Comercio (Perú): prueba de la MG RX9",
+   "url": "https://elcomercio.pe/ruedas-tuercas/automotriz/mg-rx9-a-prueba-como-se-diferencia-de-los-suv-chinos-de-tres-filas-mas-economicos-y-que-ofrece-para-justificar-sus-us39490-noticia/",
+   "consultado": "2026-12-28",
+   "tipo": "Prensa"
   }
  },
  "versiones": [
@@ -182888,6 +183056,5253 @@
     "valor": "N/D",
     "fuente": null
    }
+  },
+  {
+   "id": "mg-mg3-2027-style-mt",
+   "modelo_id": "mg-mg3-2027",
+   "marca": "MG",
+   "modelo": "MG3",
+   "version": "Style MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 306000,
+    "fuente": "mg-mg3-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 108,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 104,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-mg3"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 19.8,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 17.1,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 24.5,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4113,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1797,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1502,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2570,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 293,
+    "nota": "1,037 L con los asientos abatidos.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "195/55 R16",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "Delanteros de disco, traseros de tambor",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 276000,
+    "fuente": "mg-mg3-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg3-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg3-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "MG pide gasolina de 92 octanos (la roja)."
+   ]
+  },
+  {
+   "id": "mg-mg3-2027-style-cvt",
+   "modelo_id": "mg-mg3-2027",
+   "marca": "MG",
+   "modelo": "MG3",
+   "version": "Style CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 324000,
+    "fuente": "mg-mg3-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 108,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 104,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-mg3"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 19.7,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 17.3,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.7,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4113,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1797,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1502,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2570,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 293,
+    "nota": "1,037 L con los asientos abatidos.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "195/55 R16",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 294000,
+    "fuente": "mg-mg3-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg3-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg3-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "MG pide gasolina de 92 octanos (la roja)."
+   ]
+  },
+  {
+   "id": "mg-mg3-2027-excite-cvt",
+   "modelo_id": "mg-mg3-2027",
+   "marca": "MG",
+   "modelo": "MG3",
+   "version": "Excite CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 364000,
+    "fuente": "mg-mg3-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 108,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 104,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-mg3"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 19.7,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 17.3,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.7,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4113,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1797,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1502,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2570,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 293,
+    "nota": "1,037 L con los asientos abatidos.",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "195/55 R16",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Tela y piel",
+    "fuente": "mg-mg3-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 334000,
+    "fuente": "mg-mg3-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg3-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg3-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "MG pide gasolina de 92 octanos (la roja)."
+   ]
+  },
+  {
+   "id": "mg-mg5-2027-style-mt",
+   "modelo_id": "mg-mg5-2027",
+   "marca": "MG",
+   "modelo": "MG5",
+   "version": "Style MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 299900,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 109,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 105,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.7,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 5 cinturones de 3 puntos.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4610,
+    "nota": "Redondeado: el distribuidor lo da como 4.61 m.",
+    "fuente": "my-car-mg5"
+   },
+   "ancho_mm": {
+    "valor": 1820,
+    "nota": "Redondeado: el distribuidor lo da como 1.82 m.",
+    "fuente": "my-car-mg5"
+   },
+   "alto_mm": {
+    "valor": 1490,
+    "nota": "Redondeado: el distribuidor lo da como 1.49 m.",
+    "fuente": "my-car-mg5"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2680,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "cajuela_l": {
+    "valor": 406,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "rines": {
+    "valor": "Acero de 15\"",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "195/55 R16",
+    "nota": "Así viene en la ficha, aunque los rines dicen 15\"; confírmalo en la agencia.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 274900,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_condicion": {
+    "valor": "a crédito con Autoexpress Inbursa, enganche mínimo 40%",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "promo_vence": {
+    "valor": "2026-12-31",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-mg5-2027-excite-mt",
+   "modelo_id": "mg-mg5-2027",
+   "marca": "MG",
+   "modelo": "MG5",
+   "version": "Excite MT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 344000,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 109,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 105,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.7,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 5 cinturones de 3 puntos.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4610,
+    "nota": "Redondeado: el distribuidor lo da como 4.61 m.",
+    "fuente": "my-car-mg5"
+   },
+   "ancho_mm": {
+    "valor": 1820,
+    "nota": "Redondeado: el distribuidor lo da como 1.82 m.",
+    "fuente": "my-car-mg5"
+   },
+   "alto_mm": {
+    "valor": 1490,
+    "nota": "Redondeado: el distribuidor lo da como 1.49 m.",
+    "fuente": "my-car-mg5"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2680,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "cajuela_l": {
+    "valor": 406,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "205/55 R16",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 299000,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg5nuevo-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-mg5-2027-excite-cvt",
+   "modelo_id": "mg-mg5-2027",
+   "marca": "MG",
+   "modelo": "MG5",
+   "version": "Excite CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 378000,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 109,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 105,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 5 cinturones de 3 puntos.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.4,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.6,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4610,
+    "nota": "Redondeado: el distribuidor lo da como 4.61 m.",
+    "fuente": "my-car-mg5"
+   },
+   "ancho_mm": {
+    "valor": 1820,
+    "nota": "Redondeado: el distribuidor lo da como 1.82 m.",
+    "fuente": "my-car-mg5"
+   },
+   "alto_mm": {
+    "valor": 1490,
+    "nota": "Redondeado: el distribuidor lo da como 1.49 m.",
+    "fuente": "my-car-mg5"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2680,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "cajuela_l": {
+    "valor": 406,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "205/55 R16",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 318000,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg5nuevo-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-mg5-2027-elegance-cvt",
+   "modelo_id": "mg-mg5-2027",
+   "marca": "MG",
+   "modelo": "MG5",
+   "version": "Elegance CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 399000,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 109,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 105,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 5 cinturones de 3 puntos.",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.4,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.6,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 45,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4610,
+    "nota": "Redondeado: el distribuidor lo da como 4.61 m.",
+    "fuente": "my-car-mg5"
+   },
+   "ancho_mm": {
+    "valor": 1820,
+    "nota": "Redondeado: el distribuidor lo da como 1.82 m.",
+    "fuente": "my-car-mg5"
+   },
+   "alto_mm": {
+    "valor": 1490,
+    "nota": "Redondeado: el distribuidor lo da como 1.49 m.",
+    "fuente": "my-car-mg5"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2680,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "cajuela_l": {
+    "valor": 406,
+    "fuente": "mg-mg5-prensa-2027"
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "205/55 R16",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-mg5nuevo-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 339000,
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg5nuevo-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg5nuevo-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-mg7-2026-premier-at",
+   "modelo_id": "mg-mg7-2026",
+   "marca": "MG",
+   "modelo": "MG7",
+   "version": "Premier AT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 629000,
+    "fuente": "mg-mg7-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "torque": {
+    "valor": 280,
+    "unidad": "lb-pie",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "carroceria": {
+    "valor": "Sedán",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1650,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "largo_mm": {
+    "valor": 4884,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "ancho_mm": {
+    "valor": 1889,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "alto_mm": {
+    "valor": 1447,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2778,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "cajuela_l": {
+    "valor": 450,
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "llantas": {
+    "valor": "245/40 R19",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas, con ABS",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "vestiduras": {
+    "valor": "Piel",
+    "fuente": "mg-mg7-ficha-tecnica-06"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 599000,
+    "fuente": "mg-mg7-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg7-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg7-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-zs-2027-turbo-excite-cvt",
+   "modelo_id": "mg-zs-2027",
+   "marca": "MG",
+   "modelo": "ZS",
+   "version": "Turbo Excite CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 399900,
+    "fuente": "mg-nuevazs-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "potencia_hp": {
+    "valor": 168,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 203,
+    "unidad": "lb-pie",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-zs"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 3 cinturones traseros, más conductor y copiloto.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1390,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.2,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.3,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "largo_mm": {
+    "valor": 4430,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1818,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1635,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2610,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": 443,
+    "nota": "1,057 L con los asientos abatidos.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "215/55 R17",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 364900,
+    "fuente": "mg-nuevazs-web"
+   },
+   "promo_condicion": {
+    "valor": "a crédito con Autoexpress Inbursa, enganche mínimo 40%",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "promo_vence": {
+    "valor": "2026-12-31",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "MG pide gasolina de 92 octanos (la roja)."
+   ]
+  },
+  {
+   "id": "mg-zs-2027-turbo-elegance-cvt",
+   "modelo_id": "mg-zs-2027",
+   "marca": "MG",
+   "modelo": "ZS",
+   "version": "Turbo Elegance CVT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 490000,
+    "fuente": "mg-nuevazs-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "potencia_hp": {
+    "valor": 168,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 203,
+    "unidad": "lb-pie",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-zs"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 3 cinturones traseros, más conductor y copiloto.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1390,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.2,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.3,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "largo_mm": {
+    "valor": 4430,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1818,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1635,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2610,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": 443,
+    "nota": "1,057 L con los asientos abatidos.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "215/50 R18",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 399500,
+    "fuente": "mg-nuevazs-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-nuevazs-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-nuevazs-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "MG pide gasolina de 92 octanos (la roja)."
+   ]
+  },
+  {
+   "id": "mg-zs-hybrid-2027-hev-excite",
+   "modelo_id": "mg-zs-hybrid-2027",
+   "marca": "MG",
+   "modelo": "ZS Hybrid+",
+   "version": "HEV Excite",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 545000,
+    "fuente": "mg-zshev-web"
+   },
+   "motor": {
+    "valor": "4 cilindros + eléctrico",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "potencia_hp": {
+    "valor": 191,
+    "nota": "Potencia combinada.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 310,
+    "unidad": "lb-pie",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-zs"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 24.7,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 3 cinturones traseros, más conductor y copiloto.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1420,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 25.4,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.8,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "tanque_l": {
+    "valor": 41,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "largo_mm": {
+    "valor": 4430,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1818,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1635,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2610,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": 443,
+    "nota": "1,057 L con los asientos abatidos.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "215/55 R17",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 445000,
+    "fuente": "mg-zshev-web"
+   },
+   "promo_condicion": {
+    "valor": "a crédito con Autoexpress Inbursa, enganche mínimo 50%",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "promo_vence": {
+    "valor": "2026-12-31",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "No se enchufa: la batería se carga sola al manejar.",
+    "La ficha es del 2027, pero la letra chica de la promoción dice 2026; confirma el año modelo."
+   ]
+  },
+  {
+   "id": "mg-zs-hybrid-2027-hev-elegance",
+   "modelo_id": "mg-zs-hybrid-2027",
+   "marca": "MG",
+   "modelo": "ZS Hybrid+",
+   "version": "HEV Elegance",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 580000,
+    "fuente": "mg-zshev-web"
+   },
+   "motor": {
+    "valor": "4 cilindros + eléctrico",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "potencia_hp": {
+    "valor": 191,
+    "nota": "Potencia combinada.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 310,
+    "unidad": "lb-pie",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "nota": "Dato del mismo modelo en España.",
+    "fuente": "carwow-mg-zs"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 24.7,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha marca 3 cinturones traseros, más conductor y copiloto.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1420,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 25.4,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 23.8,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "tanque_l": {
+    "valor": 41,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "largo_mm": {
+    "valor": 4430,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1818,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1635,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2610,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": 443,
+    "nota": "1,057 L con los asientos abatidos.",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "215/50 R18",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera barra de torsión",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-zs-2027-ficha-tecnica-02"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 499500,
+    "fuente": "mg-zshev-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-zshev-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-zshev-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "No se enchufa: la batería se carga sola al manejar.",
+    "La ficha es del 2027, pero la letra chica de la promoción dice 2026; confirma el año modelo."
+   ]
+  },
+  {
+   "id": "mg-hs-2027-excite-dct",
+   "modelo_id": "mg-hs-2027",
+   "marca": "MG",
+   "modelo": "HS",
+   "version": "Excite DCT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 599900,
+    "fuente": "mg-hsnueva-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 168,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 202,
+    "unidad": "lb-pie",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Doble embrague 7 vel.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.9,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1630,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.8,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.5,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1890,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2765,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 507,
+    "nota": "1,484 L con los asientos abatidos.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "De 19\"",
+    "nota": "La medida sale de la llanta.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "225/55 R19",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "nota": "La ficha dice 24.6\" sumando tablero y pantalla central; anotamos la mitad.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 499900,
+    "fuente": "mg-hsnueva-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-hsnueva-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-hsnueva-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-hs-2027-trophy-at",
+   "modelo_id": "mg-hs-2027",
+   "marca": "MG",
+   "modelo": "HS",
+   "version": "Trophy AT",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 659900,
+    "fuente": "mg-hsnueva-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 228,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 280,
+    "unidad": "lb-pie",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 14.5,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1700,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 12.4,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 18.2,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1890,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2765,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 507,
+    "nota": "1,484 L con los asientos abatidos.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "De 19\"",
+    "nota": "La medida sale de la llanta.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "225/55 R19",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "nota": "La ficha dice 24.6\" sumando tablero y pantalla central; anotamos la mitad.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 579900,
+    "fuente": "mg-hsnueva-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-hsnueva-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-hsnueva-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   }
+  },
+  {
+   "id": "mg-hs-hybrid-2027-hev-excite",
+   "modelo_id": "mg-hs-hybrid-2027",
+   "marca": "MG",
+   "modelo": "HS Hybrid+",
+   "version": "HEV Excite",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 619900,
+    "fuente": "mg-hshev-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo + eléctrico",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 195,
+    "nota": "Potencia combinada.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "lb-pie",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 22.3,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1720,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 22.3,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.3,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1890,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2765,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 441,
+    "nota": "1,291 L con los asientos abatidos.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "De 18\"",
+    "nota": "La medida sale de la llanta.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "215/60 R18",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "nota": "La ficha dice 24.6\" sumando tablero y pantalla central; anotamos la mitad.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 509900,
+    "fuente": "mg-hshev-web"
+   },
+   "promo_condicion": {
+    "valor": "a crédito con Autoexpress Inbursa, enganche mínimo 50%",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "promo_vence": {
+    "valor": "2026-12-31",
+    "fuente": "mg-legales-dic-2026"
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "No se enchufa: la batería se carga sola al manejar.",
+    "La ficha es del 2027, pero la letra chica de la promoción dice 2026; confirma el año modelo."
+   ]
+  },
+  {
+   "id": "mg-hs-hybrid-2027-hev-premier",
+   "modelo_id": "mg-hs-hybrid-2027",
+   "marca": "MG",
+   "modelo": "HS Hybrid+",
+   "version": "HEV Premier",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 689900,
+    "fuente": "mg-hshev-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo + eléctrico",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 195,
+    "nota": "Potencia combinada.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 250,
+    "unidad": "lb-pie",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 22.3,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Híbrido (gasolina y eléctrico)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1720,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 22.3,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.3,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1890,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2765,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 441,
+    "nota": "1,291 L con los asientos abatidos.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "De 19\"",
+    "nota": "La medida sale de la llanta.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "225/55 R19",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "nota": "La ficha dice 24.6\" sumando tablero y pantalla central; anotamos la mitad.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 599900,
+    "fuente": "mg-hshev-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-hshev-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-hshev-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "No se enchufa: la batería se carga sola al manejar.",
+    "La ficha es del 2027, pero la letra chica de la promoción dice 2026; confirma el año modelo."
+   ]
+  },
+  {
+   "id": "mg-hs-phev-2027-phev-excite",
+   "modelo_id": "mg-hs-phev-2027",
+   "marca": "MG",
+   "modelo": "HS PHEV",
+   "version": "PHEV Excite",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 714900,
+    "fuente": "mg-hsphev-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo + eléctrico",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 274,
+    "nota": "Potencia combinada.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 248,
+    "unidad": "lb-pie",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "nota": "MG publica 100.7 km/L, un dato que cuenta la batería cargada. No dice cuánto da con la batería baja.",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (PHEV)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1900,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1890,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2765,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 441,
+    "nota": "1,291 L con los asientos abatidos.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "De 18\"",
+    "nota": "La medida sale de la llanta.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "215/60 R18",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "nota": "La ficha dice 24.6\" sumando tablero y pantalla central; anotamos la mitad.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bateria_kwh": {
+    "valor": 21,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 604900,
+    "fuente": "mg-hsphev-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-hsphev-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-hsphev-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "Recorre 119 km solo con electricidad, según MG; la ficha no dice con qué norma."
+   ]
+  },
+  {
+   "id": "mg-hs-phev-2027-phev-trophy",
+   "modelo_id": "mg-hs-phev-2027",
+   "marca": "MG",
+   "modelo": "HS PHEV",
+   "version": "PHEV Trophy",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 779900,
+    "fuente": "mg-hsphev-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo + eléctrico",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "1.5 L",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "potencia_hp": {
+    "valor": 274,
+    "nota": "Potencia combinada.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "torque": {
+    "valor": 248,
+    "unidad": "lb-pie",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Delantera",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "nota": "MG publica 100.7 km/L, un dato que cuenta la batería cargada. No dice cuánto da con la batería baja.",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Híbrido conectable (PHEV)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1900,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 55,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "largo_mm": {
+    "valor": 4670,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "ancho_mm": {
+    "valor": 1890,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "alto_mm": {
+    "valor": 1655,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2765,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "cajuela_l": {
+    "valor": 441,
+    "nota": "1,291 L con los asientos abatidos.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "De 19\"",
+    "nota": "La medida sale de la llanta.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "225/55 R19",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenos": {
+    "valor": "Delanteros de disco ventilado, traseros de disco sólido",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "nota": "La ficha dice 24.6\" sumando tablero y pantalla central; anotamos la mitad.",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "bateria_kwh": {
+    "valor": 21,
+    "fuente": "mg-hs-2027-ficha-tecnica-01"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 699900,
+    "fuente": "mg-hsphev-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-hsphev-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-hsphev-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "Recorre 119 km solo con electricidad, según MG; la ficha no dice con qué norma."
+   ]
+  },
+  {
+   "id": "mg-rx9-2025-elegance-at",
+   "modelo_id": "mg-rx9-2025",
+   "marca": "MG",
+   "modelo": "RX9",
+   "version": "Elegance AT",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 777000,
+    "fuente": "mg-rx9-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "potencia_hp": {
+    "valor": 201,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "torque": {
+    "valor": 258,
+    "unidad": "lb-pie",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2030,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "largo_mm": {
+    "valor": 4983,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "alto_mm": {
+    "valor": 1786,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2915,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "cajuela_l": {
+    "valor": 517,
+    "nota": "Con las tres filas en uso; 1,016 L con la 3ª abatida.",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "llantas": {
+    "valor": "245/50 R20",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "Detrás de la 3ª fila",
+    "fuente": "elcomercio-mg-rx9"
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 577000,
+    "fuente": "mg-rx9-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-rx9-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-rx9-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "cajuela_3a_l": {
+    "valor": 517,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   }
+  },
+  {
+   "id": "mg-rx9-2025-premier-at",
+   "modelo_id": "mg-rx9-2025",
+   "marca": "MG",
+   "modelo": "RX9",
+   "version": "Premier AT",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 869900,
+    "fuente": "mg-rx9-web"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "potencia_hp": {
+    "valor": 201,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "torque": {
+    "valor": 258,
+    "unidad": "lb-pie",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "transmision": {
+    "valor": "Automática 9 vel.",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 7,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 2030,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": 65,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "largo_mm": {
+    "valor": 4983,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "ancho_mm": {
+    "valor": 1967,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "alto_mm": {
+    "valor": 1786,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2915,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "cajuela_l": {
+    "valor": 517,
+    "nota": "Con las tres filas en uso; 1,016 L con la 3ª abatida.",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "rines": {
+    "valor": "Aluminio de 21\"",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "llantas": {
+    "valor": "255/45 R21",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera multibrazo",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "frenos": {
+    "valor": "De disco en las 4 ruedas",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "Detrás de la 3ª fila",
+    "fuente": "elcomercio-mg-rx9"
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 729900,
+    "fuente": "mg-rx9-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-rx9-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-rx9-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "cajuela_3a_l": {
+    "valor": 517,
+    "fuente": "mg-rx9-ficha-tecnica-04"
+   }
+  },
+  {
+   "id": "mg-mg4-2026-extended-range",
+   "modelo_id": "mg-mg4-2026",
+   "marca": "MG",
+   "modelo": "MG4",
+   "version": "Extended Range",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 609000,
+    "fuente": "mg-mg4-web"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 241,
+    "nota": "180 kW.",
+    "fuente": "mg-mg4-web"
+   },
+   "torque": {
+    "valor": 258,
+    "nota": "350 Nm.",
+    "unidad": "lb-pie",
+    "fuente": "mg-mg4-web"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "traccion": {
+    "valor": "Trasera",
+    "fuente": "mg-mg4-web"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 6.5,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "nota": "La ficha no da el número directo: marca 3 cabeceras traseras, más conductor y copiloto.",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "velocidad_max_kmh": {
+    "valor": 180,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "peso_kg": {
+    "valor": 1751,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "alto_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 350,
+    "nota": "1,165 L con los asientos abatidos.",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "rines": {
+    "valor": "Aluminio de 17\"",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "6 (2 frontales, 2 laterales y 2 de cortina)",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "pantalla_pulg": {
+    "valor": 10.25,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "vestiduras": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "autonomia_km": {
+    "valor": 520,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "autonomia_norma": {
+    "valor": "WLTP",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "bateria_kwh": {
+    "valor": 77,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "carga_ac_kw": {
+    "valor": 11,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "carga_dc_kw": {
+    "valor": 144,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "carga_rapida": {
+    "valor": "10 a 80% en 38 min",
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "consumo_kwh_100km": {
+    "valor": 16.5,
+    "fuente": "mg-mg4-ficha-tecnica-01"
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_promo": {
+    "valor": 519000,
+    "fuente": "mg-mg4-web"
+   },
+   "promo_condicion": {
+    "valor": "precio especial de MG; pregunta si exige crédito",
+    "fuente": "mg-mg4-web"
+   },
+   "promo_vence": {
+    "valor": "vista 2026-12-28",
+    "fuente": "mg-mg4-web",
+    "nota": "La página no dice hasta cuándo."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "La página incluye cargador y adaptador J-1772.",
+    "MG no dice el año modelo en su página; la ficha es de octubre de 2025. Confírmalo en la agencia."
+   ]
+  },
+  {
+   "id": "mg-im-ls7-2025-elite-awd",
+   "modelo_id": "mg-im-ls7-2025",
+   "marca": "MG",
+   "modelo": "IM LS7",
+   "version": "Elite AWD",
+   "anio_modelo": 2025,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1050000,
+    "fuente": "mg-mgimls7-web"
+   },
+   "motor": {
+    "valor": "2 eléctricos",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 571,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "torque": {
+    "valor": 534,
+    "unidad": "lb-pie",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 4.5,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "velocidad_max_kmh": {
+    "valor": 200,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "peso_kg": {
+    "valor": 2600,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 5049,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "ancho_mm": {
+    "valor": 2002,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "alto_mm": {
+    "valor": 1731,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "distancia_ejes_mm": {
+    "valor": 3060,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "cajuela_l": {
+    "valor": 636,
+    "nota": "Más 56 L en el compartimiento delantero.",
+    "fuente": "mg-mgimls7-web"
+   },
+   "rines": {
+    "valor": "Aluminio de 22\"",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "llantas": {
+    "valor": "255/45 R22 y 285/40 R22",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "suspension": {
+    "valor": "De aire; delantera doble horquilla, trasera multibrazo",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "bolsas_aire": {
+    "valor": "7 (2 frontales, 1 central, 2 laterales y 2 de cortina)",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "nota": "La ficha lista alerta de colisión, no frenado automático.",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "pantalla_pulg": {
+    "valor": 12.8,
+    "nota": "Pantalla de control central; arriba lleva otra doble de 42\".",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "carplay": {
+    "valor": "Sí (inalámbrico)",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "android_auto": {
+    "valor": "Sí (inalámbrico)",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "quemacocos": {
+    "valor": "Sí (techo panorámico)",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "vestiduras": {
+    "valor": "Piel sintética",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "autonomia_km": {
+    "valor": 611,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "autonomia_norma": {
+    "valor": "NEDC",
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "bateria_kwh": {
+    "valor": 100,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "carga_ac_kw": {
+    "valor": 11,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "carga_dc_kw": {
+    "valor": 160,
+    "fuente": "mg-im-ls7-ficha-tecnica-08"
+   },
+   "carga_rapida": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "consumo_kwh_100km": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "La ficha no trae año; un distribuidor (my-car) lo vende como 2025."
+   ]
+  },
+  {
+   "id": "mg-cyberster-2026-trophy-awd-100-anos",
+   "modelo_id": "mg-cyberster-2026",
+   "marca": "MG",
+   "modelo": "Cyberster",
+   "version": "Trophy AWD 100 Años",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1320000,
+    "fuente": "mg-cyberster-web"
+   },
+   "motor": {
+    "valor": "2 eléctricos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 536,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 534,
+    "unidad": "lb-pie",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.7,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo describe asientos de conductor y pasajero.",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": 208,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "peso_kg": {
+    "valor": 1985,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4535,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1913,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1329,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2690,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "245/40 R20 y 275/35 R20",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de 5 brazos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "4 (2 frontales y 2 de cabeza y tórax)",
+    "nota": "MG da el número de bolsas como «2 frontales y 2 de cabeza y tórax».",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel con Alcantara",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_km": {
+    "valor": 446,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_norma": {
+    "valor": "WLTP",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bateria_kwh": {
+    "valor": 77,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_ac_kw": {
+    "valor": 11,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_dc_kw": {
+    "valor": 100,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_rapida": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "consumo_kwh_100km": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "La ficha marca conector europeo tipo 2; pregunta por el adaptador para cargadores de aquí."
+   ]
+  },
+  {
+   "id": "mg-cyberster-2026-trophy-awd-100-anos-red-top",
+   "modelo_id": "mg-cyberster-2026",
+   "marca": "MG",
+   "modelo": "Cyberster",
+   "version": "Trophy AWD 100 Años Red Top",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1350000,
+    "fuente": "mg-cyberster-web"
+   },
+   "motor": {
+    "valor": "2 eléctricos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 536,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 534,
+    "unidad": "lb-pie",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.7,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo describe asientos de conductor y pasajero.",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": 208,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "peso_kg": {
+    "valor": 1985,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4535,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1913,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1329,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2690,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "245/40 R20 y 275/35 R20",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de 5 brazos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "4 (2 frontales y 2 de cabeza y tórax)",
+    "nota": "MG da el número de bolsas como «2 frontales y 2 de cabeza y tórax».",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel con Alcantara",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_km": {
+    "valor": 446,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_norma": {
+    "valor": "WLTP",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bateria_kwh": {
+    "valor": 77,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_ac_kw": {
+    "valor": 11,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_dc_kw": {
+    "valor": 100,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_rapida": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "consumo_kwh_100km": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "La ficha marca conector europeo tipo 2; pregunta por el adaptador para cargadores de aquí."
+   ]
+  },
+  {
+   "id": "mg-cyberster-2026-trophy-at",
+   "modelo_id": "mg-cyberster-2026",
+   "marca": "MG",
+   "modelo": "Cyberster",
+   "version": "Trophy AT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1399000,
+    "fuente": "mg-cyberster-web"
+   },
+   "motor": {
+    "valor": "2 eléctricos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 536,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 534,
+    "unidad": "lb-pie",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.7,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo describe asientos de conductor y pasajero.",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": 208,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "peso_kg": {
+    "valor": 1985,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4535,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1913,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1329,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2690,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "245/40 R20 y 275/35 R20",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de 5 brazos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "4 (2 frontales y 2 de cabeza y tórax)",
+    "nota": "MG da el número de bolsas como «2 frontales y 2 de cabeza y tórax».",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel con Alcantara",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_km": {
+    "valor": 446,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_norma": {
+    "valor": "WLTP",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bateria_kwh": {
+    "valor": 77,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_ac_kw": {
+    "valor": 11,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_dc_kw": {
+    "valor": 100,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_rapida": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "consumo_kwh_100km": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "La ficha marca conector europeo tipo 2; pregunta por el adaptador para cargadores de aquí."
+   ]
+  },
+  {
+   "id": "mg-cyberster-2026-trophy-red-top-at",
+   "modelo_id": "mg-cyberster-2026",
+   "marca": "MG",
+   "modelo": "Cyberster",
+   "version": "Trophy Red Top AT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 1430000,
+    "fuente": "mg-cyberster-web"
+   },
+   "motor": {
+    "valor": "2 eléctricos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 536,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "torque": {
+    "valor": 534,
+    "unidad": "lb-pie",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "traccion": {
+    "valor": "Integral (AWD)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "aceleracion_0_100_s": {
+    "valor": 3.7,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 2,
+    "nota": "La ficha solo describe asientos de conductor y pasajero.",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carroceria": {
+    "valor": "Convertible",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "velocidad_max_kmh": {
+    "valor": 208,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "peso_kg": {
+    "valor": 1985,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4535,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "ancho_mm": {
+    "valor": 1913,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "alto_mm": {
+    "valor": 1329,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2690,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "llantas": {
+    "valor": "245/40 R20 y 275/35 R20",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "suspension": {
+    "valor": "Delantera doble horquilla, trasera de 5 brazos",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenos": {
+    "valor": "De disco ventilado en las 4 ruedas",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bolsas_aire": {
+    "valor": "4 (2 frontales y 2 de cabeza y tórax)",
+    "nota": "MG da el número de bolsas como «2 frontales y 2 de cabeza y tórax».",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "camara": {
+    "valor": "Sí (y de 360°)",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "pantalla_pulg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "vestiduras": {
+    "valor": "Piel con Alcantara",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_km": {
+    "valor": 446,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "autonomia_norma": {
+    "valor": "WLTP",
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "bateria_kwh": {
+    "valor": 77,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_ac_kw": {
+    "valor": 11,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_dc_kw": {
+    "valor": 100,
+    "fuente": "mg-cyberster-ficha-tecnica-02"
+   },
+   "carga_rapida": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "consumo_kwh_100km": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de Latin NCAP de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "garantia": {
+    "valor": "7 años",
+    "fuente": "garantia-mg",
+    "nota": "MG no pone el límite de kilómetros en su página: un distribuidor dice 100,000 y la prensa 150,000. Pídelo por escrito."
+   },
+   "notas": [
+    "La ficha marca conector europeo tipo 2; pregunta por el adaptador para cargadores de aquí."
+   ]
   }
  ]
 }

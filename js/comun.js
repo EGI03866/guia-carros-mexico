@@ -1021,7 +1021,7 @@ function parecido(t, w) {
   return 0;
 }
 // Marcas que se venden en México y todavía no están en la guía. Al agregar una, quítala de aquí.
-const MARCAS_FALTAN = ["MG", "Mitsubishi", "Peugeot", "SEAT", "GWM", "Chirey", "Omoda", "Jaecoo", "Geely", "JAC", "Fiat", "Dodge", "Mercedes-Benz", "Tesla", "Porsche", "Changan", "GAC", "Jetour", "Zeekr", "Foton", "Isuzu", "Lincoln", "Alfa Romeo"];
+const MARCAS_FALTAN = ["Mitsubishi", "Peugeot", "SEAT", "GWM", "Chirey", "Omoda", "Jaecoo", "Geely", "JAC", "Fiat", "Dodge", "Mercedes-Benz", "Tesla", "Porsche", "Changan", "GAC", "Jetour", "Zeekr", "Foton", "Isuzu", "Lincoln", "Alfa Romeo"];
 const ALIAS_FALTAN = { mercedes: "Mercedes-Benz", benz: "Mercedes-Benz", chery: "Chirey", haval: "GWM", "great wall": "GWM", seat: "SEAT", alfa: "Alfa Romeo" };
 function marcaQueFalta(q) {
   const t = palabras(q).join(" "); if (!t) return null;
