@@ -4,8 +4,8 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const raiz = path.join(__dirname, "..");
 const caja = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(caja);
-vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas });`, caja);
-const { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas } = caja;
+vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
+const { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
 const ix = JSON.parse(fs.readFileSync(path.join(raiz, "data/indice.json"), "utf8"));
 const VS = ix.versiones.map(([b, vals]) => { const v = { ...b }; ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D" } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; }); return v; });
 const VENTA = VS.filter(v => !enPausa(v));
@@ -76,5 +76,17 @@ const caso = (n, r) => { r = { pago, flex: {}, ...r }; const ds = VENTA.map(v =>
   for (const x of sin.l.filter(x => esConectable(x.v))) { const d = x.detalle.find(d => d.criterio.startsWith("consumo")); if (d) exige(valor(x.v.rendimiento_modo), `${nombreVersion(x.v)} compite con un km/l que no se sabe en qué modo es`); }
   for (const x of con.l.filter(x => esConectable(x.v))) { const d = x.detalle.find(d => d.criterio.startsWith("consumo")); if (d) exige(costosConectable(x.v).cargado > 0 && d.valor >= costosConectable(x.v).cargado, `${nombreVersion(x.v)} no cuenta la electricidad`); }
   const cx = VENTA.find(v => v.modelo === "CX-90 PHEV"); exige(costoKm(cx) == null, "la CX-90 PHEV vuelve a costar $0.78 por km");
+}
+{ // 2.1 Promociones: se ven con su condición, se quitan solas al vencer y no mueven el orden ni los filtros.
+  const m = VENTA.find(v => v.id === "nissan-march-2026-sense"), p = promoVigente(m, "2027-01-04");
+  exige(p && textoPromo(p) === "Promoción: $259,990 solo a crédito con CrediNissan, hasta el 4 ene 2027.", "el March no enseña su promoción: " + (p && textoPromo(p)));
+  exige(!promoVigente(m, "2027-01-05"), "la promoción del March sigue un día después de vencer");
+  exige(!VENTA.some(v => promoVigente(v, "2027-03-01")), "queda alguna promoción en marzo de 2027");
+  exige(cumple(m, { pago, presupuesto: 270000 }).estado === "no", "el filtro usa el precio con promoción en vez del de lista");
+  exige(VENTA.every(v => num(v.precio_promo) == null || num(v.precio_promo) < precio(v)), "hay promociones más caras que el precio de lista");
+  const todo = JSON.parse(fs.readFileSync(path.join(raiz, "data/carros.json"), "utf8"));
+  exige(!todo.versiones.some(v => /anuncia un precio menor|puede haber descuento/i.test(JSON.stringify([v.precio_lista_mxn, v.notas]))), "quedan notas que hablan de un precio menor sin decir cuál");
+  // 5.1 La fecha se cuenta en Sonora: 28 de diciembre a las 8 de la noche allá ya es 29 en UTC.
+  exige(hoySonora(new Date("2026-12-29T03:00:00Z")) === "2026-12-28", "la fecha sale en UTC"); exige(ix.precios_fechas?.length === 2 && ix.precios_fechas[1] <= hoySonora(), "hay precios con fecha de mañana");
 }
 console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo borrador pasan."); process.exit(fallas ? 1 : 0);

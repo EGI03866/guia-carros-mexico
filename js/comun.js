@@ -40,7 +40,7 @@ async function cargarIndice() {
     ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D", fuente: null } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; });
     return v;
   });
-  return { actualizado: ix.actualizado, nota: ix.nota, n_fuentes: ix.n_fuentes, tipos_fuente: ix.tipos_fuente, versiones };
+  return { actualizado: ix.actualizado, nota: ix.nota, n_fuentes: ix.n_fuentes, precios_fechas: ix.precios_fechas, tipos_fuente: ix.tipos_fuente, versiones };
 }
 const FICHAS_LISTAS = new Map(), FICHAS_PEDIDAS = new Map();
 const fichaLista = mid => FICHAS_LISTAS.get(mid) || null;
@@ -118,6 +118,18 @@ function precioDesde(vs) {
   const p = vs.map(v => num(v.precio_lista_mxn)).filter(x => x != null);
   return p.length ? Math.min(...p) : null;
 }
+// La fecha de hoy se toma de Sonora, no de UTC: a las 5 de la tarde de allá, en UTC ya es mañana.
+const hoySonora = (d = new Date()) => d.toLocaleDateString("en-CA", { timeZone: "America/Hermosillo" });
+// Promoción que publica la marca. Desaparece sola al día siguiente de vencer; si la página no dice hasta cuándo, a los 30 días de vista.
+// Nunca entra en el orden ni en los filtros: esos van con el precio de lista.
+function promoVigente(v, hoy = hoySonora()) {
+  const p = num(v.precio_promo), t = String(valor(v.promo_vence) || ""), f = t.match(/\d{4}-\d\d-\d\d/)?.[0];
+  if (p == null || !f) return null;
+  const sinFecha = t.startsWith("vista");
+  if (sinFecha ? (new Date(hoy) - new Date(f)) / 864e5 > 30 : hoy > f) return null;
+  return { precio: p, condicion: valor(v.promo_condicion) || "", vence: sinFecha ? null : f, contado: num(v.precio_contado) };
+}
+const textoPromo = (p, largo) => `Promoción: ${pesos(p.precio)} ${p.condicion}, ${p.vence ? "hasta el " + fechaCorta(p.vence) : "sin fecha de fin publicada"}.${p.contado && largo ? ` De contado: ${pesos(p.contado)}.` : ""}`;
 function precioViejo(datos, v, hoy = new Date()) {
   const f = datos.fuentes[v.precio_lista_mxn?.fuente];
   if (!f?.consultado) return false;
@@ -212,6 +224,10 @@ const SECCIONES = [
     ["Quemacocos / techo solar", "quemacocos"],
     ["Vestiduras", "vestiduras"],
   ]],
+  ["Garantía y servicios", [
+    ["Garantía del carro", "garantia"],
+    ["Costo de los servicios", "servicios"],
+  ]],
 ];
 const FILAS = SECCIONES.flatMap(([, filas]) => filas);
 // Las secciones que le tocan a estos carros: un eléctrico no tiene «Consumo» en km/l ni tanque, y uno de gasolina no tiene batería que cargar.
@@ -219,7 +235,7 @@ function seccionesDe(vs) {
   const f = vs.map(familiaCombustible), soloLuz = f.every(x => x === "Eléctrico"), enchufa = f.some(x => x === "Eléctrico" || x === "Híbrido conectable");
   return SECCIONES.filter(([n]) => (n === "Consumo" ? !soloLuz : n === "Batería y carga" ? enchufa : true))
     // Las filas que ninguno de estos carros usa (por ejemplo, km en modo eléctrico en un eléctrico puro) no salen.
-    .map(([n, filas]) => [n, filas.filter(([, c]) => !["autonomia_km", "autonomia_electrica_km", "consumo_kwh_100km", "cajuela_metodo", "ancho_metodo", "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo"].includes(c) || vs.some(v => v[c]))]);
+    .map(([n, filas]) => [n, filas.filter(([, c]) => !["autonomia_km", "autonomia_electrica_km", "consumo_kwh_100km", "cajuela_metodo", "ancho_metodo", "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo", "servicios"].includes(c) || vs.some(v => v[c]))]);
 }
 
 // ---------- 6. El cuestionario ----------

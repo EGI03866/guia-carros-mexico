@@ -2347,3 +2347,32 @@ details.bloque details.fuente-pie > summary, details.fuente-pie > summary { font
 .aviso.alerta-carro.malo { background: var(--alerta-fondo); box-shadow: inset 3px 0 var(--malo); }
 .cuentas > :first-child:nth-last-child(3) { grid-column: 1 / -1; }
 .cuentas > div { align-content: start; }
+
+/* ---------- Segundo borrador: promociones, simulador, top y ficha ---------- */
+.promo { margin: 0; font-size: 14px; line-height: 1.4; font-weight: 600; color: var(--texto); }
+.precio-hero .promo { flex-basis: 100%; font-size: 15px; }
+.carro .specs { display: flex; flex-wrap: wrap; gap: 6px; }
+.carro .specs span { padding: 5px 10px; border-radius: 999px; background: var(--tarjeta-2); color: var(--texto); font-size: 13px; line-height: 1.3; white-space: normal; }
+.carro .specs span:not(:last-child)::after, .carro .specs span + span::before { content: none; }
+.tarjeta.carro .acciones { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.tarjeta.carro .acciones .boton { width: 100%; justify-content: center; }
+.tarjeta.carro .acciones .boton.principal { grid-column: 1 / -1; min-height: 48px; }
+.top-pantalla > .encabezado.banda { padding-block: 20px 16px; gap: 6px; }
+.top-pantalla > .encabezado.banda h1 { font-size: clamp(26px, 4vw, 46px); }
+.top-pantalla > .encabezado.banda p { font-size: 15px; line-height: 1.4; }
+.pantalla.top-pantalla:has(> .encabezado.banda) { gap: 18px; }
+.top-notas { display: grid; gap: 12px; } .top-notas .fiabilidad { margin: 0; background: var(--tarjeta-2); color: var(--texto); }
+.sim-pantalla .sim-mini { top: 64px; margin-inline: calc(50% - 50vw); padding: 0 max(16px, calc(50vw - 50%)); min-height: 44px; align-items: center; border-radius: 0 !important; white-space: nowrap; overflow: hidden; box-shadow: none !important; }
+.sim-pantalla .sim-mini span { overflow: hidden; text-overflow: ellipsis; } .sim-pantalla .sim-mini b { font-size: 19px; }
+.sim-pantalla .sim-mini.oculta { visibility: hidden; }
+.sim-controles .campo, .sim-resultados > * { scroll-margin-top: 120px; }
+.h-marcas .de-mas { display: none; } .h-marcas.todas .de-mas { display: grid; }
+.ver-marcas { margin-top: 16px; } .ver-marcas small { opacity: .7; margin-left: 4px; }
+.bm { display: grid; gap: 12px; } @media (min-width: 800px) { .bm { grid-template-columns: 1fr 1fr; } }
+.bm-lado { padding: 18px; border-radius: 16px; background: var(--tarjeta-2); } .bm-lado h3 { margin: 0 0 6px; font-size: 16px; }
+.bm-lado ul { list-style: none; margin: 0; padding: 0; } .bm-lado li { display: grid; grid-template-columns: minmax(92px, auto) 1fr; gap: 14px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--linea); }
+.bm-lado li b { font: 700 21px/1.1 var(--titulos); letter-spacing: -.02em; white-space: nowrap; } .bm-lado li span { font-size: 14px; font-weight: 600; } .bm-lado li p { margin: 2px 0 0; font-size: 14px; line-height: 1.4; color: var(--suave); }
+.nota-norma { padding: 0 16px 14px; }
+/* Sin foto: el dibujo es genérico, así que no se lleva la pantalla. */
+.f-escena.sin-foto { height: clamp(190px, 27svh, 240px); }
+@media (min-width: 960px) { .f-escena.sin-foto { height: clamp(260px, 34svh, 340px); } }

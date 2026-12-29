@@ -2,7 +2,7 @@
 #   data/indice.json            lo que ocupan el catálogo, el cuestionario y el top (solo valores, sin fuentes)
 #   data/fichas/<modelo>.json   la ficha completa de cada modelo, con sus fuentes; se baja al abrir el carro
 # Úsalo cada vez que cambies carros.json:  python3 herramientas/partir.py
-import json, pathlib, shutil
+import json, pathlib, re, shutil
 raiz = pathlib.Path(__file__).resolve().parent.parent
 d = json.loads((raiz / "data/carros.json").read_text())
 
@@ -12,7 +12,8 @@ CAMPOS = ["precio_lista_mxn", "carroceria", "pasajeros", "combustible", "potenci
           "rendimiento_carretera_kml", "largo_mm", "alto_mm", "distancia_ejes_mm", "rines", "cajuela_l", "frenado_emergencia", "camara", "punto_ciego",
           "crucero_adaptativo", "carplay", "android_auto", "quemacocos", "vestiduras", "pantalla_pulg", "latin_ncap",
           "latin_ncap_parecido", "bolsas_aire", "cajuela_metodo", "autonomia_km", "autonomia_electrica_km", "autonomia_norma", "consumo_kwh_100km", "bateria_kwh",
-          "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo", "precio_minimo_mxn"]
+          "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo", "precio_minimo_mxn",
+          "precio_promo", "promo_condicion", "promo_vence", "precio_contado", "servicio_anual_mxn", "carroceria_detalle"]
 BASE = ["id", "modelo_id", "marca", "modelo", "version", "anio_modelo", "estado", "foto"]
 
 # ---------- Validación ----------
@@ -94,7 +95,20 @@ MINIMOS = minimos(d["versiones"])
 TIPOS = ["Marca México", "Distribuidor", "EE. UU.", "Marca, otro país", "Prensa", "Latin NCAP"]
 raros = {f["tipo"] for f in d["fuentes"].values()} - set(TIPOS)
 if raros: raise SystemExit(f"Tipo de fuente sin nombre: {raros}")
-indice = {"actualizado": d["actualizado"], "nota": d.get("nota"), "n_fuentes": len(d["fuentes"]),
+val = lambda v, c: (v.get(c) or {}).get("valor") if (v.get(c) or {}).get("valor") != "N/D" else None
+# Fechas: el día se cuenta en Sonora, no en UTC, y la fecha de la portada sale de las fuentes, no se escribe a mano.
+from datetime import datetime
+from zoneinfo import ZoneInfo
+hoy = datetime.now(ZoneInfo("America/Hermosillo")).date().isoformat()
+futuras = [k for k, f in d["fuentes"].items() if (f.get("consultado") or "") > hoy]
+if futuras: raise SystemExit(f"Fuentes con fecha de mañana (¿se anotó en UTC?): {futuras[:5]}")
+fechas = sorted({d["fuentes"][v["precio_lista_mxn"]["fuente"]]["consultado"] for v in d["versiones"] if val(v, "precio_lista_mxn") and v.get("estado") != "en_pausa"})
+d["actualizado"] = fechas[-1]
+# Promociones: siempre por debajo del precio de lista y con condición y fecha.
+for v in d["versiones"]:
+    p = val(v, "precio_promo")
+    if p and not (p < val(v, "precio_lista_mxn") and val(v, "promo_condicion") and re.search(r"\d{4}-\d\d-\d\d", val(v, "promo_vence") or "")): raise SystemExit(f'{v["id"]}: promoción incompleta o más cara que el precio de lista')
+indice = {"actualizado": d["actualizado"], "precios_fechas": [fechas[0], fechas[-1]], "nota": d.get("nota"), "n_fuentes": len(d["fuentes"]),
           "tipos_fuente": {t: sum(f["tipo"] == t for f in d["fuentes"].values()) for t in TIPOS if any(f["tipo"] == t for f in d["fuentes"].values())}, "campos": CAMPOS,
           "versiones": [[{k: v[k] for k in BASE if k in v}, [compacto(MINIMOS.get(v["id"]) if c == "precio_minimo_mxn" else v.get(c)) for c in CAMPOS]] for v in d["versiones"]]}
 (raiz / "data/indice.json").write_text(json.dumps(indice, ensure_ascii=False, separators=(",", ":")))
