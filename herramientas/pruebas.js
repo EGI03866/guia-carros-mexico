@@ -40,7 +40,7 @@ for (const p of PERFILES) {
 // Otras reglas que ya fallaron una vez.
 const exige = (ok, t) => { if (!ok) falla(t); };
 exige(!VENTA.some(v => /teramont|terramar/i.test(v.modelo) && puntajeBusqueda(v, "ram") > 0), "«ram» encuentra Teramont o Terramar");
-exige(marcaQueFalta("tesla") === "Tesla" && marcaQueFalta("ram 1200") === "Ram" && marcaQueFalta("rav4") == null, "marcas que faltan");
+exige(marcaQueFalta("tesla") === "Tesla" && marcaQueFalta("mg 5") === "MG" && marcaQueFalta("ram 1200") == null && marcaQueFalta("suzuki swift") == null && marcaQueFalta("rav4") == null, "marcas que faltan");
 exige(!VS.some(v => forma(v) == null), "hay versiones sin carrocería"); exige(!VS.some(v => familiaCombustible(v) == null), "hay versiones sin combustible");
 exige(!VS.some(v => { const n = nombreVersion(v).toLowerCase().split(" "); return /type s type s|mazda mazda/.test(n.join(" ")); }), "nombres con palabras repetidas");
 console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles pasan."); process.exit(fallas ? 1 : 0);
