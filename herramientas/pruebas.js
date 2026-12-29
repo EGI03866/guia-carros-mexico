@@ -4,8 +4,8 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const raiz = path.join(__dirname, "..");
 const caja = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(caja);
-vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
-const { datoFila, cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
+vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
+const { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
 const ix = JSON.parse(fs.readFileSync(path.join(raiz, "data/indice.json"), "utf8"));
 const VS = ix.versiones.map(([b, vals]) => { const v = { ...b }; ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D" } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; }); return v; });
 const VENTA = VS.filter(v => !enPausa(v));
@@ -96,4 +96,29 @@ const caso = (n, r) => { r = { pago, flex: {}, ...r }; const ds = VENTA.map(v =>
   // 5.1 La fecha se cuenta en Sonora: 28 de diciembre a las 8 de la noche allá ya es 29 en UTC.
   exige(hoySonora(new Date("2026-12-29T03:00:00Z")) === "2026-12-28", "la fecha sale en UTC"); exige(ix.precios_fechas?.length === 2 && ix.precios_fechas[1] <= hoySonora(), "hay precios con fecha de mañana");
 }
-console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo borrador pasan."); process.exit(fallas ? 1 : 0);
+{ // Tercer borrador, bloque 0: el presupuesto también dice qué nivel de carro buscas.
+  const alto = caso("Ciudad, $1,200,000", { uso: ["ciudad"], presupuesto: 1200000 });
+  exige(precio(alto.l[0].v) >= 0.6 * 1200000, `con $1,200,000 gana ${nombreVersion(alto.l[0].v)} de $${precio(alto.l[0].v)}`);
+  // 255 búsquedas al azar (siempre las mismas: el azar sale de una semilla fija).
+  let s = 20261229; const azar = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 2 ** 32), uno = a => a[Math.floor(azar() * a.length)];
+  const PRI = ["potencia", "aceleracion", "consumo", "espacio", "seguridad", "equipo"], cuenta = { antes: 0, bajos: 0, peores: 0, casi: 0 }, malos = [];
+  for (let i = 0; i < 255; i++) {
+    const p1 = uno(PRI), p2 = uno(PRI.filter(x => x !== p1));
+    const r = { pago, flex: {}, uso: [uno(["ciudad", "carretera", "familia", "trabajo", "pista"])], presupuesto: 350000 + Math.floor(azar() * 34) * 50000, prioridad: azar() < 0.5 ? [p1] : [p1, p2], ...(azar() < 0.4 ? { tipo: [uno(["SUV", "Sedán", "Hatchback", "Pickup"])] } : {}) };
+    const si = VENTA.filter(v => cumple(v, r).estado === "si"), l = puntuar(si, r); if (!l.length) continue;
+    const g = l[0], sin = l.slice().sort((a, b) => a.escalon - b.escalon || b.puntosSin - a.puntosSin || precio(a.v) - precio(b.v))[0];
+    // Solo cuenta como bajo si sí había algo más caro que cumpliera.
+    const hay = l.some(x => precio(x.v) >= 0.6 * r.presupuesto), bajo = x => hay && precio(x.v) < 0.6 * r.presupuesto;
+    if (bajo(sin)) cuenta.antes++; if (bajo(g)) { cuenta.bajos++; malos.push(`${nombreVersion(g.v)} con $${r.presupuesto.toLocaleString("es-MX")} (${JSON.stringify({ uso: r.uso, tipo: r.tipo, prioridad: r.prioridad })})`); }
+    const crit = Object.keys(l.usado.w).filter(c => c !== "presupuesto"), val = (x, c) => x.detalle.find(d => d.criterio === c)?.rel;
+    if (l.some(x => precio(x.v) > precio(g.v) && x.escalon <= g.escalon && crit.every(c => val(g, c) != null && val(x, c) != null && val(x, c) >= val(g, c)))) cuenta.peores++;
+    const c = casiIgual(l); if (c) { cuenta.casi++; exige(precio(c.x.v) <= precio(g.v) * 0.8 && g.puntosSin - c.x.puntosSin <= 8, "«Casi igual por menos» no cumple su regla"); }
+  }
+  console.log(`255 búsquedas: ganador de menos de 60% del presupuesto, ${cuenta.antes} sin la regla y ${cuenta.bajos} con ella; con uno más caro igual o mejor, ${cuenta.peores}; «Casi igual por menos» sale en ${cuenta.casi}`);
+  if (process.argv.includes("--ver")) malos.forEach(m => console.log("   " + m));
+  // Los pocos que quedan son hatchbacks con $1,450,000 o más: casi no hay más caros de esa forma.
+  exige(cuenta.bajos <= 5, "ganan carros muy por debajo del presupuesto"); exige(cuenta.peores === 0, "gana uno que otro más caro iguala o mejora en todo");
+  // Y no aplica a quien busca gastar menos.
+  for (const r of [{ presupuesto: 900000, prioridad: ["precio"] }, { presupuesto: 900000, uso: ["primero"] }, { presupuesto: 900000, uso: ["plataformas"] }, { presupuesto: 900000, manejo: "economico" }, { presupuesto: 900000, uso: ["trabajo"], carga: ["pesada"] }]) exige(!usaPresupuesto(r), "el presupuesto empuja a quien busca gastar menos: " + JSON.stringify(r));
+}
+console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo y tercer borrador pasan."); process.exit(fallas ? 1 : 0);

@@ -729,9 +729,19 @@ const verConsumo = (v, n, campo = "rendimiento_combinado_kml", donde = "") => (f
 const MARGEN_NORMAS = 0.15;
 const normasDistintas = (a, b) => [a, b].every(v => familiaCombustible(v) === "Eléctrico") && (!valor(a.autonomia_norma) || valor(a.autonomia_norma) !== valor(b.autonomia_norma));
 const empateNormas = (a, x, b, y) => normasDistintas(a, b) && Math.max(x, y) / Math.min(x, y) - 1 < MARGEN_NORMAS;
+// El presupuesto es un tope, pero también dice qué nivel de carro buscas: con $1,200,000 no buscas uno de $400,000.
+// De 35% para abajo del presupuesto vale 0, de 85% para arriba vale 1 y en medio sube parejo.
+const PRESUPUESTO_BAJO = 0.35, PRESUPUESTO_LLENO = 0.85, PESO_PRESUPUESTO = 0.5;
+const aprovecha = (p, r) => (p == null || !r?.presupuesto ? null : Math.max(0, Math.min(1, (p / r.presupuesto - PRESUPUESTO_BAJO) / (PRESUPUESTO_LLENO - PRESUPUESTO_BAJO))));
+// No aplica a quien pidió gastar menos: precio entre sus prioridades, primer carro, plataformas o manejo económico. Ni en carga pesada, donde manda la carga útil.
+const buscaAhorrar = r => (r.prioridad || []).includes("precio") || (r.uso || []).some(u => u === "primero" || u === "plataformas") || r.manejo === "economico";
+const usaPresupuesto = r => !!r.presupuesto && !buscaAhorrar(r) && !pideCarga(r);
 const CRITERIOS = {
   // El precio se compara en escala logarítmica: de $300 mil a $600 mil pesa igual que de $1.5 a $3 millones.
   precio: { texto: "precio", mejor: "menor", leer: v => num(v.precio_lista_mxn), mostrar: pesos, escala: Math.log },
+  // Qué tanto aprovecha el presupuesto que pusiste. Desde 85% ya cuenta completo, para no empujarte hasta el último peso.
+  presupuesto: { texto: "tu presupuesto", sinLugar: true, mejor: "mayor", leer: (v, r) => aprovecha(num(v.precio_lista_mxn), r),
+    mostrar: (n, v, r) => { const p = num(v?.precio_lista_mxn), sobra = r?.presupuesto - p; return p == null || !r?.presupuesto ? "" : `usa ${Math.round(p / r.presupuesto * 100)}% de lo que puedes pagar${sobra >= 1000 ? `; te sobran ${pesos(sobra)}` : ""}`; } },
   potencia: { texto: "potencia", mejor: "mayor", leer: v => num(v.potencia_hp), mostrar: n => n + " hp" },
   aceleracion: { texto: "aceleración", mejor: "menor", leer: v => num(v.aceleracion_0_100_s), mostrar: n => segundos(n) + " s de 0 a 100" },
   // Gastar poco se compara en pesos por km, para que los eléctricos entren parejo con los de gasolina.
@@ -814,6 +824,9 @@ function pesosCriterios(r) {
   for (const id of ["tipo", "transmision", "combustible", "traccion"]) if (r.flex?.[id] && r[id]?.length) w["pref_" + id] = 2.5;
   // Sin límite de precio, el precio cuenta poquito: entre dos carros que te sirven igual, sube el que cuesta menos.
   if (!r.presupuesto && !w.precio) suma("precio", Object.keys(w).length ? 0.75 : 1);
+  // Con presupuesto: pesa la mitad de todo lo demás junto (un tercio del total). Un carro mejor y más caro le gana a uno barato,
+  // pero uno caro que cumple mal con lo que pediste no gana solo por caro.
+  if (usaPresupuesto(r)) w.presupuesto = PESO_PRESUPUESTO * (Object.values(w).reduce((a, b) => a + b, 0) || 2);
   return w;
 }
 // Si menos de 40% de los candidatos publica un dato, ese criterio no sirve para ordenarlos: casi todos quedarían a la mitad.
@@ -841,15 +854,17 @@ function pesosUsables(vs, r) {
 function confianzaTop(top, u) {
   const l = top.slice(0, 5); if (!l.length) return null;
   const quitado = u.cambios.filter(c => !c.a).reduce((s, c) => s + (u.original?.[c.de] || 0), 0), cambiado = u.cambios.filter(c => c.a).reduce((s, c) => s + (u.original?.[c.de] || 0), 0);
-  const con = l.reduce((s, x) => s + x.detalle.reduce((a, d) => a + d.peso, 0), 0) / l.length;
-  const pct = Math.max(0, Math.min(1, (con - cambiado / 2) / (Object.values(u.w).reduce((a, b) => a + b, 0) + quitado || 1)));
+  // El presupuesto no entra: el precio siempre se sabe y subiría la confianza sin razón.
+  const con = l.reduce((s, x) => s + x.detalle.reduce((a, d) => a + (d.criterio === "presupuesto" ? 0 : d.peso), 0), 0) / l.length;
+  const pct = Math.max(0, Math.min(1, (con - cambiado / 2) / (Object.entries(u.w).reduce((a, [c, b]) => a + (c === "presupuesto" ? 0 : b), 0) + quitado || 1)));
   return { nivel: pct >= 0.85 ? "alta" : pct >= 0.65 ? "media" : "baja", pct: Math.round(pct * 100) };
 }
 // Devuelve [{ v, puntos (0-100), detalle: [{ criterio, peso, valor, lugar, de }], faltan: [...] }] ordenado, con .usado = qué criterios se usaron.
 function puntuar(vs, r) {
   const u = pesosUsables(vs, r), w = u.w; u.original = pesosCriterios(r);
   const total = Object.values(w).reduce((a, b) => a + b, 0);
-  const res = vs.map(v => ({ v, puntos: 0, detalle: [], faltan: [], faltanImportantes: [] }));
+  const totalSin = total - (w.presupuesto || 0) || 1;
+  const res = vs.map(v => ({ v, puntos: 0, puntosSin: 0, detalle: [], faltan: [], faltanImportantes: [] }));
   // Tus 3 prioridades: si la marca no publica ese dato, cuenta un poco por debajo de la mitad,
   // para que nadie gane por no publicar.
   const importantes = new Set(u.prioridad);
@@ -891,18 +906,34 @@ function puntuar(vs, r) {
       if (val == null) {
         x.faltan.push(k.texto);
         if (importantes.has(c)) x.faltanImportantes.push(k.texto);
-        x.puntos += (sinDato * peso) / total; return;
+        x.puntos += (sinDato * peso) / total; if (c !== "presupuesto") x.puntosSin += (sinDato * peso) / totalSin; return;
       }
       const rel = relDe(val);
-      x.puntos += (rel * peso) / total;
-      x.detalle.push({ criterio: c, peso, valor: val, ...lugarDe(x, i, val), texto: k.mostrar(val, x.v, r) });
+      x.puntos += (rel * peso) / total; if (c !== "presupuesto") x.puntosSin += (rel * peso) / totalSin;
+      x.detalle.push({ criterio: c, peso, valor: val, rel, ...lugarDe(x, i, val), texto: k.mostrar(val, x.v, r) });
     });
   }
-  res.forEach(x => { x.puntos = Math.round(x.puntos * 100); x.detalle.sort((a, b) => b.peso - a.peso); });
+  res.forEach(x => { x.puntos = Math.round(x.puntos * 100); x.puntosSin = Math.round(x.puntosSin * 100); x.detalle.sort((a, b) => b.peso - a.peso); });
   res.forEach(x => { x.escalon = escalon(x.v, r); });
-  res.sort((a, b) => a.escalon - b.escalon || b.puntos - a.puntos || (num(a.v.precio_lista_mxn) ?? 1e12) - (num(b.v.precio_lista_mxn) ?? 1e12));
+  const caroPrimero = !!w.presupuesto, precioDe = x => num(x.v.precio_lista_mxn);
+  // Empate en puntos: gana el más barato, salvo que el presupuesto cuente; ahí gana el de más nivel.
+  res.sort((a, b) => a.escalon - b.escalon || b.puntos - a.puntos || (caroPrimero ? (precioDe(b) ?? 0) - (precioDe(a) ?? 0) : (precioDe(a) ?? 1e12) - (precioDe(b) ?? 1e12)));
   res.forEach((x, i) => { x.orden = i; });
   res.usado = u; return res;
+}
+// «Casi igual por menos»: el mejor de otro modelo que cueste al menos 20% menos que el ganador y quede a 8 puntos o menos,
+// sin contar el presupuesto. Nunca uno que mandamos al final por seguridad o por carga.
+const AHORRO_MINIMO = 0.2, PUNTOS_CERCA = 8;
+function casiIgual(l, mismo = (a, b) => a.marca === b.marca && a.modelo === b.modelo) {
+  const g = l[0], p = g && num(g.v.precio_lista_mxn); if (!p) return null;
+  const x = l.filter(x => { const q = num(x.v.precio_lista_mxn); return q && q <= p * (1 - AHORRO_MINIMO) && g.puntosSin - x.puntosSin <= PUNTOS_CERCA && x.escalon <= g.escalon && !mismo(x.v, g.v); })
+    .sort((a, b) => b.puntosSin - a.puntosSin || num(a.v.precio_lista_mxn) - num(b.v.precio_lista_mxn))[0];
+  if (!x) return null;
+  const q = num(x.v.precio_lista_mxn), de = o => new Map(o.detalle.map(d => [d.criterio, d])), a = de(g), b = de(x);
+  // En qué gana el primero: lo que más puntos le da de ventaja.
+  const pierde = [...a.values()].filter(d => d.criterio !== "presupuesto" && b.has(d.criterio) && d.rel - b.get(d.criterio).rel > 0.05)
+    .sort((m, n) => (n.rel - b.get(n.criterio).rel) * n.peso - (m.rel - b.get(m.criterio).rel) * m.peso).slice(0, 2).map(d => ({ criterio: d.criterio, primero: d.texto, este: b.get(d.criterio).texto }));
+  return { x, ahorro: p - q, pct: Math.round((1 - q / p) * 100), puntos: Math.max(0, g.puntosSin - x.puntosSin), pierde };
 }
 
 // Litros de gasolina al mes con tus km a la semana y el rendimiento combinado de la marca.

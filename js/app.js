@@ -703,6 +703,7 @@
       <section class="seccion"><h2>2. Comparamos en lo que te importa</h2>
         <p>En cada cosa que te importa, el mejor de la lista saca 100 y el peor 0; los demás quedan en medio. El precio se compara en proporción: bajar de $600 mil a $300 mil pesa lo mismo que bajar de $3 a $1.5 millones.</p>
         <p>Cada cosa pesa distinto. Tus 3 prioridades pesan 3, 2 y 1. Cada uso que elegiste suma un poco más (el principal, el doble). Lo que escribiste con tus palabras pesa casi como una prioridad.</p>
+        <p>Tu presupuesto también cuenta, no solo como tope. Si puedes pagar $1,200,000, no buscas lo mismo que alguien con $400,000, así que suben los carros que aprovechan lo que tienes. Pesa un tercio del total y desde 85% de tu presupuesto ya cuenta completo, para no empujarte al más caro. No aplica si pusiste el precio entre tus prioridades, si es tu primer carro, si es para plataformas, si manejas buscando gastar poco o si es para carga pesada.</p>
         ${tuyos.length ? `<div class="pesos">${tuyos.map(([c, n]) => `<div><span>${esc(CRITERIOS[c].texto[0].toUpperCase() + CRITERIOS[c].texto.slice(1))}</span><i style="width:${Math.max(4, Math.round(n / tuyos[0][1] * 100))}%"></i><b>${Math.round(n / total * 100)}%</b></div>`).join("")}</div>
           <p class="nota">Con tus respuestas de ahorita, así pesa cada cosa.</p>` : ""}</section>
       <section class="seccion"><h2>3. Seguridad</h2>
@@ -1065,6 +1066,19 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       </div>
     </li>`;
   }
+  // Debajo del ganador: si hay uno casi igual que cueste bastante menos, para que decidas si pagar más vale la pena.
+  const distinto = (a, b) => { const x = a.split(" · "), y = b.split(" · "), p = x.filter(t => !y.includes(t)), q = y.filter(t => !x.includes(t)); return p.length && q.length ? [p.join(", "), q.join(", ")] : [a, b]; };
+  function htmlCasi(l) {
+    const c = casiIgual(l, (a, b) => famDe(a) === famDe(b)); if (!c) return "";
+    const v = c.x.v, ficha = `#/ficha/${esc(v.modelo_id)}/${esc(v.id)}`, g = l[0].v;
+    return `<section class="casi" aria-labelledby="casiT"><h2 id="casiT">Casi igual por menos</h2>
+      <a class="mini" href="${ficha}" tabindex="-1" aria-hidden="true">${miniatura(v)}</a>
+      <div class="casi-txt"><h3><a href="${ficha}">${esc(nombreVersion(v))}</a></h3>
+        <p><b>${pesos(num(v.precio_lista_mxn))}</b>, ${pesos(c.ahorro)} menos (${c.pct}%)</p>
+        <p>${c.puntos ? `Queda a ${c.puntos} ${c.puntos === 1 ? "punto" : "puntos"} de 100 del ${esc(nombreVersion(g))}` : `Queda igual o arriba del ${esc(nombreVersion(g))}`}, sin contar tu presupuesto.</p>
+        ${c.pierde.length ? `<p class="nota">Lo que ganas pagando más: ${c.pierde.map(d => { const [m, n] = distinto(d.primero, d.este); return `${esc(m)} contra ${esc(n)}`; }).join("; ")}.</p>` : ""}</div>
+      <div class="casi-bot"><button type="button" class="boton chico con-icono" data-accion="comparar-rivales" data-ids="${esc(g.id)},${esc(v.id)}">${ICONOS.comparar}<span>Comparar los dos</span></button></div></section>`;
+  }
   // Del décimo en adelante va en renglón: se recorre rápido y la ficha está a un toque.
   const TARJETAS_TOP = 9, TANDA = 20; let verTop = TANDA;
   function filaTop(x, lugar) {
@@ -1144,7 +1158,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
           : `<p>Todavía no sabemos qué necesitas, así que solo los acomodamos por precio. Contesta las preguntas y te armamos tu top.</p><p><a class="boton principal" href="#/preguntas/1">Contestar las preguntas</a></p>`}
       </div>
       ${top.length || porConfirmar.length ? selectorOrden(["", contesto ? "Lo que más te importa" : "Precio"], orden ? orden[0] : "") : ""}
-      ${orden ? `${top.length ? `<p class="nota">Ordenados por: ${esc(minusc(orden[1]))}. Los que no publican ese dato van al final.</p>${listaTop(top, 1)}` : salidaVacia(duda.length)}` : primero ? `<h2 class="sr-only">${contesto ? "Tu mejor opción" : "El más barato"}</h2><ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>` : salidaVacia(duda.length)}
+      ${orden ? `${top.length ? `<p class="nota">Ordenados por: ${esc(minusc(orden[1]))}. Los que no publican ese dato van al final.</p>${listaTop(top, 1)}` : salidaVacia(duda.length)}` : primero ? `<h2 class="sr-only">${contesto ? "Tu mejor opción" : "El más barato"}</h2><ol class="lista">${tarjetaCarro({ ...primero, razones: [] }, 1, true)}</ol>${contesto ? htmlCasi(lp) : ""}` : salidaVacia(duda.length)}
       ${notaConf || detalleTop ? `<div class="top-notas">${notaConf}${detalleTop}</div>` : ""}
       ${!orden && resto.length ? `<section class="seccion"><h2>${contesto ? "Otras buenas opciones" : "Los que siguen en precio"}</h2>${listaTop(resto, 2)}</section>` : ""}
       ${!orden && top.length && contesto ? `<p class="nota">El orden compara solo los carros de esta lista y solo en lo que te importa, con datos publicados por las marcas. No es una calificación del carro. <a href="#/como-calculamos">Cómo calculamos el orden</a></p>` : ""}
