@@ -1115,7 +1115,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const cambiados = new Map(); for (const c of usado.cambios) { const k = c.a || ""; cambiados.set(k, [...(cambiados.get(k) || []), texto1(c.de)]); }
     const avisoDatos = [...cambiados].map(([a, de]) => a ? `Muy pocos de estos carros publican ${lista(de)}, así que usamos ${texto1(a)}.` : `Muy pocos publican ${lista(de)}, así que no cuenta en el orden.`).join(" ");
     const hayLuz = top.some(x => familiaCombustible(x.v) === "Eléctrico") && Object.keys(w).some(c => c.startsWith("consumo"));
-    const notaConf = conf ? `<div class="fiabilidad ${conf.nivel}"><p><b>Confianza del resultado: ${conf.nivel}.</b> Los primeros lugares publican ${conf.pct}% de lo que te importa.${avisoDatos ? " " + esc(avisoDatos) : ""}</p>${hayLuz ? `<p>Para comparar eléctricos con gasolina usamos pesos por km: ${esc(ENERGIA.nota)}.</p>` : ""}</div>` : "";
+    const notaConf = conf ? `<div class="fiabilidad ${conf.nivel}"><p><b>Confianza del resultado: ${conf.nivel}.</b> Los primeros lugares publican ${conf.pct}% de lo que te importa.${avisoDatos ? " " + esc(avisoDatos) : ""}</p>${hayLuz ? `<p>Para comparar eléctricos con gasolina usamos pesos por km: ${esc(ENERGIA.nota)}. Las marcas miden sus eléctricos con normas distintas, así que entre ellos toma el gasto como aproximado.</p>` : ""}</div>` : "";
     const [primero, ...resto] = orden ? [] : top;
     app.innerHTML = `<div class="contenedor pantalla top-pantalla">
       <div class="encabezado">
@@ -1222,6 +1222,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     };
     app.innerHTML = `<div class="contenedor pantalla">
       <div class="encabezado"><h1>Todos los modelos</h1><p>${MODELOS_VENTA} modelos a la venta en México, con ${VENTA.length} versiones.${MODELOS_PAUSA ? ` Al final de cada marca salen ${MODELOS_PAUSA} ${MODELOS_PAUSA === 1 ? "modelo" : "modelos"} en pausa, que ya no están en agencia.` : ""} Los que aún no tienen foto salen con una ilustración genérica.</p></div>
+      <h2 class="sr-only">Buscar y filtrar</h2>
       <label class="buscador"><span class="sr-only">Buscar</span>${ICONOS.buscar}<input type="search" id="buscar" placeholder="Busca marca, modelo o versión" value="${esc(marcaExacta ? "" : marcaFiltro || "")}" autocomplete="off"></label>
       <div class="pestanas" id="tabsTipo" role="group" aria-label="Tipo de carro"></div>
       <div class="barra-filtros">
@@ -1810,6 +1811,9 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     let c = cat;
     if (cat.id === "desempeno" && vs.every(v => num(v.aceleracion_0_100_s) != null))
       c = { ...cat, leer: v => num(v.aceleracion_0_100_s), mejor: "menor", ver: n => `${segundos(n)} s de 0 a 100` };
+    // Entre eléctricos, un consumo medido con otra norma (o sin decir cuál) no se puede comparar.
+    if (cat.id === "consumo") { const luz = vs.filter(v => familiaCombustible(v) === "Eléctrico"), nm = luz.map(v => valor(v.autonomia_norma));
+      if (luz.length > 1 && (!nm.every(Boolean) || new Set(nm).size > 1)) return { cat, estado: "nd", motivo: "norma", textos: vs.map(v => (c.leer(v) == null ? "N/D" : c.ver(c.leer(v), v))), faltan: [] }; }
     const vals = vs.map(v => c.leer(v));
     const textos = vs.map((v, i) => (vals[i] == null ? "N/D" : c.ver(vals[i], v)));
     if (vals.some(x => x == null)) return { cat, estado: "nd", textos, faltan: vs.filter((v, i) => vals[i] == null) };
@@ -1873,7 +1877,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const para = respondio() ? "Para lo que pediste" : "En general";
     const avisos = respondio() ? vs.map(v => [v, cumple(v, R)]).filter(([, c]) => c.estado === "no").map(([v, c]) => `<p class="aviso">El ${esc(corto(v, vs))} no cumple con lo que pediste: ${esc(c.razones.join(" "))}</p>`).join("") : "";
     const ndT = A.res.filter(r => r.estado === "nd"), nd = ndT.filter(r => !r.motivo);
-    const faltan = (ndT.length > nd.length ? `<p class="nota">En espacio no hay ganador: tienen los mismos lugares y sus cajuelas no se midieron igual, o la marca no dice cómo.</p>` : "") + (nd.length ? `<p class="nota">No se pudo decidir en ${esc(lista(nd.map(r => r.cat.corto)))}, porque la marca no publica ese dato de ${esc(lista([...new Set(nd.flatMap(r => r.faltan.map(v => corto(v, vs))))]))}. Pregúntalo en la agencia.</p>` : "");
+    const faltan = (ndT.some(r => r.motivo === "norma") ? `<p class="nota">En consumo no hay ganador: las marcas midieron sus eléctricos con normas distintas o no dicen con cuál.</p>` : "") + (ndT.some(r => r.motivo === "cajuela") ? `<p class="nota">En espacio no hay ganador: tienen los mismos lugares y sus cajuelas no se midieron igual, o la marca no dice cómo.</p>` : "") + (nd.length ? `<p class="nota">No se pudo decidir en ${esc(lista(nd.map(r => r.cat.corto)))}, porque la marca no publica ese dato de ${esc(lista([...new Set(nd.flatMap(r => r.faltan.map(v => corto(v, vs))))]))}. Pregúntalo en la agencia.</p>` : "");
     let titulo, texto;
     if (A.decidido < A.total * 0.4) { titulo = "No hay datos suficientes"; texto = "Las marcas no publican lo necesario para decir cuál conviene más."; }
     else if (margen < 0.1 || !ganaEn(g.v).length) { titulo = "Empate técnico"; texto = `Quedan muy parejos. ${vs.map(v => { const e = ganaEn(v); return e.length ? `El ${esc(corto(v, vs))} gana en ${esc(lista(e.map(r => r.cat.corto)))}.` : ""; }).join(" ")} Decide lo que más te importe, o la prueba de manejo.`; }

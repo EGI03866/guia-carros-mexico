@@ -2338,3 +2338,5 @@ button.lugar-comparar.vacio { font: inherit; width: 100%; }
 .ec-marcas { display: flex; flex-wrap: wrap; gap: 8px; } .ec-marcas .opcion.pequena, .anios-ficha .opcion.pequena { border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; width: auto; flex: none; }
 details.bloque details.fuente-pie > summary, details.fuente-pie > summary { font: 400 13px/1.4 var(--cuerpo); letter-spacing: 0; text-transform: none; color: var(--suave); }
 @media (max-width: 559px) { .encabezado.banda h1 { font-size: clamp(30px, 9.6vw, 44px); } }
+.ficha-pantalla .tarjeta.bloque details.fuente-pie > summary { font: 400 13px/1.4 var(--cuerpo); letter-spacing: 0; text-transform: none; padding-block: 0; }
+:where(small) { font-size: max(12px, .83em); } .selector.orden { font-size: max(12px, .8em); }
