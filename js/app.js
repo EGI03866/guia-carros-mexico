@@ -1749,7 +1749,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   }
 
   // ---------- Buscador de carro: marca, modelo y versión ----------
-  // Lo usan el comparador y el simulador en lugar de una lista con las 855 versiones.
+  // Lo usan el comparador y el simulador en lugar de una lista con todas las versiones.
   function eligeCarro(caja, { titulo, sirve = () => true, listo, enfoca = true }) {
     const marcas = [...new Set(VENTA.map(v => v.marca))].sort(); let fam = null;
     caja.classList.add("elige-carro");

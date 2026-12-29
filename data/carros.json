@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "nota": "Datos de los sitios de las marcas en México y de sus distribuidores; cuando la marca no publica un dato aquí, se usa el del mismo modelo en EE. UU. y se dice. 'N/D' = la fuente no lo publica.",
  "fuentes": {
   "toyota-gr-yaris-web": {
@@ -4452,6 +4452,114 @@
    "titulo": "Global NCAP: el nuevo Nissan Kicks obtiene cinco estrellas (2025)",
    "url": "https://www.globalncap.org/news/nissan-new-kicks-surprises-with-five-stars",
    "consultado": "2026-12-28",
+   "tipo": "Latin NCAP"
+  },
+  "renault-ofertas": {
+   "titulo": "Renault México: ofertas (precios de lista y año modelo)",
+   "url": "https://www.renault.com.mx/ofertas.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-kwid-web": {
+   "titulo": "Renault México: Kwid (versiones y precios)",
+   "url": "https://www.renault.com.mx/autos-particulares/kwid.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-kwid-ficha-2027": {
+   "titulo": "Renault México: ficha técnica Kwid 2027 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/fichas-tecnicas/FT%20Kwid%20MY27.pdf.asset.pdf/1794928655083.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-kardian-web": {
+   "titulo": "Renault México: Kardian (versiones y precios)",
+   "url": "https://www.renault.com.mx/autos-particulares/renault-kardian.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-kardian-catalogo": {
+   "titulo": "Renault México: catálogo Kardian, noviembre 2025 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/AF_CATALOGO%20GENERAL_KARDIAN%20MX_NOVIEMBRE%202025_PDF%20WEB.pdf.asset.pdf/1764182342316.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-duster-web": {
+   "titulo": "Renault México: Duster (versión y precio)",
+   "url": "https://www.renault.com.mx/autos-particulares/duster.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-duster-catalogo": {
+   "titulo": "Renault México: catálogo Duster 2025 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/Catalogo_Duster_2025.pdf.asset.pdf/1741628716791.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-oroch-web": {
+   "titulo": "Renault México: Oroch (precios y versiones)",
+   "url": "https://www.renault.com.mx/autos-particulares/oroch/precios-y-versiones.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-oroch-catalogo": {
+   "titulo": "Renault México: catálogo Oroch, febrero 2026 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/CATALOGO%20DIGITAL_ORORCH_FEB%202026.pdf.asset.pdf/1772057197762.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-arkana-web": {
+   "titulo": "Renault México: Arkana (precio)",
+   "url": "https://www.renault.com.mx/autos-particulares/arkana.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-arkana-catalogo": {
+   "titulo": "Renault México: catálogo Arkana, noviembre 2025 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/Catalogo%20Arkana_Noviembre%202025.pdf.asset.pdf/1765400076896.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-boreal-config": {
+   "titulo": "Renault México: configurador Boreal (precio por versión)",
+   "url": "https://www.renault.com.mx/autos-particulares/boreal/configurator.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-boreal-catalogo": {
+   "titulo": "Renault México: catálogo Boreal, abril 2026 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/AF_CATALOGO%20DIGITAL%20GENERAL_BOREAL%20MX_ABR%202026_PDF%20WEB.pdf.asset.pdf/1776962484689.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-koleos-web": {
+   "titulo": "Renault México: Koleos (precios y versiones)",
+   "url": "https://www.renault.com.mx/hybrids-cars/koleos.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-koleos-catalogo": {
+   "titulo": "Renault México: catálogo Koleos 2026 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/Catalogo_Koleos_2026_0925.pdf.asset.pdf/1757352152014.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-megane-web": {
+   "titulo": "Renault México: Megane E-Tech (precio y autonomía)",
+   "url": "https://www.renault.com.mx/autos-electricos/megane-e-tech-100-electric.html",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "renault-megane-catalogo": {
+   "titulo": "Renault México: catálogo Megane E-Tech, marzo 2025 (PDF)",
+   "url": "https://cdn.group.renault.com/ren/mx/mex/catalogos/Catalogo_MEGANE%20E-TECH_MARZO%202025.pdf.asset.pdf/1745496103842.pdf",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "latin-ncap-renault-kwid": {
+   "titulo": "Latin NCAP: Renault Kwid + 4 Airbags (2017)",
+   "url": "https://www.latinncap.com/en/result/98/renault-kwid-+-4-airbags",
+   "consultado": "2026-12-29",
    "tipo": "Latin NCAP"
   }
  },
@@ -164405,6 +164513,3149 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "lr-discovery-sport"
+   }
+  },
+  {
+   "id": "renault-kwid-2027-evolution",
+   "modelo_id": "renault-kwid-2027",
+   "marca": "Renault",
+   "modelo": "Kwid",
+   "version": "Evolution",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 252000,
+    "fuente": "renault-kwid-web"
+   },
+   "motor": {
+    "valor": "3 cilindros",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.0 L",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 66,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "torque": {
+    "valor": 69,
+    "fuente": "renault-kwid-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 22.1,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "La ficha habla de cabeceras y cinturones en las 5 plazas."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 813,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 19.0,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 27.6,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 36,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3680,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1570,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1480,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 290,
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Con los asientos abatidos, 1,100 L."
+   },
+   "rines": {
+    "valor": "Acero de 14\"",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "llantas": {
+    "valor": "175/70 R14",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje rígido con barra de torsión",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Disco adelante, tambor atrás",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Trae asistencia de frenado de urgencia (AFU), que ayuda cuando tú frenas; no frena solo."
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Trae sensores de reversa."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 6.3,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "VDA",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "latin_ncap_parecido": {
+    "valor": "3 estrellas, 2017, hecho en Brasil, con 4 bolsas de aire",
+    "fuente": "latin-ncap-renault-kwid",
+    "nota": "Es una prueba vieja, con reglas menos exigentes que las de hoy. El de 2027 trae 6 bolsas."
+   }
+  },
+  {
+   "id": "renault-kwid-2027-techno",
+   "modelo_id": "renault-kwid-2027",
+   "marca": "Renault",
+   "modelo": "Kwid",
+   "version": "Techno",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 282000,
+    "fuente": "renault-kwid-web"
+   },
+   "motor": {
+    "valor": "3 cilindros",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.0 L",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 66,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "torque": {
+    "valor": 69,
+    "fuente": "renault-kwid-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 22.1,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "La ficha habla de cabeceras y cinturones en las 5 plazas."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 813,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 19.0,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 27.6,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 36,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3680,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1570,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1480,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 290,
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Con los asientos abatidos, 1,100 L."
+   },
+   "rines": {
+    "valor": "Acero bitono de 14\"",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "llantas": {
+    "valor": "175/70 R14",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje rígido con barra de torsión",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Disco adelante, tambor atrás",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Trae asistencia de frenado de urgencia (AFU), que ayuda cuando tú frenas; no frena solo."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "VDA",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "latin_ncap_parecido": {
+    "valor": "3 estrellas, 2017, hecho en Brasil, con 4 bolsas de aire",
+    "fuente": "latin-ncap-renault-kwid",
+    "nota": "Es una prueba vieja, con reglas menos exigentes que las de hoy. El de 2027 trae 6 bolsas."
+   }
+  },
+  {
+   "id": "renault-kwid-2027-outsider",
+   "modelo_id": "renault-kwid-2027",
+   "marca": "Renault",
+   "modelo": "Kwid",
+   "version": "Outsider",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 291000,
+    "fuente": "renault-kwid-web"
+   },
+   "motor": {
+    "valor": "3 cilindros",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "cilindrada": {
+    "valor": "1.0 L",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "potencia_hp": {
+    "valor": 66,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "torque": {
+    "valor": 69,
+    "fuente": "renault-kwid-ficha-2027",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 22.1,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "La ficha habla de cabeceras y cinturones en las 5 plazas."
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 813,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 19.0,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 27.6,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "tanque_l": {
+    "valor": 36,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "largo_mm": {
+    "valor": 3680,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "ancho_mm": {
+    "valor": 1570,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "alto_mm": {
+    "valor": 1480,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "distancia_ejes_mm": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "cajuela_l": {
+    "valor": 290,
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Con los asientos abatidos, 1,100 L."
+   },
+   "rines": {
+    "valor": "Aluminio de 14\"",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "llantas": {
+    "valor": "175/70 R14",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje rígido con barra de torsión",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "frenos": {
+    "valor": "Disco adelante, tambor atrás",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Trae asistencia de frenado de urgencia (AFU), que ayuda cuando tú frenas; no frena solo."
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-kwid-ficha-2027",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "vestiduras": {
+    "valor": "Tela con ecopiel",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "VDA",
+    "fuente": "renault-kwid-ficha-2027"
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "latin_ncap_parecido": {
+    "valor": "3 estrellas, 2017, hecho en Brasil, con 4 bolsas de aire",
+    "fuente": "latin-ncap-renault-kwid",
+    "nota": "Es una prueba vieja, con reglas menos exigentes que las de hoy. El de 2027 trae 6 bolsas."
+   }
+  },
+  {
+   "id": "renault-kardian-2026-evolution",
+   "modelo_id": "renault-kardian-2026",
+   "marca": "Renault",
+   "modelo": "Kardian",
+   "version": "Evolution",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 387000,
+    "fuente": "renault-kardian-web"
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 113,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "torque": {
+    "valor": 114,
+    "fuente": "renault-kardian-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.2,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1135,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.9,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.3,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4120,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1747,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1544,
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Con barras de techo."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2604,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 410,
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Con los asientos abatidos, 938 L."
+   },
+   "rines": {
+    "valor": "Flex bitono de 16\"",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "llantas": {
+    "valor": "205/60 R16",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "frenos": {
+    "valor": "Disco ventilado adelante, tambor atrás",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "El catálogo solo la marca en la Premiere Edition."
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Trae crucero normal."
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Con espejos mide 2,025 mm."
+   },
+   "latin_ncap_parecido": {
+    "valor": "5 estrellas, 2025, la versión con frenado automático de emergencia",
+    "fuente": "latin-ncap-pdf-2020",
+    "nota": "Esta versión no trae ese frenado según su catálogo. Antes de agregarle mejoras había sacado 4 estrellas."
+   }
+  },
+  {
+   "id": "renault-kardian-2026-techno",
+   "modelo_id": "renault-kardian-2026",
+   "marca": "Renault",
+   "modelo": "Kardian",
+   "version": "Techno",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 458500,
+    "fuente": "renault-kardian-web"
+   },
+   "motor": {
+    "valor": "3 cilindros turbo",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.0 L",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 115,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "torque": {
+    "valor": 148,
+    "fuente": "renault-kardian-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (EDC) 6 vel.",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 20.9,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía."
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1188,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 18.5,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 24.8,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4120,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1747,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1544,
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Con barras de techo."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2604,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 410,
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Con los asientos abatidos, 938 L."
+   },
+   "rines": {
+    "valor": "Aluminio diamantado de 17\"",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "llantas": {
+    "valor": "205/55 R17",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "frenos": {
+    "valor": "Disco ventilado adelante, tambor atrás",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "El catálogo solo la marca en la Premiere Edition."
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 10.1,
+    "fuente": "renault-kardian-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-kardian-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-kardian-catalogo",
+    "nota": "Con espejos mide 2,025 mm."
+   },
+   "latin_ncap_parecido": {
+    "valor": "5 estrellas, 2025, los hechos desde el 14 de agosto de 2025",
+    "fuente": "latin-ncap-pdf-2020",
+    "nota": "No confirmamos si el que está en agencia se hizo después de esa fecha. Los de antes sacaron 4 estrellas."
+   }
+  },
+  {
+   "id": "renault-duster-2026-intens-tm",
+   "modelo_id": "renault-duster-2026",
+   "marca": "Renault",
+   "modelo": "Duster",
+   "version": "Intens TM",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 406000,
+    "fuente": "renault-duster-web",
+    "nota": "Edición limitada, según la página."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "renault-duster-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "renault-duster-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 115,
+    "fuente": "renault-duster-catalogo"
+   },
+   "torque": {
+    "valor": 115,
+    "fuente": "renault-duster-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-duster-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.25,
+    "fuente": "renault-duster-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-duster-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-duster-web"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-duster-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1285,
+    "fuente": "renault-duster-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.5,
+    "fuente": "renault-duster-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.1,
+    "fuente": "renault-duster-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-duster-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4371,
+    "fuente": "renault-duster-catalogo",
+    "nota": "En otra página del mismo catálogo dice 4,341 mm."
+   },
+   "ancho_mm": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo da dos cifras: 1,804 y 1,832 mm."
+   },
+   "alto_mm": {
+    "valor": 1693,
+    "fuente": "renault-duster-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2674,
+    "fuente": "renault-duster-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 475,
+    "fuente": "renault-duster-catalogo",
+    "nota": "Con los asientos abatidos, 1,636 L."
+   },
+   "rines": {
+    "valor": "Aluminio de 16\"",
+    "fuente": "renault-duster-web"
+   },
+   "llantas": {
+    "valor": "215/65 R16",
+    "fuente": "renault-duster-catalogo"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje semirrígido con barra de torsión",
+    "fuente": "renault-duster-catalogo"
+   },
+   "frenos": {
+    "valor": "Disco adelante, tambor atrás",
+    "fuente": "renault-duster-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "6 (frontales, laterales y de cortina)",
+    "fuente": "renault-duster-catalogo"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-duster-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-duster-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-duster-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-duster-catalogo",
+    "nota": "Trae crucero normal."
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "renault-duster-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-duster-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-duster-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-duster-catalogo"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-duster-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "latin_ncap_parecido": {
+    "valor": "0 estrellas, con 2 bolsas de aire",
+    "fuente": "latin-ncap-pdf-2020",
+    "nota": "La de México trae 6 bolsas según su catálogo."
+   }
+  },
+  {
+   "id": "renault-oroch-2026-zen-tm",
+   "modelo_id": "renault-oroch-2026",
+   "marca": "Renault",
+   "modelo": "Oroch",
+   "version": "Zen TM",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 435000,
+    "fuente": "renault-ofertas",
+    "nota": "Es el que usa Renault en sus condiciones de oferta. En su página de versiones dice $433,500 y en el configurador $424,000."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 115,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "torque": {
+    "valor": 115,
+    "fuente": "renault-oroch-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1358,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.0,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4700,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1821,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1625,
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Sin barras de techo."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2829,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja es de 683 L y carga hasta 680 kg."
+   },
+   "rines": {
+    "valor": "Acero de 16\"",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "llantas": {
+    "valor": "215/65 R16",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "2 (frontales)",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "camara": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "El catálogo la pone entre lo que agrega la Outsider."
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Trae crucero normal."
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   }
+  },
+  {
+   "id": "renault-oroch-2026-outsider-tm",
+   "modelo_id": "renault-oroch-2026",
+   "marca": "Renault",
+   "modelo": "Oroch",
+   "version": "Outsider TM",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 470500,
+    "fuente": "renault-oroch-web",
+    "nota": "Puede haber subido: en esa página la Zen aparece $1,500 más barata que en las ofertas."
+   },
+   "motor": {
+    "valor": "4 cilindros",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.6 L",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 115,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "torque": {
+    "valor": 115,
+    "fuente": "renault-oroch-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Manual 5 vel.",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 17.1,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1358,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.0,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 20.8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4719,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1834,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1694,
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Con barras de techo."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2829,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja es de 683 L y carga hasta 680 kg."
+   },
+   "rines": {
+    "valor": "Aluminio negro de 16\"",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "llantas": {
+    "valor": "215/65 R16",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "2 (frontales)",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Trae crucero normal."
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   }
+  },
+  {
+   "id": "renault-oroch-2026-outsider-cvt",
+   "modelo_id": "renault-oroch-2026",
+   "marca": "Renault",
+   "modelo": "Oroch",
+   "version": "Outsider CVT",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 555500,
+    "fuente": "renault-oroch-web",
+    "nota": "El configurador marca $543,500 para el motor turbo."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 154,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo pone el mismo torque que el motor 1.6, parece error."
+   },
+   "transmision": {
+    "valor": "Automática CVT",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 16.7,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "carroceria": {
+    "valor": "Pickup",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1422,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 14.8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 19.8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4719,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1834,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1694,
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Con barras de techo."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2829,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "cajuela_l": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Es pickup: no tiene cajuela. La caja es de 683 L y carga hasta 680 kg."
+   },
+   "rines": {
+    "valor": "Aluminio negro de 16\"",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "llantas": {
+    "valor": "215/65 R16",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "2 (frontales)",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "frenado_emergencia": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Trae crucero normal."
+   },
+   "pantalla_pulg": {
+    "valor": 8,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-oroch-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-oroch-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice si cuenta los espejos."
+   }
+  },
+  {
+   "id": "renault-arkana-2027-techno",
+   "modelo_id": "renault-arkana-2027",
+   "marca": "Renault",
+   "modelo": "Arkana",
+   "version": "Techno",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 519000,
+    "fuente": "renault-arkana-web",
+    "nota": "Es el precio «desde», que corresponde a la versión de entrada."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo, híbrido ligero",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 140,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "torque": {
+    "valor": 185,
+    "fuente": "renault-arkana-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (EDC) 7 vel.",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.8,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-arkana-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "combustible": {
+    "valor": "Híbrido ligero (MHEV)",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Solo publica el peso bruto: 1,860 kg."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 16,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 24,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4568,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1821,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1576,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2720,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 485,
+    "fuente": "renault-arkana-catalogo",
+    "nota": "Con el doble piso abajo llega a 513 L y con los asientos abatidos a 1,296 L."
+   },
+   "rines": {
+    "valor": "Aleación de 18\"",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 9.3,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-web",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-web",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo menciona, pero no dice en qué versión."
+   },
+   "vestiduras": {
+    "valor": "Tela",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "VDA",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-arkana-catalogo",
+    "nota": "Con espejos mide 2,034 mm."
+   }
+  },
+  {
+   "id": "renault-arkana-2027-esprit-alpine",
+   "modelo_id": "renault-arkana-2027",
+   "marca": "Renault",
+   "modelo": "Arkana",
+   "version": "Esprit Alpine",
+   "anio_modelo": 2027,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Renault solo publica su precio de oferta: desde $513,900."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo, híbrido ligero",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 140,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "torque": {
+    "valor": 185,
+    "fuente": "renault-arkana-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (EDC) 7 vel.",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.8,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-arkana-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "combustible": {
+    "valor": "Híbrido ligero (MHEV)",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Solo publica el peso bruto: 1,860 kg."
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 16,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 24,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4568,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1821,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1576,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2720,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 485,
+    "fuente": "renault-arkana-catalogo",
+    "nota": "Con el doble piso abajo llega a 513 L y con los asientos abatidos a 1,296 L."
+   },
+   "rines": {
+    "valor": "Aleación de 18\"",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 9.3,
+    "fuente": "renault-arkana-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-web",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-arkana-web",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo menciona, pero no dice en qué versión."
+   },
+   "vestiduras": {
+    "valor": "Con acentos de gamuza",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "VDA",
+    "fuente": "renault-arkana-catalogo"
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-arkana-catalogo",
+    "nota": "Con espejos mide 2,034 mm."
+   }
+  },
+  {
+   "id": "renault-boreal-2026-evolution",
+   "modelo_id": "renault-boreal-2026",
+   "marca": "Renault",
+   "modelo": "Boreal",
+   "version": "Evolution",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 529500,
+    "fuente": "renault-boreal-config"
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 154,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "torque": {
+    "valor": 199,
+    "fuente": "renault-boreal-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (EDC) 6 vel.",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.3,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-boreal-catalogo",
+    "nota": "El catálogo solo muestra dos filas de asientos."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1438,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.6,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.3,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4556,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1841,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1652,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2702,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 586,
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Con doble fondo."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "llantas": {
+    "valor": "225/55 R18",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje rígido con resortes",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "frenos": {
+    "valor": "Disco en las 4 ruedas",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Dice «replicación inalámbrica de smartphone», sin nombrar CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Dice «replicación inalámbrica de smartphone», sin nombrar Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-boreal-catalogo",
+    "nota": "El techo panorámico solo lo marca en la Iconic."
+   },
+   "vestiduras": {
+    "valor": "Acabado premium (tipo piel)",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Con espejos mide 2,082 mm."
+   },
+   "latin_ncap_parecido": {
+    "valor": "5 estrellas, con 6 bolsas de aire",
+    "fuente": "latin-ncap-pdf-2020",
+    "nota": "No confirmamos que el de México traiga el mismo equipo en todas sus versiones."
+   }
+  },
+  {
+   "id": "renault-boreal-2026-techno",
+   "modelo_id": "renault-boreal-2026",
+   "marca": "Renault",
+   "modelo": "Boreal",
+   "version": "Techno",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 564000,
+    "fuente": "renault-boreal-config",
+    "nota": "El configurador lo da como $34,500 más que la Evolution."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 154,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "torque": {
+    "valor": 199,
+    "fuente": "renault-boreal-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (EDC) 6 vel.",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.3,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-boreal-catalogo",
+    "nota": "El catálogo solo muestra dos filas de asientos."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1438,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.6,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.3,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4556,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1841,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1652,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2702,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 586,
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Con doble fondo."
+   },
+   "rines": {
+    "valor": "Aluminio de 18\"",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "llantas": {
+    "valor": "225/55 R18",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje rígido con resortes",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "frenos": {
+    "valor": "Disco en las 4 ruedas",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Dice «replicación inalámbrica de smartphone», sin nombrar CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Dice «replicación inalámbrica de smartphone», sin nombrar Android Auto."
+   },
+   "quemacocos": {
+    "valor": "No aparece",
+    "fuente": "renault-boreal-catalogo",
+    "nota": "El techo panorámico solo lo marca en la Iconic."
+   },
+   "vestiduras": {
+    "valor": "Acabado premium (tipo piel)",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Con espejos mide 2,082 mm."
+   },
+   "latin_ncap_parecido": {
+    "valor": "5 estrellas, con 6 bolsas de aire",
+    "fuente": "latin-ncap-pdf-2020",
+    "nota": "No confirmamos que el de México traiga el mismo equipo en todas sus versiones."
+   }
+  },
+  {
+   "id": "renault-boreal-2026-iconic",
+   "modelo_id": "renault-boreal-2026",
+   "marca": "Renault",
+   "modelo": "Boreal",
+   "version": "Iconic",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 604000,
+    "fuente": "renault-boreal-config",
+    "nota": "El configurador lo da como $74,500 más que la Evolution."
+   },
+   "motor": {
+    "valor": "4 cilindros turbo",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "cilindrada": {
+    "valor": "1.3 L",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "potencia_hp": {
+    "valor": 154,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "torque": {
+    "valor": 199,
+    "fuente": "renault-boreal-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (EDC) 6 vel.",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 18.3,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-boreal-catalogo",
+    "nota": "El catálogo solo muestra dos filas de asientos."
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": 1438,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": 15.6,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "rendimiento_carretera_kml": {
+    "valor": 22.3,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "tanque_l": {
+    "valor": 50,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "largo_mm": {
+    "valor": 4556,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1841,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1652,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2702,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 586,
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Con doble fondo."
+   },
+   "rines": {
+    "valor": "Aluminio diamantado de 19\"",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "llantas": {
+    "valor": "205/55 R19",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "suspension": {
+    "valor": "Delantera McPherson, trasera eje rígido con resortes",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "frenos": {
+    "valor": "Disco en las 4 ruedas",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "camara": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "punto_ciego": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "crucero_adaptativo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo lo anuncia para el Boreal, pero no dice en qué versiones."
+   },
+   "pantalla_pulg": {
+    "valor": 10,
+    "fuente": "renault-boreal-catalogo"
+   },
+   "carplay": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Dice «replicación inalámbrica de smartphone», sin nombrar CarPlay."
+   },
+   "android_auto": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Dice «replicación inalámbrica de smartphone», sin nombrar Android Auto."
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Techo panorámico eléctrico."
+   },
+   "vestiduras": {
+    "valor": "Acabado premium (tipo piel)",
+    "fuente": "renault-boreal-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Sin calificación confirmada para esta versión."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-boreal-catalogo",
+    "nota": "Con espejos mide 2,082 mm."
+   },
+   "latin_ncap_parecido": {
+    "valor": "5 estrellas, con 6 bolsas de aire",
+    "fuente": "latin-ncap-pdf-2020",
+    "nota": "No confirmamos que el de México traiga el mismo equipo en todas sus versiones."
+   }
+  },
+  {
+   "id": "renault-koleos-2026-techno",
+   "modelo_id": "renault-koleos-2026",
+   "marca": "Renault",
+   "modelo": "Koleos",
+   "version": "Techno",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 706500,
+    "fuente": "renault-koleos-web"
+   },
+   "motor": {
+    "valor": "Turbo",
+    "fuente": "renault-koleos-web",
+    "nota": "La fuente no dice cuántos cilindros."
+   },
+   "cilindrada": {
+    "valor": "2.0 L",
+    "fuente": "renault-koleos-web"
+   },
+   "potencia_hp": {
+    "valor": 215,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "torque": {
+    "valor": 240,
+    "fuente": "renault-koleos-catalogo",
+    "unidad": "lb-pie"
+   },
+   "transmision": {
+    "valor": "Automática doble embrague (DCT) 7 vel.",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-koleos-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-koleos-web"
+   },
+   "combustible": {
+    "valor": "Gasolina",
+    "fuente": "renault-koleos-web"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4780,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "renault-koleos-catalogo",
+    "nota": "Sin la antena."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2820,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 633,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "rines": {
+    "valor": "Aluminio de 19\"",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-web"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-web",
+    "nota": "Techo panorámico."
+   },
+   "vestiduras": {
+    "valor": "Textil",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-koleos-catalogo",
+    "nota": "Con espejos mide 2,146 mm."
+   }
+  },
+  {
+   "id": "renault-koleos-2026-esprit-alpine",
+   "modelo_id": "renault-koleos-2026",
+   "marca": "Renault",
+   "modelo": "Koleos",
+   "version": "Esprit Alpine",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 823500,
+    "fuente": "renault-koleos-web"
+   },
+   "motor": {
+    "valor": "Full hybrid E-Tech",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 241,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice 402 lb-pie, pero esa cifra parece suma de los dos motores."
+   },
+   "transmision": {
+    "valor": "Automática híbrida (DHT) 3 vel.",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": 22.1,
+    "fuente": "renault-koleos-catalogo",
+    "nota": "Lo publica como «hasta»."
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-koleos-web"
+   },
+   "carroceria": {
+    "valor": "SUV",
+    "fuente": "renault-koleos-web"
+   },
+   "combustible": {
+    "valor": "Híbrido",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4780,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1880,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1680,
+    "fuente": "renault-koleos-catalogo",
+    "nota": "Sin la antena."
+   },
+   "distancia_ejes_mm": {
+    "valor": 2820,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 612,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "rines": {
+    "valor": "Aluminio de 20\"",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 12.3,
+    "fuente": "renault-koleos-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-web"
+   },
+   "quemacocos": {
+    "valor": "Sí",
+    "fuente": "renault-koleos-web",
+    "nota": "Techo panorámico."
+   },
+   "vestiduras": {
+    "valor": "Tipo piel con Alcántara",
+    "fuente": "renault-koleos-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-koleos-catalogo",
+    "nota": "Con espejos mide 2,146 mm."
+   }
+  },
+  {
+   "id": "renault-megane-e-tech-2026-unica",
+   "modelo_id": "renault-megane-e-tech-2026",
+   "marca": "Renault",
+   "modelo": "Megane E-Tech",
+   "version": "N/D",
+   "anio_modelo": 2026,
+   "estado": "a_la_venta",
+   "precio_lista_mxn": {
+    "valor": 825500,
+    "fuente": "renault-megane-web"
+   },
+   "motor": {
+    "valor": "Eléctrico",
+    "fuente": "renault-megane-catalogo"
+   },
+   "cilindrada": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "potencia_hp": {
+    "valor": 215,
+    "fuente": "renault-megane-catalogo"
+   },
+   "torque": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "transmision": {
+    "valor": "Automática",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía: es eléctrico, sin clutch."
+   },
+   "traccion": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "aceleracion_0_100_s": {
+    "valor": 7.4,
+    "fuente": "renault-megane-catalogo"
+   },
+   "pista": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_combinado_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "pasajeros": {
+    "valor": 5,
+    "fuente": "renault-megane-catalogo"
+   },
+   "carroceria": {
+    "valor": "Hatchback",
+    "fuente": null,
+    "editorial": true,
+    "nota": "Clasificación de la guía."
+   },
+   "combustible": {
+    "valor": "Eléctrico",
+    "fuente": "renault-megane-catalogo"
+   },
+   "velocidad_max_kmh": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "peso_kg": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_ciudad_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "rendimiento_carretera_kml": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "tanque_l": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "largo_mm": {
+    "valor": 4200,
+    "fuente": "renault-megane-catalogo"
+   },
+   "ancho_mm": {
+    "valor": 1768,
+    "fuente": "renault-megane-catalogo"
+   },
+   "alto_mm": {
+    "valor": 1505,
+    "fuente": "renault-megane-catalogo"
+   },
+   "distancia_ejes_mm": {
+    "valor": 2685,
+    "fuente": "renault-megane-catalogo"
+   },
+   "cajuela_l": {
+    "valor": 440,
+    "fuente": "renault-megane-catalogo",
+    "nota": "Con los asientos abatidos, 1,332 L."
+   },
+   "rines": {
+    "valor": "Aluminio diamantado de 18\"",
+    "fuente": "renault-megane-catalogo"
+   },
+   "llantas": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "suspension": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "frenos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "bolsas_aire": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "El catálogo dice «hasta 7» para toda la marca, sin decir cuántas trae este."
+   },
+   "frenado_emergencia": {
+    "valor": "Sí",
+    "fuente": "renault-megane-catalogo"
+   },
+   "camara": {
+    "valor": "Sí",
+    "fuente": "renault-megane-catalogo"
+   },
+   "punto_ciego": {
+    "valor": "Sí",
+    "fuente": "renault-megane-catalogo"
+   },
+   "crucero_adaptativo": {
+    "valor": "Sí",
+    "fuente": "renault-megane-catalogo"
+   },
+   "pantalla_pulg": {
+    "valor": 9,
+    "fuente": "renault-megane-catalogo"
+   },
+   "carplay": {
+    "valor": "Sí",
+    "fuente": "renault-megane-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "android_auto": {
+    "valor": "Sí",
+    "fuente": "renault-megane-catalogo",
+    "nota": "Inalámbrico."
+   },
+   "quemacocos": {
+    "valor": "N/D",
+    "fuente": null
+   },
+   "vestiduras": {
+    "valor": "Tela con insertos tipo piel",
+    "fuente": "renault-megane-catalogo"
+   },
+   "latin_ncap": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "No encontramos una prueba de este modelo."
+   },
+   "cajuela_metodo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente no dice cómo la midió."
+   },
+   "ancho_metodo": {
+    "valor": "Sin espejos",
+    "fuente": "renault-megane-catalogo",
+    "nota": "Con espejos mide 2,055 mm."
+   },
+   "autonomia_km": {
+    "valor": 480,
+    "fuente": "renault-megane-catalogo"
+   },
+   "autonomia_norma": {
+    "valor": "SAE",
+    "fuente": "renault-megane-web",
+    "nota": "Método SAE J1634, el de prueba de Estados Unidos."
+   },
+   "bateria_kwh": {
+    "valor": 60,
+    "fuente": "renault-megane-catalogo"
+   },
+   "carga_ac_kw": {
+    "valor": 7.4,
+    "fuente": "renault-megane-web",
+    "nota": "Es la potencia del cargador de pared que incluye."
+   },
+   "carga_dc_kw": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_rapida": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Solo publica la carga en casa: 9 h 15 min de 0 a 100%."
+   },
+   "consumo_kwh_100km": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente que usamos no publica este dato."
+   },
+   "garantia_bateria": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La fuente que usamos no publica este dato."
    }
   }
  ]

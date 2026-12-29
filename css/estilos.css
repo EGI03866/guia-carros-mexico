@@ -1568,6 +1568,7 @@ a { color: inherit; }
 /* Pestañas de tipo, buscador y filtros: píldoras */
 .buscador { border-radius: 999px; background: var(--tarjeta); border: 1px solid var(--linea); }
 .buscador input { background: none; }
+.buscador input:focus-visible { outline: none; }
 .selector select, .barra-filtros select { border-radius: 999px; border: 1px solid var(--linea); background-color: var(--tarjeta); font-family: var(--cuerpo); }
 #abrirFiltros, .barra-filtros .boton { border-radius: 999px; }
 
