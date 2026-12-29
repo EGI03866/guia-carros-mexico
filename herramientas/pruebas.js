@@ -4,8 +4,8 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const raiz = path.join(__dirname, "..");
 const caja = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(caja);
-vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
-const { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
+vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
+const { datoFila, cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
 const ix = JSON.parse(fs.readFileSync(path.join(raiz, "data/indice.json"), "utf8"));
 const VS = ix.versiones.map(([b, vals]) => { const v = { ...b }; ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D" } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; }); return v; });
 const VENTA = VS.filter(v => !enPausa(v));
@@ -40,6 +40,13 @@ for (const p of PERFILES) {
 // Otras reglas que ya fallaron una vez.
 const exige = (ok, t) => { if (!ok) falla(t); };
 exige(!VENTA.some(v => /teramont|terramar/i.test(v.modelo) && puntajeBusqueda(v, "ram") > 0), "«ram» encuentra Teramont o Terramar");
+// Marcas que ya están: se encuentran por su nombre y ya no salen como faltantes.
+for (const [q, m] of [["chirey", "Chirey"], ["chery", "Chirey"], ["geely", "Geely"], ["gwm", "GWM"], ["haval", "GWM"], ["mitsubishi l200", "Mitsubishi"], ["peugeot", "Peugeot"], ["seat ibiza", "SEAT"]])
+  exige(marcaQueFalta(q) == null && VENTA.some(v => v.marca === m && puntajeBusqueda(v, q) > 0), "se encuentra " + q);
+exige(marcaQueFalta("mercedes") === "Mercedes-Benz", "mercedes sigue faltando");
+// Choques: el Tiggo 2 Pro lleva sus 0 estrellas de 2026.
+exige(VENTA.filter(v => v.modelo === "Tiggo 2 Pro").every(v => /^0 estrellas/.test(valor(v.latin_ncap)) && avisoSeguridad(v)?.malo), "Tiggo 2 Pro con 0 estrellas");
+{ const ex = VENTA.filter(v => v.modelo === "EX30"); exige(ex.length && ex.every(v => /km/.test(valor(datoFila(v, "autonomia_km")))), "Volvo EX30 muestra su rango de km en la ficha y el comparador"); }
 exige(marcaQueFalta("tesla") === "Tesla" && marcaQueFalta("mg 5") == null && VENTA.some(v => v.modelo === "MG5" && puntajeBusqueda(v, "mg 5") > 0) && marcaQueFalta("ram 1200") == null && marcaQueFalta("suzuki swift") == null && marcaQueFalta("rav4") == null, "marcas que faltan");
 exige(!VS.some(v => forma(v) == null), "hay versiones sin carrocería"); exige(!VS.some(v => familiaCombustible(v) == null), "hay versiones sin combustible");
 exige(!VS.some(v => { const n = nombreVersion(v).toLowerCase().split(" "); return /type s type s|mazda mazda|mg mg/.test(n.join(" ")); }), "nombres con palabras repetidas");

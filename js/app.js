@@ -1462,7 +1462,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const etiqueta = x => (x.modelo !== base.modelo ? x.modelo + " " : "") + (versionCorta(x) || (x.version && x.version !== "N/D" && x.version !== "Versión publicada" ? x.version : "Versión única"));
     const fila = ([nombre, campo, op]) => {
       // El fabricante da un rango según el motor y no dice cuál trae cada versión: se enseña el rango en vez de N/D.
-      const d = campo === "autonomia_km" && num(v[campo]) == null && !esND(v.autonomia_texto) ? { ...v.autonomia_texto, nota: v[campo]?.nota } : v[campo];
+      const d = datoFila(v, campo);
       return `<div><dt>${esc(nombre)}</dt><dd>${mostrarDato(d, op)}${refs.marca(d)}${campo === "latin_ncap" && ncapParecido(v) ? `<span class="dato-parecido">${esc(ncapParecido(v))}${refs.marca(v.latin_ncap_parecido)}.${/según su ficha/.test(valor(v.latin_ncap_parecido)) ? "" : " " + esc(v.latin_ncap_parecido.nota || "")}</span>` : ""}${d?.nota ? `<span class="dato-nota">${esc(d.nota)}</span>` : ""}</dd></div>`;
     };
     const precio = num(v.precio_lista_mxn);
@@ -2064,9 +2064,9 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const A = completas ? analisis(completas) : null;
     const tabla = vs.length < 2 ? "" : !completas ? `<div id="tablaComparar"><div class="sk" style="height:420px"></div></div>` : `<div class="tarjeta desliza"><table class="tabla n${vs.length}">
       <thead><tr><th scope="col"><span class="sr-only">Dato</span></th>${completas.map(v => `<th scope="col"><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a>${enPausa(v) ? ' <span class="etiqueta-pausa">Pausa</span>' : ""}</th>`).join("")}</tr></thead>
-      <tbody>${seccionesDe(completas).map(([nombre, filas]) => { const vis = filas.filter(([, campo, op]) => !soloDif || new Set(completas.map(v => mostrarDato(v[campo], op))).size > 1);
+      <tbody>${seccionesDe(completas).map(([nombre, filas]) => { const vis = filas.filter(([, campo, op]) => !soloDif || new Set(completas.map(v => mostrarDato(datoFila(v, campo), op))).size > 1);
         return !vis.length ? "" : `<tr class="seccion-fila"><th colspan="${vs.length + 1}" scope="colgroup">${esc(nombre)}</th></tr>` + vis.map(([t, campo, op, gana, igual]) => {
-        const f = completas.map(v => v[campo]); const g = campo.startsWith("rendimiento_") && !completas.every(kmlServible) ? new Set() : ganadores(f, gana, igual && completas.map(v => v[igual]));
+        const f = completas.map(v => datoFila(v, campo)); const g = campo.startsWith("rendimiento_") && !completas.every(kmlServible) ? new Set() : ganadores(f, gana, igual && completas.map(v => v[igual]));
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}${campo === "latin_ncap" && ncapParecido(completas[i]) ? `<small class="dato-parecido">${esc(ncapParecido(completas[i]))}${refs.marca(completas[i].latin_ncap_parecido)}</small>` : ""}</td>`).join("")}</tr>`;
       }).join(""); }).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla comparar-pantalla">

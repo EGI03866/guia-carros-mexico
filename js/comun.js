@@ -229,6 +229,8 @@ const SECCIONES = [
     ["Costo de los servicios", "servicios"],
   ]],
 ];
+// El dato de una fila. Si la autonomía cambia según el motor (Volvo), va el rango escrito en lugar de N/D.
+const datoFila = (v, campo) => campo === "autonomia_km" && num(v[campo]) == null && !esND(v.autonomia_texto) ? { ...v.autonomia_texto, nota: v[campo]?.nota } : v[campo];
 const FILAS = SECCIONES.flatMap(([, filas]) => filas);
 // Las secciones que le tocan a estos carros: un eléctrico no tiene «Consumo» en km/l ni tanque, y uno de gasolina no tiene batería que cargar.
 function seccionesDe(vs) {
@@ -406,7 +408,7 @@ const IDEAS = [
 // Marcas: el nombre y como se le dice.
 const APODOS_MARCA = { "Toyota": "toyota|toyo|yota|tollota", "Chevrolet": "chevrolet|chevy|chevi|chebrolet|chevrolé|chevro", "Ford": "ford|fordcito", "Nissan": "nissan|nisan|nissán|datsun",
   "Kia": "kia|quia", "Mazda": "mazda|masda", "Lexus": "lexus|lexo", "Mini": "mini cooper|minicooper|mini", "Honda": "honda|jonda", "BMW": "bmw|beemer|bimmer|be eme|bm", "Audi": "audi|audis",
-  "Volkswagen": "volkswagen|volkswaguen|volks|vw|vocho|bocho|wolkswagen", "Jeep": "jeep|yip|jip|jeeps", "Cupra": "cupra|seat", "Infiniti": "infiniti|infinity", "Acura": "acura",
+  "Volkswagen": "volkswagen|volkswaguen|volks|vw|vocho|bocho|wolkswagen", "Jeep": "jeep|yip|jip|jeeps", "Cupra": "cupra", "SEAT": "seat", "MG": "mg|eme ge", "Chirey": "chirey|chery|tiggo", "Geely": "geely|yili", "GWM": "gwm|haval|great wall|tank", "Mitsubishi": "mitsubishi|mitsu|mitsubichi", "Peugeot": "peugeot|peugeout|peyo", "Infiniti": "infiniti|infinity", "Acura": "acura",
   "Hyundai": "hyundai|hiundai|hyunday|jiundai|hundai", "Volvo": "volvo|bolvo", "GMC": "gmc|g m c|yukon|sierra gmc", "Lincoln": "lincoln|linkon|lincon", "Cadillac": "cadillac|cadilac|cadi|caddy",
   "BYD": "byd|bi wai di|biwaidi", "Subaru": "subaru|suba", "Land Rover": "land rover|landrover|range rover|rangerover|range|defender|discovery" };
 for (const [m, w] of Object.entries(APODOS_MARCA)) IDEAS.push([m, { r: ["marca:" + m] }, w]);
@@ -987,7 +989,7 @@ function tablaPagos(prestamo, tasaAnual, meses, iva) {
 
 // ---------- Buscador tolerante ----------
 // Encuentra el carro aunque lo escribas como suena o con un error: «thao» → Taos, «corola» → Corolla, «chevy» → Chevrolet.
-const APODOS = { vw: "volkswagen", volks: "volkswagen", chevy: "chevrolet", chevi: "chevrolet", mercedes: "mercedes-benz", benz: "mercedes-benz", mb: "mercedes-benz",
+const APODOS = { chery: "chirey", mitsu: "mitsubishi", peyo: "peugeot", great: "gwm", wall: "gwm", vw: "volkswagen", volks: "volkswagen", chevy: "chevrolet", chevi: "chevrolet", mercedes: "mercedes-benz", benz: "mercedes-benz", mb: "mercedes-benz",
   gladiator: "jt", landrover: "land rover", rangerover: "range rover", rr: "range rover", camioneta: "suv", troca: "pickup", troka: "pickup", pick: "pickup",
   sedan: "sedán", hatch: "hatchback", electrico: "eléctrico", hibrido: "híbrido" };
 const sinAcentos = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -1021,8 +1023,8 @@ function parecido(t, w) {
   return 0;
 }
 // Marcas que se venden en México y todavía no están en la guía. Al agregar una, quítala de aquí.
-const MARCAS_FALTAN = ["Mitsubishi", "Peugeot", "SEAT", "GWM", "Chirey", "Omoda", "Jaecoo", "Geely", "JAC", "Fiat", "Dodge", "Mercedes-Benz", "Tesla", "Porsche", "Changan", "GAC", "Jetour", "Zeekr", "Foton", "Isuzu", "Lincoln", "Alfa Romeo"];
-const ALIAS_FALTAN = { mercedes: "Mercedes-Benz", benz: "Mercedes-Benz", chery: "Chirey", haval: "GWM", "great wall": "GWM", seat: "SEAT", alfa: "Alfa Romeo" };
+const MARCAS_FALTAN = ["Omoda", "Jaecoo", "JAC", "Fiat", "Dodge", "Mercedes-Benz", "Tesla", "Porsche", "Changan", "GAC", "Jetour", "Zeekr", "Foton", "Isuzu", "Lincoln", "Alfa Romeo"];
+const ALIAS_FALTAN = { mercedes: "Mercedes-Benz", benz: "Mercedes-Benz", alfa: "Alfa Romeo" };
 function marcaQueFalta(q) {
   const t = palabras(q).join(" "); if (!t) return null;
   const es = m => { const x = palabras(m).join(" "); return t === x || t.startsWith(x + " "); };
