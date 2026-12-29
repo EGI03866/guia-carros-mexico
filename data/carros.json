@@ -4711,6 +4711,12 @@
    "url": "https://www.ram.com/content/dam/cross-regional/nafta/ramtrucks/es_mx/archivos-descargables/ram-promaster-2027/FT_RAM%20PROMASTER%202027_17SEPT2026_V1.pdf",
    "consultado": "2026-12-29",
    "tipo": "Marca México"
+  },
+  "suzuki-swift-precios": {
+   "titulo": "Suzuki México: precios del Swift, en los datos que carga la página del Fronx (la del Swift no los muestra por versión)",
+   "url": "https://autos.suzuki.com.mx/cars/fronx-boostergreen",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
   }
  },
  "versiones": [
@@ -168522,8 +168528,8 @@
    "estado": "a_la_venta",
    "precio_lista_mxn": {
     "valor": 339990,
-    "fuente": "suzuki-fronx-web",
-    "nota": "Es el precio «desde». Otra página de Suzuki dice $343,990."
+    "fuente": "suzuki-swift-precios",
+    "nota": "Es el precio «desde»; Suzuki lo da como Swift 2026 y su ficha ya dice 2027. Otra página de Suzuki dice $343,990."
    },
    "motor": {
     "valor": "3 cilindros",
@@ -168629,7 +168635,7 @@
    },
    "frenos": {
     "valor": "Disco adelante, tambor atrás",
-    "fuente": "suzuki-fronx-web"
+    "fuente": "suzuki-swift-precios"
    },
    "bolsas_aire": {
     "valor": "6 (frontales, laterales y de cortina)",
@@ -168703,7 +168709,8 @@
    "estado": "a_la_venta",
    "precio_lista_mxn": {
     "valor": 354990,
-    "fuente": "suzuki-fronx-web"
+    "fuente": "suzuki-swift-precios",
+    "nota": "Suzuki lo da como Swift 2026 y su ficha ya dice 2027."
    },
    "motor": {
     "valor": "3 cilindros",
@@ -168809,7 +168816,7 @@
    },
    "frenos": {
     "valor": "Disco adelante, tambor atrás",
-    "fuente": "suzuki-fronx-web"
+    "fuente": "suzuki-swift-precios"
    },
    "bolsas_aire": {
     "valor": "6 (frontales, laterales y de cortina)",
@@ -168990,7 +168997,7 @@
    },
    "frenos": {
     "valor": "Disco adelante, tambor atrás",
-    "fuente": "suzuki-fronx-web"
+    "fuente": "suzuki-swift-precios"
    },
    "bolsas_aire": {
     "valor": "6 (frontales, laterales y de cortina)",
@@ -169064,7 +169071,8 @@
    "estado": "a_la_venta",
    "precio_lista_mxn": {
     "valor": 374990,
-    "fuente": "suzuki-fronx-web"
+    "fuente": "suzuki-swift-precios",
+    "nota": "Suzuki lo da como Swift 2026 y su ficha ya dice 2027."
    },
    "motor": {
     "valor": "3 cilindros",
@@ -169170,7 +169178,7 @@
    },
    "frenos": {
     "valor": "Disco adelante, tambor atrás",
-    "fuente": "suzuki-fronx-web"
+    "fuente": "suzuki-swift-precios"
    },
    "bolsas_aire": {
     "valor": "6 (frontales, laterales y de cortina)",
