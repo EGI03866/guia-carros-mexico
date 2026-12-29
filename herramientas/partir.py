@@ -11,7 +11,8 @@ CAMPOS = ["precio_lista_mxn", "carroceria", "pasajeros", "combustible", "potenci
           "aceleracion_0_100_s", "velocidad_max_kmh", "peso_kg", "rendimiento_combinado_kml", "rendimiento_ciudad_kml",
           "rendimiento_carretera_kml", "largo_mm", "alto_mm", "distancia_ejes_mm", "rines", "cajuela_l", "frenado_emergencia", "camara", "punto_ciego",
           "crucero_adaptativo", "carplay", "android_auto", "quemacocos", "vestiduras", "pantalla_pulg", "latin_ncap",
-          "latin_ncap_parecido", "bolsas_aire", "cajuela_metodo", "autonomia_km", "autonomia_electrica_km", "autonomia_norma", "consumo_kwh_100km", "bateria_kwh"]
+          "latin_ncap_parecido", "bolsas_aire", "cajuela_metodo", "autonomia_km", "autonomia_electrica_km", "autonomia_norma", "consumo_kwh_100km", "bateria_kwh",
+          "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo", "precio_minimo_mxn"]
 BASE = ["id", "modelo_id", "marca", "modelo", "version", "anio_modelo", "estado", "foto"]
 
 # ---------- Validación ----------
@@ -31,6 +32,7 @@ RANGOS = {  # campo: {carrocería: (mínimo, máximo)}; "*" es para las demás
     "pantalla_pulg": {"*": (4, 60)}, "precio_lista_mxn": {"*": (180000, 20000000)},
     "autonomia_km": {"*": (100, 900)}, "autonomia_electrica_km": {"*": (20, 250)}, "bateria_kwh": {"*": (5, 230)},
     "carga_ac_kw": {"*": (2, 23)}, "carga_dc_kw": {"*": (15, 500)}, "consumo_kwh_100km": {"*": (8, 45)},
+    "cajuela_2a_l": {"*": (150, 3000)}, "cajuela_3a_l": {"*": (80, 1500)}, "carga_util_kg": {"*": (400, 3600)}, "arrastre_kg": {"*": (300, 12000)}, "precio_desde_mxn": {"*": (180000, 20000000)},
 }
 HERMANAS = ["largo_mm", "ancho_mm", "alto_mm", "distancia_ejes_mm", "peso_kg", "tanque_l"]
 REVISADAS = {  # (modelo, campo): por qué la diferencia es real
@@ -61,6 +63,8 @@ def validar(versiones):
             if len(xs) < 2 or (mid, c) in REVISADAS: continue
             med = statistics.median(xs)
             avisos += [f'{v["id"]}: {c} = {n(v, c)}, sus hermanas andan en {med:g}' for v in vs if n(v, c) and abs(n(v, c) / med - 1) > .15]
+    # La cajuela con la 3ª fila en uso no puede ser más grande que con esa fila abatida.
+    malos += [f'{v["id"]}: cajuela con 3ª fila en uso mayor que con la fila abatida' for v in versiones if n(v, "cajuela_3a_l") and n(v, "cajuela_2a_l") and n(v, "cajuela_3a_l") >= n(v, "cajuela_2a_l")]
     return malos, avisos
 malos, avisos = validar(d["versiones"])
 for a in avisos: print("REVISA", a)
@@ -73,9 +77,26 @@ def compacto(x):
     assert not isinstance(x["valor"], (list, dict)), x
     return [x["valor"], x["unidad"]] if x.get("unidad") else x["valor"]
 
+# Versiones sin precio: el más bajo que sí se conoce (el «desde» de la marca o el de otra versión del mismo modelo).
+# Sirve para no sugerir como «por confirmar» algo que claramente rebasa el presupuesto. No se enseña como su precio.
+def minimos(versiones):
+    val = lambda v, c: (v.get(c) or {}).get("valor") if isinstance((v.get(c) or {}).get("valor"), (int, float)) else None
+    por = {}
+    for v in versiones: por.setdefault((v["marca"], v["modelo"]), []).append(v)
+    out = {}
+    for vs in por.values():
+        for v in vs:
+            if val(v, "precio_lista_mxn"): continue
+            ps = [p for p in ([val(v, "precio_desde_mxn")] if val(v, "precio_desde_mxn") else [val(o, "precio_lista_mxn") for o in vs]) if p]
+            if ps: out[v["id"]] = {"valor": min(ps)}
+    return out
+MINIMOS = minimos(d["versiones"])
+TIPOS = ["Marca México", "Distribuidor", "EE. UU.", "Marca, otro país", "Prensa", "Latin NCAP"]
+raros = {f["tipo"] for f in d["fuentes"].values()} - set(TIPOS)
+if raros: raise SystemExit(f"Tipo de fuente sin nombre: {raros}")
 indice = {"actualizado": d["actualizado"], "nota": d.get("nota"), "n_fuentes": len(d["fuentes"]),
-          "tipos_fuente": {t: sum(f["tipo"] == t for f in d["fuentes"].values()) for t in ["Marca México", "Distribuidor", "EE. UU.", "Latin NCAP"]}, "campos": CAMPOS,
-          "versiones": [[{k: v[k] for k in BASE if k in v}, [compacto(v.get(c)) for c in CAMPOS]] for v in d["versiones"]]}
+          "tipos_fuente": {t: sum(f["tipo"] == t for f in d["fuentes"].values()) for t in TIPOS if any(f["tipo"] == t for f in d["fuentes"].values())}, "campos": CAMPOS,
+          "versiones": [[{k: v[k] for k in BASE if k in v}, [compacto(MINIMOS.get(v["id"]) if c == "precio_minimo_mxn" else v.get(c)) for c in CAMPOS]] for v in d["versiones"]]}
 (raiz / "data/indice.json").write_text(json.dumps(indice, ensure_ascii=False, separators=(",", ":")))
 
 carpeta = raiz / "data/fichas"

@@ -4717,6 +4717,102 @@
    "url": "https://autos.suzuki.com.mx/cars/fronx-boostergreen",
    "consultado": "2026-12-29",
    "tipo": "Marca México"
+  },
+  "jeep-precios": {
+   "titulo": "Jeep México: precios por versión (vigentes del 4 dic 2026 al 4 ene 2027)",
+   "url": "https://www.jeep.com.mx/hostb/fiat_mx/JSONConversion/jeep/jeep-vehiculos.json",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "nissan-frontier-prensa": {
+   "titulo": "Nissan México: kit de prensa de la Frontier 2027 (precios de lanzamiento)",
+   "url": "https://mexico.nissannews.com/es-MX/releases/nissan-frontier-2027-kit-de-prensa",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "nissan-z-perinorte": {
+   "titulo": "Nissan Perinorte: Nissan Z 2026 (precio por versión)",
+   "url": "https://www.nissanperinorte.com.mx/vehiculos/nissan-z-2026",
+   "consultado": "2026-12-29",
+   "tipo": "Distribuidor"
+  },
+  "vw-virtus-naosa": {
+   "titulo": "Volkswagen Naosa: Virtus 2027 (precio de la Trendline Tiptronic)",
+   "url": "https://vw-naosa.com.mx/VIRTUS/27/",
+   "consultado": "2026-12-29",
+   "tipo": "Distribuidor"
+  },
+  "jeep-commander-brasil": {
+   "titulo": "Stellantis Brasil: ficha del Jeep Commander (cajuela con 5 y con 7 lugares, PDF)",
+   "url": "https://www.media.stellantis.com/br-pt/download-model-document/300",
+   "consultado": "2026-12-29",
+   "tipo": "Marca, otro país"
+  },
+  "jeep-grand-wagoneer-us": {
+   "titulo": "Jeep EE. UU.: Grand Wagoneer L 2026 (cajuela)",
+   "url": "https://www.jeep.com/2026/grand-wagoneer/design.html",
+   "consultado": "2026-12-29",
+   "tipo": "EE. UU."
+  },
+  "highlander-hybrid-pix11": {
+   "titulo": "PIX11: Toyota Highlander Hybrid 2026 (cajuela por filas)",
+   "url": "https://pix11.com/automotive/2026-toyota-highlander-vehicle-analysis-hybrid-wins/amp/",
+   "consultado": "2026-12-29",
+   "tipo": "Prensa"
+  },
+  "hilux-expansion": {
+   "titulo": "Expansión: Toyota Hilux 2027 en México (carga y arrastre)",
+   "url": "https://expansion.mx/empresas/2026/08/07/toyota-hilux-2027-doble-cabina",
+   "consultado": "2026-12-29",
+   "tipo": "Prensa"
+  },
+  "ford-ranger-mx-2027": {
+   "titulo": "Ford México: Ranger 2027 (carga y arrastre)",
+   "url": "https://www.ford.mx/camiones/ranger/2027/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "ford-lobo-mx-2026": {
+   "titulo": "Ford México: Lobo 2026 (carga y arrastre por versión)",
+   "url": "https://www.ford.mx/camiones/lobo/2026/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "ford-f150-hibrida-mx-2026": {
+   "titulo": "Ford México: F-150 Híbrida 2026 (carga y arrastre)",
+   "url": "https://www.ford.mx/camiones/f150-hibrida/2026/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "ford-f250-mx-2026": {
+   "titulo": "Ford México: F-250 2026 (carga y arrastre)",
+   "url": "https://www.ford.mx/camiones/f250/2026/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "ford-f250-mx-2027": {
+   "titulo": "Ford México: F-250 2027 (carga y arrastre)",
+   "url": "https://www.ford.mx/camiones/f250/2027/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "fordpro-transit": {
+   "titulo": "Ford Pro México: Transit Van y E-Transit 2026 (carga)",
+   "url": "https://www.fordpro.mx/es-mx/fleet-vehicles/transit-van/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "fordpro-maverick": {
+   "titulo": "Ford Pro México: Maverick Híbrida (carga y arrastre)",
+   "url": "https://www.fordpro.mx/es-mx/fleet-vehicles/maverick/",
+   "consultado": "2026-12-29",
+   "tipo": "Marca México"
+  },
+  "latin-ncap-ram700": {
+   "titulo": "Latin NCAP: Fiat Strada / Ram 700 (octubre de 2022)",
+   "url": "https://www.latinncap.com/en/media-area/new/86350337c9bfa8/latin-ncap-latest-results-fiat-strada--ram-700-surprises-with-only-one-star",
+   "consultado": "2026-12-29",
+   "tipo": "Latin NCAP"
   }
  },
  "versiones": [
@@ -7754,6 +7850,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "toyota-rav4-phev-ficha-2026"
    }
   },
   {
@@ -7933,14 +8033,23 @@
     "pagina": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Highlander_LE_in_Wind_Chill_Pearl,_front_right,_2025-11-21.jpg"
    },
    "cajuela_metodo": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La fuente no dice cómo la midió."
+    "valor": "Detrás de la 3ª fila",
+    "fuente": "highlander-hybrid-pix11",
+    "nota": "Una prueba de 2026 da 16.0 pies cúbicos (453 L) detrás de la 3ª fila, que es esta misma cifra."
    },
    "ancho_metodo": {
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 454,
+    "fuente": "toyota-highlander-hev-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1371,
+    "fuente": "highlander-hybrid-pix11",
+    "nota": "Convertido de 48.4 pies cúbicos."
    }
   },
   {
@@ -8120,14 +8229,23 @@
     "pagina": "https://commons.wikimedia.org/wiki/File:2022_Toyota_Highlander_LE_in_Wind_Chill_Pearl,_front_right,_2025-11-21.jpg"
    },
    "cajuela_metodo": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La fuente no dice cómo la midió."
+    "valor": "Detrás de la 3ª fila",
+    "fuente": "highlander-hybrid-pix11",
+    "nota": "Una prueba de 2026 da 16.0 pies cúbicos (453 L) detrás de la 3ª fila, que es esta misma cifra."
    },
    "ancho_metodo": {
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 454,
+    "fuente": "toyota-highlander-hev-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1371,
+    "fuente": "highlander-hybrid-pix11",
+    "nota": "Convertido de 48.4 pies cúbicos."
    }
   },
   {
@@ -8323,6 +8441,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 583,
+    "fuente": "toyota-grand-highlander-hybrid-us"
    }
   },
   {
@@ -8516,6 +8638,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 583,
+    "fuente": "toyota-grand-highlander-hybrid-us"
    }
   },
   {
@@ -9081,6 +9207,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 631,
+    "fuente": "toyota-sequoia-us"
    }
   },
   {
@@ -9266,6 +9396,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 631,
+    "fuente": "toyota-sequoia-us"
    }
   },
   {
@@ -9451,6 +9585,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_2a_l": {
+    "valor": 498,
+    "fuente": "toyota-avanza-ficha-2026"
    }
   },
   {
@@ -9636,6 +9774,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_2a_l": {
+    "valor": 498,
+    "fuente": "toyota-avanza-ficha-2026"
    }
   },
   {
@@ -9810,6 +9952,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 810,
+    "fuente": "hilux-expansion",
+    "nota": "«Hasta», según Expansión; no pudimos abrir la ficha de Toyota."
    }
   },
   {
@@ -9984,6 +10131,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 810,
+    "fuente": "hilux-expansion",
+    "nota": "«Hasta», según Expansión; no pudimos abrir la ficha de Toyota."
    }
   },
   {
@@ -10158,6 +10310,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 770,
+    "fuente": "hilux-expansion",
+    "nota": "«Hasta», según Expansión; no pudimos abrir la ficha de Toyota."
    }
   },
   {
@@ -10333,6 +10490,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Expansión da «hasta 770 kg» para las diésel, sin separar esta versión."
    }
   },
   {
@@ -17871,6 +18033,14 @@
    "cajuela_metodo": {
     "valor": "Detrás de la 3ª fila",
     "fuente": "chevrolet-traverse-web"
+   },
+   "cajuela_3a_l": {
+    "valor": 651.2,
+    "fuente": "chevrolet-traverse-web"
+   },
+   "cajuela_2a_l": {
+    "valor": 1603,
+    "fuente": "chevrolet-traverse-web"
    }
   },
   {
@@ -20752,6 +20922,11 @@
     "autor": "Chevrolet México",
     "licencia": "CC BY 3.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_S10_Max_Crew_Cab_2.4_4x2_(Mexico)_front_view.png"
+   },
+   "carga_util_kg": {
+    "valor": 1200,
+    "fuente": "chevrolet-s10-max-web",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
    }
   },
   {
@@ -20932,6 +21107,10 @@
     "autor": "Chevrolet México",
     "licencia": "CC BY 3.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_S10_Max_Crew_Cab_2.4_4x2_(Mexico)_front_view.png"
+   },
+   "carga_util_kg": {
+    "valor": 1000,
+    "fuente": "chevrolet-s10-max-web"
    }
   },
   {
@@ -21111,6 +21290,10 @@
     "autor": "Chevrolet México",
     "licencia": "CC BY 3.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_S10_Max_Crew_Cab_2.4_4x2_(Mexico)_front_view.png"
+   },
+   "carga_util_kg": {
+    "valor": 885,
+    "fuente": "chevrolet-s10-max-web"
    }
   },
   {
@@ -21289,6 +21472,10 @@
     "autor": "Maxi-Napo-99",
     "licencia": "CC BY-SA 4.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Montana_LTZ_front.jpg"
+   },
+   "carga_util_kg": {
+    "valor": 600,
+    "fuente": "chevrolet-montana-ficha-2026"
    }
   },
   {
@@ -21468,6 +21655,10 @@
     "autor": "Maxi-Napo-99",
     "licencia": "CC BY-SA 4.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Montana_LTZ_front.jpg"
+   },
+   "carga_util_kg": {
+    "valor": 585,
+    "fuente": "chevrolet-montana-ficha-2026"
    }
   },
   {
@@ -21646,6 +21837,14 @@
    },
    "ancho_metodo": {
     "valor": "Sin espejos",
+    "fuente": "chevrolet-silverado-ficha-2026"
+   },
+   "carga_util_kg": {
+    "valor": 786,
+    "fuente": "chevrolet-silverado-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4037,
     "fuente": "chevrolet-silverado-ficha-2026"
    }
   },
@@ -21826,6 +22025,14 @@
    "ancho_metodo": {
     "valor": "Sin espejos",
     "fuente": "chevrolet-silverado-ficha-2026"
+   },
+   "carga_util_kg": {
+    "valor": 832,
+    "fuente": "chevrolet-silverado-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3946,
+    "fuente": "chevrolet-silverado-ficha-2026"
    }
   },
   {
@@ -22003,6 +22210,14 @@
    },
    "ancho_metodo": {
     "valor": "Sin espejos",
+    "fuente": "chevrolet-silverado-ficha-2026"
+   },
+   "carga_util_kg": {
+    "valor": 753,
+    "fuente": "chevrolet-silverado-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4218,
     "fuente": "chevrolet-silverado-ficha-2026"
    }
   },
@@ -22541,6 +22756,10 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "carga_util_kg": {
+    "valor": 832,
+    "fuente": "chevrolet-cheyenne-ficha-2026"
    }
   },
   {
@@ -22714,6 +22933,10 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "carga_util_kg": {
+    "valor": 753,
+    "fuente": "chevrolet-cheyenne-ficha-2026"
    }
   },
   {
@@ -22887,6 +23110,10 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "carga_util_kg": {
+    "valor": 526,
+    "fuente": "chevrolet-cheyenne-ficha-2026"
    }
   },
   {
@@ -23059,6 +23286,10 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "carga_util_kg": {
+    "valor": 526,
+    "fuente": "chevrolet-cheyenne-ficha-2026"
    }
   },
   {
@@ -23231,6 +23462,10 @@
     "valor": "Sin evaluar",
     "fuente": "latin-ncap-resultados",
     "nota": "Este modelo no aparece en la lista de resultados de Latin NCAP."
+   },
+   "carga_util_kg": {
+    "valor": 616,
+    "fuente": "chevrolet-cheyenne-ficha-2026"
    }
   },
   {
@@ -23410,6 +23645,10 @@
     "autor": "Bull-Doser",
     "licencia": "Public domain",
     "pagina": "https://commons.wikimedia.org/wiki/File:Chevrolet_Tornado_Van.jpg"
+   },
+   "carga_util_kg": {
+    "valor": 650,
+    "fuente": "chevrolet-tornado-van-web"
    }
   },
   {
@@ -23585,7 +23824,11 @@
    "notas": [
     "Chevrolet no le pone nombre a la versión en su página."
    ],
-   "foto": null
+   "foto": null,
+   "carga_util_kg": {
+    "valor": 1295,
+    "fuente": "chevrolet-express-max-ficha-2026"
+   }
   },
   {
    "id": "chevrolet-express-max-ev-2026-corta",
@@ -23800,6 +24043,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "precio_desde_mxn": {
+    "valor": 1095200,
+    "fuente": "chevrolet-express-max-ev-web"
+   },
+   "carga_util_kg": {
+    "valor": 1480,
+    "fuente": "chevrolet-express-max-ev-web"
    }
   },
   {
@@ -24015,6 +24266,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "precio_desde_mxn": {
+    "valor": 1095200,
+    "fuente": "chevrolet-express-max-ev-web"
+   },
+   "carga_util_kg": {
+    "valor": 1305,
+    "fuente": "chevrolet-express-max-ev-web"
    }
   },
   {
@@ -24241,6 +24500,15 @@
    "garantia_bateria": {
     "valor": "8 años o 160,000 km",
     "fuente": "chevrolet-brightdrop-ficha-2025"
+   },
+   "precio_desde_mxn": {
+    "valor": 1764100,
+    "fuente": "chevrolet-brightdrop-web"
+   },
+   "carga_util_kg": {
+    "valor": 1628,
+    "fuente": "chevrolet-brightdrop-web",
+    "nota": "La página da una sola cifra por tamaño."
    }
   },
   {
@@ -24467,6 +24735,15 @@
    "garantia_bateria": {
     "valor": "8 años o 160,000 km",
     "fuente": "chevrolet-brightdrop-ficha-2025"
+   },
+   "precio_desde_mxn": {
+    "valor": 1764100,
+    "fuente": "chevrolet-brightdrop-web"
+   },
+   "carga_util_kg": {
+    "valor": 1628,
+    "fuente": "chevrolet-brightdrop-web",
+    "nota": "La página da una sola cifra por tamaño."
    }
   },
   {
@@ -24693,6 +24970,15 @@
    "garantia_bateria": {
     "valor": "8 años o 160,000 km",
     "fuente": "chevrolet-brightdrop-ficha-2025"
+   },
+   "precio_desde_mxn": {
+    "valor": 1764100,
+    "fuente": "chevrolet-brightdrop-web"
+   },
+   "carga_util_kg": {
+    "valor": 1628,
+    "fuente": "chevrolet-brightdrop-web",
+    "nota": "La página da una sola cifra por tamaño."
    }
   },
   {
@@ -24919,6 +25205,15 @@
    "garantia_bateria": {
     "valor": "8 años o 160,000 km",
     "fuente": "chevrolet-brightdrop-ficha-2025"
+   },
+   "precio_desde_mxn": {
+    "valor": 1764100,
+    "fuente": "chevrolet-brightdrop-web"
+   },
+   "carga_util_kg": {
+    "valor": 1485,
+    "fuente": "chevrolet-brightdrop-web",
+    "nota": "La página da una sola cifra por tamaño."
    }
   },
   {
@@ -25145,6 +25440,15 @@
    "garantia_bateria": {
     "valor": "8 años o 160,000 km",
     "fuente": "chevrolet-brightdrop-ficha-2025"
+   },
+   "precio_desde_mxn": {
+    "valor": 1764100,
+    "fuente": "chevrolet-brightdrop-web"
+   },
+   "carga_util_kg": {
+    "valor": 1485,
+    "fuente": "chevrolet-brightdrop-web",
+    "nota": "La página da una sola cifra por tamaño."
    }
   },
   {
@@ -25371,6 +25675,15 @@
    "garantia_bateria": {
     "valor": "8 años o 160,000 km",
     "fuente": "chevrolet-brightdrop-ficha-2025"
+   },
+   "precio_desde_mxn": {
+    "valor": 1764100,
+    "fuente": "chevrolet-brightdrop-web"
+   },
+   "carga_util_kg": {
+    "valor": 1485,
+    "fuente": "chevrolet-brightdrop-web",
+    "nota": "La página da una sola cifra por tamaño."
    }
   },
   {
@@ -27263,6 +27576,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford ya solo publica la de la 2027: 1,128 kg."
    }
   },
   {
@@ -27449,6 +27767,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford ya solo publica la de la 2027: 1,086 kg."
    }
   },
   {
@@ -27635,6 +27958,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford ya solo publica la de la 2027: 1,079 kg."
    }
   },
   {
@@ -27821,6 +28149,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford ya solo publica la de la 2027: 981 kg."
    }
   },
   {
@@ -27996,6 +28329,11 @@
     "autor": "Alexander Migl",
     "licencia": "CC BY-SA 4.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:Ford_Maverick_(pickup_truck)_IMG_6586_(cropped).jpg"
+   },
+   "carga_util_kg": {
+    "valor": 680,
+    "fuente": "fordpro-maverick",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -28171,6 +28509,15 @@
     "autor": "Alexander Migl",
     "licencia": "CC BY-SA 4.0",
     "pagina": "https://commons.wikimedia.org/wiki/File:Ford_Maverick_(pickup_truck)_IMG_6586_(cropped).jpg"
+   },
+   "arrastre_kg": {
+    "valor": 1814,
+    "fuente": "fordpro-maverick"
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford dice «hasta 680 kg» para la Maverick, sin decir en qué versión."
    }
   },
   {
@@ -29057,6 +29404,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1128,
+    "fuente": "ford-ranger-mx-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "ford-ranger-mx-2027"
    }
   },
   {
@@ -29243,6 +29598,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1086,
+    "fuente": "ford-ranger-mx-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "ford-ranger-mx-2027"
    }
   },
   {
@@ -29429,6 +29792,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1079,
+    "fuente": "ford-ranger-mx-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "ford-ranger-mx-2027"
    }
   },
   {
@@ -29615,6 +29986,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 981,
+    "fuente": "ford-ranger-mx-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "ford-ranger-mx-2027"
    }
   },
   {
@@ -34063,6 +34442,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -34243,6 +34627,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -34423,6 +34812,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -34603,6 +34997,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -34783,6 +35182,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 793,
+    "fuente": "ford-f150-hibrida-mx-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4898,
+    "fuente": "ford-f150-hibrida-mx-2026"
    }
   },
   {
@@ -34963,6 +35370,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -35143,6 +35555,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -35323,6 +35740,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -35503,6 +35925,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "Ford solo dice «hasta 952 kg» para la F-150, sin decir en qué versión."
    }
   },
   {
@@ -35673,7 +36100,11 @@
    "notas": [
     "Datos del sitio del distribuidor Ford Mexicali, porque ford.mx no se dejó consultar. Confirma en la agencia."
    ],
-   "foto": null
+   "foto": null,
+   "carga_util_kg": {
+    "valor": 2300,
+    "fuente": "fordpro-transit"
+   }
   },
   {
    "id": "ford-transit-2026-pasajeros-diesel-15-pasajeros",
@@ -38486,6 +38917,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 884,
+    "fuente": "ford-lobo-mx-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4717,
+    "fuente": "ford-lobo-mx-2026"
    }
   },
   {
@@ -38667,6 +39106,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 787,
+    "fuente": "ford-lobo-mx-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4626,
+    "fuente": "ford-lobo-mx-2026"
    }
   },
   {
@@ -38848,6 +39295,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 787,
+    "fuente": "ford-lobo-mx-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4626,
+    "fuente": "ford-lobo-mx-2026"
    }
   },
   {
@@ -39029,6 +39484,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 884,
+    "fuente": "ford-lobo-mx-2026"
+   },
+   "arrastre_kg": {
+    "valor": 5942,
+    "fuente": "ford-lobo-mx-2026"
    }
   },
   {
@@ -39210,6 +39673,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 796,
+    "fuente": "ford-lobo-mx-2026"
+   },
+   "arrastre_kg": {
+    "valor": 5080,
+    "fuente": "ford-lobo-mx-2026"
    }
   },
   {
@@ -39564,6 +40035,16 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1500,
+    "fuente": "ford-f250-mx-2026",
+    "nota": "«Hasta», según Ford."
+   },
+   "arrastre_kg": {
+    "valor": 9777,
+    "fuente": "ford-f250-mx-2026",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -39744,6 +40225,16 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1500,
+    "fuente": "ford-f250-mx-2026",
+    "nota": "«Hasta», según Ford."
+   },
+   "arrastre_kg": {
+    "valor": 9777,
+    "fuente": "ford-f250-mx-2026",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -39924,6 +40415,16 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1500,
+    "fuente": "ford-f250-mx-2026",
+    "nota": "«Hasta», según Ford."
+   },
+   "arrastre_kg": {
+    "valor": 9777,
+    "fuente": "ford-f250-mx-2026",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -40104,6 +40605,16 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1500,
+    "fuente": "ford-f250-mx-2027",
+    "nota": "«Hasta», según Ford."
+   },
+   "arrastre_kg": {
+    "valor": 9777,
+    "fuente": "ford-f250-mx-2027",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -40284,6 +40795,16 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1500,
+    "fuente": "ford-f250-mx-2027",
+    "nota": "«Hasta», según Ford."
+   },
+   "arrastre_kg": {
+    "valor": 9777,
+    "fuente": "ford-f250-mx-2027",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -40464,6 +40985,16 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1500,
+    "fuente": "ford-f250-mx-2027",
+    "nota": "«Hasta», según Ford."
+   },
+   "arrastre_kg": {
+    "valor": 9777,
+    "fuente": "ford-f250-mx-2027",
+    "nota": "«Hasta», según Ford."
    }
   },
   {
@@ -40684,6 +41215,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 1623,
+    "fuente": "fordpro-transit"
    }
   },
   {
@@ -40904,6 +41439,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 1610,
+    "fuente": "fordpro-transit"
    }
   },
   {
@@ -41124,6 +41663,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 1564,
+    "fuente": "fordpro-transit"
    }
   },
   {
@@ -41344,6 +41887,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 1469,
+    "fuente": "fordpro-transit"
    }
   },
   {
@@ -50751,9 +51298,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($536,990), no el precio de lista."
+    "valor": 536990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -50917,6 +51464,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 1054,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -50928,9 +51483,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($620,990), no el precio de lista."
+    "valor": 620990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -51094,6 +51649,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 1044,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -51105,9 +51668,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($690,990), no el precio de lista."
+    "valor": 690990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -51271,6 +51834,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 1076,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -51282,9 +51853,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($786,990), no el precio de lista."
+    "valor": 786990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -51449,6 +52020,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 1038,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -51460,9 +52039,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($819,990), no el precio de lista."
+    "valor": 819990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros",
@@ -51627,6 +52206,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 978,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -51638,9 +52225,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($649,990), no el precio de lista."
+    "valor": 649990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros diésel",
@@ -51804,6 +52391,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 957,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -51815,9 +52410,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($862,990), no el precio de lista."
+    "valor": 862990,
+    "fuente": "nissan-frontier-prensa",
+    "nota": "Precio de lanzamiento que Nissan dio a la prensa. Su página lo llama «precio especial» y no pone otro más alto; confirma con el distribuidor."
    },
    "motor": {
     "valor": "4 cilindros diésel",
@@ -51982,6 +52577,14 @@
    "ancho_metodo": {
     "valor": "Espejos plegados",
     "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 957,
+    "fuente": "nissan-frontier-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "nissan-frontier-catalogo-2027"
    }
   },
   {
@@ -51993,9 +52596,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($502,990), no el precio de lista."
+    "valor": 502990,
+    "fuente": "nissan-np300-web"
    },
    "motor": {
     "valor": "4 cilindros",
@@ -52156,6 +52758,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1449,
+    "fuente": "nissan-np300-catalogo-2027",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-np300-catalogo-2027"
    }
   },
   {
@@ -52167,9 +52778,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($504,990), no el precio de lista."
+    "valor": 504990,
+    "fuente": "nissan-np300-web"
    },
    "motor": {
     "valor": "4 cilindros",
@@ -52330,6 +52940,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1239,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-np300-catalogo-2027"
    }
   },
   {
@@ -52341,9 +52959,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($509,990), no el precio de lista."
+    "valor": 509990,
+    "fuente": "nissan-np300-web"
    },
    "motor": {
     "valor": "4 cilindros",
@@ -52506,6 +53123,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1231,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-np300-catalogo-2027"
    }
   },
   {
@@ -52517,9 +53142,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($534,990), no el precio de lista."
+    "valor": 534990,
+    "fuente": "nissan-np300-web"
    },
    "motor": {
     "valor": "4 cilindros diésel",
@@ -52680,6 +53304,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1331,
+    "fuente": "nissan-np300-catalogo-2027",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "nissan-np300-catalogo-2027"
    }
   },
   {
@@ -52691,9 +53324,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($536,990), no el precio de lista."
+    "valor": 536990,
+    "fuente": "nissan-np300-web"
    },
    "motor": {
     "valor": "4 cilindros diésel",
@@ -52854,6 +53486,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1122,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "nissan-np300-catalogo-2027"
    }
   },
   {
@@ -52865,9 +53505,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($509,990), no el precio de lista."
+    "valor": 509990,
+    "fuente": "nissan-np300-web"
    },
    "motor": {
     "valor": "4 cilindros",
@@ -53030,6 +53669,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1074,
+    "fuente": "nissan-np300-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 1588,
+    "fuente": "nissan-np300-catalogo-2027"
    }
   },
   {
@@ -53217,6 +53864,14 @@
    "ancho_metodo": {
     "valor": "Con espejos",
     "fuente": "nissan-frontier-v6-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 476,
+    "fuente": "nissan-frontier-v6-web"
+   },
+   "arrastre_kg": {
+    "valor": 2822,
+    "fuente": "nissan-frontier-v6-web"
    }
   },
   {
@@ -53228,9 +53883,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($899,900), no el precio de lista."
+    "valor": 899900,
+    "fuente": "nissan-frontier-phev-web",
+    "nota": "Es el único precio que Nissan publica para esta versión; confirma con el distribuidor si es el de lista."
    },
    "motor": {
     "valor": "Híbrido conectable: 4 cilindros turbo más motor eléctrico, batería de 20 kWh",
@@ -53427,6 +54082,18 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 865,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
    }
   },
   {
@@ -53438,9 +54105,9 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Nissan solo publica un precio especial con su crédito ($969,900), no el precio de lista."
+    "valor": 969900,
+    "fuente": "nissan-frontier-phev-web",
+    "nota": "Es el único precio que Nissan publica para esta versión; confirma con el distribuidor si es el de lista."
    },
    "motor": {
     "valor": "Híbrido conectable: 4 cilindros turbo más motor eléctrico, batería de 20 kWh",
@@ -53637,6 +54304,18 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 865,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "nissan-frontier-phev-catalogo-2027"
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "nissan-frontier-phev-catalogo-2027"
    }
   },
   {
@@ -53818,6 +54497,11 @@
    "ancho_metodo": {
     "valor": "Sin espejos",
     "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 1344,
+    "fuente": "nissan-urvan-catalogo-2027",
+    "nota": "El catálogo da 1,344 o 1,351 kg según la versión; ponemos la menor."
    }
   },
   {
@@ -53999,6 +54683,11 @@
    "ancho_metodo": {
     "valor": "Sin espejos",
     "fuente": "nissan-urvan-catalogo-2027"
+   },
+   "carga_util_kg": {
+    "valor": 1344,
+    "fuente": "nissan-urvan-catalogo-2027",
+    "nota": "El catálogo da 1,344 o 1,351 kg según la versión; ponemos la menor."
    }
   },
   {
@@ -57866,6 +58555,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 357,
+    "fuente": "kia-sorento-folleto-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1274,
+    "fuente": "kia-sorento-folleto-2026"
    }
   },
   {
@@ -58058,6 +58755,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 357,
+    "fuente": "kia-sorento-folleto-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1274,
+    "fuente": "kia-sorento-folleto-2026"
    }
   },
   {
@@ -60910,6 +61615,14 @@
    "ancho_metodo": {
     "valor": "Con espejos",
     "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "cajuela_3a_l": {
+    "valor": 423,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1133,
+    "fuente": "mazda-cx-90-ficha-2026"
    }
   },
   {
@@ -61098,6 +61811,14 @@
    },
    "ancho_metodo": {
     "valor": "Con espejos",
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "cajuela_3a_l": {
+    "valor": 423,
+    "fuente": "mazda-cx-90-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1133,
     "fuente": "mazda-cx-90-ficha-2026"
    }
   },
@@ -61322,6 +62043,19 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 423,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "cajuela_2a_l": {
+    "valor": 1133,
+    "fuente": "mazda-cx-90-phev-ficha-2027"
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -61498,6 +62232,14 @@
    },
    "ancho_metodo": {
     "valor": "Con espejos",
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "carga_util_kg": {
+    "valor": 930,
+    "fuente": "mazda-bt-50-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
     "fuente": "mazda-bt-50-ficha-2026"
    }
   },
@@ -63192,6 +63934,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 572,
+    "fuente": "lexus-tx-us"
    }
   },
   {
@@ -63573,6 +64319,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 292,
+    "fuente": "lexus-gx-us"
    }
   },
   {
@@ -63762,6 +64512,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 204,
+    "fuente": "lexus-lx-us"
    }
   },
   {
@@ -63952,6 +64706,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 204,
+    "fuente": "lexus-lx-us"
    }
   },
   {
@@ -68852,6 +69610,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 244,
+    "fuente": "honda-br-v-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 530,
+    "fuente": "honda-br-v-ficha-2026"
    }
   },
   {
@@ -69036,6 +69802,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 244,
+    "fuente": "honda-br-v-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 530,
+    "fuente": "honda-br-v-ficha-2026"
    }
   },
   {
@@ -70490,6 +71264,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 341,
+    "fuente": "honda-pilot-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1305,
+    "fuente": "honda-pilot-ficha-2026"
    }
   },
   {
@@ -70675,6 +71457,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 341,
+    "fuente": "honda-pilot-ficha-2026"
+   },
+   "cajuela_2a_l": {
+    "valor": 1305,
+    "fuente": "honda-pilot-ficha-2026"
    }
   },
   {
@@ -71042,6 +71832,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 886,
+    "fuente": "honda-odyssey-ficha-2027"
    }
   },
   {
@@ -71228,6 +72022,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 886,
+    "fuente": "honda-odyssey-ficha-2027"
    }
   },
   {
@@ -72306,6 +73104,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La ficha deja el dato en blanco."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -74649,9 +75452,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La página muestra dos tarjetas con $1,380,100 pero ambas describen transmisión manual; falta confirmar el precio de la automática."
+    "valor": 1380100,
+    "fuente": "nissan-z-perinorte",
+    "nota": "El distribuidor lo da como «desde», igual que la manual."
    },
    "motor": {
     "valor": "V6 biturbo",
@@ -91424,6 +92227,11 @@
     "valor": 24.4,
     "fuente": "bmw-330e-ficha",
     "nota": "BMW da de 20.8 a 24.4 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -93382,6 +94190,11 @@
     "valor": 27.8,
     "fuente": "bmw-750e-xdrive-ficha",
     "nota": "BMW da de 21.9 a 27.8 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -94552,6 +95365,11 @@
     "valor": 20.3,
     "fuente": "bmw-x1-xdrive25e-ficha",
     "nota": "BMW da de 18.3 a 20.3 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -96055,6 +96873,11 @@
     "valor": 25.4,
     "fuente": "bmw-x3-30e-xdrive-ficha",
     "nota": "BMW da de 23.1 a 25.4 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -97359,6 +98182,11 @@
     "valor": 31.6,
     "fuente": "bmw-x5-xdrive50e-ficha",
     "nota": "BMW da de 26.8 a 31.6 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -100031,6 +100859,11 @@
     "valor": 37.7,
     "fuente": "bmw-xm-ficha",
     "nota": "BMW da de 34.5 a 37.7 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -100238,6 +101071,11 @@
     "valor": 35.6,
     "fuente": "bmw-xm-label-ficha",
     "nota": "BMW da de 33.9 a 35.6 según el equipo; aquí va el valor más alto."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -109686,9 +110524,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Volkswagen solo publica el precio \"desde\", que es el de la versión de entrada; el de esta versión se ve en su configurador."
+    "valor": 342490,
+    "fuente": "vw-virtus-naosa"
    },
    "motor": {
     "valor": "4 cilindros",
@@ -113361,6 +114198,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 600,
+    "fuente": "vw-teramont-ficha-2027"
+   },
+   "cajuela_2a_l": {
+    "valor": 1583,
+    "fuente": "vw-teramont-ficha-2027"
    }
   },
   {
@@ -113540,6 +114385,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 600,
+    "fuente": "vw-teramont-ficha-2027"
+   },
+   "cajuela_2a_l": {
+    "valor": 1583,
+    "fuente": "vw-teramont-ficha-2027"
    }
   },
   {
@@ -113720,6 +114573,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 600,
+    "fuente": "vw-teramont-ficha-2027"
+   },
+   "cajuela_2a_l": {
+    "valor": 1583,
+    "fuente": "vw-teramont-ficha-2027"
    }
   },
   {
@@ -114445,6 +115306,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 667,
+    "fuente": "vw-saveiro-ficha-2026"
    }
   },
   {
@@ -114631,6 +115496,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 957,
+    "fuente": "vwc-amarok-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -114818,6 +115692,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 957,
+    "fuente": "vwc-amarok-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -115004,6 +115887,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 908,
+    "fuente": "vwc-amarok-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -115190,6 +116082,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 865,
+    "fuente": "vwc-amarok-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -115377,6 +116278,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 988,
+    "fuente": "vwc-amarok-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -115564,6 +116474,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 988,
+    "fuente": "vwc-amarok-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -116277,6 +117196,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 847,
+    "fuente": "vwc-amarok-dl-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-amarok-dl-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -116456,6 +117384,10 @@
    },
    "ancho_metodo": {
     "valor": "Con espejos",
+    "fuente": "vwc-caddy-cargo-ficha"
+   },
+   "carga_util_kg": {
+    "valor": 779,
     "fuente": "vwc-caddy-cargo-ficha"
    }
   },
@@ -116637,6 +117569,10 @@
    "ancho_metodo": {
     "valor": "Con espejos",
     "fuente": "vwc-caddy-cargo-ficha"
+   },
+   "carga_util_kg": {
+    "valor": 779,
+    "fuente": "vwc-caddy-cargo-ficha"
    }
   },
   {
@@ -116814,6 +117750,10 @@
    },
    "ancho_metodo": {
     "valor": "Con espejos",
+    "fuente": "vwc-caddy-ficha"
+   },
+   "carga_util_kg": {
+    "valor": 721,
     "fuente": "vwc-caddy-ficha"
    }
   },
@@ -116994,6 +117934,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 988,
+    "fuente": "vwc-transporter-cargo-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-transporter-cargo-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -117176,6 +118125,15 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 988,
+    "fuente": "vwc-transporter-cargo-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-transporter-cargo-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -117354,6 +118312,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-transporter-pas-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -117532,6 +118495,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-transporter-pas-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -117711,6 +118679,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-transporter-pas-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -117889,6 +118862,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "arrastre_kg": {
+    "valor": 3500,
+    "fuente": "vwc-transporter-pas-ficha",
+    "nota": "Con remolque con frenos; sin frenos, 750 kg."
    }
   },
   {
@@ -118251,6 +119229,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-pas-ficha"
    }
   },
   {
@@ -118435,6 +119417,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-pas-ficha"
    }
   },
   {
@@ -118620,6 +119606,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-pas-ficha"
    }
   },
   {
@@ -118805,6 +119795,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-pas-ficha"
    }
   },
   {
@@ -118988,6 +119982,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1469,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -119171,6 +120169,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1469,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -119354,6 +120356,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1346,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -119537,6 +120543,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1346,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -119722,6 +120732,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2244,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -119907,6 +120921,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -120092,6 +121110,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -120276,6 +121298,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1469,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -120460,6 +121486,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1346,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -120646,6 +121676,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2105,
+    "fuente": "vwc-crafter-cargo-ficha"
    }
   },
   {
@@ -120832,6 +121866,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2800,
+    "fuente": "vwc-crafter-chasis-ficha"
    }
   },
   {
@@ -121016,6 +122054,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1816,
+    "fuente": "vwc-crafter-chasis-ficha"
    }
   },
   {
@@ -121203,6 +122245,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2800,
+    "fuente": "vwc-crafter-chasis-ficha"
    }
   },
   {
@@ -121426,6 +122472,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 1700,
+    "fuente": "vwc-ecrafter-ficha"
    }
   },
   {
@@ -121649,6 +122699,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "carga_util_kg": {
+    "valor": 1700,
+    "fuente": "vwc-ecrafter-ficha"
    }
   },
   {
@@ -121825,6 +122879,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 622,
+    "fuente": "vw-saveiro-extreme-ficha-2026"
    }
   },
   {
@@ -122016,9 +123074,8 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 574900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -122195,9 +123252,8 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 702900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -122467,7 +123523,8 @@
    },
    "cajuela_l": {
     "valor": 661,
-    "fuente": "jeep-commander-ficha"
+    "fuente": "jeep-commander-ficha",
+    "nota": "Con la tercera fila abatida. Con los 7 lugares en uso son 233 L."
    },
    "rines": {
     "valor": "Aluminio de 19\"",
@@ -122537,13 +123594,22 @@
    },
    "foto": null,
    "cajuela_metodo": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La fuente no dice cómo la midió."
+    "valor": "Detrás de la 2ª fila",
+    "fuente": "jeep-commander-brasil",
+    "nota": "La ficha de México no lo dice; Stellantis Brasil da los mismos 661 L para 5 lugares y 233 L con los 7 en uso."
    },
    "ancho_metodo": {
     "valor": "Sin espejos",
     "fuente": "jeep-commander-ficha"
+   },
+   "cajuela_2a_l": {
+    "valor": 661,
+    "fuente": "jeep-commander-ficha"
+   },
+   "cajuela_3a_l": {
+    "valor": 233,
+    "fuente": "jeep-commander-brasil",
+    "nota": "Dato de Brasil, de la misma camioneta."
    }
   },
   {
@@ -122736,9 +123802,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 983900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo híbrido (3 motores)",
@@ -123094,9 +124159,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 1446900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo (Hurricane 4)",
@@ -123270,9 +124334,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 1739900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo (Hurricane 4)",
@@ -123625,9 +124688,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 1461900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -123804,9 +124866,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 1639900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -124154,6 +125215,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 1206,
+    "fuente": "jeep-grand-wagoneer-us",
+    "nota": "Convertido de 42.6 pies cúbicos; dato de Jeep EE. UU., 2026."
    }
   },
   {
@@ -124337,6 +125403,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 511,
+    "fuente": "jeep-jt-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 2041,
+    "fuente": "jeep-jt-ficha"
    }
   },
   {
@@ -124348,9 +125422,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 1639900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "V6 Pentastar",
@@ -124520,6 +125593,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 589,
+    "fuente": "jeep-jt-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 3176,
+    "fuente": "jeep-jt-ficha"
    }
   },
   {
@@ -124531,9 +125612,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep solo publica el precio «desde», que es el de la versión de entrada."
+    "valor": 1694900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "V6 Pentastar",
@@ -124702,6 +125782,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 550,
+    "fuente": "jeep-jt-ficha"
+   },
+   "arrastre_kg": {
+    "valor": 2722,
+    "fuente": "jeep-jt-ficha"
    }
   },
   {
@@ -124932,9 +126020,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep México no publica el precio de la Renegade 2027 en su página."
+    "valor": 482900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -125120,9 +126207,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep México no publica el precio de la Renegade 2027 en su página."
+    "valor": 511900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -125308,9 +126394,8 @@
    "anio_modelo": 2027,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "Jeep México no publica el precio de la Renegade 2027 en su página."
+    "valor": 562900,
+    "fuente": "jeep-precios"
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -130616,6 +131701,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "precio_desde_mxn": {
+    "valor": 849900,
+    "fuente": "acura-adx-catalogo-2026",
+    "nota": "Precio de promoción; el de lista es más alto."
    }
   },
   {
@@ -131158,6 +132248,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 461.6,
+    "fuente": "acura-mdx-catalogo-2026"
    }
   },
   {
@@ -131338,6 +132432,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 461.6,
+    "fuente": "acura-mdx-type-s-catalogo-2026"
    }
   },
   {
@@ -135191,6 +136289,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 180,
+    "fuente": "hyundai-creta-grand-ficha-2027"
    }
   },
   {
@@ -135366,6 +136468,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 180,
+    "fuente": "hyundai-creta-grand-ficha-2027"
    }
   },
   {
@@ -137138,6 +138244,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 413,
+    "fuente": "hyundai-santa-fe-hybrid-us"
    }
   },
   {
@@ -137313,6 +138423,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_2a_l": {
+    "valor": 729,
+    "fuente": "hyundai-palisade-hev-web-2026"
    }
   },
   {
@@ -137488,6 +138602,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_2a_l": {
+    "valor": 729,
+    "fuente": "hyundai-palisade-hev-web-2027"
    }
   },
   {
@@ -142530,6 +143648,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 316,
+    "fuente": "volvo-suecia-conoce-xc90"
+   },
+   "cajuela_2a_l": {
+    "valor": 967,
+    "fuente": "volvo-suecia-conoce-xc90"
    }
   },
   {
@@ -142751,6 +143877,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 316,
+    "fuente": "volvo-suecia-conoce-xc90"
+   },
+   "cajuela_2a_l": {
+    "valor": 967,
+    "fuente": "volvo-suecia-conoce-xc90"
    }
   },
   {
@@ -142972,6 +144106,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 316,
+    "fuente": "volvo-suecia-conoce-xc90"
+   },
+   "cajuela_2a_l": {
+    "valor": 967,
+    "fuente": "volvo-suecia-conoce-xc90"
    }
   },
   {
@@ -146318,6 +147460,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 620,
+    "fuente": "gmc-canyon-cat"
+   },
+   "arrastre_kg": {
+    "valor": 3493,
+    "fuente": "gmc-canyon-cat"
    }
   },
   {
@@ -146491,6 +147641,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 669,
+    "fuente": "gmc-canyon-cat"
+   },
+   "arrastre_kg": {
+    "valor": 3493,
+    "fuente": "gmc-canyon-cat"
    }
   },
   {
@@ -147733,6 +148891,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 651,
+    "fuente": "gmc-ficha-acadia-2027"
    }
   },
   {
@@ -147910,6 +149072,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 651,
+    "fuente": "gmc-ficha-acadia-2026"
    }
   },
   {
@@ -148088,6 +149254,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 651,
+    "fuente": "gmc-ficha-acadia-2026"
    }
   },
   {
@@ -148275,6 +149445,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 722,
+    "fuente": "gmc-ficha-yukon-2027"
    }
   },
   {
@@ -148462,6 +149636,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 1175,
+    "fuente": "gmc-ficha-yukon-2027"
    }
   },
   {
@@ -150021,6 +151199,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 668,
+    "fuente": "cadillac-escalade-iq-ficha"
    }
   },
   {
@@ -150249,6 +151431,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 685,
+    "fuente": "cadillac-escalade-iql-ficha"
    }
   },
   {
@@ -150433,6 +151619,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 722,
+    "fuente": "cadillac-escalade-catalogo"
    }
   },
   {
@@ -150617,6 +151807,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 1175,
+    "fuente": "cadillac-escalade-catalogo"
    }
   },
   {
@@ -150800,6 +151994,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 722,
+    "fuente": "cadillac-escalade-v-ficha"
    }
   },
   {
@@ -150983,6 +152181,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "cajuela_3a_l": {
+    "valor": 1175,
+    "fuente": "cadillac-escalade-v-ficha"
    }
   },
   {
@@ -152741,6 +153943,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "byd-yuan-pro-dmi-ficha"
    }
   },
   {
@@ -152953,6 +154159,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -153167,6 +154378,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "byd-song-plus-dmi-ficha"
    }
   },
   {
@@ -153618,6 +154833,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 270,
+    "fuente": "byd-atto-8-ficha"
+   },
+   "cajuela_2a_l": {
+    "valor": 960,
+    "fuente": "byd-atto-8-ficha"
    }
   },
   {
@@ -153831,6 +155054,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "rendimiento_modo": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La marca no dice si lo midió con la batería cargada o baja, así que no calculamos el gasto por km con este número."
    }
   },
   {
@@ -154040,6 +155268,19 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "arrastre_kg": {
+    "valor": 2500,
+    "fuente": "byd-shark-ficha"
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de BYD dice 2,665 kg de carga útil, que no puede ser: es casi lo que pesa la camioneta."
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "byd-shark-ficha"
    }
   },
   {
@@ -154246,6 +155487,19 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "arrastre_kg": {
+    "valor": 2500,
+    "fuente": "byd-shark-ficha"
+   },
+   "carga_util_kg": {
+    "valor": "N/D",
+    "fuente": null,
+    "nota": "La ficha de BYD dice 2,665 kg de carga útil, que no puede ser: es casi lo que pesa la camioneta."
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "byd-shark-ficha"
    }
   },
   {
@@ -154468,6 +155722,18 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente que usamos no publica este dato."
+   },
+   "cajuela_3a_l": {
+    "valor": 459,
+    "fuente": "byd-m9-ficha"
+   },
+   "cajuela_2a_l": {
+    "valor": 2036,
+    "fuente": "byd-m9-ficha"
+   },
+   "rendimiento_modo": {
+    "valor": "Con la batería baja",
+    "fuente": "byd-m9-ficha"
    }
   },
   {
@@ -165958,6 +167224,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 680,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "arrastre_kg": {
+    "valor": 685,
+    "fuente": "renault-oroch-catalogo"
    }
   },
   {
@@ -166137,6 +167411,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 680,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "arrastre_kg": {
+    "valor": 685,
+    "fuente": "renault-oroch-catalogo"
    }
   },
   {
@@ -166316,6 +167598,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 680,
+    "fuente": "renault-oroch-catalogo"
+   },
+   "arrastre_kg": {
+    "valor": 710,
+    "fuente": "renault-oroch-catalogo"
    }
   },
   {
@@ -168694,7 +169984,7 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "0 estrellas, con 2 bolsas de aire",
+    "valor": "0 estrellas, generación anterior, con 2 bolsas de aire",
     "fuente": "latin-ncap-pdf-2020",
     "nota": "Es de una generación anterior. El de México trae 6 bolsas según su ficha."
    }
@@ -168875,7 +170165,7 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "0 estrellas, con 2 bolsas de aire",
+    "valor": "0 estrellas, generación anterior, con 2 bolsas de aire",
     "fuente": "latin-ncap-pdf-2020",
     "nota": "Es de una generación anterior. El de México trae 6 bolsas según su ficha."
    }
@@ -169056,7 +170346,7 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "0 estrellas, con 2 bolsas de aire",
+    "valor": "0 estrellas, generación anterior, con 2 bolsas de aire",
     "fuente": "latin-ncap-pdf-2020",
     "nota": "Es de una generación anterior. El de México trae 6 bolsas según su ficha."
    }
@@ -169237,7 +170527,7 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "0 estrellas, con 2 bolsas de aire",
+    "valor": "0 estrellas, generación anterior, con 2 bolsas de aire",
     "fuente": "latin-ncap-pdf-2020",
     "nota": "Es de una generación anterior. El de México trae 6 bolsas según su ficha."
    }
@@ -170829,9 +172119,17 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "1 estrella, cabina sencilla con 2 bolsas de aire",
-    "fuente": "latin-ncap-pdf-2020",
+    "valor": "1 estrella, 2022, cabina sencilla con 2 bolsas de aire",
+    "fuente": "latin-ncap-ram700",
     "nota": "La de México trae 4 bolsas según su ficha."
+   },
+   "carga_util_kg": {
+    "valor": 750,
+    "fuente": "ram-700-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 400,
+    "fuente": "ram-700-ficha-2026"
    }
   },
   {
@@ -171010,9 +172308,17 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "1 estrella, cabina doble con 4 bolsas de aire",
-    "fuente": "latin-ncap-pdf-2020",
-    "nota": "Es la misma camioneta y el mismo número de bolsas, pero no confirmamos que la prueba sea de este año modelo."
+    "valor": "1 estrella, 2022, cabina doble con 4 bolsas de aire",
+    "fuente": "latin-ncap-ram700",
+    "nota": "Es la misma camioneta y el mismo número de bolsas."
+   },
+   "carga_util_kg": {
+    "valor": 650,
+    "fuente": "ram-700-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 400,
+    "fuente": "ram-700-ficha-2026"
    }
   },
   {
@@ -171191,9 +172497,17 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "1 estrella, cabina doble con 4 bolsas de aire",
-    "fuente": "latin-ncap-pdf-2020",
-    "nota": "Es la misma camioneta y el mismo número de bolsas, pero no confirmamos que la prueba sea de este año modelo."
+    "valor": "1 estrella, 2022, cabina doble con 4 bolsas de aire",
+    "fuente": "latin-ncap-ram700",
+    "nota": "Es la misma camioneta y el mismo número de bolsas."
+   },
+   "carga_util_kg": {
+    "valor": 650,
+    "fuente": "ram-700-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 400,
+    "fuente": "ram-700-ficha-2026"
    }
   },
   {
@@ -171372,9 +172686,17 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "1 estrella, cabina doble con 4 bolsas de aire",
-    "fuente": "latin-ncap-pdf-2020",
-    "nota": "Es la misma camioneta y el mismo número de bolsas, pero no confirmamos que la prueba sea de este año modelo."
+    "valor": "1 estrella, 2022, cabina doble con 4 bolsas de aire",
+    "fuente": "latin-ncap-ram700",
+    "nota": "Es la misma camioneta y el mismo número de bolsas."
+   },
+   "carga_util_kg": {
+    "valor": 600,
+    "fuente": "ram-700-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 400,
+    "fuente": "ram-700-ficha-2026"
    }
   },
   {
@@ -171553,9 +172875,17 @@
     "nota": "La fuente no dice si cuenta los espejos."
    },
    "latin_ncap_parecido": {
-    "valor": "1 estrella, cabina doble con 4 bolsas de aire",
-    "fuente": "latin-ncap-pdf-2020",
-    "nota": "Es la misma camioneta y el mismo número de bolsas, pero no confirmamos que la prueba sea de este año modelo."
+    "valor": "1 estrella, 2022, cabina doble con 4 bolsas de aire",
+    "fuente": "latin-ncap-ram700",
+    "nota": "Es la misma camioneta y el mismo número de bolsas."
+   },
+   "carga_util_kg": {
+    "valor": 650,
+    "fuente": "ram-700-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 400,
+    "fuente": "ram-700-ficha-2026"
    }
   },
   {
@@ -171733,6 +173063,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1315,
+    "fuente": "ram-1200-ficha-2026",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
    }
   },
   {
@@ -171910,6 +173245,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1210,
+    "fuente": "ram-1200-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3000,
+    "fuente": "ram-1200-ficha-2026"
    }
   },
   {
@@ -172087,6 +173430,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1115,
+    "fuente": "ram-1200-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3000,
+    "fuente": "ram-1200-ficha-2026"
    }
   },
   {
@@ -172264,6 +173615,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1090,
+    "fuente": "ram-1200-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 2500,
+    "fuente": "ram-1200-ficha-2026"
    }
   },
   {
@@ -172440,6 +173799,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1090,
+    "fuente": "ram-1200-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 2500,
+    "fuente": "ram-1200-ficha-2026"
    }
   },
   {
@@ -172616,6 +173983,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1090,
+    "fuente": "ram-1200-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 2500,
+    "fuente": "ram-1200-ficha-2026"
    }
   },
   {
@@ -172793,6 +174168,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1075,
+    "fuente": "ram-1200-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 2500,
+    "fuente": "ram-1200-ficha-2026"
    }
   },
   {
@@ -172968,6 +174351,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 912,
+    "fuente": "ram-1500-tradesman-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3370,
+    "fuente": "ram-1500-tradesman-ficha-2026"
    }
   },
   {
@@ -173143,6 +174534,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 830,
+    "fuente": "ram-1500-tradesman-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3370,
+    "fuente": "ram-1500-tradesman-ficha-2026"
    }
   },
   {
@@ -173318,6 +174717,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 860,
+    "fuente": "ram-1500-tradesman-ficha-2026"
    }
   },
   {
@@ -173493,6 +174896,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 830,
+    "fuente": "ram-1500-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 3370,
+    "fuente": "ram-1500-ficha-2026"
    }
   },
   {
@@ -173670,6 +175081,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 760,
+    "fuente": "ram-1500-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 5080,
+    "fuente": "ram-1500-ficha-2026"
    }
   },
   {
@@ -173847,6 +175266,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 610,
+    "fuente": "ram-1500-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 4380,
+    "fuente": "ram-1500-ficha-2026"
    }
   },
   {
@@ -174024,6 +175451,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 530,
+    "fuente": "ram-1500-tungsten-ficha-2026"
    }
   },
   {
@@ -174201,6 +175632,10 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 690,
+    "fuente": "ram-1500-rho-ficha-2026"
    }
   },
   {
@@ -174378,6 +175813,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1468,
+    "fuente": "ram-2500-ficha-2026"
+   },
+   "arrastre_kg": {
+    "valor": 6754,
+    "fuente": "ram-2500-ficha-2026"
    }
   },
   {
@@ -174556,6 +175999,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 3351,
+    "fuente": "ram-4000-ficha-2027",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
    }
   },
   {
@@ -174734,6 +176182,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 3325,
+    "fuente": "ram-4000-ficha-2027",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
    }
   },
   {
@@ -174912,6 +176365,11 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 2938,
+    "fuente": "ram-4000-ficha-2027",
+    "nota": "Es chasis: a esto réstale lo que pese la caja que le pongas."
    }
   },
   {
@@ -175087,6 +176545,14 @@
     "valor": "N/D",
     "fuente": null,
     "nota": "La fuente no dice si cuenta los espejos."
+   },
+   "carga_util_kg": {
+    "valor": 1880,
+    "fuente": "ram-promaster-ficha-2027"
+   },
+   "arrastre_kg": {
+    "valor": 2313,
+    "fuente": "ram-promaster-ficha-2027"
    }
   }
  ]

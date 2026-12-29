@@ -4,8 +4,8 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const raiz = path.join(__dirname, "..");
 const caja = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(caja);
-vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS });`, caja);
-const { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS } = caja;
+vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas });`, caja);
+const { cumple, puntuar, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas } = caja;
 const ix = JSON.parse(fs.readFileSync(path.join(raiz, "data/indice.json"), "utf8"));
 const VS = ix.versiones.map(([b, vals]) => { const v = { ...b }; ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D" } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; }); return v; });
 const VENTA = VS.filter(v => !enPausa(v));
@@ -43,4 +43,38 @@ exige(!VENTA.some(v => /teramont|terramar/i.test(v.modelo) && puntajeBusqueda(v,
 exige(marcaQueFalta("tesla") === "Tesla" && marcaQueFalta("mg 5") === "MG" && marcaQueFalta("ram 1200") == null && marcaQueFalta("suzuki swift") == null && marcaQueFalta("rav4") == null, "marcas que faltan");
 exige(!VS.some(v => forma(v) == null), "hay versiones sin carrocería"); exige(!VS.some(v => familiaCombustible(v) == null), "hay versiones sin combustible");
 exige(!VS.some(v => { const n = nombreVersion(v).toLowerCase().split(" "); return /type s type s|mazda mazda/.test(n.join(" ")); }), "nombres con palabras repetidas");
-console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles pasan."); process.exit(fallas ? 1 : 0);
+// ---------- Casos del segundo borrador ----------
+const caso = (n, r) => { r = { pago, flex: {}, ...r }; const ds = VENTA.map(v => [v, cumple(v, r).estado]), l = puntuar(ds.filter(([, e]) => e === "si").map(([v]) => v), r), dudas = ds.filter(([, e]) => e === "duda").map(([v]) => v);
+  console.log(`${n}: ${l.length} versiones`); if (process.argv.includes("--ver")) { const s = new Set(); l.filter(x => !s.has(x.v.marca + x.v.modelo) && s.add(x.v.marca + x.v.modelo)).slice(0, 8).forEach((x, i) => console.log(`   ${i + 1}. ${nombreVersion(x.v)} · $${precio(x.v)?.toLocaleString("es-MX")} · ${x.puntos} · ${x.detalle.map(d => d.texto).slice(0, 3).join(" | ")}`)); }
+  return { r, l, dudas }; };
+{ // 1.1 Con 7 lugares, la cajuela es la de la 3ª fila en uso, y no se mezclan métodos.
+  const { r, l } = caso("Familia de 7, $900,000, cajuela", { uso: ["familia"], pasajeros: "7", presupuesto: 900000, prioridad: ["espacio", "seguridad"] });
+  for (const x of l) { const d = x.detalle.find(d => d.criterio === "espacio"); if (d) exige(d.valor === cajuela3(x.v) && d.grupo === "Detrás de la 3ª fila", `${nombreVersion(x.v)} compite con ${d.valor} L que no son con la 3ª fila en uso`); }
+  const com = l.find(x => x.v.modelo === "Commander"); exige(com && com.detalle.some(d => d.criterio === "espacio" && d.valor === 233), "Commander no usa sus 233 L"); exige(l[0].v.modelo !== "Commander", "gana el Commander");
+  const cinco = VENTA.map(v => [v, cajuelaPara(v, { pasajeros: "5" })]).filter(([, c]) => c); exige(cinco.every(([, c]) => ["Detrás de la 2ª fila", "VDA", "SAE"].includes(c.metodo)), "con 5 lugares se cuela otra forma de medir");
+}
+{ // 1.2 Prueba reciente de 0 a 2 estrellas: baja puntos y se avisa.
+  const { l } = caso("Seguridad, $350,000", { presupuesto: 350000, prioridad: ["seguridad"] });
+  const y = l.filter(x => /Yaris/.test(x.v.modelo)); exige(y.length && y.every(x => pruebaMala(x.v) && avisoSeguridad(x.v)?.malo), "el Yaris no avisa de sus 2 estrellas");
+  for (const x of y) exige(puntosSeguridad(x.v) < puntosSeguridad({ ...x.v, latin_ncap_parecido: { valor: "N/D" } }), "al Yaris no le bajan puntos sus 2 estrellas");
+  const s = VENTA.find(v => v.modelo === "Swift"); exige(!pruebaMala(s) && avisoSeguridad(s) && !avisoSeguridad(s).malo, "al Swift le resta la prueba de la generación anterior");
+  const fam = caso("Familia, seguridad", { uso: ["familia"], prioridad: ["seguridad"] }), pri = fam.l.findIndex(x => pocasBolsas(x.v)); exige(pri > 0 && fam.l.slice(pri).every(x => pocasBolsas(x.v)), "hay carros de 2 bolsas de aire antes del final"); exige(fam.l.filter(x => pocasBolsas(x.v)).every(x => alertas(x.v, fam.r).some(a => /al final/.test(a.texto))), "no se explica por qué van al final");
+}
+{ // 1.3 Con carga pesada mandan los kilos, no los caballos.
+  const { l } = caso("Carga pesada, $700,000", { uso: ["trabajo"], carga: ["pesada"], presupuesto: 700000, prioridad: ["potencia"] });
+  const kg = v => num(v.carga_util_kg), normales = l.filter(x => kg(x.v) != null && !esChasis(x.v)); exige(normales.every((x, i) => !i || kg(normales[i - 1].v) >= kg(x.v)), "no van de más a menos carga útil");
+  const liga = l.findIndex(x => esLigera(x.v)), top5 = l.slice(0, 15); exige(liga > 0 && !top5.some(x => esLigera(x.v)), "una pickup ligera sale entre las primeras");
+  const sinDato = l.filter(x => kg(x.v) == null), pl = sinDato.findIndex(x => esLigera(x.v)); exige(pl < 0 || sinDato.slice(pl).every(x => esLigera(x.v)), "sin el dato, una ligera va antes que una de trabajo");
+}
+{ const { l } = caso("Pista manual, $900,000", { uso: ["pista"], transmision: ["Manual"], presupuesto: 900000, prioridad: ["potencia"] }); exige(l.length && !l.some(x => ["Van", "Pickup"].includes(forma(x.v))), "salen vans o pickups para pista"); }
+{ // 1.4 Lo que no publica precio no se sugiere si ese modelo ya rebasa el presupuesto.
+  const { l, dudas } = caso("Coupé, $700,000", { tipo: ["Coupé"], presupuesto: 700000 }); exige(!l.some(x => precio(x.v) > 700000), "se pasa del presupuesto"); exige(!dudas.some(v => num(v.precio_minimo_mxn) > 700000), "sugiere por confirmar algo que rebasa el presupuesto");
+  exige(cumple({ ...VENTA.find(v => v.modelo === "Nissan Z" || v.modelo === "Z"), precio_lista_mxn: { valor: "N/D" }, precio_minimo_mxn: { valor: 1380100 } }, { pago, presupuesto: 700000 }).estado === "no", "un Z sin precio se queda como por confirmar");
+}
+{ // 1.5 Un conectable no gana sin contar la electricidad.
+  const base = { uso: ["ciudad"], prioridad: ["consumo"], combustible: ["Híbrido", "Híbrido conectable"] }, sin = caso("Ahorro, híbridos, sin decir si hay enchufe", base), con = caso("Ahorro, híbridos, con enchufe", { ...base, cargador: "si" });
+  for (const x of sin.l.filter(x => esConectable(x.v))) { const d = x.detalle.find(d => d.criterio.startsWith("consumo")); if (d) exige(valor(x.v.rendimiento_modo), `${nombreVersion(x.v)} compite con un km/l que no se sabe en qué modo es`); }
+  for (const x of con.l.filter(x => esConectable(x.v))) { const d = x.detalle.find(d => d.criterio.startsWith("consumo")); if (d) exige(costosConectable(x.v).cargado > 0 && d.valor >= costosConectable(x.v).cargado, `${nombreVersion(x.v)} no cuenta la electricidad`); }
+  const cx = VENTA.find(v => v.modelo === "CX-90 PHEV"); exige(costoKm(cx) == null, "la CX-90 PHEV vuelve a costar $0.78 por km");
+}
+console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo borrador pasan."); process.exit(fallas ? 1 : 0);

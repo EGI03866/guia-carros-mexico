@@ -148,6 +148,8 @@ const SECCIONES = [
     ["Carrocería", "carroceria"],
     ["Pasajeros", "pasajeros", {}, "mayor"],
     ["Combustible", "combustible"],
+    ["Carga útil", "carga_util_kg", { formato: miles, sufijo: " kg" }, "mayor"],
+    ["Arrastre", "arrastre_kg", { formato: miles, sufijo: " kg" }, "mayor"],
   ]],
   ["Motor y transmisión", [
     ["Motor", "motor"],
@@ -170,6 +172,7 @@ const SECCIONES = [
     ["Rendimiento combinado", "rendimiento_combinado_kml", { sufijo: " km/l" }, "mayor"],
     ["En ciudad", "rendimiento_ciudad_kml", { sufijo: " km/l" }, "mayor"],
     ["En carretera", "rendimiento_carretera_kml", { sufijo: " km/l" }, "mayor"],
+    ["En qué modo se midió", "rendimiento_modo"],
     ["Tanque", "tanque_l", { sufijo: " L" }, "mayor"],
   ]],
   ["Batería y carga", [
@@ -191,6 +194,8 @@ const SECCIONES = [
     ["Distancia entre ejes", "distancia_ejes_mm", { formato: miles, sufijo: " mm" }],
     ["Cajuela", "cajuela_l", { sufijo: " L" }, "mayor", "cajuela_metodo"],
     ["Cómo se midió la cajuela", "cajuela_metodo"],
+    ["Con la 3ª fila en uso", "cajuela_3a_l", { sufijo: " L" }, "mayor"],
+    ["Con la 3ª fila abatida", "cajuela_2a_l", { sufijo: " L" }, "mayor"],
   ]],
   ["Seguridad", [
     ["Bolsas de aire", "bolsas_aire"],
@@ -214,7 +219,7 @@ function seccionesDe(vs) {
   const f = vs.map(familiaCombustible), soloLuz = f.every(x => x === "Eléctrico"), enchufa = f.some(x => x === "Eléctrico" || x === "Híbrido conectable");
   return SECCIONES.filter(([n]) => (n === "Consumo" ? !soloLuz : n === "Batería y carga" ? enchufa : true))
     // Las filas que ninguno de estos carros usa (por ejemplo, km en modo eléctrico en un eléctrico puro) no salen.
-    .map(([n, filas]) => [n, filas.filter(([, c]) => !["autonomia_km", "autonomia_electrica_km", "consumo_kwh_100km", "cajuela_metodo", "ancho_metodo"].includes(c) || vs.some(v => v[c]))]);
+    .map(([n, filas]) => [n, filas.filter(([, c]) => !["autonomia_km", "autonomia_electrica_km", "consumo_kwh_100km", "cajuela_metodo", "ancho_metodo", "cajuela_2a_l", "cajuela_3a_l", "carga_util_kg", "arrastre_kg", "rendimiento_modo"].includes(c) || vs.some(v => v[c]))]);
 }
 
 // ---------- 6. El cuestionario ----------
@@ -490,7 +495,10 @@ function cumple(v, r) {
   const no = [], duda = [];
   const revisa = (ok, sinDato, textoNo, textoDuda) => { if (sinDato) duda.push(textoDuda); else if (!ok) no.push(textoNo); };
   const p = num(v.precio_lista_mxn);
-  if (r.presupuesto) revisa(p <= r.presupuesto, p == null, `Cuesta ${p != null ? pesos(p) : ""}, más que tu presupuesto.`, "La marca no publica el precio.");
+  // Sin precio propio, pero lo más barato que se conoce de ese modelo ya rebasa el presupuesto: no se sugiere como «por confirmar».
+  const min = num(v.precio_minimo_mxn);
+  if (r.presupuesto && p == null && min > r.presupuesto) no.push(`No publica su precio, pero lo más barato de ese modelo cuesta ${pesos(min)}, más que tu presupuesto.`);
+  else if (r.presupuesto) revisa(p <= r.presupuesto, p == null, `Cuesta ${p != null ? pesos(p) : ""}, más que tu presupuesto.`, "La marca no publica el precio.");
   const exige = id => r[id]?.length && !r.flex?.[id];
   if (exige("tipo")) revisa(r.tipo.includes(valor(v.carroceria)), esND(v.carroceria), `Es ${valor(v.carroceria)}.`, "La marca no dice el tipo de carrocería.");
   if (exige("combustible")) revisa(r.combustible.includes(familiaCombustible(v)), esND(v.combustible), `Usa ${familiaCombustible(v)?.toLowerCase()}.`, "La marca no dice el combustible.");
@@ -569,14 +577,47 @@ const estrellasNcap = v => { const m = String(valor(v.latin_ncap) ?? "").match(/
 // «2 estrellas, 2025, hecho en Tailandia y Brasil…»: resultado de un carro parecido, que no se confirma que sea el de México. Se enseña, no puntúa.
 const ncapParecido = v => (esND(v.latin_ncap_parecido) ? "" : `Se probó una versión parecida: ${valor(v.latin_ncap_parecido)}`);
 const ncapTexto = v => (estrellasNcap(v) == null && ncapParecido(v) ? `Latin NCAP: ${minusc(ncapParecido(v))}` : estrellasNcap(v) != null ? `Latin NCAP: ${estrellasNcap(v)} de 5 estrellas` : /sin evaluar/i.test(valor(v.latin_ncap) ?? "") ? "Latin NCAP: sin evaluar" : "Latin NCAP: N/D");
+// Cuántas bolsas trae hoy: el número que da la marca («6 (frontales…)») o la suma de «Frontales (2), laterales (2)».
+function numBolsas(v) {
+  const t = String(valor(v.bolsas_aire) ?? ""), n = Number((t.match(/^\s*(\d+)/) || [])[1]);
+  if (n) return n;
+  const s = [...t.matchAll(/\((\d)\)/g)].reduce((x, m) => x + Number(m[1]), 0);
+  return s || null;
+}
+// La prueba de un carro parecido, por partes: estrellas, año y bolsas de aire del que chocaron.
+function pruebaParecida(v) {
+  const t = String(valor(v.latin_ncap_parecido) ?? ""), e = t.match(/^(\d) estrella/), b = t.match(/(\d+) bolsas/), a = t.match(/\b(20\d\d)\b/);
+  return e ? { estrellas: Number(e[1]), anio: a ? Number(a[1]) : null, bolsas: b ? Number(b[1]) : null, anterior: /generaci[oó]n anterior/i.test(t) } : null;
+}
+// Mala calificación que sí le toca: prueba de 2020 o después, de 0 a 2 estrellas, misma generación y con las mismas bolsas que trae hoy (o una menos). Resta puntos.
+function pruebaMala(v) {
+  const p = pruebaParecida(v), hoy = numBolsas(v);
+  return estrellasNcap(v) == null && p && p.estrellas <= 2 && p.anio >= 2020 && !p.anterior && p.bolsas && hoy && p.bolsas >= hoy - 1 ? p : null;
+}
+const conEstrellas = n => `${n} ${n === 1 ? "estrella" : "estrellas"}`;
+const pocasBolsas = v => numBolsas(v) != null && numBolsas(v) <= 2;
+// Lo que hay que saber de la seguridad antes de decidir. Sale en la tarjeta. { malo: resta puntos, texto }
+function avisoSeguridad(v) {
+  const p = pruebaParecida(v), hoy = numBolsas(v), mia = estrellasNcap(v);
+  if (mia != null && mia <= 2) return { malo: true, texto: `Sacó ${conEstrellas(mia)} de 5 en Latin NCAP.` };
+  if (pruebaMala(v)) return { malo: true, texto: `Uno casi igual sacó ${conEstrellas(p.estrellas)} de 5 en Latin NCAP en ${p.anio}, con ${p.bolsas} bolsas de aire${hoy === p.bolsas ? ", las mismas que trae este" : `; este trae ${hoy}`}. Por eso baja en seguridad.` };
+  if (pocasBolsas(v)) return { malo: true, texto: `Solo trae ${hoy} bolsas de aire.` };
+  if (mia == null && p && p.estrellas <= 2) return { malo: false, texto: `${p.anterior ? "Generación anterior" : `El que chocó Latin NCAP${p.anio ? ` en ${p.anio}` : ""}`}, ${p.bolsas ? `${p.bolsas} bolsas de aire` : "otro equipo"}: ${conEstrellas(p.estrellas)}. El de hoy trae ${hoy ?? "más"}, así que no le resta puntos.` };
+  return null;
+}
+const pideSeguridad = r => (r.prioridad || []).includes("seguridad") || (r.uso || []).includes("familia");
 const AYUDAS = ["frenado_emergencia", "camara", "punto_ciego", "crucero_adaptativo"];
 // Ayudas 40%, bolsas 30%, Latin NCAP 30%. Si la marca no publica las bolsas, cuentan a la mitad
-// (para que no gane un carro por no publicarlas). Si Latin NCAP no lo ha probado, no cuenta ni a favor ni en contra.
+// (para que no gane un carro por no publicarlas). Si Latin NCAP no lo ha probado, no cuenta ni a favor ni en contra,
+// salvo que uno casi igual (mismas bolsas, prueba de 2020 o después) haya sacado de 0 a 2 estrellas: eso sí le resta.
 function puntosSeguridad(v) {
   const a = contar(v, AYUDAS), b = puntosBolsas(v);
-  if (a == null && b == null && estrellasNcap(v) == null) return null;
-  const partes = [[a == null ? 0.5 : a / 4, 0.4], [b == null ? 0.5 : b, 0.3], [estrellasNcap(v) == null ? null : estrellasNcap(v) / 5, 0.3]].filter(([x]) => x != null);
-  return partes.reduce((s, [x, w]) => s + x * w, 0) / partes.reduce((s, [, w]) => s + w, 0);
+  const e = estrellasNcap(v) ?? pruebaMala(v)?.estrellas ?? null;
+  if (a == null && b == null && e == null) return null;
+  const partes = [[a == null ? 0.5 : a / 4, 0.4], [b == null ? 0.5 : b, 0.3], [e == null ? null : e / 5, 0.3]].filter(([x]) => x != null);
+  // De 0 a 2 estrellas además quita parte de lo sumado (50%, 40% o 30%): traer una bolsa más no tapa un choque mal calificado.
+  const castigo = e != null && e <= 2 ? 0.5 + e / 10 : 1;
+  return castigo * partes.reduce((s, [x, w]) => s + x * w, 0) / partes.reduce((s, [, w]) => s + w, 0);
 }
 function textoSeguridad(v) {
   const a = contar(v, AYUDAS), n = Number((String(valor(v.bolsas_aire) ?? "").match(/^\s*(\d+)/) || [])[1]);
@@ -586,34 +627,102 @@ function textoSeguridad(v) {
 const minusc = s => { s = String(s); return s.length > 1 && /[A-ZÁÉÍÓÚÑ]/.test(s[1]) ? s : s.charAt(0).toLowerCase() + s.slice(1); };
 // ---------- Cajuela: solo se compara lo que se midió igual ----------
 // «Volumen máximo» trae los asientos abatidos o cuenta hasta el techo: no sirve para comparar con las demás.
-const cajuelaUtil = v => (valor(v.cajuela_metodo) === "Volumen máximo" ? null : num(v.cajuela_l));
+// Un carro de 3 filas tiene dos cajuelas: con los 7 en uso (chica) y con la 3ª fila abatida (grande). Son dos datos aparte.
+const DOS_FILAS = ["Detrás de la 2ª fila", "VDA", "SAE"], TRES_FILAS = "Detrás de la 3ª fila", ZONA_VAN = "Zona de carga de una van";
+const cajuela3 = v => num(v.cajuela_3a_l) ?? (valor(v.cajuela_metodo) === TRES_FILAS ? num(v.cajuela_l) : null);
+const cajuela2 = v => num(v.cajuela_2a_l) ?? (DOS_FILAS.includes(valor(v.cajuela_metodo)) ? num(v.cajuela_l) : null);
+const metodo2 = v => (num(v.cajuela_2a_l) != null ? DOS_FILAS[0] : valor(v.cajuela_metodo));
+const llevaTresFilas = r => Number(r?.pasajeros) >= 6;
+// La cajuela que te toca según cuántos van: con 6 o más, la que queda detrás de la 3ª fila; con 5 o menos, la de detrás de la 2ª.
+// Sin saber cómo la midieron, es un dato que falta. { litros, metodo } o null.
+function cajuelaPara(v, r) {
+  if (llevaTresFilas(r)) return cajuela3(v) == null ? null : { litros: cajuela3(v), metodo: TRES_FILAS };
+  if (cajuela2(v) != null) return { litros: cajuela2(v), metodo: metodo2(v) };
+  if ((r?.carga || []).includes("volumen") && valor(v.cajuela_metodo) === ZONA_VAN) return { litros: num(v.cajuela_l), metodo: ZONA_VAN };
+  return null;
+}
+const cajuelaUtil = (v, r) => cajuelaPara(v, r)?.litros ?? null;
 const mismaCajuela = vs => { const m = vs.map(v => valor(v.cajuela_metodo)); return m.every(Boolean) && new Set(m).size === 1; };
+// ---------- Pickups: para el trabajo o ligeras ----------
+// Las ligeras están hechas sobre la base de un auto. Es una clasificación de esta guía, no de las marcas.
+const PICKUPS_LIGERAS = new Set(["Oroch", "Montana", "700", "Ram 700", "Saveiro", "Maverick"]);
+const esLigera = v => valor(v.carroceria) === "Pickup" && PICKUPS_LIGERAS.has(v.modelo);
+const esChasis = v => valor(v.carroceria) === "Pickup" && /chasis/i.test(`${v.modelo} ${v.version || ""}`);
+const pideCarga = r => (r.carga || []).includes("pesada");
+// Con carga pesada, primero manda cuánto aguanta: van de más a menos carga útil.
+// Luego los chasis (hay que ponerles caja), luego las de trabajo sin el dato y al final las ligeras sin el dato.
+function ordenCarga(v) {
+  const kg = num(v.carga_util_kg);
+  return kg == null ? (esLigera(v) ? 30000 : 20000) : (esChasis(v) ? 10000 : 0) + 9000 - kg;
+}
+// Qué va antes de los puntos: con seguridad o familia, los de 2 bolsas de aire se van al final; con carga pesada, la carga útil.
+const escalon = (v, r) => (pideSeguridad(r) && pocasBolsas(v) ? 1e6 : 0) + (pideCarga(r) ? ordenCarga(v) : 0);
+// Lo que conviene saber antes de elegirlo: sale en la tarjeta, con otro color si le resta.
+function alertas(v, r) {
+  const out = [], s = avisoSeguridad(v);
+  if (s && (s.malo || pideSeguridad(r))) out.push({ ...s, texto: s.texto + (pideSeguridad(r) && pocasBolsas(v) ? " Lo mandamos al final porque te importa la seguridad o llevas a la familia." : "") });
+  if (pideCarga(r)) {
+    if (esLigera(v)) out.push({ malo: false, texto: `Pickup ligera, hecha sobre la base de un auto${num(v.carga_util_kg) ? `: carga ${miles(num(v.carga_util_kg))} kg` : ""}.` });
+    if (esChasis(v)) out.push({ malo: false, texto: "Es chasis, sin caja: la caja se compra aparte y su peso se resta de la carga útil." });
+    if (num(v.carga_util_kg) == null) out.push({ malo: false, texto: "No encontramos su carga útil; pídela en la agencia." });
+  }
+  return out;
+}
 // ---------- Cuánto cuesta moverlo (pesos por km) ----------
 // Sirve para poner en la misma lista a uno de gasolina y a uno eléctrico. Precios promedio nacionales; se cambian aquí.
 const ENERGIA = { fecha: "2026-12-18", gasolina: 23.7, diesel: 26.98, kwh: 6.5,
   nota: "gasolina regular a $23.70 y diésel a $26.98 el litro (promedios de Profeco, dic 2026) y luz a $6.50 el kWh, lo que cuesta en casa con la tarifa cara de CFE (DAC, de 6 a 7 pesos)" };
-// kWh cada 100 km: el que publica la marca o, si no lo da, su batería entre su autonomía.
-const kwh100 = v => num(v.consumo_kwh_100km) ?? (num(v.bateria_kwh) && num(v.autonomia_km) ? Math.round(num(v.bateria_kwh) / num(v.autonomia_km) * 1000) / 10 : null);
-function costoKm(v, campo = "rendimiento_combinado_kml") {
+// Al cargar en casa se pierde luz entre el enchufe y la batería. ADAC midió de 5% a 7% con cargador de pared y de 13% a 24% con un contacto normal;
+// usamos 10%. Solo se suma cuando el consumo es un cálculo nuestro (batería entre autonomía): el que publican las marcas ya la incluye.
+const PERDIDA_CARGA = 0.10;
+const calculado = (bat, km) => (bat && km ? Math.round(bat / km * (1 + PERDIDA_CARGA) * 1000) / 10 : null);
+// kWh cada 100 km: el que publica la marca o, si no lo da, su batería entre su autonomía más lo que se pierde al cargar.
+const kwh100 = v => num(v.consumo_kwh_100km) ?? calculado(num(v.bateria_kwh), num(v.autonomia_km));
+const esConectable = v => familiaCombustible(v) === "Híbrido conectable";
+// El km/l de un conectable solo sirve si se midió con la batería baja. Si la marca no lo aclara, no se usa.
+const kmlServible = v => !esConectable(v) || !!valor(v.rendimiento_modo);
+// Un conectable cuesta dos cosas: pura luz si lo cargas a diario y pura gasolina si nunca lo cargas.
+function costosConectable(v, campo = "rendimiento_combinado_kml") {
+  const k = num(v.consumo_kwh_100km) ?? calculado(num(v.bateria_kwh), num(v.autonomia_electrica_km)), g = num(v[campo]);
+  return { cargado: k == null ? null : k / 100 * ENERGIA.kwh, sin: g && kmlServible(v) ? ENERGIA.gasolina / g : null, calculado: num(v.consumo_kwh_100km) == null };
+}
+// «r» son tus respuestas: si tienes dónde cargar, el conectable cuenta con luz los km que alcanza su batería y con gasolina el resto.
+// Sin enchufe (o si no contestaste), cuenta como si nunca lo cargaras: no gana por una electricidad que no se pagó.
+function costoKm(v, campo = "rendimiento_combinado_kml", r = null) {
   const f = familiaCombustible(v);
   if (f === "Eléctrico") return kwh100(v) == null ? null : kwh100(v) / 100 * ENERGIA.kwh;
-  const r = num(v[campo]);
-  return r ? (f === "Diésel" ? ENERGIA.diesel : ENERGIA.gasolina) / r : null;
+  if (f === "Híbrido conectable") {
+    const c = costosConectable(v, campo); if (r?.cargador !== "si") return c.sin;
+    if (c.cargado == null) return null;
+    const alDia = r.km ? Number(r.km) / 7 : 0, parte = alDia ? Math.min(1, num(v.autonomia_electrica_km) / alDia) : 1;
+    return parte >= 1 ? c.cargado : c.sin == null ? null : c.cargado * parte + c.sin * (1 - parte);
+  }
+  const x = num(v[campo]);
+  return x ? (f === "Diésel" ? ENERGIA.diesel : ENERGIA.gasolina) / x : null;
 }
 const pesosKm = n => "$" + n.toFixed(2);
+const normaDe = v => (valor(v.autonomia_norma) ? " " + valor(v.autonomia_norma) : "");
+const textoConectable = (v, campo) => { const c = costosConectable(v, campo);
+  return [c.cargado == null ? "si lo cargas diario: N/D" : `${pesosKm(c.cargado)} por km si lo cargas diario`, c.sin == null ? "si nunca lo cargas: N/D" : `${pesosKm(c.sin)} si nunca lo cargas`].join(", "); };
 const verConsumo = (v, n, campo = "rendimiento_combinado_kml", donde = "") => (familiaCombustible(v) === "Eléctrico"
-  ? `${kwh100(v)} kWh cada 100 km, unos ${pesosKm(n)} por km${num(v.consumo_kwh_100km) == null ? ` (calculado con su batería y autonomía${valor(v.autonomia_norma) ? " " + valor(v.autonomia_norma) : ""})` : ""}`
-  : `${num(v[campo])} km/l${donde}`);
+  ? `${kwh100(v)} kWh cada 100 km, unos ${pesosKm(n)} por km${num(v.consumo_kwh_100km) == null ? ` (es un cálculo: su batería entre su autonomía${normaDe(v)}, más 10% que se pierde al cargar)` : ""}`
+  : esConectable(v) ? textoConectable(v, campo) : `${num(v[campo])} km/l${donde}`);
+// Entre dos eléctricos medidos con normas distintas, menos de 15% de diferencia no dice nada: es empate.
+const MARGEN_NORMAS = 0.15;
+const normasDistintas = (a, b) => [a, b].every(v => familiaCombustible(v) === "Eléctrico") && (!valor(a.autonomia_norma) || valor(a.autonomia_norma) !== valor(b.autonomia_norma));
+const empateNormas = (a, x, b, y) => normasDistintas(a, b) && Math.max(x, y) / Math.min(x, y) - 1 < MARGEN_NORMAS;
 const CRITERIOS = {
   // El precio se compara en escala logarítmica: de $300 mil a $600 mil pesa igual que de $1.5 a $3 millones.
   precio: { texto: "precio", mejor: "menor", leer: v => num(v.precio_lista_mxn), mostrar: pesos, escala: Math.log },
   potencia: { texto: "potencia", mejor: "mayor", leer: v => num(v.potencia_hp), mostrar: n => n + " hp" },
   aceleracion: { texto: "aceleración", mejor: "menor", leer: v => num(v.aceleracion_0_100_s), mostrar: n => segundos(n) + " s de 0 a 100" },
   // Gastar poco se compara en pesos por km, para que los eléctricos entren parejo con los de gasolina.
-  consumo: { texto: "gasto por km", mejor: "menor", leer: v => costoKm(v), mostrar: (n, v) => verConsumo(v, n) },
-  consumo_ciudad: { texto: "gasto en ciudad", mejor: "menor", leer: v => costoKm(v, "rendimiento_ciudad_kml"), mostrar: (n, v) => verConsumo(v, n, "rendimiento_ciudad_kml", " en ciudad") },
-  consumo_carretera: { texto: "gasto en carretera", mejor: "menor", leer: v => costoKm(v, "rendimiento_carretera_kml"), mostrar: (n, v) => verConsumo(v, n, "rendimiento_carretera_kml", " en carretera") },
-  espacio: { texto: "cajuela", mejor: "mayor", leer: cajuelaUtil, mostrar: (n, v) => n + " L de cajuela" + (valor(v.cajuela_metodo) ? ` (${minusc(valor(v.cajuela_metodo))})` : "") },
+  consumo: { texto: "gasto por km", mejor: "menor", empata: empateNormas, leer: (v, r) => costoKm(v, "rendimiento_combinado_kml", r), mostrar: (n, v) => verConsumo(v, n) },
+  consumo_ciudad: { texto: "gasto en ciudad", mejor: "menor", empata: empateNormas, leer: (v, r) => costoKm(v, "rendimiento_ciudad_kml", r), mostrar: (n, v) => verConsumo(v, n, "rendimiento_ciudad_kml", " en ciudad") },
+  consumo_carretera: { texto: "gasto en carretera", mejor: "menor", empata: empateNormas, leer: (v, r) => costoKm(v, "rendimiento_carretera_kml", r), mostrar: (n, v) => verConsumo(v, n, "rendimiento_carretera_kml", " en carretera") },
+  espacio: { texto: "cajuela", mejor: "mayor", leer: cajuelaUtil, grupo: (v, r) => cajuelaPara(v, r)?.metodo,
+    mostrar: (n, v, r) => { const m = cajuelaPara(v, r)?.metodo; return n + " L de cajuela" + (m ? ` (${minusc(m)})` : ""); } },
+  carga_util: { texto: "carga útil", mejor: "mayor", grupo: v => (esChasis(v) ? "en chasis" : "con caja"), leer: v => num(v.carga_util_kg), mostrar: n => miles(n) + " kg de carga útil" },
   pasajeros: { texto: "pasajeros", mejor: "mayor", leer: v => num(v.pasajeros), mostrar: n => n + " pasajeros" },
   seguridad: { texto: "seguridad", mejor: "mayor", leer: puntosSeguridad, mostrar: (n, v) => (v ? textoSeguridad(v) : `${Math.round(n * 100)} de 100`) },
   equipo: { texto: "tecnología y equipo", mejor: "mayor", leer: v => contar(v, ["carplay", "android_auto", "quemacocos"]), mostrar: n => `trae ${n} de 3 (CarPlay, Android Auto y quemacocos)` },
@@ -668,6 +777,7 @@ function pesosCriterios(r) {
   if (caminos.includes("terraceria_ligera")) { suma("integral", 1.5); suma("alto", 1); }
   if (caminos.includes("terraceria")) { suma("integral", 3); suma("todoterreno", 1); }
   if (caminos.includes("4x4")) suma("todoterreno", 3);
+  if (carga.includes("pesada")) suma("carga_util", 4);
   if (carga.some(c => ["maletas", "deportes", "chica"].includes(c))) suma("espacio", 1.5);
   if (r.estacionar === "apretado") suma("compacto", 1.5);
   if (r.ocasional && r.ocasional !== "no" && Number(r.ocasional) > Number(r.pasajeros || 0)) suma("extra", r.ocasional === "7" ? 2.5 : 1.5);
@@ -690,16 +800,17 @@ function pesosCriterios(r) {
 }
 // Si menos de 40% de los candidatos publica un dato, ese criterio no sirve para ordenarlos: casi todos quedarían a la mitad.
 // Se cambia por el más parecido que sí tengan (0 a 100 → peso por caballo → potencia) y se avisa una sola vez arriba de la lista.
-const COBERTURA_MINIMA = 0.4;
+// Si es una de tus prioridades, basta con 25%: el que no la publica baja, pero no se quita lo que pediste.
+const COBERTURA_MINIMA = 0.4, COBERTURA_PRIORIDAD = 0.25;
 const SUSTITUTOS = { aceleracion: ["peso_potencia", "potencia"], peso_potencia: ["potencia"], vmax: ["potencia"], consumo_ciudad: ["consumo"], consumo_carretera: ["consumo"] };
 const SIEMPRE_CUENTA = new Set(["detalle"]);
 function pesosUsables(vs, r) {
   const w = pesosCriterios(r), cambios = [], total = Object.values(w).reduce((a, b) => a + b, 0) || 1;
   if (vs.length < 3) return { w, cambios, total, prioridad: [...(soloVisibles(r).prioridad || [])] };
   const cob = c => vs.filter(v => CRITERIOS[c].leer(v, r) != null).length / vs.length;
-  const out = {}, por = {};
+  const out = {}, por = {}, pri = new Set(soloVisibles(r).prioridad || []), alcanza = c => cob(c) >= (pri.has(c) ? COBERTURA_PRIORIDAD : COBERTURA_MINIMA);
   for (const [c, n] of Object.entries(w)) {
-    if (SIEMPRE_CUENTA.has(c) || cob(c) >= COBERTURA_MINIMA) { out[c] = (out[c] || 0) + n; por[c] = c; continue; }
+    if (SIEMPRE_CUENTA.has(c) || alcanza(c)) { out[c] = (out[c] || 0) + n; por[c] = c; continue; }
     const s = (SUSTITUTOS[c] || []).find(x => cob(x) >= COBERTURA_MINIMA);
     if (s) { out[s] = (out[s] || 0) + n; por[c] = s; }
     cambios.push({ de: c, a: s || null, con: Math.round(cob(c) * 100) });
@@ -748,6 +859,14 @@ function puntuar(vs, r) {
     const rels = nums.map(relDe).sort((a, b) => a - b);
     const cuantil = q => (rels.length ? rels[Math.floor((rels.length - 1) * q)] : 0.5);
     const sinDato = importantes.has(c) ? Math.min(0.3, cuantil(0.25)) : Math.min(0.5, cuantil(0.5));
+    // «El mejor de N» se dice solo entre los que se midieron igual. Y dos eléctricos con normas distintas y casi el mismo gasto quedan empatados.
+    const grupos = k.grupo && res.map(x => k.grupo(x.v, r));
+    const luces = k.empata ? res.map((x, i) => ({ v: x.v, n: vals[i] })).filter(o => o.n != null && familiaCombustible(o.v) === "Eléctrico") : [];
+    const lugarDe = (x, i, val) => {
+      if (grupos) { const o = [...new Set(vals.filter((y, j) => y != null && grupos[j] === grupos[i]))].sort((a, b) => (k.mejor === "menor" ? a - b : b - a)); return { lugar: o.indexOf(val) + 1, de: o.length, grupo: grupos[i] }; }
+      const empates = luces.length ? luces.filter(o => o.v !== x.v && k.empata(x.v, val, o.v, o.n)).length : 0;
+      return { lugar: orden.indexOf(val) + 1, de: orden.length, ...(empates ? { empates } : {}) };
+    };
     res.forEach((x, i) => {
       const val = vals[i];
       // Sin dato no se castiga ni se premia: cuenta como término medio, y se avisa.
@@ -758,18 +877,20 @@ function puntuar(vs, r) {
       }
       const rel = relDe(val);
       x.puntos += (rel * peso) / total;
-      x.detalle.push({ criterio: c, peso, valor: val, lugar: orden.indexOf(val) + 1, de: orden.length, texto: k.mostrar(val, x.v) });
+      x.detalle.push({ criterio: c, peso, valor: val, ...lugarDe(x, i, val), texto: k.mostrar(val, x.v, r) });
     });
   }
   res.forEach(x => { x.puntos = Math.round(x.puntos * 100); x.detalle.sort((a, b) => b.peso - a.peso); });
-  res.sort((a, b) => b.puntos - a.puntos || (num(a.v.precio_lista_mxn) ?? 1e12) - (num(b.v.precio_lista_mxn) ?? 1e12));
+  res.forEach(x => { x.escalon = escalon(x.v, r); });
+  res.sort((a, b) => a.escalon - b.escalon || b.puntos - a.puntos || (num(a.v.precio_lista_mxn) ?? 1e12) - (num(b.v.precio_lista_mxn) ?? 1e12));
+  res.forEach((x, i) => { x.orden = i; });
   res.usado = u; return res;
 }
 
 // Litros de gasolina al mes con tus km a la semana y el rendimiento combinado de la marca.
 function litrosMes(v, kmSemana) {
   const r = num(v.rendimiento_combinado_kml);
-  return r && kmSemana && familiaCombustible(v) !== "Eléctrico" ? Math.round((Number(kmSemana) * 52 / 12) / r) : null;
+  return r && kmSemana && kmlServible(v) && familiaCombustible(v) !== "Eléctrico" ? Math.round((Number(kmSemana) * 52 / 12) / r) : null;
 }
 
 // ---------- 9. Referencias [1], [2]... a las fuentes ----------

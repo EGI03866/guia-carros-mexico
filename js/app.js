@@ -711,7 +711,7 @@
       <section class="seccion"><h2>4. Cuando falta un dato</h2>
         <p>Si la marca no publica un dato, en ese punto el carro cuenta como uno típico de la lista (a la mitad), sin premiar ni castigar. Pero si es una de tus 3 prioridades, cuenta como uno de los de abajo y lleva el aviso <b>«Faltan datos importantes»</b>. Así ningún carro gana por no publicar información.</p>
         <p>Si menos de 40% de los carros de tu lista publica un dato, ese punto no se usa: lo cambiamos por uno parecido (por ejemplo, 0 a 100 por peso y potencia) y lo decimos arriba del top, junto con la confianza del resultado.</p>
-        <p>La cajuela solo se compara cuando se midió igual, y el gasto se compara en pesos por km para que los eléctricos entren parejo: ${esc(ENERGIA.nota)}.</p>
+        <p>La cajuela solo se compara cuando se midió igual: si llevas a 6 o más, la que queda con la tercera fila en uso; si no, la de detrás de la segunda. Si Latin NCAP le dio de 0 a 2 estrellas a uno casi igual y con las mismas bolsas de aire, le resta en seguridad; y cuando pides seguridad o llevas a la familia, los de 2 bolsas van al final. Con carga pesada, primero va la que más kilos aguanta. El gasto se compara en pesos por km para que los eléctricos entren parejo: ${esc(ENERGIA.nota)}.</p>
         <p>En seguridad pasa igual: si la marca no publica sus bolsas de aire o sus ayudas, esa parte cuenta a la mitad.</p></section>
       <section class="seccion"><h2>5. Lo que no medimos</h2>
         <p>Comodidad, confiabilidad, costo de mantenimiento, refacciones o cómo se siente al manejar no vienen en las fichas de las marcas, así que no entran en el orden. Pregúntalo en la agencia y haz una prueba de manejo.</p>
@@ -800,7 +800,7 @@
         <div class="h-panel">
           <h2>Así se arma<br>cada ficha</h2>
           <div class="h-panel-cards">
-            <div class="h-card claro"><b>${DATOS.n_fuentes}</b><span>fuentes</span><p>${Object.entries(DATOS.tipos_fuente || {}).map(([t, n]) => `${n} de ${{ "Marca México": "las marcas en México", "Distribuidor": "distribuidores", "EE. UU.": "las marcas en Estados Unidos", "Latin NCAP": "Latin NCAP, para las pruebas de choque" }[t] || t}`).join(", ")}. Cada una lleva su etiqueta.</p></div>
+            <div class="h-card claro"><b>${DATOS.n_fuentes}</b><span>fuentes</span><p>${Object.entries(DATOS.tipos_fuente || {}).map(([t, n]) => `${n} de ${{ "Marca México": "las marcas en México", "Distribuidor": "distribuidores", "EE. UU.": "las marcas en Estados Unidos", "Marca, otro país": "la marca en otro país", "Prensa": "la prensa", "Latin NCAP": "Latin NCAP, para las pruebas de choque" }[t] || t}`).join(", ")}. Cada una lleva su etiqueta.</p></div>
             <div class="h-card"><b>Fuente</b><span>al final de cada sección</span><p>Toca «Ver fuente» al final de cada sección y salen las ligas de donde vienen sus datos, para que las revises.</p></div>
             <div class="h-card"><b>N/D</b><span>sin inventar</span><p>Si la marca no publica un dato, sale como N/D en lugar de adivinarlo.</p></div>
           </div>
@@ -986,19 +986,24 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     ["torque", "Más torque", "torque", "mayor", null],
     ["aceleracion", "Más rápido de 0 a 100", "aceleracion_0_100_s", "menor", n => `0-100 en ${segundos(n)} s`],
     ["rendimiento", "El que menos gasta", "rendimiento_combinado_kml", "mayor", n => `${n} km/l`],
-    ["cajuela", "Más cajuela", "cajuela_l", "mayor", n => `${n} L de cajuela`],
+    ["cajuela", "Más cajuela (hasta la 2ª fila)", "cajuela_2", "mayor", (n, v) => `${n} L de cajuela (${minusc(metodo2(v))})`],
+    ["cajuela3", "Más cajuela con la 3ª fila en uso", "cajuela_3", "mayor", n => `${n} L con la 3ª fila en uso`],
+    ["carga", "Más carga útil (pickups y vans)", "carga_util_kg", "mayor", n => `${miles(n)} kg de carga útil`],
     ["velocidad", "Más velocidad máxima", "velocidad_max_kmh", "mayor", n => `${n} km/h máx.`],
   ];
   const ordenDe = k => ORDENES.find(o => o[0] === k);
   // El torque viene en lb-pie o en Nm: para comparar se pasa todo a Nm.
   const valorOrden = (v, o) => {
+    if (o[2] === "cajuela_2") return cajuela2(v);
+    if (o[2] === "cajuela_3") return cajuela3(v);
+    if (o[2] === "rendimiento_combinado_kml" && !kmlServible(v)) return null;
     if (o[2] !== "torque") return num(v[o[2]]);
     const n = num(v.torque); if (n == null) return null;
     return v.torque.unidad === "Nm" ? n : Math.round(n * 1.3558);
   };
   const mostrarOrden = (v, o) => {
     const n = valorOrden(v, o); if (n == null) return "";
-    return o[2] === "torque" ? `${n} Nm de torque` : o[4](n);
+    return o[2] === "torque" ? `${n} Nm de torque` : o[4](n, v);
   };
   const compararOrden = o => (a, b) => {
     const x = valorOrden(a, o), y = valorOrden(b, o);
@@ -1013,7 +1018,8 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   const chipNcap = v => (estrellasNcap(v) != null ? `<span class="chip-ncap">${estrellasNcap(v)}★ Latin NCAP</span>` : ncapParecido(v) ? `<span class="chip-ncap parecida">Versión parecida: ${valor(v.latin_ncap_parecido).match(/^\d/)?.[0]}★ Latin NCAP</span>` : "");
   const razon = d => {
     const k = CRITERIOS[d.criterio];
-    const lugar = !k.sinLugar && d.de > 1 ? (d.lugar === 1 ? ` · el mejor de ${d.de}` : ` · ${d.lugar}º de ${d.de}`) : "";
+    const igual = !d.grupo ? "" : d.criterio === "carga_util" ? ` ${d.grupo}` : " medidas igual";
+    const lugar = d.empates ? " · muy parejo con otros eléctricos" : !k.sinLugar && d.de > 1 ? (d.lugar === 1 ? ` · ${d.grupo ? "la mayor" : "el mejor"} de ${d.de}${igual}` : ` · ${d.lugar}º de ${d.de}${igual}`) : "";
     return `<li><b>${esc(k.texto[0].toUpperCase() + k.texto.slice(1))}</b><span class="lugar-razon">${lugar.replace(/^ · /, "")}</span><span class="valor-razon">${esc(d.texto ?? k.mostrar(d.valor))}</span></li>`;
   };
   function cuentas(v) {
@@ -1022,14 +1028,17 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       const prestamo = Math.max(0, p - R.pago.enganche);
       out.push(`<div><span>Al mes, con tu enganche</span><b>${rangoMes(prestamo, R.pago.plazo).join(" a ")}</b><small>${R.pago.plazo} meses, tasa de ${TASAS.baja}% a ${TASAS.media}%, sin seguro ni comisión</small></div>`);
     } else if (p) out.push(`<div><span>Al mes, a crédito</span><b>${rangoMes(p * 0.8, 60).join(" a ")}</b><small>20% de enganche, 60 meses, tasa de ${TASAS.baja}% a ${TASAS.media}%, sin seguro ni comisión</small></div>`);
-    const l = litrosMes(v, R.km), ck = costoKm(v);
-    if (R.km && ck) out.push(`<div><span>${l ? (familiaCombustible(v) === "Diésel" ? "Diésel al mes" : "Gasolina al mes") : "Luz al mes"}</span><b>≈ ${pesos(Math.round(ck * Number(R.km) * 52 / 12 / 10) * 10)}</b><small>${l ? `${l} litros con tus km` : "Cargando en casa, con tus km"}</small></div>`);
+    const l = litrosMes(v, R.km), ck = costoKm(v), alMes = c => `≈ ${pesos(Math.round(c * Number(R.km) * 52 / 12 / 10) * 10)}`;
+    if (R.km && esConectable(v)) { const c = costosConectable(v), aut = num(v.autonomia_electrica_km);
+      out.push(`<div><span>Al mes, si lo cargas diario</span><b>${c.cargado == null ? "N/D" : alMes(c.cargado)}</b><small>${c.cargado == null ? "Falta su batería o su consumo eléctrico" : `Pura luz${aut ? `, sin pasar de ${aut} km al día` : ""}${c.calculado ? "; es un cálculo" : ""}`}</small></div>`,
+        `<div><span>Al mes, si nunca lo cargas</span><b>${c.sin == null ? "N/D" : alMes(c.sin)}</b><small>${c.sin == null ? "La marca no dice en qué modo midió el km/l" : "Pura gasolina, con la batería baja"}</small></div>`);
+    } else if (R.km && ck) out.push(`<div><span>${l ? (familiaCombustible(v) === "Diésel" ? "Diésel al mes" : "Gasolina al mes") : "Luz al mes"}</span><b>${alMes(ck)}</b><small>${l ? `${l} litros con tus km` : "Cargando en casa, con tus km"}</small></div>`);
     return out.length ? `<div class="cuentas">${out.join("")}</div>` : "";
   }
   function tarjetaCarro(x, lugar, grande = false) {
     const v = x.v;
     const razones = (x.detalle || []).slice(0, grande ? 4 : 3).map(razon);
-    const chips = [valor(v.carroceria), valor(v.transmision), valor(v.traccion) && "Tracción " + minusc(valor(v.traccion)), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && num(v.rendimiento_combinado_kml) + " km/l", num(v.autonomia_km) && `${num(v.autonomia_km)} km por carga${valor(v.autonomia_norma) ? " (" + valor(v.autonomia_norma) + ")" : ""}`, num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
+    const chips = [valor(v.carroceria), valor(v.transmision), valor(v.traccion) && "Tracción " + minusc(valor(v.traccion)), num(v.potencia_hp) && num(v.potencia_hp) + " hp", num(v.rendimiento_combinado_kml) && kmlServible(v) && num(v.rendimiento_combinado_kml) + " km/l" + (esConectable(v) ? " con la batería baja" : ""), num(v.autonomia_km) && `${num(v.autonomia_km)} km por carga${valor(v.autonomia_norma) ? " (" + valor(v.autonomia_norma) + ")" : ""}`, num(v.aceleracion_0_100_s) && `0-100 en ${segundos(v.aceleracion_0_100_s.valor)} s`].filter(Boolean);
     const ficha = `#/ficha/${esc(v.modelo_id)}/${esc(v.id)}`;
     return `<li class="tarjeta carro${grande ? " ganador" : ""}">
       ${grande ? imagen(v, "", String(lugar)) : imagen(v, lugar ? `<span class="lugar">${lugar}</span>` : "")}
@@ -1039,6 +1048,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
         <h3><a href="${ficha}">${esc(nombreVersion(v))}</a></h3>
         <div class="precio">${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</div>
         <p class="specs">${chips.map(c => `<span>${esc(c)}</span>`).join(" ")} ${chipNcap(v)}</p>
+        ${alertas(v, R).map(x => `<p class="aviso alerta-carro${x.malo ? " malo" : ""}">${esc(x.texto)}</p>`).join("")}
         ${razones.length && contestadas() ? `<p class="razones-titulo">Por qué es para ti</p><ul class="razones">${razones.join("")}</ul>` : ""}
         ${cuentas(v)}
         ${x.razones?.length ? `<p class="razones-titulo">Por confirmar en la agencia</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
@@ -1102,9 +1112,10 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     pintarBarra();
     const si = [], duda = [], no = [];
     for (const v of VENTA) { const c = cumple(v, R); (c.estado === "si" ? si : c.estado === "duda" ? duda : no).push({ v, razones: c.razones, avisos: c.avisos }); }
-    const lp = puntuar([...si, ...duda].map(x => x.v), R), usado = lp.usado, puntos = new Map(lp.map(x => [x.v.id, x]));
+    // Los «por confirmar» se califican aparte: sus datos vacíos no deben cambiar qué cuenta ni los lugares de los que sí cumplen.
+    const lp = puntuar(si.map(x => x.v), R), ld = puntuar(duda.map(x => x.v), R), usado = (si.length ? lp : ld).usado, puntos = new Map([...lp, ...ld].map(x => [x.v.id, x]));
     const orden = ordenDe(leer("orden-top", "")), cmp = orden && compararOrden(orden);
-    const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones, avisos: x.avisos })).sort((a, b) => cmp ? cmp(a.v, b.v) : b.puntos - a.puntos);
+    const ord = arr => arr.map(x => ({ ...puntos.get(x.v.id), razones: x.razones, avisos: x.avisos })).sort((a, b) => cmp ? cmp(a.v, b.v) : a.orden - b.orden);
     const top = unoPorModelo(ord(si)), porConfirmar = unoPorModelo(ord(duda));
     const w = usado.w;
     const criterios = Object.entries(w).sort((a, b) => b[1] - a[1]).map(([c]) => CRITERIOS[c].texto);
@@ -1349,7 +1360,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   const PLURAL = { "Sedán": "sedanes", "Hatchback": "hatchbacks", "Coupé": "coupés", "Convertible": "convertibles", "SUV": "SUVs", "Pickup": "pickups" };
   const tipoPlural = t => PLURAL[t] || "carros";
   // La cajuela solo se compara contra las que se midieron con el mismo método.
-  const mismoMetodo = (v, o, campo) => campo !== "cajuela_l" || (valor(v.cajuela_metodo) && valor(v.cajuela_metodo) === valor(o.cajuela_metodo) && cajuelaUtil(v) != null);
+  const mismoMetodo = (v, o, campo) => campo === "rendimiento_combinado_kml" ? kmlServible(v) && kmlServible(o) : campo !== "cajuela_l" || (valor(v.cajuela_metodo) && valor(v.cajuela_metodo) === valor(o.cajuela_metodo) && valor(v.cajuela_metodo) !== "Volumen máximo");
   // Compara un dato contra los carros del mismo tipo: cuántos tienen el dato y a cuántos les gana.
   function posicion(v, campo, mejor) {
     const t = valor(v.carroceria), x = num(v[campo]);
@@ -1665,15 +1676,15 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   // Lo que cuesta tener el carro al mes, no solo pagarlo. Cada número se puede cambiar.
   const TENER = [["km", "Km a la semana", "", 3000], ["seguro", "Seguro al año", "$", 200000], ["refrendo", "Tenencia y refrendo al año", "$", 200000], ["servicio", "Servicios al año", "$", 200000]];
   function costoTener(r) {
-    const v = SIM.vid && porId(SIM.vid), ck = v && costoKm(v), gas = ck ? ck * SIM.km * 52 / 12 : null, luz = v && familiaCombustible(v) === "Eléctrico";
+    const v = SIM.vid && porId(SIM.vid), dos = v && esConectable(v) ? costosConectable(v) : null, ck = v && (dos ? dos.sin ?? dos.cargado : costoKm(v)), gas = ck ? ck * SIM.km * 52 / 12 : null, alMes = c => (c == null ? "N/D" : redondo(c * SIM.km * 52 / 12)), luz = v && familiaCombustible(v) === "Eléctrico";
     const al = n => n / 12, total = r.pago + (gas || 0) + al(SIM.seguro + SIM.refrendo + SIM.servicio);
     return `<section class="seccion tener"><h2>Lo que cuesta tenerlo al mes</h2>
       <dl class="datos tarjeta relleno"><div><dt>Mensualidad</dt><dd>${redondo(r.pago)}</dd></div>
-        <div><dt>${luz ? "Luz para cargarlo" : v && familiaCombustible(v) === "Diésel" ? "Diésel" : "Gasolina"}</dt><dd>${gas ? redondo(gas) : "N/D"}</dd></div>
+        ${dos ? `<div><dt>Luz, si lo cargas diario</dt><dd>${alMes(dos.cargado)}</dd></div><div><dt>Gasolina, si nunca lo cargas</dt><dd>${alMes(dos.sin)}</dd></div>` : `<div><dt>${luz ? "Luz para cargarlo" : v && familiaCombustible(v) === "Diésel" ? "Diésel" : "Gasolina"}</dt><dd>${gas ? redondo(gas) : "N/D"}</dd></div>`}
         <div><dt>Seguro</dt><dd>${redondo(al(SIM.seguro))}</dd></div><div><dt>Tenencia y refrendo</dt><dd>${redondo(al(SIM.refrendo))}</dd></div>
         <div><dt>Servicios</dt><dd>${SIM.servicio ? redondo(al(SIM.servicio)) : "Falta ponerlo"}</dd></div><div class="total"><dt>Total al mes</dt><dd>${redondo(total)}</dd></div></dl>
       <div class="tener-campos">${TENER.map(([k, t, pre]) => `<div class="campo"><label for="t-${k}">${t}</label><div class="entrada-num">${pre ? `<span>${pre}</span>` : ""}<input id="t-${k}" data-tener="${k}" type="text" inputmode="numeric" autocomplete="off" value="${conComas(SIM[k])}">${pre ? "" : "<span>km</span>"}</div></div>`).join("")}</div>
-      <p class="nota">${gas ? `Energía: ${esc(ENERGIA.nota)}.` : v ? "La marca no publica el consumo de este carro, así que falta la gasolina." : "Elige un carro para calcular la gasolina."} Seguro: estimado, cotiza el tuyo. Refrendo: $1,193 es el de Baja California a junio de 2026; en Sonora una lista de 2026 pone $2,233, confírmalo. Baja California cobra tenencia aparte a los carros de más de $685,000. Servicios: no tenemos una fuente por modelo, pide el costo en la agencia.</p></section>`;
+      <p class="nota">${dos && gas ? `El total usa ${dos.sin != null ? "lo que gastas si nunca lo cargas" : "lo que gastas si lo cargas diario"}. ` : ""}${gas ? `Energía: ${esc(ENERGIA.nota)}.` : v ? "La marca no publica el consumo de este carro, así que falta la gasolina." : "Elige un carro para calcular la gasolina."} Seguro: estimado, cotiza el tuyo. Refrendo: $1,193 es el de Baja California a junio de 2026; en Sonora una lista de 2026 pone $2,233, confírmalo. Baja California cobra tenencia aparte a los carros de más de $685,000. Servicios: no tenemos una fuente por modelo, pide el costo en la agencia.</p></section>`;
   }
   function resultadosSim(modo) {
     const r = calcularSim(modo);
@@ -1798,7 +1809,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   const CATS = [
     { id: "precio", nombre: "Precio", corto: "precio", leer: v => num(v.precio_lista_mxn), mejor: "menor", tol: 0.05, ver: n => pesos(n), frase: "quieres pagar menos", gana: "cuesta menos" },
     { id: "seguridad", nombre: "Seguridad", corto: "seguridad", leer: puntosSeguridad, mejor: "mayor", abs: 0.05, ver: (n, v) => textoSeguridad(v), frase: "la seguridad es lo primero para ti", gana: "más seguridad" },
-    { id: "espacio", nombre: "Espacio", corto: "espacio", leer: v => (num(v.pasajeros) == null || cajuelaUtil(v) == null ? null : num(v.pasajeros) * 100000 + num(v.cajuela_l)), mejor: "mayor", espacio: true,
+    { id: "espacio", nombre: "Espacio", corto: "espacio", leer: v => (num(v.pasajeros) == null || num(v.cajuela_l) == null || valor(v.cajuela_metodo) === "Volumen máximo" ? null : num(v.pasajeros) * 100000 + num(v.cajuela_l)), mejor: "mayor", espacio: true,
       ver: (n, v) => `${num(v.pasajeros)} pasajeros · ${num(v.cajuela_l)} L de cajuela${valor(v.cajuela_metodo) ? ` (${minusc(valor(v.cajuela_metodo))})` : ""}`, frase: "ocupas más espacio", gana: "más espacio" },
     { id: "consumo", nombre: "Consumo", corto: "consumo", leer: v => costoKm(v), mejor: "menor", tol: 0.05, ver: (n, v) => verConsumo(v, n), frase: "quieres gastar menos en moverte", gana: "gasta menos" },
     { id: "desempeno", nombre: "Desempeño", corto: "potencia", leer: v => num(v.potencia_hp), mejor: "mayor", tol: 0.05, ver: n => n + " hp", frase: "quieres más potencia", gana: "más potencia" },
@@ -1814,6 +1825,10 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     // Entre eléctricos, un consumo medido con otra norma (o sin decir cuál) no se puede comparar.
     if (cat.id === "consumo") { const luz = vs.filter(v => familiaCombustible(v) === "Eléctrico"), nm = luz.map(v => valor(v.autonomia_norma));
       if (luz.length > 1 && (!nm.every(Boolean) || new Set(nm).size > 1)) return { cat, estado: "nd", motivo: "norma", textos: vs.map(v => (c.leer(v) == null ? "N/D" : c.ver(c.leer(v), v))), faltan: [] }; }
+    // Con 3 filas en todos, la cajuela con los 7 en uso; si no, la de detrás de la 2ª fila. Nunca una contra la otra.
+    let igualMedidas = mismaCajuela;
+    if (cat.espacio) { const [f, m] = vs.every(v => cajuela3(v) != null) ? [cajuela3, () => TRES_FILAS] : vs.every(v => cajuela2(v) != null) ? [cajuela2, metodo2] : [];
+      if (f) { igualMedidas = l => new Set(l.map(m)).size === 1; c = { ...cat, leer: v => (num(v.pasajeros) == null ? null : num(v.pasajeros) * 100000 + f(v)), ver: (n, v) => `${num(v.pasajeros)} pasajeros · ${f(v)} L de cajuela (${minusc(m(v))})` }; } }
     const vals = vs.map(v => c.leer(v));
     const textos = vs.map((v, i) => (vals[i] == null ? "N/D" : c.ver(vals[i], v)));
     if (vals.some(x => x == null)) return { cat, estado: "nd", textos, faltan: vs.filter((v, i) => vals[i] == null) };
@@ -1824,7 +1839,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       const caj = vals.map(x => x % 100000), conMax = caj.filter((_, i) => pas[i] === maxP), mejorC = Math.max(...conMax);
       // Si empatan en lugares y sus cajuelas se midieron distinto, no hay ganador.
       const empatan = vs.filter((_, i) => pas[i] === maxP);
-      if (empatan.length > 1 && !mismaCajuela(empatan)) return { cat, estado: "nd", motivo: "cajuela", textos, faltan: [] };
+      if (empatan.length > 1 && !igualMedidas(empatan)) return { cat, estado: "nd", motivo: "cajuela", textos, faltan: [] };
       cerca = vals.map((_, i) => pas[i] === maxP && caj[i] >= mejorC * 0.95);
     } else {
       const mejor = c.mejor === "menor" ? Math.min(...vals) : Math.max(...vals);
@@ -1906,7 +1921,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
     const b = vs[ps.indexOf(Math.min(...ps))];
     const ventajas = (v, o) => {
       const out = [], d = (c, t, mejor = "mayor", f = x => x) => { const x = num(v[c]), y = num(o[c]); if (x == null || y == null) return; const dif = mejor === "mayor" ? x - y : y - x; if (dif > Math.abs(y) * 0.05) out.push(t(f(Math.abs(x - y)))); };
-      d("potencia_hp", n => `${n} hp más`); d("rendimiento_combinado_kml", n => `${Math.round(n * 10) / 10} km/l mejor rendimiento`);
+      d("potencia_hp", n => `${n} hp más`); if (kmlServible(v) && kmlServible(o)) d("rendimiento_combinado_kml", n => `${Math.round(n * 10) / 10} km/l mejor rendimiento`);
       if (mismaCajuela([v, o])) d("cajuela_l", n => `${n} L más de cajuela`); d("pasajeros", n => `${n} ${n === 1 ? "lugar" : "lugares"} más`);
       d("aceleracion_0_100_s", n => `${segundos(Math.round(n * 10) / 10)} s menos de 0 a 100`, "menor");
       const a = contar(v, AYUDAS), ao = contar(o, AYUDAS); if (a != null && ao != null && a > ao) out.push(`${a - ao} ${a - ao === 1 ? "ayuda" : "ayudas"} de manejo más`);
@@ -1978,7 +1993,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       <thead><tr><th scope="col"><span class="sr-only">Dato</span></th>${completas.map(v => `<th scope="col"><a href="#/ficha/${esc(v.modelo_id)}/${esc(v.id)}">${esc(nombreVersion(v))}</a>${enPausa(v) ? ' <span class="etiqueta-pausa">Pausa</span>' : ""}</th>`).join("")}</tr></thead>
       <tbody>${seccionesDe(completas).map(([nombre, filas]) => { const vis = filas.filter(([, campo, op]) => !soloDif || new Set(completas.map(v => mostrarDato(v[campo], op))).size > 1);
         return !vis.length ? "" : `<tr class="seccion-fila"><th colspan="${vs.length + 1}" scope="colgroup">${esc(nombre)}</th></tr>` + vis.map(([t, campo, op, gana, igual]) => {
-        const f = completas.map(v => v[campo]); const g = ganadores(f, gana, igual && completas.map(v => v[igual]));
+        const f = completas.map(v => v[campo]); const g = campo.startsWith("rendimiento_") && !completas.every(kmlServible) ? new Set() : ganadores(f, gana, igual && completas.map(v => v[igual]));
         return `<tr><th scope="row">${esc(t)}</th>${f.map((d, i) => `<td class="${g.has(i) ? "mejor" : ""}">${mostrarDato(d, op)}${refs.marca(d)}${g.has(i) ? '<span class="sr-only"> (el mejor)</span>' : ""}${campo === "latin_ncap" && ncapParecido(completas[i]) ? `<small class="dato-parecido">${esc(ncapParecido(completas[i]))}${refs.marca(completas[i].latin_ncap_parecido)}</small>` : ""}</td>`).join("")}</tr>`;
       }).join(""); }).join("")}</tbody></table></div>`;
     app.innerHTML = `<div class="contenedor pantalla comparar-pantalla">

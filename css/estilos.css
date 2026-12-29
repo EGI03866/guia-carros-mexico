@@ -2341,3 +2341,9 @@ details.bloque details.fuente-pie > summary, details.fuente-pie > summary { font
 @media (max-width: 559px) { .encabezado.banda h1 { font-size: clamp(30px, 9.6vw, 44px); } }
 .ficha-pantalla .tarjeta.bloque details.fuente-pie > summary { font: 400 13px/1.4 var(--cuerpo); letter-spacing: 0; text-transform: none; padding-block: 0; }
 :where(small) { font-size: max(12px, .83em); } .selector.orden { font-size: max(12px, .8em); }
+
+/* ---------- Segundo borrador: avisos de cada carro en el top ---------- */
+.aviso.alerta-carro { font-size: 13.5px; line-height: 1.45; padding: 9px 12px; background: var(--tarjeta-2); color: var(--texto); }
+.aviso.alerta-carro.malo { background: var(--alerta-fondo); box-shadow: inset 3px 0 var(--malo); }
+.cuentas > :first-child:nth-last-child(3) { grid-column: 1 / -1; }
+.cuentas > div { align-content: start; }
