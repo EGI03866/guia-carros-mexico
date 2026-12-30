@@ -296,6 +296,11 @@
     </div>`;
   }
   const creditoCorto = v => { const c = recorteDe(v), a = avisoFoto(v); return v.foto?.url ? `${a ? a + " " : ""}Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}${c ? ". Fondo recortado" : ""}` : "Ilustración genérica; aún no tenemos foto"; };
+  // Pie de foto: una línea dentro de la imagen; al tocarla se abre la leyenda completa con licencia.
+  const ICONO_INFO = '<svg class="info-i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M12 11v5.6"/><path d="M12 7.4v.2"/></svg>';
+  const pieFoto = (f, largo) => f?.url ? `<details class="credito pie-foto"><summary aria-label="${esc(fotoCorta(f))}, ${esc(f.autor)}. Ver la información completa de la foto"><span>${esc(fotoCorta(f))} · ${esc(f.autor)}</span>${ICONO_INFO}</summary><p>${esc(largo)}${f.pagina ? ` <a href="${esc(f.pagina)}" target="_blank" rel="noopener">Ver la foto original</a>` : ""}</p></details>` : `<p class="credito">${esc(largo)}</p>`;
+  document.addEventListener("click", e => document.querySelectorAll(".pie-foto[open]").forEach(d => { if (!d.contains(e.target)) d.open = false; }));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".pie-foto[open]").forEach(d => { d.open = false; }); });
   // La barra de arriba toma el color de la escena mientras la escena se ve.
   let quitarEscena = null;
   function ponerEscena(tono, el) {
@@ -309,12 +314,12 @@
   const miniatura = v => { const c = recorteDe(v); return c ? `<span class="mini-rec" style="${pinta(v)}"><img src="${esc(c.mini)}" alt="" loading="lazy" decoding="async"></span>` : v.foto?.url ? miniFoto(v) : sinFoto(v); };
   const miniFoto = v => (v.foto?.url ? `<img src="${esc(chica(v.foto.url))}" alt="" loading="lazy" decoding="async">` : sinFoto(v));
   function imagen(v, extra = "", palabra = "") {
-    if (palabra || recorteDe(v)) return `<div class="imagen im-escena${palabra ? " con-palabra" : ""}" style="${pinta(v)}">${teatro(v, palabra || " ")}${extra}<p class="credito" title="${esc(creditoCorto(v))}">${esc(creditoCorto(v))}</p></div>`;
+    if (palabra || recorteDe(v)) return `<div class="imagen im-escena${palabra ? " con-palabra" : ""}" style="${pinta(v)}">${teatro(v, palabra || " ")}${extra}${pieFoto(v.foto, creditoCorto(v))}</div>`;
     return fotoReal(v, extra);
   }
   function fotoReal(v, extra = "") {
     if (v.foto?.url) { const a = avisoFoto(v), cr = `${a ? a + " " : ""}Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}`;
-      return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}<p class="credito" title="${esc(cr)}">${esc(cr)}</p></div>`; }
+      return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}${pieFoto(v.foto, cr)}</div>`; }
     return `<div class="imagen">${sinFoto(v, true)}${extra}</div>`;
   }
 
@@ -326,23 +331,23 @@
     const n = fotos.length, nombre = nombreVersion(v);
     return `<div class="galeria" data-n="${n}">
       <div class="imagen galeria-pista" tabindex="0" aria-label="Fotos de ${esc(nombre)}, desliza para ver más">${fotos.map((f, i) =>
-        `<figure class="galeria-foto" data-credito="${esc(creditoDe(f, v))}"><img src="${esc(f.url)}" alt="${esc(nombre)}, foto ${i + 1} de ${n}" loading="${i ? "lazy" : "eager"}" decoding="async"></figure>`).join("")}</div>
+        `<figure class="galeria-foto"><img src="${esc(f.url)}" alt="${esc(nombre)}, foto ${i + 1} de ${n}" loading="${i ? "lazy" : "eager"}" decoding="async"></figure>`).join("")}</div>
       <button class="galeria-flecha ant" type="button" aria-label="Foto anterior" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
       <button class="galeria-flecha sig" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
       <span class="galeria-cuenta" aria-live="polite">1 / ${n}</span>
-      <p class="credito" title="${esc(creditoDe(fotos[0], v))}">${esc(creditoDe(fotos[0], v))}</p>
+      <div class="galeria-pie">${fotos.map((f, i) => `<div${i ? " hidden" : ""}>${pieFoto(f, creditoDe(f, v))}</div>`).join("")}</div>
     </div>`;
   }
   function activarGaleria(raiz) {
     const g = raiz.querySelector(".galeria"); if (!g) return;
     const pista = g.querySelector(".galeria-pista"), fotos = [...pista.children], n = fotos.length;
-    const cuenta = g.querySelector(".galeria-cuenta"), cr = g.querySelector(".credito"), ant = g.querySelector(".ant"), sig = g.querySelector(".sig");
+    const cuenta = g.querySelector(".galeria-cuenta"), pies = [...g.querySelectorAll(".galeria-pie > div")], ant = g.querySelector(".ant"), sig = g.querySelector(".sig");
     let actual = 0;
     const marcar = () => {
       const i = Math.max(0, Math.min(n - 1, Math.round(pista.scrollLeft / pista.clientWidth)));
       if (i === actual && cuenta.dataset.listo) return;
       actual = i; cuenta.dataset.listo = 1; cuenta.textContent = `${i + 1} / ${n}`;
-      cr.textContent = cr.title = fotos[i].dataset.credito; ant.hidden = i === 0; sig.hidden = i === n - 1;
+      pies.forEach((x, j) => { x.hidden = j !== i; }); ant.hidden = i === 0; sig.hidden = i === n - 1;
     };
     const ir = d => pista.scrollTo({ left: (actual + d) * pista.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     pista.addEventListener("scroll", () => requestAnimationFrame(marcar), { passive: true });
@@ -712,6 +717,7 @@
       <section class="seccion"><h2>4. Cuando falta un dato</h2>
         <p>Si la marca no publica un dato, en ese punto el carro cuenta como uno típico de la lista (a la mitad), sin premiar ni castigar. Pero si es una de tus 3 prioridades, cuenta como uno de los de abajo y lleva el aviso <b>«Faltan datos importantes»</b>. Así ningún carro gana por no publicar información.</p>
         <p>Si menos de 40% de los carros de tu lista publica un dato, ese punto no se usa: lo cambiamos por uno parecido (por ejemplo, 0 a 100 por peso y potencia) y lo decimos arriba del top, junto con la confianza del resultado.</p>
+        <p>Si pides carro para pista, las SUV van debajo de coupés, convertibles, sedanes y hatchbacks, salvo que hayas marcado SUV. Al que no publica su 0 a 100 no lo tomamos como lento: usamos sus kilos por caballo, si publica peso y potencia, y te lo decimos en su tarjeta.</p>
         <p>La cajuela solo se compara cuando se midió igual: si llevas a 6 o más, la que queda con la tercera fila en uso; si no, la de detrás de la segunda. Si Latin NCAP le dio de 0 a 2 estrellas a uno casi igual y con las mismas bolsas de aire, le resta en seguridad; y cuando pides seguridad o llevas a la familia, los de 2 bolsas van al final. Con carga pesada, primero va la que más kilos aguanta. El gasto se compara en pesos por km para que los eléctricos entren parejo: ${esc(ENERGIA.nota)}.</p>
         <p>En seguridad pasa igual: si la marca no publica sus bolsas de aire o sus ayudas, esa parte cuenta a la mitad.</p></section>
       <section class="seccion"><h2>5. Lo que no medimos</h2>
@@ -1060,7 +1066,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
         ${cuentas(v)}
         ${x.razones?.length ? `<p class="razones-titulo">Por confirmar en la agencia</p><ul class="razones">${x.razones.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
         ${x.avisos?.length ? `<p class="razones-titulo">Confirma en la agencia</p><ul class="razones">${x.avisos.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
-        ${x.mas ? `<p class="nota">Y ${x.mas} ${x.mas === 1 ? "versión más" : "versiones más"} de este modelo también te sirven. Las ves en la ficha.</p>` : ""}
+        ${x.mas ? `<p class="nota">Y ${x.mas} ${x.mas === 1 ? "versión más de este modelo también te sirve. La" : "versiones más de este modelo también te sirven. Las"} ves en la ficha.</p>` : ""}
         ${x.faltan?.filter(f => !(x.faltanImportantes || []).includes(f)).length ? `<p class="nota">La marca no publica: ${esc([...new Set(x.faltan.filter(f => !(x.faltanImportantes || []).includes(f)))].join(", "))}.</p>` : ""}
         <div class="acciones"><a class="boton principal chico" href="${ficha}">Ver ficha completa</a>${botonComparar(v.id, true)}${botonGuardar(v.id, true)}</div>
       </div>
@@ -1190,7 +1196,7 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
   function estrenarGanador(g, v) {
     const caja = g.querySelector(".imagen"), llega = "cubic-bezier(.16, 1, .3, 1)", mete = "cubic-bezier(.77, 0, .175, 1)";
     const el = document.createElement("div"); el.className = "g-escena"; el.style.cssText = pinta(v);
-    el.innerHTML = `<div class="g-fondo"></div><div class="g-cuerpo">${teatro(v, "1")}<div class="g-texto"><p>El que mejor cumple con lo que pediste</p><b>${esc(nombreVersion(v))}</b><span>${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</span></div></div><p class="g-credito">${esc(creditoCorto(v))}</p>`;
+    el.innerHTML = `<div class="g-fondo"></div><div class="g-cuerpo">${teatro(v, "1")}<div class="g-texto"><p>El que mejor cumple con lo que pediste</p><b>${esc(nombreVersion(v))}</b><span>${mostrarDato(v.precio_lista_mxn, { formato: pesos })}</span></div></div><p class="g-credito">${v.foto?.url ? `${esc(fotoCorta(v.foto))} · ${esc(v.foto.autor)}` : esc(creditoCorto(v))}</p>`;
     el.setAttribute("aria-hidden", "true"); document.body.append(el);
     const q = x => el.querySelector(x), carro = q(".t-carro"), img = carro.tagName === "IMG" ? carro : null;
     let fin = false, reloj = 0;
@@ -1323,8 +1329,9 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       const coincide = v => !t || puntajeBusqueda(v, t) > 0;
       const sinResultados = () => {
         if (!t) return `<p class="aviso">Ningún carro cumple con esos filtros. Prueba a quitar alguno.</p>`;
-        const falta = marcaQueFalta(t);
+        const falta = marcaQueFalta(leerBusqueda(t).resto);
         if (falta) return avisoMarca(falta);
+        const fs = leerBusqueda(t).filtros; if (fs.length) return `<p class="aviso">No hay carros que cumplan todo: ${esc(fs.map(f => f.nombre).join(", "))}${leerBusqueda(t).resto ? ` y «${esc(leerBusqueda(t).resto)}»` : ""}. Quita una palabra.</p>`;
         const sug = sugerenciasBusqueda(t, new Map(FAMILIAS.map(f => [f.mid, f.g])));
         return `<p class="aviso">No encontramos «${esc(t)}» en la guía. Puede que aún no lo agreguemos.</p>` +
           (sug.length ? `<div class="tarjeta grupo-marca"><h3>¿Quisiste decir…?</h3>${sug.map(x => fila(x.mid, x.g)).join("")}</div>` : "");
@@ -1347,13 +1354,17 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
       }
       const puntaje = g => t ? Math.max(0, ...g.filter(pasaFiltros).map(v => puntajeBusqueda(v, t))) : 1;
       // Si buscaste una marca que no está, no se rellena con carros que solo se escriben parecido.
-      const vale = (t && marcaQueFalta(t) ? [] : FAMILIAS).map(({ mid, g }) => ({ mid, g, p: puntaje(g) })).filter(x => x.p > 0 && x.g.some(pasaFiltros));
+      const vale = (t && marcaQueFalta(leerBusqueda(t).resto) ? [] : FAMILIAS).map(({ mid, g }) => ({ mid, g, p: puntaje(g) })).filter(x => x.p > 0 && x.g.some(pasaFiltros));
       let html;
       if (t) {
         // Con búsqueda: primero lo que más se parece a lo que escribiste, sin agrupar por marca si hay pocos.
-        const mejor = Math.max(0, ...vale.map(x => x.p));
-        const top = vale.filter(x => x.p === mejor), resto = vale.filter(x => x.p < mejor);
-        html = vale.length ? `<div class="tarjeta grupo-marca"><h3>${top.length === 1 ? "Resultado" : "Resultados"}</h3>${top.map(x => fila(x.mid, x.g)).join("")}</div>` +
+        // Si la búsqueda trae filtros («camioneta 7 pasajeros»), se dice qué se entendió y salen todos; «barato» ordena por precio.
+        const b = leerBusqueda(t), min = x => Math.min(Infinity, ...x.g.filter(v => !enPausa(v) && pasaFiltros(v) && puntajeBusqueda(v, t) > 0).map(v => num(v.precio_lista_mxn) ?? Infinity));
+        if (b.orden === "precio") vale.sort((x, y) => min(x) - min(y));
+        const entendi = b.filtros.length ? `<p class="nota entendi">Buscamos: ${esc(b.filtros.map(f => f.nombre).join(" · "))}${b.resto ? ` · «${esc(b.resto)}»` : ""}</p>` : "";
+        const mejor = b.orden ? 0 : Math.max(0, ...vale.map(x => x.p));
+        const top = vale.filter(x => !mejor || x.p === mejor), resto = vale.filter(x => mejor && x.p < mejor);
+        html = vale.length ? `${entendi}<div class="tarjeta grupo-marca"><h3>${top.length === 1 ? "Resultado" : "Resultados"}</h3>${top.map(x => fila(x.mid, x.g)).join("")}</div>` +
           (resto.length ? `<div class="tarjeta grupo-marca"><h3>También se parecen</h3>${resto.slice(0, 12).map(x => fila(x.mid, x.g)).join("")}</div>` : "") : "";
       } else {
         const marcas = [...new Set(VS.map(v => v.marca))].sort();
@@ -1860,8 +1871,8 @@ float f(vec2 p){float v=0.,k=.5;for(int i=0;i<4;i++){v+=k*n(p);p=mat2(1.6,1.2,-1
         const vs = fam.g.filter(sirve), varios = new Set(vs.map(v => v.anio_modelo)).size > 1;
         res.innerHTML = `<p class="ec-tit"><button type="button" class="enlace" data-volver>Otro modelo</button><b>${esc(marcaModelo(fam.g[0]))}</b> elige la versión</p><ul class="ec-lista">${vs.map(v => `<li><button type="button" data-id="${esc(v.id)}"><b>${esc(versionCorta(v) || v.modelo)}${varios ? " " + esc(v.anio_modelo) : ""}</b><small>${precio(v)}${enPausa(v) ? " · en pausa" : ""}</small></button></li>`).join("")}</ul>`; return; }
       if (!q) { res.innerHTML = `<div class="ec-marcas">${marcas.map(m => `<button type="button" class="opcion pequena" data-marca="${esc(m)}">${esc(m)}</button>`).join("")}</div>`; return; }
-      const falta = marcaQueFalta(q);
-      const l = falta ? [] : FAMILIAS.map(f => ({ f, p: Math.max(0, ...f.g.filter(sirve).map(v => puntajeBusqueda(v, q))) })).filter(x => x.p).sort((a, b) => b.p - a.p).slice(0, marcas.includes(q) ? 60 : 10);
+      const falta = marcaQueFalta(leerBusqueda(q).resto);
+      const l = falta ? [] : FAMILIAS.map(f => ({ f, p: Math.max(0, ...f.g.filter(sirve).map(v => puntajeBusqueda(v, q))), $: Math.min(Infinity, ...f.g.filter(v => sirve(v) && puntajeBusqueda(v, q) > 0).map(v => num(v.precio_lista_mxn) ?? Infinity)) })).filter(x => x.p).sort((a, b) => (leerBusqueda(q).orden ? a.$ - b.$ || 0 : b.p - a.p)).slice(0, marcas.includes(q) ? 60 : 10);
       res.innerHTML = l.length ? `<ul class="ec-lista">${l.map(({ f }) => `<li><button type="button" data-fam="${esc(f.mid)}"><b>${esc(marcaModelo(f.g[0]))}</b><small>${f.g.filter(sirve).length} ${f.g.filter(sirve).length === 1 ? "versión" : "versiones"}</small></button></li>`).join("")}</ul>` : `<p class="nota">${falta ? `Todavía no tenemos ${esc(falta)}.` : `No encontramos «${esc(q)}».`}</p>`;
     };
     inp.addEventListener("input", () => { fam = null; pinta(); });

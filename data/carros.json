@@ -6355,6 +6355,60 @@
    "url": "https://my-car.mx/auto/renault-arkana-hybrid-e-tech/version/esprit-alpine-639238215309579625",
    "consultado": "2026-12-29",
    "tipo": "Distribuidor"
+  },
+  "motorpasion-edge-7-pasajeros": {
+   "titulo": "Motorpasión México: Ford Edge, tres filas y 7 pasajeros",
+   "url": "https://www.motorpasion.com.mx/industria/espacioso-suv-hibrido-tres-filas-asientos-mexico-rinde-1-100-km-tanque-uno-nuevos",
+   "consultado": "2026-12-30",
+   "tipo": "Prensa"
+  },
+  "ford-us-bronco-sport-2026": {
+   "titulo": "Ford EE. UU.: especificaciones de la Bronco Sport 2026",
+   "url": "https://www.ford.com/suvs/bronco-sport/2026/specs/",
+   "consultado": "2026-12-30",
+   "tipo": "EE. UU."
+  },
+  "xataka-gti-0-100": {
+   "titulo": "Xataka México: Golf GTI 2025, 0 a 100 en 5.9 s",
+   "url": "https://www.xataka.com.mx/automovil/volkswagen-golf-gti-2025-llega-a-mexico-nuevo-sistema-iluminacion-261-hp-velocidad-maxima-250-kilometros-hora",
+   "consultado": "2026-12-30",
+   "tipo": "Prensa"
+  },
+  "subaru-asia-brz": {
+   "titulo": "Subaru Asia: folleto del BRZ (0 a 100 km/h)",
+   "url": "https://www.subaru.asia/brochures/brz_my.pdf",
+   "consultado": "2026-12-30",
+   "tipo": "Marca, otro país"
+  },
+  "autoentusiastas-mustang-gt-2026": {
+   "titulo": "AUTOentusiastas (Brasil): Mustang GT Performance 2026, cifra de Ford",
+   "url": "https://autoentusiastas.com.br/2026/10/ford-mustang-gt-performance-2026-v8-de-492-cv-esta-de-volta/",
+   "consultado": "2026-12-30",
+   "tipo": "Prensa"
+  },
+  "my-car-vw-cross-sport": {
+   "titulo": "my-car.mx: Volkswagen Cross Sport 2026 (precio de lista)",
+   "url": "https://my-car.mx/auto/Volkswagen-Cross-Sport",
+   "consultado": "2026-12-30",
+   "tipo": "Distribuidor"
+  },
+  "mecanicaonline-gli-2026": {
+   "titulo": "Mecânica Online (Brasil): Jetta GLI 2026, 0 a 100 en 6.6 s",
+   "url": "https://mecanicaonline.com.br/2025/12/vw-jetta-gli-2026-traz-motor-de-golf-gti-e-nova-identidade-visual-da-marca/",
+   "consultado": "2026-12-30",
+   "tipo": "Prensa"
+  },
+  "autotest-taos-2026": {
+   "titulo": "Autotest (Argentina): prueba del Taos 2026 hecho en México",
+   "url": "https://autotest.com.ar/pruebas/volkswagen-taos-2026-test-drive/",
+   "consultado": "2026-12-30",
+   "tipo": "Prensa"
+  },
+  "adac-prelude": {
+   "titulo": "ADAC (Alemania): Honda Prelude, cifra del fabricante",
+   "url": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/honda/honda-prelude-test/",
+   "consultado": "2026-12-30",
+   "tipo": "Prensa"
   }
  },
  "versiones": [
@@ -31662,8 +31716,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "ford-us-bronco-sport-2026",
+    "nota": "Dato de la versión de EE. UU.; la ficha de México no lo dice."
    },
    "carroceria": {
     "valor": "SUV",
@@ -31841,8 +31896,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "ford-us-bronco-sport-2026",
+    "nota": "Dato de la versión de EE. UU.; la ficha de México no lo dice."
    },
    "carroceria": {
     "valor": "SUV",
@@ -32020,8 +32076,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "ford-us-bronco-sport-2026",
+    "nota": "Dato de la versión de EE. UU.; la ficha de México no lo dice."
    },
    "carroceria": {
     "valor": "SUV",
@@ -32199,8 +32256,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "ford-us-bronco-sport-2026",
+    "nota": "Dato de la versión de EE. UU.; la ficha de México no lo dice."
    },
    "carroceria": {
     "valor": "SUV",
@@ -33750,8 +33808,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "motorpasion-edge-7-pasajeros",
+    "nota": "Tres filas, 2+2+3. Lo publica la prensa, no la ficha de Ford."
    },
    "carroceria": {
     "valor": "SUV",
@@ -33938,8 +33997,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "motorpasion-edge-7-pasajeros",
+    "nota": "Tres filas, 2+2+3. Lo publica la prensa, no la ficha de Ford."
    },
    "carroceria": {
     "valor": "SUV",
@@ -34126,8 +34186,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "motorpasion-edge-7-pasajeros",
+    "nota": "Tres filas, 2+2+3. Lo publica la prensa, no la ficha de Ford."
    },
    "carroceria": {
     "valor": "SUV",
@@ -34305,8 +34366,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 7,
+    "fuente": "motorpasion-edge-7-pasajeros",
+    "nota": "Tres filas, 2+2+3. Lo publica la prensa, no la ficha de Ford."
    },
    "carroceria": {
     "valor": "SUV",
@@ -76661,8 +76723,9 @@
     "fuente": "honda-prelude-ficha-2027"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 8.2,
+    "fuente": "adac-prelude",
+    "nota": "Cifra de Honda para Europa, donde declara 184 cv; el de México declara 200 hp."
    },
    "pista": {
     "valor": [
@@ -79472,8 +79535,9 @@
     "fuente": "ford-mustang-2026-catalogo"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 4.3,
+    "fuente": "autoentusiastas-mustang-gt-2026",
+    "nota": "Cifra de Ford para Brasil, mismo V8 5.0 y caja de 10 velocidades (492 cv, unos 485 hp)."
    },
    "pista": {
     "valor": [
@@ -118229,8 +118293,9 @@
     "fuente": "vw-gli-ficha-2027"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 6.6,
+    "fuente": "mecanicaonline-gli-2026",
+    "nota": "Cifra del Jetta GLI 2026 vendido en Brasil, mismo motor 2.0 turbo y caja DSG de 7."
    },
    "pista": {
     "valor": [
@@ -119757,8 +119822,9 @@
     "fuente": "vw-taos-ficha-2025"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 9.8,
+    "fuente": "autotest-taos-2026",
+    "nota": "Medido por la prensa argentina en un Taos 2026 hecho en México, con 150 hp y caja de 8. En altura tarda más."
    },
    "pista": {
     "valor": "N/D",
@@ -119943,8 +120009,9 @@
     "fuente": "vw-taos-ficha-2025"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 9.8,
+    "fuente": "autotest-taos-2026",
+    "nota": "Medido por la prensa argentina en un Taos 2026 hecho en México, con 150 hp y caja de 8. En altura tarda más."
    },
    "pista": {
     "valor": "N/D",
@@ -120129,8 +120196,9 @@
     "fuente": "vw-taos-ficha-2025"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 9.8,
+    "fuente": "autotest-taos-2026",
+    "nota": "Medido por la prensa argentina en un Taos 2026 hecho en México, con 150 hp y caja de 8. En altura tarda más."
    },
    "pista": {
     "valor": "N/D",
@@ -121454,9 +121522,9 @@
    "anio_modelo": 2026,
    "estado": "a_la_venta",
    "precio_lista_mxn": {
-    "valor": "N/D",
-    "fuente": null,
-    "nota": "La página del Cross Sport 2026 no muestra precio, solo una promoción."
+    "valor": 1175190,
+    "fuente": "my-car-vw-cross-sport",
+    "nota": "Precio de lista según un distribuidor; la página de Volkswagen solo muestra una promoción."
    },
    "motor": {
     "valor": "4 cilindros turbo",
@@ -121671,8 +121739,9 @@
     "fuente": "vw-golf-gti-ficha-2026"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5.9,
+    "fuente": "xataka-gti-0-100",
+    "nota": "Cifra del GTI 2025 vendido en México, con los mismos 261 hp."
    },
    "pista": {
     "valor": [
@@ -165879,8 +165948,9 @@
     "fuente": "subaru-brz-26"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 6.3,
+    "fuente": "subaru-asia-brz",
+    "nota": "Cifra de Subaru para Asia; Subaru México no la publica."
    },
    "pista": {
     "valor": "N/D",
@@ -166063,8 +166133,9 @@
     "fuente": "subaru-brz-26"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 6.8,
+    "fuente": "subaru-asia-brz",
+    "nota": "Cifra de Subaru para Asia; Subaru México no la publica."
    },
    "pista": {
     "valor": "N/D",
@@ -166247,8 +166318,9 @@
     "fuente": "subaru-brz-26"
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 6.3,
+    "fuente": "subaru-asia-brz",
+    "nota": "Cifra de Subaru para Asia; Subaru México no la publica."
    },
    "pista": {
     "valor": "N/D",
@@ -166437,8 +166509,9 @@
     "nota": "De la ficha del BRZ tS; Subaru no publica una ficha aparte de la Yellow Edition."
    },
    "aceleracion_0_100_s": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 6.3,
+    "fuente": "subaru-asia-brz",
+    "nota": "Cifra de Subaru para Asia; Subaru México no la publica."
    },
    "pista": {
     "valor": "N/D",
@@ -191533,8 +191606,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "my-car-chirey-tiggo-4-pro",
+    "nota": "Dato publicado para el Tiggo 4 Pro 2027, que es el mismo carro sin rediseño."
    },
    "carroceria": {
     "valor": "SUV",
@@ -191714,8 +191788,9 @@
     "fuente": null
    },
    "pasajeros": {
-    "valor": "N/D",
-    "fuente": null
+    "valor": 5,
+    "fuente": "my-car-chirey-tiggo-4-pro",
+    "nota": "Dato publicado para el Tiggo 4 Pro 2027, que es el mismo carro sin rediseño."
    },
    "carroceria": {
     "valor": "SUV",

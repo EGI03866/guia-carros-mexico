@@ -143,6 +143,11 @@ function avisoFoto(v) {
   if (pais || f.foto_tomada) return `Foto tomada${pais ? ` en ${en}` : ""}${f.foto_tomada ? ` en ${f.foto_tomada}` : ""}${fin}`;
   return `No sabemos de qué año ni de qué país es esta foto${fin}`;
 }
+// Lo que va sobre la foto, en una línea: año y país. La leyenda completa se abre al tocar.
+function fotoCorta(f) {
+  const anio = typeof f?.foto_anio === "number" ? f.foto_anio : f?.foto_tomada || null, pais = f?.foto_mercado && f.foto_mercado !== "N/D" ? f.foto_mercado : null;
+  return "Foto: " + ([anio, pais].filter(Boolean).join(", ") || "año y país N/D");
+}
 const textoPromo = (p, largo) => `Promoción: ${pesos(p.precio)} ${p.condicion}, ${p.vence ? "hasta el " + fechaCorta(p.vence) : `sin fecha de fin publicada; vista el ${fechaCorta(p.vista).replace(/ \d{4}$/, "")}`}.${p.contado && largo ? ` De contado: ${pesos(p.contado)}.` : ""}`;
 function precioViejo(datos, v, hoy = new Date()) {
   const f = datos.fuentes[v.precio_lista_mxn?.fuente];
@@ -688,7 +693,9 @@ function ordenCarga(v) {
   return kg == null ? (esLigera(v) ? 30000 : 20000) : (esChasis(v) ? 10000 : 0) + 9000 - kg;
 }
 // Qué va antes de los puntos: con seguridad o familia, los de 2 bolsas de aire se van al final; con carga pesada, la carga útil.
-const escalon = (v, r) => (pideSeguridad(r) && pocasBolsas(v) ? 1e6 : 0) + (pideCarga(r) ? ordenCarga(v) : 0);
+// En pista, las SUV van debajo de coupés, convertibles, sedanes y hatchbacks, salvo que tú hayas marcado SUV.
+const suvEnPista = (v, r) => enPista(r) && valor(v.carroceria) === "SUV" && !(r.tipo || []).includes("SUV");
+const escalon = (v, r) => (pideSeguridad(r) && pocasBolsas(v) ? 1e6 : 0) + (suvEnPista(v, r) ? 1e5 : 0) + (pideCarga(r) ? ordenCarga(v) : 0);
 // Lo que conviene saber antes de elegirlo: sale en la tarjeta, con otro color si le resta.
 function alertas(v, r) {
   const out = [], s = avisoSeguridad(v);
@@ -904,6 +911,9 @@ function puntuar(vs, r) {
       return k.sinLugar ? dist : 0.5 * pos + 0.5 * dist;
     };
     const rels = nums.map(relDe).sort((a, b) => a - b);
+    // El 0 a 100 que no se publica no se toma como malo: si hay peso y potencia, se estima su lugar con los kg por caballo.
+    const kgs = c === "aceleracion" ? res.map(x => CRITERIOS.peso_potencia.leer(x.v, r)) : null, kgsAsc = kgs && kgs.filter(x => x != null).sort((a, b) => a - b);
+    const porPeso = i => { const n = kgs?.[i]; if (n == null || kgsAsc.length < 2) return null; const peores = kgsAsc.filter(y => y > n).length / (kgsAsc.length - 1), dist = (kgsAsc.at(-1) - n) / (kgsAsc.at(-1) - kgsAsc[0] || 1); return Math.min(1, 0.5 * peores + 0.5 * dist); };
     const cuantil = q => (rels.length ? rels[Math.floor((rels.length - 1) * q)] : 0.5);
     const sinDato = importantes.has(c) ? Math.min(0.3, cuantil(0.25)) : Math.min(0.5, cuantil(0.5));
     // «El mejor de N» se dice solo entre los que se midieron igual. Y dos eléctricos con normas distintas y casi el mismo gasto quedan empatados.
@@ -917,6 +927,11 @@ function puntuar(vs, r) {
     res.forEach((x, i) => {
       const val = vals[i];
       // Sin dato no se castiga ni se premia: cuenta como término medio, y se avisa.
+      const suple = val == null ? porPeso(i) : null;
+      if (suple != null) {
+        x.puntos += (suple * peso) / total; x.puntosSin += (suple * peso) / totalSin;
+        x.detalle.push({ criterio: c, peso, valor: kgs[i], rel: suple, estimado: true, lugar: 0, de: 0, texto: `0 a 100 N/D; por peso y potencia: ${kgs[i].toFixed(1)} kg por hp` }); return;
+      }
       if (val == null) {
         x.faltan.push(k.texto);
         if (importantes.has(c)) x.faltanImportantes.push(k.texto);
@@ -937,6 +952,19 @@ function puntuar(vs, r) {
 }
 // «Casi igual por menos»: el mejor de otro modelo que cueste al menos 20% menos que el ganador y quede a 8 puntos o menos,
 // sin contar el presupuesto. Nunca uno que mandamos al final por seguridad o por carga.
+// Una diferencia que se pueda comparar: mismo método de medición, misma norma y textos distintos. Si no, null.
+function diferencia(d, e, a, b) {
+  if (d.estimado || e.estimado || (d.grupo || null) !== (e.grupo || null)) return null;
+  const k = CRITERIOS[d.criterio], dos = (primero, este) => ({ criterio: d.criterio, primero, este });
+  if (d.criterio === "espacio" && !d.grupo) return null;
+  if (k.empata && normasDistintas(a, b)) return null;
+  if (d.criterio === "seguridad") {
+    const n = numBolsas(a), m = numBolsas(b); if (n && m && n > m) return dos(`${n} bolsas de aire`, `${m}`);
+    const p = estrellasNcap(a), q = estrellasNcap(b); if (p != null && q != null && p > q) return dos(`${conEstrellas(p)} en Latin NCAP`, `${q}`);
+    const s = contar(a, AYUDAS), t = contar(b, AYUDAS); return s != null && t != null && s > t ? dos(`${s} de 4 ayudas de manejo`, `${t}`) : null;
+  }
+  return d.texto && e.texto && d.texto !== e.texto ? dos(d.texto, e.texto) : null;
+}
 const AHORRO_MINIMO = 0.2, PUNTOS_CERCA = 8;
 function casiIgual(l, mismo = (a, b) => a.marca === b.marca && a.modelo === b.modelo) {
   const g = l[0], p = g && num(g.v.precio_lista_mxn); if (!p) return null;
@@ -944,9 +972,9 @@ function casiIgual(l, mismo = (a, b) => a.marca === b.marca && a.modelo === b.mo
     .sort((a, b) => b.puntosSin - a.puntosSin || num(a.v.precio_lista_mxn) - num(b.v.precio_lista_mxn))[0];
   if (!x) return null;
   const q = num(x.v.precio_lista_mxn), de = o => new Map(o.detalle.map(d => [d.criterio, d])), a = de(g), b = de(x);
-  // En qué gana el primero: lo que más puntos le da de ventaja.
+  // En qué gana el primero: lo que más puntos le da de ventaja. Solo datos medidos igual y que de verdad cambian.
   const pierde = [...a.values()].filter(d => d.criterio !== "presupuesto" && b.has(d.criterio) && d.rel - b.get(d.criterio).rel > 0.05)
-    .sort((m, n) => (n.rel - b.get(n.criterio).rel) * n.peso - (m.rel - b.get(m.criterio).rel) * m.peso).slice(0, 2).map(d => ({ criterio: d.criterio, primero: d.texto, este: b.get(d.criterio).texto }));
+    .sort((m, n) => (n.rel - b.get(n.criterio).rel) * n.peso - (m.rel - b.get(m.criterio).rel) * m.peso).map(d => diferencia(d, b.get(d.criterio), g.v, x.v)).filter(Boolean).slice(0, 2);
   return { x, ahorro: p - q, pct: Math.round((1 - q / p) * 100), puntos: Math.max(0, g.puntosSin - x.puntosSin), pierde };
 }
 
@@ -1035,7 +1063,7 @@ function tablaPagos(prestamo, tasaAnual, meses, iva) {
 // ---------- Buscador tolerante ----------
 // Encuentra el carro aunque lo escribas como suena o con un error: «thao» → Taos, «corola» → Corolla, «chevy» → Chevrolet.
 const APODOS = { chery: "chirey", mitsu: "mitsubishi", peyo: "peugeot", great: "gwm", wall: "gwm", vw: "volkswagen", volks: "volkswagen", chevy: "chevrolet", chevi: "chevrolet", mercedes: "mercedes-benz", benz: "mercedes-benz", mb: "mercedes-benz",
-  gladiator: "jt", landrover: "land rover", rangerover: "range rover", rr: "range rover", camioneta: "suv", troca: "pickup", troka: "pickup", pick: "pickup",
+  camionetas: "suv", trocas: "pickup", trokas: "pickup", gladiator: "jt", landrover: "land rover", rangerover: "range rover", rr: "range rover", camioneta: "suv", troca: "pickup", troka: "pickup", pick: "pickup",
   sedan: "sedán", hatch: "hatchback", electrico: "eléctrico", hibrido: "híbrido" };
 const sinAcentos = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 // Cómo suena en español: la h no suena, v=b, z/ce/ci=s, qu/k=c, ll=y, letras dobles = una.
@@ -1077,8 +1105,46 @@ function marcaQueFalta(q) {
   return MARCAS_FALTAN.find(es) || (alias && ALIAS_FALTAN[alias]) || (t.length >= 5 && MARCAS_FALTAN.find(m => m.length >= 5 && distancia(t.split(" ")[0], sinAcentos(m)) <= 1)) || null;
 }
 const textoBusqueda = v => [v.marca, v.modelo, v.version, typeof v.anio_modelo === "number" ? v.anio_modelo : "", valor(v.carroceria), valor(v.combustible)].join(" ");
-// Puntaje de una versión para lo que escribiste: 0 = no sale. Cada palabra que escribas tiene que coincidir con algo.
+// Frases que son filtros, no nombres: «camioneta 7 pasajeros», «eléctrico barato», «troca diésel», «suv de menos de 500 mil».
+const NUMEROS = { dos: 2, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9 };
+const FRASES = [
+  [/\b(\d{1,2}|dos|cuatro|cinco|seis|siete|ocho|nueve) (?:o mas )?(?:pasajeros?|personas?|plazas?|asientos?|lugares)\b/, m => { const n = Number(m[1]) || NUMEROS[m[1]]; return [`${n} o más pasajeros`, v => num(v.pasajeros) >= n]; }],
+  [/\b(?:3|tres) filas\b/, () => ["6 o más pasajeros", v => num(v.pasajeros) >= 6]],
+  [/\b(?:de )?(?:menos de|hasta|maximo) (\d+(?: \d{3})*) ?(mil|k|millon|millones|pesos)?\b/, m => { let n = Number(m[1].replace(/ /g, "")); n *= /^millon/.test(m[2] || "") ? 1e6 : m[2] === "mil" || m[2] === "k" || n < 5000 ? 1e3 : 1; return [`Hasta ${pesos(n)}`, v => num(v.precio_lista_mxn) != null && num(v.precio_lista_mxn) <= n]; }],
+  [/\b(?:mas )?(?:barat[oa]s?|economic[oa]s?)\b/, () => ["Del más barato al más caro", v => num(v.precio_lista_mxn) != null, "precio"]],
+  [/\b(?:camionetas?|suvs?)\b/, () => ["SUV", v => valor(v.carroceria) === "SUV"]],
+  [/\b(?:tro[ck]as?|pick ?ups?)\b/, () => ["Pickup", v => valor(v.carroceria) === "Pickup"]],
+  [/\b(?:sedan|sedanes)\b/, () => ["Sedán", v => valor(v.carroceria) === "Sedán"]],
+  [/\b(?:hatchbacks?|hatch)\b/, () => ["Hatchback", v => valor(v.carroceria) === "Hatchback"]],
+  [/\bcoupes?\b/, () => ["Coupé", v => valor(v.carroceria) === "Coupé"]],
+  [/\b(?:convertibles?|descapotables?)\b/, () => ["Convertible", v => valor(v.carroceria) === "Convertible"]],
+  [/\b(?:minivans?|vans)\b/, () => ["Van", v => valor(v.carroceria) === "Van"]],
+  [/\belectric[oa]s?\b/, () => ["Eléctrico", v => familiaCombustible(v) === "Eléctrico"]],
+  [/\bhibrid[oa]s? (?:enchufables?|conectables?)\b/, () => ["Híbrido conectable", v => familiaCombustible(v) === "Híbrido conectable"]],
+  [/\bhibrid[oa]s?\b/, () => ["Híbrido", v => /^Híbrido/.test(familiaCombustible(v) || "")]],
+  [/\bdiesel\b/, () => ["Diésel", v => familiaCombustible(v) === "Diésel"]],
+  [/\bautomatic[oa]s?\b/, () => ["Automática", v => familiaTransmision(v) === "Automática"]],
+  [/\b(?:manual|manuales|estandar)\b/, () => ["Manual", v => familiaTransmision(v) === "Manual"]],
+];
+const RELLENO = new Set("de del la las el los un una unos unas con para por y o que en mas mejor carro carros auto autos coche coches vehiculo nuevo nuevos familiar pesos".split(" "));
+let ultimaFrase = {};
+function leerBusqueda(q) {
+  if (ultimaFrase.q === q) return ultimaFrase;
+  let t = " " + palabras(q).join(" ") + " "; const filtros = []; let orden = null;
+  for (const [re, da] of FRASES) { const m = t.match(re); if (!m) continue; const [nombre, pasa, o] = da(m); filtros.push({ nombre, pasa }); orden = orden || o || null; t = t.replace(m[0], " "); }
+  const resto = filtros.length ? t.split(" ").filter(x => x && !RELLENO.has(x)).join(" ") : q;
+  return (ultimaFrase = { q, filtros, orden, resto });
+}
+// Puntaje de una versión para lo que escribiste: 0 = no sale. Primero los filtros; lo que sobre tiene que coincidir con su nombre.
 function puntajeBusqueda(v, q) {
+  const { filtros, resto } = leerBusqueda(q);
+  if (!filtros.length) return puntajeNombre(v, q);
+  if (filtros.every(f => f.pasa(v))) return resto ? puntajeNombre(v, resto) : 5;
+  // «Tornado Van», «Mustang convertible»: si la palabra es parte de su nombre, también sale.
+  const n = palabras(v.marca + " " + v.modelo + " " + v.version); return palabras(q).every(t => n.includes(t)) ? puntajeNombre(v, q) : 0;
+}
+// Cada palabra que escribas tiene que coincidir con algo.
+function puntajeNombre(v, q) {
   const ts = palabras(q).flatMap(t => palabras(APODOS[t] || t));
   if (!ts.length) return 1;
   const base = palabras(textoBusqueda(v));

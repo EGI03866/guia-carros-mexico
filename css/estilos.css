@@ -2395,7 +2395,26 @@ details.bloque details.fuente-pie > summary, details.fuente-pie > summary { font
 /* Datos rápidos impares: el último ocupa todo el ancho y no deja hueco. */
 @media (max-width: 559px) { .ficha-clave > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 560px) { .pantalla .ficha-hero .ficha-clave:has(> div:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-/* La leyenda de la foto (año y país) se lee completa, aunque ocupe varios renglones. */
-.imagen.im-escena > .credito, .imagen > .credito { white-space: normal; overflow: visible; text-overflow: clip; text-wrap: pretty; }
-.carro.ganador .im-escena .teatro { height: calc(100% - 38px); }
-@media (max-width: 899px) { .carro.ganador .imagen.im-escena { aspect-ratio: 4 / 3; } .carro.ganador .im-escena .teatro { height: calc(100% - 54px); --piso: 5cqh; } }
+/* Pie de foto: una línea con su propio espacio, así nunca queda encima del carro. La leyenda completa se abre al tocarla. */
+.imagen .pie-foto, .imagen.im-escena > .pie-foto, .ficha-foto .imagen > .pie-foto, .galeria .pie-foto { position: absolute; inset: auto 0 0 0; z-index: 3; margin: 0; padding: 0; max-width: none; background: none; text-shadow: none; overflow: visible; white-space: normal; font-size: 12px; line-height: 1.35; }
+.pie-foto summary { display: flex; align-items: center; gap: 8px; min-height: 30px; padding: 0 12px 0 14px; cursor: pointer; list-style: none; position: relative; }
+.pie-foto summary::-webkit-details-marker { display: none; }
+.pie-foto summary::before { content: ""; position: absolute; inset: -14px 0 0; }
+.pie-foto summary span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.info-i { flex: none; width: 17px !important; height: 17px; margin-left: auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.pie-foto summary:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
+.pie-foto p { margin: 0; padding: 10px 14px 12px; background: var(--tarjeta); color: var(--texto); text-wrap: pretty; overflow-wrap: anywhere; }
+.pie-foto p a { color: inherit; text-decoration: underline; }
+.pie-foto[open] { box-shadow: 0 -8px 24px rgb(0 0 0 / 18%); }
+.pie-foto[open] summary { background: var(--tarjeta); color: var(--texto); border-bottom: 1px solid var(--linea); }
+/* Sobre foto con fondo real va una franja lisa; sobre el recorte basta reservar el renglón. */
+.imagen:not(.im-escena) > .pie-foto summary, .galeria .pie-foto summary { background: var(--tarjeta-2); color: var(--texto); }
+.imagen:not(.im-escena) > .pie-foto[open] summary, .galeria .pie-foto[open] summary { background: var(--tarjeta); color: var(--texto); }
+.imagen:not(.im-escena):has(> .pie-foto) { box-sizing: border-box; padding-bottom: 30px; } .galeria { padding-bottom: 30px; }
+.im-escena .teatro, .carro.ganador .im-escena .teatro { height: calc(100% - 30px); --piso: 4cqh; }
+.im-escena .teatro.con-dibujo { --piso: 8cqh; }
+@media (max-width: 899px) { .carro.ganador .imagen.im-escena { aspect-ratio: 4 / 3; } }
+.entendi { margin: 0 0 10px; }
+
+/* Un dato rápido largo se parte en renglones en vez de ensanchar la pantalla. */
+.ficha-clave > div { min-width: 0; } .pantalla .ficha-hero .ficha-clave dd { white-space: normal; overflow-wrap: break-word; }

@@ -4,8 +4,8 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const raiz = path.join(__dirname, "..");
 const caja = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(caja);
-vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, avisoFoto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
-const { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, avisoFoto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
+vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, avisoFoto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, leerBusqueda, fotoCorta, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
+const { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, avisoFoto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, leerBusqueda, fotoCorta, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
 const ix = JSON.parse(fs.readFileSync(path.join(raiz, "data/indice.json"), "utf8"));
 const VS = ix.versiones.map(([b, vals]) => { const v = { ...b }; ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D" } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; }); return v; });
 const VENTA = VS.filter(v => !enPausa(v));
@@ -143,4 +143,34 @@ const maestro = JSON.parse(fs.readFileSync(path.join(raiz, "data/carros.json"), 
   exige(s.length > 0 && s.every(p => /sin fecha de fin publicada; vista el \d{1,2} [a-z]{3}\.?$/.test(textoPromo(p))), "una promoción sin fin no dice cuándo se vio: " + (s[0] && textoPromo(s[0])));
   console.log(`${s.length} versiones con promoción sin fecha de fin, por ejemplo: ${s[0] && textoPromo(s[0])}`);
 }
-console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo y tercer borrador pasan."); process.exit(fallas ? 1 : 0);
+{ // Cuarto borrador. Pista: ninguna SUV en los primeros 5, salvo que se haya marcado SUV.
+  const base = { uso: ["pista"], manejo: "deportivo", pasajeros: "2", presupuesto: 1200000, prioridad: ["aceleracion", "potencia"] };
+  const top = r => { const s = new Set(); return caso("Pista cuarto borrador", r).l.filter(x => { const k = x.v.marca + x.v.modelo; return s.has(k) ? false : s.add(k); }); };
+  for (const r of [base, { ...base, presupuesto: 2500000 }, { ...base, presupuesto: null }, { ...base, manejo: undefined, prioridad: ["potencia"] }]) exige(!top(r).slice(0, 5).some(x => forma(x.v) === "SUV"), "sale una SUV en los primeros 5 para pista: " + JSON.stringify(r));
+  exige(top({ ...base, tipo: ["SUV"] }).slice(0, 5).some(x => forma(x.v) === "SUV"), "marcaste SUV para pista y no sale ninguna");
+  const l = top(base), lugar = re => l.findIndex(x => re.test(x.v.marca + " " + x.v.modelo)) + 1;
+  exige(lugar(/Integra Type S/) <= 10 || l.slice(0, 10).some(x => /Integra/.test(x.v.modelo)), "el Integra Type S queda abajo del 10");
+  exige(l.filter(x => num(x.v.aceleracion_0_100_s) == null && num(x.v.peso_kg) && num(x.v.potencia_hp)).every(x => !x.faltanImportantes.includes("aceleración")), "se castiga a quien no publica el 0 a 100 aunque tenga peso y potencia");
+}
+{ // «Casi igual por menos» solo enseña datos medidos igual y que cambian.
+  let n = 0; const s = new Set();
+  for (const u of ["ciudad", "carretera", "familia", "trabajo", "pista"]) for (const p of ["seguridad", "espacio", "consumo", "potencia", "aceleracion"]) for (const m of [null, 600000, 900000, 1300000]) {
+    const r = { pago, flex: {}, uso: [u], prioridad: [p], presupuesto: m }, l = puntuar(VENTA.filter(v => cumple(v, r).estado === "si"), r), c = l.length && casiIgual(l); if (!c) continue;
+    for (const d of c.pierde) { n++; s.add(`${d.primero} contra ${d.este}`); const met = t => t.match(/cajuela \((.+)\)/)?.[1];
+      exige(d.primero !== d.este && !/N\/D|sin evaluar/.test(d.primero + d.este) && met(d.primero) === met(d.este), `«Casi igual por menos» compara «${d.primero}» contra «${d.este}»`); }
+  }
+  exige(n > 10, "«Casi igual por menos» se quedó sin diferencias"); if (process.argv.includes("--ver")) [...s].slice(0, 12).forEach(t => console.log("   " + t));
+}
+{ // Buscador: las frases son filtros.
+  const sale = q => VENTA.filter(v => puntajeBusqueda(v, q) > 0), modelos = l => new Set(l.map(v => v.marca + v.modelo)).size;
+  const c7 = sale("camioneta 7 pasajeros"); exige(modelos(c7) > 20 && c7.every(v => forma(v) === "SUV" && num(v.pasajeros) >= 7), "«camioneta 7 pasajeros»");
+  const eb = sale("eléctrico barato"); exige(modelos(eb) > 20 && eb.every(v => familiaCombustible(v) === "Eléctrico") && leerBusqueda("eléctrico barato").orden === "precio", "«eléctrico barato»");
+  const td = sale("troca diésel"); exige(td.length && td.every(v => forma(v) === "Pickup" && familiaCombustible(v) === "Diésel"), "«troca diésel»");
+  exige(sale("suv de menos de 500 mil").every(v => precio(v) <= 500000) && sale("suv de menos de 500 mil").length, "«suv de menos de 500 mil»");
+  exige(sale("tornado van").some(v => v.modelo === "Tornado Van") && !leerBusqueda("express max 2026").filtros.length && sale("mazda 3").some(v => /Mazda3/.test(v.modelo)), "un nombre se tomó como filtro");
+  for (const v of VENTA) exige(puntajeBusqueda(v, v.marca + " " + v.modelo) > 0, `buscar «${v.marca} ${v.modelo}» no lo encuentra`);
+}
+{ // Sobre la foto va una línea corta.
+  exige(fotoCorta({ foto_anio: 2024, foto_mercado: "Alemania" }) === "Foto: 2024, Alemania" && fotoCorta({ foto_anio: "N/D", foto_mercado: "N/D" }) === "Foto: año y país N/D", "la línea corta de la foto");
+}
+console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo, tercer y cuarto borrador pasan."); process.exit(fallas ? 1 : 0);
