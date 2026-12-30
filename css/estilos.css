@@ -2384,3 +2384,18 @@ details.bloque details.fuente-pie > summary, details.fuente-pie > summary { font
 .casi h3 { margin: 0 0 4px; font-size: 17px; line-height: 1.25; } .casi p { margin: 0 0 4px; } .casi .nota { color: var(--suave); }
 .casi-bot { grid-column: 1 / -1; }
 @media (min-width: 800px) { .casi { grid-template-columns: 168px minmax(0, 1fr) auto; padding: 22px 24px; } .casi-bot { grid-column: auto; align-self: center; } }
+
+/* Las tres herramientas del inicio, bajas en el celular: el ícono al lado del texto, sin hueco abajo. */
+@media (max-width: 699px) {
+  .h-herr-card { min-height: 0; grid-template-columns: 30px minmax(0, 1fr); column-gap: 12px; row-gap: 6px; padding: 16px 64px 16px 16px; align-items: center; }
+  .h-herr-card b { margin-top: 0; font-size: 21px; }
+  .h-herr-card p { grid-column: 1 / -1; max-width: none; font-size: 14px; }
+  .h-herr-card .disco { top: 14px; right: 14px; }
+}
+/* Datos rápidos impares: el último ocupa todo el ancho y no deja hueco. */
+@media (max-width: 559px) { .ficha-clave > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (min-width: 560px) { .pantalla .ficha-hero .ficha-clave:has(> div:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* La leyenda de la foto (año y país) se lee completa, aunque ocupe varios renglones. */
+.imagen.im-escena > .credito, .imagen > .credito { white-space: normal; overflow: visible; text-overflow: clip; text-wrap: pretty; }
+.carro.ganador .im-escena .teatro { height: calc(100% - 38px); }
+@media (max-width: 899px) { .carro.ganador .imagen.im-escena { aspect-ratio: 4 / 3; } .carro.ganador .im-escena .teatro { height: calc(100% - 54px); --piso: 5cqh; } }

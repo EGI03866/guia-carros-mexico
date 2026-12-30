@@ -4,8 +4,8 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const raiz = path.join(__dirname, "..");
 const caja = { window: {}, console, localStorage: { getItem: () => null, setItem() {} } }; vm.createContext(caja);
-vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
-const { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
+vm.runInContext(fs.readFileSync(path.join(raiz, "js/comun.js"), "utf8") + `;Object.assign(globalThis, { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, avisoFoto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, seccionesDe, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora });`, caja);
+const { datoFila, cumple, puntuar, casiIgual, usaPresupuesto, avisoFoto, confianzaTop, num, valor, familiaCombustible, familiaTraccion, esManual, nombreVersion, enPausa, puntajeBusqueda, marcaQueFalta, CRITERIOS, cajuelaPara, cajuela3, puntosSeguridad, avisoSeguridad, pruebaMala, pocasBolsas, esLigera, esChasis, costoKm, costosConectable, esConectable, alertas, promoVigente, textoPromo, hoySonora } = caja;
 const ix = JSON.parse(fs.readFileSync(path.join(raiz, "data/indice.json"), "utf8"));
 const VS = ix.versiones.map(([b, vals]) => { const v = { ...b }; ix.campos.forEach((c, i) => { const x = vals[i]; v[c] = x == null ? { valor: "N/D" } : Array.isArray(x) ? { valor: x[0], unidad: x[1] } : { valor: x }; }); return v; });
 const VENTA = VS.filter(v => !enPausa(v));
@@ -120,5 +120,27 @@ const caso = (n, r) => { r = { pago, flex: {}, ...r }; const ds = VENTA.map(v =>
   exige(cuenta.bajos <= 5, "ganan carros muy por debajo del presupuesto"); exige(cuenta.peores === 0, "gana uno que otro más caro iguala o mejora en todo");
   // Y no aplica a quien busca gastar menos.
   for (const r of [{ presupuesto: 900000, prioridad: ["precio"] }, { presupuesto: 900000, uso: ["primero"] }, { presupuesto: 900000, uso: ["plataformas"] }, { presupuesto: 900000, manejo: "economico" }, { presupuesto: 900000, uso: ["trabajo"], carga: ["pesada"] }]) exige(!usaPresupuesto(r), "el presupuesto empuja a quien busca gastar menos: " + JSON.stringify(r));
+}
+const maestro = JSON.parse(fs.readFileSync(path.join(raiz, "data/carros.json"), "utf8"));
+{ // Bloque 1: cada foto dice de qué año, versión y mercado es, y si no es el carro de aquí, lleva leyenda.
+  const fotos = maestro.versiones.flatMap(v => [v.foto, ...(Array.isArray(v.galeria) ? v.galeria : [])].filter(f => f?.url).map(f => [v, f]));
+  for (const [v, f] of fotos) {
+    exige((typeof f.foto_anio === "number" || f.foto_anio === "N/D") && f.foto_version && f.foto_mercado, `${v.id}: a su foto le falta año, versión o mercado`);
+    const igual = f.foto_mercado === "México" && f.foto_anio === v.anio_modelo, a = avisoFoto({ ...v, foto: f });
+    exige(igual ? a === "" : /puede cambiar en detalles\.$/.test(a), `${v.id}: la leyenda de su foto no corresponde: «${a}»`);
+    exige(fs.existsSync(path.join(raiz, f.url)), `${v.id}: no existe ${f.url}`);
+  }
+  const x = (foto, anio_modelo = 2026) => avisoFoto({ anio_modelo, foto: { url: "x", ...foto } });
+  exige(x({ foto_anio: 2022, foto_mercado: "EE. UU." }) === "Foto de un modelo 2022, versión de EE. UU.; el de México puede cambiar en detalles.", "la leyenda no dice lo pedido");
+  exige(x({ foto_anio: 2022, foto_mercado: "México" }, 2027) === "Foto de un modelo 2022; el 2027 puede cambiar en detalles.", "la leyenda de una foto de México");
+  exige(x({ foto_anio: "N/D", foto_mercado: "Alemania", foto_tomada: 2024 }) === "Foto tomada en Alemania en 2024; el de México puede cambiar en detalles.", "la leyenda sin año modelo");
+  exige(x({ foto_anio: 2026, foto_mercado: "México" }) === "", "una foto del mismo carro no lleva leyenda");
+  // Fuera: la Montana de antes del rediseño y la E-Transit de pasajeros (aquí se vende la de carga).
+  exige(!fotos.some(([v]) => /montana|e-transit/.test(v.id)), "regresó una foto que no es del carro");
+}
+{ // Bloque 2.5: una promoción sin fecha de fin dice cuándo se vio.
+  const s = maestro.versiones.map(v => promoVigente(v)).filter(p => p && !p.vence);
+  exige(s.length > 0 && s.every(p => /sin fecha de fin publicada; vista el \d{1,2} [a-z]{3}\.?$/.test(textoPromo(p))), "una promoción sin fin no dice cuándo se vio: " + (s[0] && textoPromo(s[0])));
+  console.log(`${s.length} versiones con promoción sin fecha de fin, por ejemplo: ${s[0] && textoPromo(s[0])}`);
 }
 console.log(fallas ? `\n${fallas} fallas` : "\nLos 12 perfiles y los casos del segundo y tercer borrador pasan."); process.exit(fallas ? 1 : 0);

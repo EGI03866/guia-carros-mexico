@@ -295,7 +295,7 @@
       <div class="t-pieza">${c ? imgRecorte(c, nombreVersion(v), carga) : v.foto?.url ? `<img class="t-carro" src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" ${carga}>` : `<span class="t-carro t-dibujo" role="img" aria-label="${esc(v.marca + " " + v.modelo)}: ilustración genérica, aún sin foto">${dibujo(v)}</span>`}</div>
     </div>`;
   }
-  const creditoCorto = v => { const c = recorteDe(v); return v.foto?.url ? `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}${c ? ". Fondo recortado" : ""}` : "Ilustración genérica; aún no tenemos foto"; };
+  const creditoCorto = v => { const c = recorteDe(v), a = avisoFoto(v); return v.foto?.url ? `${a ? a + " " : ""}Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}${c ? ". Fondo recortado" : ""}` : "Ilustración genérica; aún no tenemos foto"; };
   // La barra de arriba toma el color de la escena mientras la escena se ve.
   let quitarEscena = null;
   function ponerEscena(tono, el) {
@@ -313,24 +313,24 @@
     return fotoReal(v, extra);
   }
   function fotoReal(v, extra = "") {
-    if (v.foto?.url) { const cr = `Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}`;
+    if (v.foto?.url) { const a = avisoFoto(v), cr = `${a ? a + " " : ""}Foto: ${v.foto.autor}, ${v.foto.licencia}, Wikimedia Commons${v.foto.nota ? `. ${v.foto.nota}` : ""}`;
       return `<div class="imagen"><img src="${esc(v.foto.url)}" alt="${esc(nombreVersion(v))}" loading="lazy">${extra}<p class="credito" title="${esc(cr)}">${esc(cr)}</p></div>`; }
     return `<div class="imagen">${sinFoto(v, true)}${extra}</div>`;
   }
 
   // Ficha con varias fotos: se desliza con el dedo; cada foto trae su propio crédito.
-  const creditoDe = f => `Foto: ${f.autor}, ${f.licencia}, Wikimedia Commons${f.nota ? `. ${f.nota}` : ""}`;
+  const creditoDe = (f, v) => `${avisoFoto({ ...v, foto: f }) ? avisoFoto({ ...v, foto: f }) + " " : ""}Foto: ${f.autor}, ${f.licencia}, Wikimedia Commons${f.nota ? `. ${f.nota}` : ""}`;
   function galeria(v) {
     const fotos = v.foto?.url ? [v.foto, ...(Array.isArray(v.galeria) ? v.galeria.filter(f => f?.url) : [])] : [];
     if (fotos.length < 2) return fotoReal(v);
     const n = fotos.length, nombre = nombreVersion(v);
     return `<div class="galeria" data-n="${n}">
       <div class="imagen galeria-pista" tabindex="0" aria-label="Fotos de ${esc(nombre)}, desliza para ver más">${fotos.map((f, i) =>
-        `<figure class="galeria-foto" data-credito="${esc(creditoDe(f))}"><img src="${esc(f.url)}" alt="${esc(nombre)}, foto ${i + 1} de ${n}" loading="${i ? "lazy" : "eager"}" decoding="async"></figure>`).join("")}</div>
+        `<figure class="galeria-foto" data-credito="${esc(creditoDe(f, v))}"><img src="${esc(f.url)}" alt="${esc(nombre)}, foto ${i + 1} de ${n}" loading="${i ? "lazy" : "eager"}" decoding="async"></figure>`).join("")}</div>
       <button class="galeria-flecha ant" type="button" aria-label="Foto anterior" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
       <button class="galeria-flecha sig" type="button" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
       <span class="galeria-cuenta" aria-live="polite">1 / ${n}</span>
-      <p class="credito" title="${esc(creditoDe(fotos[0]))}">${esc(creditoDe(fotos[0]))}</p>
+      <p class="credito" title="${esc(creditoDe(fotos[0], v))}">${esc(creditoDe(fotos[0], v))}</p>
     </div>`;
   }
   function activarGaleria(raiz) {
@@ -747,7 +747,7 @@
       return { m, modelos: new Set(vs.map(famDe)).size, desde: precioDesde(vs) };
     });
     // Portada: cinco carros que se turnan, cada uno con su color. "der" = la trompa apunta a la derecha, para que entre manejando hacia allá.
-    const PORTADAS = [["mini-cooper-convertible-2027", ""], ["bmw-m2-2027", ""], ["chevrolet-corvette-stingray", "der"], ["toyota-gr-corolla-2026", ""], ["chevrolet-spark-euv", ""]];
+    const PORTADAS = [["nissan-sentra-2026", "der"], ["hyundai-grand-i10-hb-2027", ""], ["toyota-rav4-hev", ""], ["mazda-cx-30", ""], ["chevrolet-spark-euv", ""]];
     const portadas = PORTADAS.map(([n, lado]) => { const v = VENTA.find(x => x.foto?.url?.split("/").pop().startsWith(n + ".") && recorteDe(x)); return v && { v, lado, src: recorteDe(v).src }; }).filter(Boolean);
     if (!portadas.length) { const x = VENTA.find(recorteDe) || VENTA[0]; portadas.push({ v: x, lado: "", src: recorteDe(x)?.src || x.foto?.url || "" }); }
     const TIPOS_PORTADA = {};
@@ -773,7 +773,7 @@
             <h1 class="h-titulo"><span class="h-linea"><span>Tu próximo</span></span> <span class="h-linea"><span>carro<sup>(${MODELOS_VENTA})</sup></span></span></h1>
           </div>
           <div class="h-sobre">
-            <p class="h-texto">Contestas ${qs.length} preguntas y ordenamos ${MODELOS_VENTA} modelos de ${marcas.length} marcas. El precio y la ficha técnica salen de las marcas y sus distribuidores.</p>
+            <p class="h-texto">Contestas ${qs.length} preguntas (o ve un top preliminar desde la 6) y ordenamos ${MODELOS_VENTA} modelos de ${marcas.length} marcas. El precio y la ficha técnica salen de las marcas y sus distribuidores.</p>
             <div class="h-botones">
               <a class="pildora negra" href="${hay ? seguir : "#/preguntas/1"}">${hay ? "Seguir con las preguntas" : "Empezar las preguntas"}<span class="disco">${ICONOS.diag}</span></a>
               <a class="pildora clara" href="${hay ? "#/top" : "#/catalogo"}">${hay ? "Ver mi top" : "Ver el catálogo"}</a>

@@ -127,9 +127,23 @@ function promoVigente(v, hoy = hoySonora()) {
   if (p == null || !f) return null;
   const sinFecha = t.startsWith("vista");
   if (sinFecha ? (new Date(hoy) - new Date(f)) / 864e5 > 30 : hoy > f) return null;
-  return { precio: p, condicion: valor(v.promo_condicion) || "", vence: sinFecha ? null : f, contado: num(v.precio_contado) };
+  return { precio: p, condicion: valor(v.promo_condicion) || "", vence: sinFecha ? null : f, vista: sinFecha ? f : null, contado: num(v.precio_contado) };
 }
-const textoPromo = (p, largo) => `Promoción: ${pesos(p.precio)} ${p.condicion}, ${p.vence ? "hasta el " + fechaCorta(p.vence) : "sin fecha de fin publicada"}.${p.contado && largo ? ` De contado: ${pesos(p.contado)}.` : ""}`;
+// La foto casi nunca es del carro exacto que se vende aquí: esta leyenda dice de qué año y de qué país es.
+// foto_anio = año modelo que dice la fuente; si no lo dice, queda N/D y se usa el año en que se tomó.
+function avisoFoto(v) {
+  const f = v.foto;
+  if (!f?.url) return "";
+  const anio = typeof f.foto_anio === "number" ? f.foto_anio : null, pais = f.foto_mercado && f.foto_mercado !== "N/D" ? f.foto_mercado : null;
+  const mx = pais === "México", hoy = typeof v.anio_modelo === "number" ? v.anio_modelo : null;
+  if (mx && anio && anio === hoy) return "";
+  const fin = mx ? `; el${hoy ? " " + hoy : " actual"} puede cambiar en detalles.` : "; el de México puede cambiar en detalles.";
+  const en = pais === "Reino Unido" ? "el Reino Unido" : pais, de = pais === "Reino Unido" ? "del Reino Unido" : `de ${pais}`;
+  if (anio) return `Foto de un modelo ${anio}${pais && !mx ? `, versión ${de}` : ""}${fin}`;
+  if (pais || f.foto_tomada) return `Foto tomada${pais ? ` en ${en}` : ""}${f.foto_tomada ? ` en ${f.foto_tomada}` : ""}${fin}`;
+  return `No sabemos de qué año ni de qué país es esta foto${fin}`;
+}
+const textoPromo = (p, largo) => `Promoción: ${pesos(p.precio)} ${p.condicion}, ${p.vence ? "hasta el " + fechaCorta(p.vence) : `sin fecha de fin publicada; vista el ${fechaCorta(p.vista).replace(/ \d{4}$/, "")}`}.${p.contado && largo ? ` De contado: ${pesos(p.contado)}.` : ""}`;
 function precioViejo(datos, v, hoy = new Date()) {
   const f = datos.fuentes[v.precio_lista_mxn?.fuente];
   if (!f?.consultado) return false;
